@@ -38,6 +38,8 @@ KEYS = (
     "vla_radio_history",
     "xray_surveys",
     "maxi_2026",
+    "rubin_ppdb",
+    "wise_history",
 )
 
 
@@ -86,6 +88,9 @@ def collect(data, hashes):
             r["selected"]["first_input_date"] for r in data["hst_acs_goods_epochs"]["epochs"]
         ),
         "Spitzer IRAC": list(irac_windows),
+        "WISE L1b metadata": day_list(
+            visit["first_last_utc"][0] for visit in data["wise_history"]["coverage"]["groups"]
+        ),
         "HST CANDELS": day_list(
             epoch_start(r) for r in data["hst_f160w_history"]["coverage"] if r["center_weight"] > 0
         ),
@@ -164,6 +169,7 @@ def collect(data, hashes):
             for r in data["rubin_2026_alerts"]["surrounding_field"]["objects"]
             for label in ("first_alert_utc", "latest_alert_utc")
         ),
+        "Rubin PPDB · nearby forced": data["rubin_ppdb"]["neighbouring_event_records"]["forced"]["days"],
         "HST archives · footprints miss": day_list(
             mjd_utc(r["start_mjd"]) for r in time_window["mast_hst"] if r["contains"] is False
         ),
@@ -172,8 +178,8 @@ def collect(data, hashes):
 
 
 def write_timeline(history, recent):
-    fig = Figure(figsize=(10.8, 8.8), layout="constrained")
-    axes = fig.subplots(2, 1, gridspec_kw={"height_ratios": (1.9, 1)})
+    fig = Figure(figsize=(10.8, 9.25), layout="constrained")
+    axes = fig.subplots(2, 1, gridspec_kw={"height_ratios": (1.8, 1)})
     for y, (name, values) in enumerate(history.items()):
         times = [
             datetime.fromisoformat(value if len(value) == 10 else f"{value}-15") for value in values
@@ -192,7 +198,7 @@ def write_timeline(history, recent):
     axes[0].invert_yaxis()
     style = (
         ("o", "#17687c"), ("d", "#ac593d"), ("|", "#317344"), ("s", "#365990"),
-        ("D", "#9f522c"), ("^", "#6d597c"), ("x", "#585858"),
+        ("D", "#9f522c"), ("^", "#6d597c"), ("v", "#735784"), ("x", "#585858"),
     )
     for y, ((_, values), (mark, color)) in enumerate(zip(recent.items(), style, strict=True)):
         axes[1].scatter(
@@ -204,7 +210,7 @@ def write_timeline(history, recent):
         )
     axes[1].set_yticks(range(len(recent)), list(recent), fontsize=9)
     axes[1].set(
-        xlim=(datetime(2026, 9, 30), datetime(2026, 11, 27)),
+        xlim=(datetime(2026, 9, 30), datetime(2026, 12, 1)),
         title="2026 coverage and alert records",
         xlabel="UTC observation date",
     )
@@ -239,10 +245,11 @@ def main():
             "historical datasets that yielded continuum measurements, some spanning multiple dates. "
             "ROSAT start days use the nominal spacecraft clock for local events in products with "
             "usable aperture coverage. The eROSITA dates come from local DR1 photons. "
+            "WISE markers are group starts from the single-exposure metadata. "
             "The VLA row uses the dated FITS headers; the 1990s NVSS mosaic has no local observing date. "
             "The 2026 lower panel includes "
             "MAXI scan days as well as public metadata for unreleased DECam images, nearby "
-            "Rubin alerts, and HST products "
+            "Rubin alerts and PPDB photometry at distinct coordinates, and HST products "
             "whose footprints miss the position.",
         ),
     )

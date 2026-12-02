@@ -1,0 +1,3973 @@
+{
+  "executed_utc": "2026-12-02T22:09:46.369332+00:00",
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "position_sha256": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
+  "script_sha256": "191327fb8500790ade3b1b48104cd1dd9137e28118d6f996dbc2a6997318d2fa",
+  "coverage": {
+    "product": {
+      "path": "data/raw/wise_history/level1b_inventory.csv",
+      "url": "https://irsa.ipac.caltech.edu/ibe/search/wise/merge/merge_p1bm_frm?POS=53.18866983298658%2C-27.812539402767552&where=band+%3C%3D+2&columns=scan_id%2Cframe_num%2Cband%2Cmjd_obs%2Cqual_frame%2Cimage_set&ct=CSV",
+      "sha256": "e5e2f413cfaee2fc418117adf47c37cd61a2d99b10074bda055f79b65c9b4fa4"
+    },
+    "group_gap_days": 10,
+    "rows": 825,
+    "frames_total": 417,
+    "groups": [
+      {
+        "first_last_mjd": [
+          55219.65518236,
+          55223.88993868
+        ],
+        "first_last_utc": [
+          "2010-01-23T15:43:27.756",
+          "2010-01-27T21:21:30.702"
+        ],
+        "image_set_codes": [
+          4
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 16,
+            "nominal_quality_5_or_10": 16
+          },
+          "W2": {
+            "all": 16,
+            "nominal_quality_5_or_10": 16
+          }
+        },
+        "frame_band_products": 32,
+        "distinct_scan_frames": 16
+      },
+      {
+        "first_last_mjd": [
+          55409.96853331,
+          55413.73887691
+        ],
+        "first_last_utc": [
+          "2010-08-01T23:14:41.278",
+          "2010-08-05T17:43:58.965"
+        ],
+        "image_set_codes": [
+          4
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 26,
+            "nominal_quality_5_or_10": 26
+          },
+          "W2": {
+            "all": 27,
+            "nominal_quality_5_or_10": 27
+          }
+        },
+        "frame_band_products": 53,
+        "distinct_scan_frames": 27
+      },
+      {
+        "first_last_mjd": [
+          55587.09658602,
+          55588.35303105
+        ],
+        "first_last_utc": [
+          "2011-01-26T02:19:05.032",
+          "2011-01-27T08:28:21.883"
+        ],
+        "image_set_codes": [
+          2
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 17,
+            "nominal_quality_5_or_10": 17
+          },
+          "W2": {
+            "all": 17,
+            "nominal_quality_5_or_10": 17
+          }
+        },
+        "frame_band_products": 34,
+        "distinct_scan_frames": 17
+      },
+      {
+        "first_last_mjd": [
+          56684.81734962,
+          56686.06908296
+        ],
+        "first_last_utc": [
+          "2014-01-27T19:36:59.007",
+          "2014-01-29T01:39:28.768"
+        ],
+        "image_set_codes": [
+          6
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 16,
+            "nominal_quality_5_or_10": 16
+          },
+          "W2": {
+            "all": 16,
+            "nominal_quality_5_or_10": 16
+          }
+        },
+        "frame_band_products": 32,
+        "distinct_scan_frames": 16
+      },
+      {
+        "first_last_mjd": [
+          56874.62736017,
+          56875.87730718
+        ],
+        "first_last_utc": [
+          "2014-08-05T15:03:23.919",
+          "2014-08-06T21:03:19.340"
+        ],
+        "image_set_codes": [
+          6
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 15,
+            "nominal_quality_5_or_10": 15
+          },
+          "W2": {
+            "all": 15,
+            "nominal_quality_5_or_10": 15
+          }
+        },
+        "frame_band_products": 30,
+        "distinct_scan_frames": 15
+      },
+      {
+        "first_last_mjd": [
+          57045.9794966,
+          57049.9213781
+        ],
+        "first_last_utc": [
+          "2015-01-23T23:30:28.506",
+          "2015-01-27T22:06:47.068"
+        ],
+        "image_set_codes": [
+          7
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 16,
+            "nominal_quality_5_or_10": 16
+          },
+          "W2": {
+            "all": 16,
+            "nominal_quality_5_or_10": 16
+          }
+        },
+        "frame_band_products": 32,
+        "distinct_scan_frames": 16
+      },
+      {
+        "first_last_mjd": [
+          57236.3237421,
+          57241.2438187
+        ],
+        "first_last_utc": [
+          "2015-08-02T07:46:11.317",
+          "2015-08-07T05:51:05.936"
+        ],
+        "image_set_codes": [
+          7
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 16,
+            "nominal_quality_5_or_10": 15
+          },
+          "W2": {
+            "all": 17,
+            "nominal_quality_5_or_10": 16
+          }
+        },
+        "frame_band_products": 33,
+        "distinct_scan_frames": 17
+      },
+      {
+        "first_last_mjd": [
+          57408.8243923,
+          57409.938985
+        ],
+        "first_last_utc": [
+          "2016-01-21T19:47:07.495",
+          "2016-01-22T22:32:08.304"
+        ],
+        "image_set_codes": [
+          8
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 16,
+            "nominal_quality_5_or_10": 15
+          },
+          "W2": {
+            "all": 16,
+            "nominal_quality_5_or_10": 15
+          }
+        },
+        "frame_band_products": 32,
+        "distinct_scan_frames": 16
+      },
+      {
+        "first_last_mjd": [
+          57603.4317783,
+          57604.6765057
+        ],
+        "first_last_utc": [
+          "2016-08-03T10:21:45.645",
+          "2016-08-04T16:14:10.092"
+        ],
+        "image_set_codes": [
+          8
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 15,
+            "nominal_quality_5_or_10": 15
+          },
+          "W2": {
+            "all": 15,
+            "nominal_quality_5_or_10": 15
+          }
+        },
+        "frame_band_products": 30,
+        "distinct_scan_frames": 15
+      },
+      {
+        "first_last_mjd": [
+          57770.0928638,
+          57771.337343
+        ],
+        "first_last_utc": [
+          "2017-01-17T02:13:43.432",
+          "2017-01-18T08:05:46.435"
+        ],
+        "image_set_codes": [
+          9
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 18,
+            "nominal_quality_5_or_10": 17
+          },
+          "W2": {
+            "all": 19,
+            "nominal_quality_5_or_10": 18
+          }
+        },
+        "frame_band_products": 37,
+        "distinct_scan_frames": 19
+      },
+      {
+        "first_last_mjd": [
+          57967.55994828,
+          57968.93481703
+        ],
+        "first_last_utc": [
+          "2017-08-02T13:26:19.531",
+          "2017-08-03T22:26:08.191"
+        ],
+        "image_set_codes": [
+          9
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 16,
+            "nominal_quality_5_or_10": 16
+          },
+          "W2": {
+            "all": 16,
+            "nominal_quality_5_or_10": 16
+          }
+        },
+        "frame_band_products": 32,
+        "distinct_scan_frames": 16
+      },
+      {
+        "first_last_mjd": [
+          58130.32029378,
+          58131.30219784
+        ],
+        "first_last_utc": [
+          "2018-01-12T07:41:13.383",
+          "2018-01-13T07:15:09.893"
+        ],
+        "image_set_codes": [
+          10
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 14,
+            "nominal_quality_5_or_10": 14
+          },
+          "W2": {
+            "all": 15,
+            "nominal_quality_5_or_10": 15
+          }
+        },
+        "frame_band_products": 29,
+        "distinct_scan_frames": 15
+      },
+      {
+        "first_last_mjd": [
+          58331.73845692,
+          58336.12320701
+        ],
+        "first_last_utc": [
+          "2018-08-01T17:43:22.678",
+          "2018-08-06T02:57:25.086"
+        ],
+        "image_set_codes": [
+          10
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 31,
+            "nominal_quality_5_or_10": 26
+          },
+          "W2": {
+            "all": 31,
+            "nominal_quality_5_or_10": 26
+          }
+        },
+        "frame_band_products": 62,
+        "distinct_scan_frames": 31
+      },
+      {
+        "first_last_mjd": [
+          58491.54996926,
+          58499.073995
+        ],
+        "first_last_utc": [
+          "2019-01-08T13:11:57.344",
+          "2019-01-16T01:46:33.168"
+        ],
+        "image_set_codes": [
+          11
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 16,
+            "nominal_quality_5_or_10": 16
+          },
+          "W2": {
+            "all": 17,
+            "nominal_quality_5_or_10": 17
+          }
+        },
+        "frame_band_products": 33,
+        "distinct_scan_frames": 17
+      },
+      {
+        "first_last_mjd": [
+          58698.78269022,
+          58700.15602734
+        ],
+        "first_last_utc": [
+          "2019-08-03T18:47:04.435",
+          "2019-08-05T03:44:40.762"
+        ],
+        "image_set_codes": [
+          11
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 16,
+            "nominal_quality_5_or_10": 16
+          },
+          "W2": {
+            "all": 16,
+            "nominal_quality_5_or_10": 16
+          }
+        },
+        "frame_band_products": 32,
+        "distinct_scan_frames": 16
+      },
+      {
+        "first_last_mjd": [
+          58858.67094725,
+          58859.78299021
+        ],
+        "first_last_utc": [
+          "2020-01-10T16:06:09.842",
+          "2020-01-11T18:47:30.354"
+        ],
+        "image_set_codes": [
+          12
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 14,
+            "nominal_quality_5_or_10": 14
+          },
+          "W2": {
+            "all": 15,
+            "nominal_quality_5_or_10": 15
+          }
+        },
+        "frame_band_products": 29,
+        "distinct_scan_frames": 15
+      },
+      {
+        "first_last_mjd": [
+          59063.08903425,
+          59064.33146829
+        ],
+        "first_last_utc": [
+          "2020-08-02T02:08:12.559",
+          "2020-08-03T07:57:18.860"
+        ],
+        "image_set_codes": [
+          12
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 16,
+            "nominal_quality_5_or_10": 16
+          },
+          "W2": {
+            "all": 16,
+            "nominal_quality_5_or_10": 16
+          }
+        },
+        "frame_band_products": 32,
+        "distinct_scan_frames": 16
+      },
+      {
+        "first_last_mjd": [
+          59222.79083669,
+          59224.03314641
+        ],
+        "first_last_utc": [
+          "2021-01-08T18:58:48.290",
+          "2021-01-10T00:47:43.850"
+        ],
+        "image_set_codes": [
+          13
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 13,
+            "nominal_quality_5_or_10": 13
+          },
+          "W2": {
+            "all": 13,
+            "nominal_quality_5_or_10": 13
+          }
+        },
+        "frame_band_products": 26,
+        "distinct_scan_frames": 13
+      },
+      {
+        "first_last_mjd": [
+          59430.11638925,
+          59431.48883466
+        ],
+        "first_last_utc": [
+          "2021-08-04T02:47:36.031",
+          "2021-08-05T11:43:55.315"
+        ],
+        "image_set_codes": [
+          13
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 16,
+            "nominal_quality_5_or_10": 13
+          },
+          "W2": {
+            "all": 17,
+            "nominal_quality_5_or_10": 14
+          }
+        },
+        "frame_band_products": 33,
+        "distinct_scan_frames": 17
+      },
+      {
+        "first_last_mjd": [
+          59586.96520729,
+          59591.08052406
+        ],
+        "first_last_utc": [
+          "2022-01-07T23:09:53.910",
+          "2022-01-12T01:55:57.279"
+        ],
+        "image_set_codes": [
+          14
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 20,
+            "nominal_quality_5_or_10": 20
+          },
+          "W2": {
+            "all": 21,
+            "nominal_quality_5_or_10": 21
+          }
+        },
+        "frame_band_products": 41,
+        "distinct_scan_frames": 21
+      },
+      {
+        "first_last_mjd": [
+          59794.4014292,
+          59795.77107458
+        ],
+        "first_last_utc": [
+          "2022-08-03T09:38:03.483",
+          "2022-08-04T18:30:20.844"
+        ],
+        "image_set_codes": [
+          14
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 16,
+            "nominal_quality_5_or_10": 14
+          },
+          "W2": {
+            "all": 17,
+            "nominal_quality_5_or_10": 15
+          }
+        },
+        "frame_band_products": 33,
+        "distinct_scan_frames": 17
+      },
+      {
+        "first_last_mjd": [
+          59954.10993878,
+          59955.34715628
+        ],
+        "first_last_utc": [
+          "2023-01-10T02:38:18.711",
+          "2023-01-11T08:19:54.303"
+        ],
+        "image_set_codes": [
+          15
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 16,
+            "nominal_quality_5_or_10": 16
+          },
+          "W2": {
+            "all": 16,
+            "nominal_quality_5_or_10": 16
+          }
+        },
+        "frame_band_products": 32,
+        "distinct_scan_frames": 16
+      },
+      {
+        "first_last_mjd": [
+          60158.48377487,
+          60164.5775258
+        ],
+        "first_last_utc": [
+          "2023-08-02T11:36:38.149",
+          "2023-08-08T13:51:38.229"
+        ],
+        "image_set_codes": [
+          15
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 18,
+            "nominal_quality_5_or_10": 15
+          },
+          "W2": {
+            "all": 18,
+            "nominal_quality_5_or_10": 15
+          }
+        },
+        "frame_band_products": 36,
+        "distinct_scan_frames": 18
+      },
+      {
+        "first_last_mjd": [
+          60318.27405403,
+          60319.49993835
+        ],
+        "first_last_utc": [
+          "2024-01-09T06:34:38.268",
+          "2024-01-10T11:59:54.673"
+        ],
+        "image_set_codes": [
+          16
+        ],
+        "band_counts": {
+          "W1": {
+            "all": 15,
+            "nominal_quality_5_or_10": 15
+          },
+          "W2": {
+            "all": 15,
+            "nominal_quality_5_or_10": 15
+          }
+        },
+        "frame_band_products": 30,
+        "distinct_scan_frames": 15
+      }
+    ]
+  },
+  "releases": {
+    "allwise": {
+      "product": {
+        "path": "data/raw/wise_history/allwise.tar.gz",
+        "url": "https://unwise.me/cutout_fits?version=allwise&ra=53.18866983298658&dec=-27.812539402767552&size=100&bands=12&file_img_m=on&file_invvar_m=on&file_n_m=on",
+        "sha256": "8abf24799a5dc3aa653459468265e1849b0b04a0f24e9ef349e5c36ce966aeee"
+      },
+      "measurements": {
+        "W1": {
+          "tile": "0523m273",
+          "pixel_scale_arcsec": 2.7500000000003997,
+          "raw_aperture_vega_nanomaggies": 11.445878082006754,
+          "tile_first_last_mjd": [
+            null,
+            null
+          ],
+          "coadd_epoch_header": null,
+          "celestial_frame": "ICRS",
+          "target": {
+            "nanomaggies": 11.445878082006754,
+            "formal_sigma": 13.279136827099164,
+            "local_sky_vega_nanomaggies_per_pixel": -1.4175467491149902,
+            "aperture_weighted_input_count": 47.23344947735191,
+            "minimum_aperture_input_count": 46
+          },
+          "controls": [
+            {
+              "offset_arcsec": [
+                -98,
+                -35
+              ],
+              "nanomaggies": -30.86254224921634,
+              "formal_sigma": 13.152412716504951,
+              "local_sky_vega_nanomaggies_per_pixel": -0.11681372672319412,
+              "aperture_weighted_input_count": 48.683865325754255,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                -98,
+                -14
+              ],
+              "nanomaggies": -0.5701306947955385,
+              "formal_sigma": 13.325496996665336,
+              "local_sky_vega_nanomaggies_per_pixel": -0.2707412913441658,
+              "aperture_weighted_input_count": 47.86910994764398,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                -98,
+                7
+              ],
+              "nanomaggies": 51.71185266189738,
+              "formal_sigma": 13.342912048296473,
+              "local_sky_vega_nanomaggies_per_pixel": -0.9488725662231445,
+              "aperture_weighted_input_count": 47.428197293758174,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -98,
+                28
+              ],
+              "nanomaggies": -37.21808326345535,
+              "formal_sigma": 13.44547961580996,
+              "local_sky_vega_nanomaggies_per_pixel": -0.5233442783355713,
+              "aperture_weighted_input_count": 47.50937636284345,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                -56
+              ],
+              "nanomaggies": -4.048214525306296,
+              "formal_sigma": 13.125659668219399,
+              "local_sky_vega_nanomaggies_per_pixel": -0.10046947374939919,
+              "aperture_weighted_input_count": 47.741794310722106,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                -35
+              ],
+              "nanomaggies": 56.57707660249723,
+              "formal_sigma": 13.218537811068078,
+              "local_sky_vega_nanomaggies_per_pixel": 0.3331538289785385,
+              "aperture_weighted_input_count": 48.18106457242583,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                -14
+              ],
+              "nanomaggies": 130.84466300113704,
+              "formal_sigma": 13.251933980452284,
+              "local_sky_vega_nanomaggies_per_pixel": -0.33001503348350525,
+              "aperture_weighted_input_count": 47.54938811188811,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                7
+              ],
+              "nanomaggies": 210.63722808383127,
+              "formal_sigma": 13.267174784132102,
+              "local_sky_vega_nanomaggies_per_pixel": -0.38340844213962555,
+              "aperture_weighted_input_count": 47.07236268526592,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                28
+              ],
+              "nanomaggies": -7.065966557389425,
+              "formal_sigma": 13.352177460692113,
+              "local_sky_vega_nanomaggies_per_pixel": -1.1465929746627808,
+              "aperture_weighted_input_count": 47.420891608391635,
+              "minimum_aperture_input_count": 43
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                49
+              ],
+              "nanomaggies": 185.44815875479463,
+              "formal_sigma": 13.308162516488093,
+              "local_sky_vega_nanomaggies_per_pixel": -0.07527603209018707,
+              "aperture_weighted_input_count": 47.156862745098046,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                70
+              ],
+              "nanomaggies": -4.1738882029521065,
+              "formal_sigma": 13.237829423138761,
+              "local_sky_vega_nanomaggies_per_pixel": 0.8496299982070923,
+              "aperture_weighted_input_count": 47.572239196857275,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                -77
+              ],
+              "nanomaggies": 7.917623740126506,
+              "formal_sigma": 13.26082736766815,
+              "local_sky_vega_nanomaggies_per_pixel": -0.07259599305689335,
+              "aperture_weighted_input_count": 48.78667827601219,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                -56
+              ],
+              "nanomaggies": 29.701853949760583,
+              "formal_sigma": 13.388908899142503,
+              "local_sky_vega_nanomaggies_per_pixel": -0.2916237488389015,
+              "aperture_weighted_input_count": 47.178477690288716,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                -35
+              ],
+              "nanomaggies": 56.32439360431866,
+              "formal_sigma": 13.414405337834541,
+              "local_sky_vega_nanomaggies_per_pixel": -0.3674299418926239,
+              "aperture_weighted_input_count": 47.4240174672489,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                -14
+              ],
+              "nanomaggies": 104.31326631134674,
+              "formal_sigma": 13.262573310255245,
+              "local_sky_vega_nanomaggies_per_pixel": -0.2717628926038742,
+              "aperture_weighted_input_count": 47.814279456855004,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                7
+              ],
+              "nanomaggies": -35.52911909743224,
+              "formal_sigma": 13.224808545496263,
+              "local_sky_vega_nanomaggies_per_pixel": -0.08538719266653061,
+              "aperture_weighted_input_count": 47.83027923211169,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                28
+              ],
+              "nanomaggies": 23.637264389682702,
+              "formal_sigma": 13.398730988888737,
+              "local_sky_vega_nanomaggies_per_pixel": -0.8650282621383667,
+              "aperture_weighted_input_count": 47.61682650392327,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                49
+              ],
+              "nanomaggies": -19.805519209783753,
+              "formal_sigma": 13.213705044551993,
+              "local_sky_vega_nanomaggies_per_pixel": 0.5400283932685852,
+              "aperture_weighted_input_count": 47.65253496503497,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                70
+              ],
+              "nanomaggies": 33.247930673180996,
+              "formal_sigma": 13.238059753304448,
+              "local_sky_vega_nanomaggies_per_pixel": 0.5629196763038635,
+              "aperture_weighted_input_count": 47.4967205946655,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -98
+              ],
+              "nanomaggies": 278.26196038870165,
+              "formal_sigma": 13.036157817022834,
+              "local_sky_vega_nanomaggies_per_pixel": -1.1628330945968628,
+              "aperture_weighted_input_count": 49.54430379746835,
+              "minimum_aperture_input_count": 47
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -77
+              ],
+              "nanomaggies": -9.06909857671938,
+              "formal_sigma": 13.008845984043253,
+              "local_sky_vega_nanomaggies_per_pixel": -1.0959041118621826,
+              "aperture_weighted_input_count": 49.39616055846423,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -56
+              ],
+              "nanomaggies": 6.07396926349144,
+              "formal_sigma": 13.003367590221863,
+              "local_sky_vega_nanomaggies_per_pixel": -0.7023613154888153,
+              "aperture_weighted_input_count": 48.972027972027966,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -35
+              ],
+              "nanomaggies": 4.300250576326142,
+              "formal_sigma": 13.294581374734713,
+              "local_sky_vega_nanomaggies_per_pixel": -0.30249468982219696,
+              "aperture_weighted_input_count": 48.092139737991275,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -14
+              ],
+              "nanomaggies": -9.732105126581441,
+              "formal_sigma": 13.27278719825104,
+              "local_sky_vega_nanomaggies_per_pixel": -0.3931650221347809,
+              "aperture_weighted_input_count": 47.64616055846422,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                7
+              ],
+              "nanomaggies": -1.2984368168277505,
+              "formal_sigma": 13.18421579845353,
+              "local_sky_vega_nanomaggies_per_pixel": -0.5574679672718048,
+              "aperture_weighted_input_count": 48.16827344434706,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                28
+              ],
+              "nanomaggies": -4.098653694177851,
+              "formal_sigma": 13.386994060566044,
+              "local_sky_vega_nanomaggies_per_pixel": -0.08538719266653061,
+              "aperture_weighted_input_count": 47.77121609798775,
+              "minimum_aperture_input_count": 42
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                49
+              ],
+              "nanomaggies": 436.41720686576986,
+              "formal_sigma": 13.407744664475072,
+              "local_sky_vega_nanomaggies_per_pixel": -0.41424524784088135,
+              "aperture_weighted_input_count": 46.9916994320664,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                70
+              ],
+              "nanomaggies": -32.78726773168661,
+              "formal_sigma": 13.558297309978673,
+              "local_sky_vega_nanomaggies_per_pixel": 1.6991721391677856,
+              "aperture_weighted_input_count": 46.44177932839076,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                91
+              ],
+              "nanomaggies": -28.558086847449516,
+              "formal_sigma": 13.640341968573532,
+              "local_sky_vega_nanomaggies_per_pixel": 0.8521348834037781,
+              "aperture_weighted_input_count": 46.12123855211513,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                -98
+              ],
+              "nanomaggies": -40.291288715962565,
+              "formal_sigma": 12.990534261173568,
+              "local_sky_vega_nanomaggies_per_pixel": -0.4234553277492523,
+              "aperture_weighted_input_count": 50.389882250327084,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                -77
+              ],
+              "nanomaggies": 18.935572991354594,
+              "formal_sigma": 12.9434692700622,
+              "local_sky_vega_nanomaggies_per_pixel": -0.5917447507381439,
+              "aperture_weighted_input_count": 49.87368881118881,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                -56
+              ],
+              "nanomaggies": 37.31127774746468,
+              "formal_sigma": 13.023721742238436,
+              "local_sky_vega_nanomaggies_per_pixel": -0.3694060295820236,
+              "aperture_weighted_input_count": 49.13545296167247,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                -35
+              ],
+              "nanomaggies": 100.21753720497642,
+              "formal_sigma": 13.337265791957853,
+              "local_sky_vega_nanomaggies_per_pixel": -0.7844296991825104,
+              "aperture_weighted_input_count": 47.88312254688182,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                49
+              ],
+              "nanomaggies": -29.287841834725786,
+              "formal_sigma": 13.356382306693027,
+              "local_sky_vega_nanomaggies_per_pixel": 1.0490508079528809,
+              "aperture_weighted_input_count": 46.453792502179596,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                70
+              ],
+              "nanomaggies": 96.90145370881592,
+              "formal_sigma": 13.296208061827782,
+              "local_sky_vega_nanomaggies_per_pixel": 0.78989177942276,
+              "aperture_weighted_input_count": 47.54339293501963,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                91
+              ],
+              "nanomaggies": 24.526498301897522,
+              "formal_sigma": 13.322893356409036,
+              "local_sky_vega_nanomaggies_per_pixel": 0.1253868080675602,
+              "aperture_weighted_input_count": 47.3308631211857,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                7,
+                -98
+              ],
+              "nanomaggies": 38.62190321676525,
+              "formal_sigma": 13.100569983625308,
+              "local_sky_vega_nanomaggies_per_pixel": -1.0030122995376587,
+              "aperture_weighted_input_count": 49.992150021805486,
+              "minimum_aperture_input_count": 48
+            },
+            {
+              "offset_arcsec": [
+                7,
+                -77
+              ],
+              "nanomaggies": -26.758730774308432,
+              "formal_sigma": 13.053218763678947,
+              "local_sky_vega_nanomaggies_per_pixel": -0.5507617592811584,
+              "aperture_weighted_input_count": 49.67160924552987,
+              "minimum_aperture_input_count": 48
+            },
+            {
+              "offset_arcsec": [
+                7,
+                -56
+              ],
+              "nanomaggies": 131.41217453225897,
+              "formal_sigma": 13.188559620725737,
+              "local_sky_vega_nanomaggies_per_pixel": -1.0198674201965332,
+              "aperture_weighted_input_count": 48.796069868995644,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                7,
+                -35
+              ],
+              "nanomaggies": -43.11681195481876,
+              "formal_sigma": 13.396378903691584,
+              "local_sky_vega_nanomaggies_per_pixel": -0.0868409126996994,
+              "aperture_weighted_input_count": 47.97946701616427,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                7,
+                49
+              ],
+              "nanomaggies": -44.25898186145005,
+              "formal_sigma": 13.20326339384862,
+              "local_sky_vega_nanomaggies_per_pixel": 0.17075639963150024,
+              "aperture_weighted_input_count": 47.90794066317626,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                7,
+                70
+              ],
+              "nanomaggies": -22.031144903765785,
+              "formal_sigma": 13.260045270343225,
+              "local_sky_vega_nanomaggies_per_pixel": 0.32632219791412354,
+              "aperture_weighted_input_count": 48.000436871996484,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                7,
+                91
+              ],
+              "nanomaggies": 57.464440699528765,
+              "formal_sigma": 13.26143672109188,
+              "local_sky_vega_nanomaggies_per_pixel": -0.2790597677230835,
+              "aperture_weighted_input_count": 47.64326210204972,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                28,
+                -98
+              ],
+              "nanomaggies": 3.8199970925134825,
+              "formal_sigma": 13.16327689874645,
+              "local_sky_vega_nanomaggies_per_pixel": -0.729276180267334,
+              "aperture_weighted_input_count": 48.761383537653245,
+              "minimum_aperture_input_count": 47
+            },
+            {
+              "offset_arcsec": [
+                28,
+                -77
+              ],
+              "nanomaggies": -36.25839888663204,
+              "formal_sigma": 12.90107478153129,
+              "local_sky_vega_nanomaggies_per_pixel": -0.44010476768016815,
+              "aperture_weighted_input_count": 49.56173380035027,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                28,
+                -56
+              ],
+              "nanomaggies": 3.944731890269913,
+              "formal_sigma": 12.939421910900366,
+              "local_sky_vega_nanomaggies_per_pixel": -0.809590220451355,
+              "aperture_weighted_input_count": 49.70266724967206,
+              "minimum_aperture_input_count": 47
+            },
+            {
+              "offset_arcsec": [
+                28,
+                -35
+              ],
+              "nanomaggies": -5.315496818242985,
+              "formal_sigma": 13.125695109097482,
+              "local_sky_vega_nanomaggies_per_pixel": -0.41789183020591736,
+              "aperture_weighted_input_count": 49.03618134263296,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                28,
+                28
+              ],
+              "nanomaggies": -43.18123956006251,
+              "formal_sigma": 13.352664736864147,
+              "local_sky_vega_nanomaggies_per_pixel": 0.0768154077231884,
+              "aperture_weighted_input_count": 47.44071490845685,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                28,
+                49
+              ],
+              "nanomaggies": 12.800270618801864,
+              "formal_sigma": 13.223642784289982,
+              "local_sky_vega_nanomaggies_per_pixel": -0.9262022078037262,
+              "aperture_weighted_input_count": 47.93446920052425,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                28,
+                70
+              ],
+              "nanomaggies": -28.14912829805672,
+              "formal_sigma": 13.486139666466208,
+              "local_sky_vega_nanomaggies_per_pixel": -0.6256789267063141,
+              "aperture_weighted_input_count": 47.09503051438536,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                28,
+                91
+              ],
+              "nanomaggies": 42.077626176086476,
+              "formal_sigma": 13.478410629695098,
+              "local_sky_vega_nanomaggies_per_pixel": -1.0137977600097656,
+              "aperture_weighted_input_count": 46.39134236991693,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                49,
+                -77
+              ],
+              "nanomaggies": -3.111696141737479,
+              "formal_sigma": 12.906286792004297,
+              "local_sky_vega_nanomaggies_per_pixel": -0.831702709197998,
+              "aperture_weighted_input_count": 50.3308631211857,
+              "minimum_aperture_input_count": 48
+            },
+            {
+              "offset_arcsec": [
+                49,
+                -56
+              ],
+              "nanomaggies": 56.92419127825601,
+              "formal_sigma": 13.01995212909574,
+              "local_sky_vega_nanomaggies_per_pixel": -1.1586992740631104,
+              "aperture_weighted_input_count": 49.75926733536851,
+              "minimum_aperture_input_count": 47
+            },
+            {
+              "offset_arcsec": [
+                49,
+                -35
+              ],
+              "nanomaggies": -54.63647074519116,
+              "formal_sigma": 13.141173060757504,
+              "local_sky_vega_nanomaggies_per_pixel": -0.3336746245622635,
+              "aperture_weighted_input_count": 48.861256544502616,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                49,
+                -14
+              ],
+              "nanomaggies": 34.28358729112388,
+              "formal_sigma": 13.048706884663577,
+              "local_sky_vega_nanomaggies_per_pixel": -0.3266591727733612,
+              "aperture_weighted_input_count": 48.74140182847193,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                49,
+                7
+              ],
+              "nanomaggies": 43.2740887934572,
+              "formal_sigma": 13.227989699790168,
+              "local_sky_vega_nanomaggies_per_pixel": 1.4427926540374756,
+              "aperture_weighted_input_count": 48.10367454068242,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                49,
+                28
+              ],
+              "nanomaggies": 92.11516082473099,
+              "formal_sigma": 13.25367505431281,
+              "local_sky_vega_nanomaggies_per_pixel": -0.22736121714115143,
+              "aperture_weighted_input_count": 47.39764295067656,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                49,
+                49
+              ],
+              "nanomaggies": -36.31545049425812,
+              "formal_sigma": 13.225162799428029,
+              "local_sky_vega_nanomaggies_per_pixel": -0.09983893483877182,
+              "aperture_weighted_input_count": 47.05689277899343,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                49,
+                70
+              ],
+              "nanomaggies": -11.250520149498811,
+              "formal_sigma": 13.412706368930841,
+              "local_sky_vega_nanomaggies_per_pixel": -0.6468627452850342,
+              "aperture_weighted_input_count": 46.99170667830642,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                49,
+                91
+              ],
+              "nanomaggies": -45.48470539751429,
+              "formal_sigma": 13.345082821822121,
+              "local_sky_vega_nanomaggies_per_pixel": 0.018410414457321167,
+              "aperture_weighted_input_count": 46.486050566695724,
+              "minimum_aperture_input_count": 43
+            },
+            {
+              "offset_arcsec": [
+                70,
+                -77
+              ],
+              "nanomaggies": 79.2598723642252,
+              "formal_sigma": 12.858244036325077,
+              "local_sky_vega_nanomaggies_per_pixel": -0.5102424025535583,
+              "aperture_weighted_input_count": 50.594582787243326,
+              "minimum_aperture_input_count": 48
+            },
+            {
+              "offset_arcsec": [
+                70,
+                -56
+              ],
+              "nanomaggies": -23.337650466204426,
+              "formal_sigma": 13.102290591882433,
+              "local_sky_vega_nanomaggies_per_pixel": -0.40031564235687256,
+              "aperture_weighted_input_count": 49.68368237347296,
+              "minimum_aperture_input_count": 48
+            },
+            {
+              "offset_arcsec": [
+                70,
+                -35
+              ],
+              "nanomaggies": -44.79131235623801,
+              "formal_sigma": 13.229913591621843,
+              "local_sky_vega_nanomaggies_per_pixel": -0.5418209433555603,
+              "aperture_weighted_input_count": 48.535137494543875,
+              "minimum_aperture_input_count": 43
+            },
+            {
+              "offset_arcsec": [
+                70,
+                -14
+              ],
+              "nanomaggies": -7.720800639118676,
+              "formal_sigma": 13.291552099397487,
+              "local_sky_vega_nanomaggies_per_pixel": 0.21841777116060257,
+              "aperture_weighted_input_count": 47.91146969036199,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                70,
+                7
+              ],
+              "nanomaggies": 8630.98167004703,
+              "formal_sigma": 13.497480741876512,
+              "local_sky_vega_nanomaggies_per_pixel": 1.2825919389724731,
+              "aperture_weighted_input_count": 47.028871391076116,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                70,
+                28
+              ],
+              "nanomaggies": 116.01482347978485,
+              "formal_sigma": 13.386727288167734,
+              "local_sky_vega_nanomaggies_per_pixel": 1.8327977657318115,
+              "aperture_weighted_input_count": 47.057205240174675,
+              "minimum_aperture_input_count": 43
+            },
+            {
+              "offset_arcsec": [
+                70,
+                49
+              ],
+              "nanomaggies": 16.446101461663655,
+              "formal_sigma": 13.36036284795029,
+              "local_sky_vega_nanomaggies_per_pixel": 0.11133497953414917,
+              "aperture_weighted_input_count": 47.04319371727749,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                70,
+                70
+              ],
+              "nanomaggies": 47.483108310051904,
+              "formal_sigma": 13.358787403336407,
+              "local_sky_vega_nanomaggies_per_pixel": -0.4593242108821869,
+              "aperture_weighted_input_count": 47.57599649583881,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                91,
+                -35
+              ],
+              "nanomaggies": -7.766722056842235,
+              "formal_sigma": 12.9864779573827,
+              "local_sky_vega_nanomaggies_per_pixel": -0.5894061326980591,
+              "aperture_weighted_input_count": 49.197207678883075,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                91,
+                -14
+              ],
+              "nanomaggies": -8.814794870875314,
+              "formal_sigma": 13.051021590208922,
+              "local_sky_vega_nanomaggies_per_pixel": 0.8433213233947754,
+              "aperture_weighted_input_count": 48.41932662877132,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                91,
+                7
+              ],
+              "nanomaggies": 35.351226300001144,
+              "formal_sigma": 13.401750845910346,
+              "local_sky_vega_nanomaggies_per_pixel": 1.1825872659683228,
+              "aperture_weighted_input_count": 47.49173913043477,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                91,
+                28
+              ],
+              "nanomaggies": -57.54433643788008,
+              "formal_sigma": 13.266109535094392,
+              "local_sky_vega_nanomaggies_per_pixel": 1.625025987625122,
+              "aperture_weighted_input_count": 47.26931470973375,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                91,
+                49
+              ],
+              "nanomaggies": 57.157921708878824,
+              "formal_sigma": 13.26417061796302,
+              "local_sky_vega_nanomaggies_per_pixel": -0.30385296046733856,
+              "aperture_weighted_input_count": 47.4508089199825,
+              "minimum_aperture_input_count": 45
+            }
+          ],
+          "control_median_vega_nanomaggies": 3.944731890269913,
+          "control_mad_sigma_vega_nanomaggies": 51.41245114016083,
+          "signed_excess_aperture_ujy": 2.2675343697992427,
+          "adopted_scatter_aperture_ujy": 15.541558185382565,
+          "nominal_five_scatter_aperture_ujy": 77.70779092691282,
+          "nominal_positive_upper_aperture_ujy": 79.97532529671206,
+          "ab_offset_mag": 2.699
+        },
+        "W2": {
+          "tile": "0523m273",
+          "pixel_scale_arcsec": 2.7500000000003997,
+          "raw_aperture_vega_nanomaggies": 53.86587972350326,
+          "tile_first_last_mjd": [
+            null,
+            null
+          ],
+          "coadd_epoch_header": null,
+          "celestial_frame": "ICRS",
+          "target": {
+            "nanomaggies": 53.86587972350326,
+            "formal_sigma": 42.675748830553964,
+            "local_sky_vega_nanomaggies_per_pixel": -2.540137767791748,
+            "aperture_weighted_input_count": 48.30095818815331,
+            "minimum_aperture_input_count": 47
+          },
+          "controls": [
+            {
+              "offset_arcsec": [
+                -98,
+                -35
+              ],
+              "nanomaggies": -40.84133081487666,
+              "formal_sigma": 42.29020578570501,
+              "local_sky_vega_nanomaggies_per_pixel": 0.8858161270618439,
+              "aperture_weighted_input_count": 49.84608657630083,
+              "minimum_aperture_input_count": 47
+            },
+            {
+              "offset_arcsec": [
+                -98,
+                -14
+              ],
+              "nanomaggies": -100.45150537678487,
+              "formal_sigma": 43.01926733440778,
+              "local_sky_vega_nanomaggies_per_pixel": 1.3599662780761719,
+              "aperture_weighted_input_count": 48.49083769633507,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -98,
+                7
+              ],
+              "nanomaggies": 192.3208956717755,
+              "formal_sigma": 43.0919305274461,
+              "local_sky_vega_nanomaggies_per_pixel": -3.4930672645568848,
+              "aperture_weighted_input_count": 48.13924050632912,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                -98,
+                28
+              ],
+              "nanomaggies": -117.43822606735759,
+              "formal_sigma": 43.550298137868644,
+              "local_sky_vega_nanomaggies_per_pixel": -0.9930263161659241,
+              "aperture_weighted_input_count": 47.94592237243785,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                -56
+              ],
+              "nanomaggies": 47.83366485013638,
+              "formal_sigma": 42.19542360393156,
+              "local_sky_vega_nanomaggies_per_pixel": -0.18314073979854584,
+              "aperture_weighted_input_count": 48.83107221006565,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                -35
+              ],
+              "nanomaggies": 27.781892330558208,
+              "formal_sigma": 42.877774335238946,
+              "local_sky_vega_nanomaggies_per_pixel": -0.7401257157325745,
+              "aperture_weighted_input_count": 48.39092495636998,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                -14
+              ],
+              "nanomaggies": 114.49791134838703,
+              "formal_sigma": 42.51878217335452,
+              "local_sky_vega_nanomaggies_per_pixel": -1.5913794040679932,
+              "aperture_weighted_input_count": 48.71634615384617,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                7
+              ],
+              "nanomaggies": 282.06632994133753,
+              "formal_sigma": 42.42559543692389,
+              "local_sky_vega_nanomaggies_per_pixel": -1.4870162606239319,
+              "aperture_weighted_input_count": 48.6207497820401,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                28
+              ],
+              "nanomaggies": -61.080961030206566,
+              "formal_sigma": 43.32153913337269,
+              "local_sky_vega_nanomaggies_per_pixel": -2.4866859912872314,
+              "aperture_weighted_input_count": 47.733391608391614,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                49
+              ],
+              "nanomaggies": 284.307835429171,
+              "formal_sigma": 43.44701158419778,
+              "local_sky_vega_nanomaggies_per_pixel": -2.7801270484924316,
+              "aperture_weighted_input_count": 46.78997821350762,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                70
+              ],
+              "nanomaggies": -154.37192050983873,
+              "formal_sigma": 43.261782002239464,
+              "local_sky_vega_nanomaggies_per_pixel": 2.0670135617256165,
+              "aperture_weighted_input_count": 47.156263640331744,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                -77
+              ],
+              "nanomaggies": -26.713692038745425,
+              "formal_sigma": 42.376877302387115,
+              "local_sky_vega_nanomaggies_per_pixel": 0.07145674899220467,
+              "aperture_weighted_input_count": 50.31780583369612,
+              "minimum_aperture_input_count": 48
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                -56
+              ],
+              "nanomaggies": -27.3221442979059,
+              "formal_sigma": 42.36997967312237,
+              "local_sky_vega_nanomaggies_per_pixel": -0.5301530957221985,
+              "aperture_weighted_input_count": 49.64873140857393,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                -35
+              ],
+              "nanomaggies": -21.641851196686428,
+              "formal_sigma": 43.28370805647432,
+              "local_sky_vega_nanomaggies_per_pixel": -0.42556582391262054,
+              "aperture_weighted_input_count": 48.22489082969434,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                -14
+              ],
+              "nanomaggies": 135.24620166936037,
+              "formal_sigma": 43.06688974552935,
+              "local_sky_vega_nanomaggies_per_pixel": -1.5612571835517883,
+              "aperture_weighted_input_count": 47.93911519929917,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                7
+              ],
+              "nanomaggies": -29.877364980217845,
+              "formal_sigma": 43.16166506175309,
+              "local_sky_vega_nanomaggies_per_pixel": 0.2627103105187416,
+              "aperture_weighted_input_count": 47.647905759162306,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                28
+              ],
+              "nanomaggies": 14.42998077177707,
+              "formal_sigma": 43.550747872225976,
+              "local_sky_vega_nanomaggies_per_pixel": -1.4198554158210754,
+              "aperture_weighted_input_count": 47.6333914559721,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                49
+              ],
+              "nanomaggies": -30.272492309411373,
+              "formal_sigma": 43.01663352438608,
+              "local_sky_vega_nanomaggies_per_pixel": -0.19859780371189117,
+              "aperture_weighted_input_count": 47.565996503496514,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                70
+              ],
+              "nanomaggies": 4.960107903053731,
+              "formal_sigma": 42.98716525454345,
+              "local_sky_vega_nanomaggies_per_pixel": 0.7777233719825745,
+              "aperture_weighted_input_count": 47.660690861390464,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -98
+              ],
+              "nanomaggies": 287.3936260975438,
+              "formal_sigma": 42.07760344620854,
+              "local_sky_vega_nanomaggies_per_pixel": -0.27054059505462646,
+              "aperture_weighted_input_count": 50.18638149279791,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -77
+              ],
+              "nanomaggies": -44.95750678588212,
+              "formal_sigma": 42.05838596721296,
+              "local_sky_vega_nanomaggies_per_pixel": 0.7059109210968018,
+              "aperture_weighted_input_count": 49.87478184991273,
+              "minimum_aperture_input_count": 47
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -56
+              ],
+              "nanomaggies": -3.0844092746897624,
+              "formal_sigma": 42.369814278835975,
+              "local_sky_vega_nanomaggies_per_pixel": -1.5619944334030151,
+              "aperture_weighted_input_count": 48.75874125874125,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -35
+              ],
+              "nanomaggies": -29.451484300104184,
+              "formal_sigma": 43.26919615102549,
+              "local_sky_vega_nanomaggies_per_pixel": -0.6083104461431503,
+              "aperture_weighted_input_count": 48.04759825327511,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -14
+              ],
+              "nanomaggies": -1.6582741008864492,
+              "formal_sigma": 42.92350051917906,
+              "local_sky_vega_nanomaggies_per_pixel": -1.7331560850143433,
+              "aperture_weighted_input_count": 48.10471204188482,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                7
+              ],
+              "nanomaggies": -93.43146002559381,
+              "formal_sigma": 43.04176934115844,
+              "local_sky_vega_nanomaggies_per_pixel": -0.2497759386897087,
+              "aperture_weighted_input_count": 47.721735319894826,
+              "minimum_aperture_input_count": 43
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                28
+              ],
+              "nanomaggies": 36.43776646182861,
+              "formal_sigma": 43.5047791444985,
+              "local_sky_vega_nanomaggies_per_pixel": -1.7322590351104736,
+              "aperture_weighted_input_count": 47.74365704286965,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                49
+              ],
+              "nanomaggies": 429.7951946191785,
+              "formal_sigma": 43.39667252873563,
+              "local_sky_vega_nanomaggies_per_pixel": -2.082810401916504,
+              "aperture_weighted_input_count": 47.442114460463074,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                70
+              ],
+              "nanomaggies": 24.873365495123984,
+              "formal_sigma": 43.57631108250369,
+              "local_sky_vega_nanomaggies_per_pixel": 1.1758031249046326,
+              "aperture_weighted_input_count": 47.533362407326656,
+              "minimum_aperture_input_count": 42
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                91
+              ],
+              "nanomaggies": -47.77574720426841,
+              "formal_sigma": 43.538598577871035,
+              "local_sky_vega_nanomaggies_per_pixel": 0.34892719984054565,
+              "aperture_weighted_input_count": 47.885303096380284,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                -98
+              ],
+              "nanomaggies": 17.05377232734068,
+              "formal_sigma": 42.400496089079944,
+              "local_sky_vega_nanomaggies_per_pixel": 1.172835111618042,
+              "aperture_weighted_input_count": 49.923680767553435,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                -77
+              ],
+              "nanomaggies": 39.52327165191556,
+              "formal_sigma": 42.27914960464682,
+              "local_sky_vega_nanomaggies_per_pixel": 2.8521740436553955,
+              "aperture_weighted_input_count": 49.42395104895105,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                -56
+              ],
+              "nanomaggies": 48.350583167723656,
+              "formal_sigma": 42.375295179060146,
+              "local_sky_vega_nanomaggies_per_pixel": 0.08937010914087296,
+              "aperture_weighted_input_count": 49.04660278745645,
+              "minimum_aperture_input_count": 47
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                -35
+              ],
+              "nanomaggies": 28.253300350021433,
+              "formal_sigma": 43.09752449383856,
+              "local_sky_vega_nanomaggies_per_pixel": 1.0194309949874878,
+              "aperture_weighted_input_count": 48.361971216746625,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                49
+              ],
+              "nanomaggies": -41.700067715880316,
+              "formal_sigma": 42.70418157528017,
+              "local_sky_vega_nanomaggies_per_pixel": -0.9023520648479462,
+              "aperture_weighted_input_count": 47.88099389712293,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                70
+              ],
+              "nanomaggies": 145.1602036371643,
+              "formal_sigma": 43.37593474636129,
+              "local_sky_vega_nanomaggies_per_pixel": -0.5180312395095825,
+              "aperture_weighted_input_count": 47.193196685564764,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                91
+              ],
+              "nanomaggies": -73.70588326086234,
+              "formal_sigma": 43.24046963648618,
+              "local_sky_vega_nanomaggies_per_pixel": 1.1442153453826904,
+              "aperture_weighted_input_count": 47.50348735832606,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                7,
+                -98
+              ],
+              "nanomaggies": -42.367807918860585,
+              "formal_sigma": 42.59940982494617,
+              "local_sky_vega_nanomaggies_per_pixel": 1.4557597637176514,
+              "aperture_weighted_input_count": 49.964675098124715,
+              "minimum_aperture_input_count": 48
+            },
+            {
+              "offset_arcsec": [
+                7,
+                -77
+              ],
+              "nanomaggies": -106.31301476594842,
+              "formal_sigma": 42.28272627484464,
+              "local_sky_vega_nanomaggies_per_pixel": 3.316725730895996,
+              "aperture_weighted_input_count": 49.94068905364152,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                7,
+                -56
+              ],
+              "nanomaggies": 162.90542555168085,
+              "formal_sigma": 42.386868737771884,
+              "local_sky_vega_nanomaggies_per_pixel": 1.9017901420593262,
+              "aperture_weighted_input_count": 49.9292576419214,
+              "minimum_aperture_input_count": 47
+            },
+            {
+              "offset_arcsec": [
+                7,
+                -35
+              ],
+              "nanomaggies": -28.104512096555144,
+              "formal_sigma": 42.75919538686201,
+              "local_sky_vega_nanomaggies_per_pixel": 1.0427676141262054,
+              "aperture_weighted_input_count": 49.65705548274356,
+              "minimum_aperture_input_count": 47
+            },
+            {
+              "offset_arcsec": [
+                7,
+                49
+              ],
+              "nanomaggies": -85.12403792400417,
+              "formal_sigma": 42.84517865677162,
+              "local_sky_vega_nanomaggies_per_pixel": -2.292159080505371,
+              "aperture_weighted_input_count": 48.01614310645724,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                7,
+                70
+              ],
+              "nanomaggies": 57.94880107854618,
+              "formal_sigma": 43.33553925996096,
+              "local_sky_vega_nanomaggies_per_pixel": -1.7506620287895203,
+              "aperture_weighted_input_count": 47.58715596330273,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                7,
+                91
+              ],
+              "nanomaggies": -31.883669138184676,
+              "formal_sigma": 43.29376807340606,
+              "local_sky_vega_nanomaggies_per_pixel": 0.6269129514694214,
+              "aperture_weighted_input_count": 47.26820758831226,
+              "minimum_aperture_input_count": 43
+            },
+            {
+              "offset_arcsec": [
+                28,
+                -98
+              ],
+              "nanomaggies": 58.774165729681656,
+              "formal_sigma": 41.942346840766035,
+              "local_sky_vega_nanomaggies_per_pixel": 0.941450834274292,
+              "aperture_weighted_input_count": 50.71628721541156,
+              "minimum_aperture_input_count": 47
+            },
+            {
+              "offset_arcsec": [
+                28,
+                -77
+              ],
+              "nanomaggies": 119.80051719521484,
+              "formal_sigma": 41.43382190142476,
+              "local_sky_vega_nanomaggies_per_pixel": 0.24767795205116272,
+              "aperture_weighted_input_count": 50.648861646234685,
+              "minimum_aperture_input_count": 47
+            },
+            {
+              "offset_arcsec": [
+                28,
+                -56
+              ],
+              "nanomaggies": -34.030598069920586,
+              "formal_sigma": 41.863123894151755,
+              "local_sky_vega_nanomaggies_per_pixel": 1.8672164678573608,
+              "aperture_weighted_input_count": 50.13642326191517,
+              "minimum_aperture_input_count": 47
+            },
+            {
+              "offset_arcsec": [
+                28,
+                -35
+              ],
+              "nanomaggies": -106.28880961036975,
+              "formal_sigma": 42.75778300336533,
+              "local_sky_vega_nanomaggies_per_pixel": 0.7955708503723145,
+              "aperture_weighted_input_count": 48.72798605056669,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                28,
+                28
+              ],
+              "nanomaggies": -18.29974226929523,
+              "formal_sigma": 43.163240740335944,
+              "local_sky_vega_nanomaggies_per_pixel": -2.390807032585144,
+              "aperture_weighted_input_count": 47.884917175239764,
+              "minimum_aperture_input_count": 43
+            },
+            {
+              "offset_arcsec": [
+                28,
+                49
+              ],
+              "nanomaggies": 10.795032081044752,
+              "formal_sigma": 43.01431508668729,
+              "local_sky_vega_nanomaggies_per_pixel": -3.630088686943054,
+              "aperture_weighted_input_count": 47.86194844910441,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                28,
+                70
+              ],
+              "nanomaggies": -17.468804424375662,
+              "formal_sigma": 43.6288330872199,
+              "local_sky_vega_nanomaggies_per_pixel": -3.5194058418273926,
+              "aperture_weighted_input_count": 47.61159546643418,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                28,
+                91
+              ],
+              "nanomaggies": 51.30071563889952,
+              "formal_sigma": 43.84206422895646,
+              "local_sky_vega_nanomaggies_per_pixel": -2.506373167037964,
+              "aperture_weighted_input_count": 46.41757761259291,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                49,
+                -77
+              ],
+              "nanomaggies": -51.39978728691736,
+              "formal_sigma": 42.09112576447196,
+              "local_sky_vega_nanomaggies_per_pixel": 0.8547700941562653,
+              "aperture_weighted_input_count": 49.95510026155188,
+              "minimum_aperture_input_count": 48
+            },
+            {
+              "offset_arcsec": [
+                49,
+                -56
+              ],
+              "nanomaggies": 109.37622007341297,
+              "formal_sigma": 42.34193836464486,
+              "local_sky_vega_nanomaggies_per_pixel": -1.3532639741897583,
+              "aperture_weighted_input_count": 49.61622328826864,
+              "minimum_aperture_input_count": 47
+            },
+            {
+              "offset_arcsec": [
+                49,
+                -35
+              ],
+              "nanomaggies": -95.64472625542571,
+              "formal_sigma": 42.421199907306544,
+              "local_sky_vega_nanomaggies_per_pixel": -1.807554841041565,
+              "aperture_weighted_input_count": 49.38350785340314,
+              "minimum_aperture_input_count": 47
+            },
+            {
+              "offset_arcsec": [
+                49,
+                -14
+              ],
+              "nanomaggies": 0.32687421265506655,
+              "formal_sigma": 42.55553754420374,
+              "local_sky_vega_nanomaggies_per_pixel": -1.7322912812232971,
+              "aperture_weighted_input_count": 48.29516760992599,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                49,
+                7
+              ],
+              "nanomaggies": 106.10792006736186,
+              "formal_sigma": 43.07028886171479,
+              "local_sky_vega_nanomaggies_per_pixel": 1.808009922504425,
+              "aperture_weighted_input_count": 47.989063867016625,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                49,
+                28
+              ],
+              "nanomaggies": 93.99467876976652,
+              "formal_sigma": 42.81361995151593,
+              "local_sky_vega_nanomaggies_per_pixel": 0.4557691216468811,
+              "aperture_weighted_input_count": 48.05805325185509,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                49,
+                49
+              ],
+              "nanomaggies": -128.3380818711479,
+              "formal_sigma": 42.81738363719775,
+              "local_sky_vega_nanomaggies_per_pixel": -1.6233150362968445,
+              "aperture_weighted_input_count": 47.411378555798684,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                49,
+                70
+              ],
+              "nanomaggies": -107.04267560506676,
+              "formal_sigma": 43.63686334810704,
+              "local_sky_vega_nanomaggies_per_pixel": -1.652701735496521,
+              "aperture_weighted_input_count": 46.83107813182017,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                49,
+                91
+              ],
+              "nanomaggies": 43.853875539553016,
+              "formal_sigma": 42.94071004127285,
+              "local_sky_vega_nanomaggies_per_pixel": -0.26026055216789246,
+              "aperture_weighted_input_count": 47.3055797733217,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                70,
+                -77
+              ],
+              "nanomaggies": 81.29054208872495,
+              "formal_sigma": 42.05330540938451,
+              "local_sky_vega_nanomaggies_per_pixel": 0.1576743870973587,
+              "aperture_weighted_input_count": 49.94713848842288,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                70,
+                -56
+              ],
+              "nanomaggies": -78.94817717741303,
+              "formal_sigma": 42.49659359977862,
+              "local_sky_vega_nanomaggies_per_pixel": 0.5068990141153336,
+              "aperture_weighted_input_count": 49.81893542757419,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                70,
+                -35
+              ],
+              "nanomaggies": 57.04086543748408,
+              "formal_sigma": 42.300298134690934,
+              "local_sky_vega_nanomaggies_per_pixel": -2.663670063018799,
+              "aperture_weighted_input_count": 50.04015713662156,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                70,
+                -14
+              ],
+              "nanomaggies": -78.37073777082526,
+              "formal_sigma": 42.879176875796816,
+              "local_sky_vega_nanomaggies_per_pixel": 0.4667012691497803,
+              "aperture_weighted_input_count": 48.70039249890973,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                70,
+                7
+              ],
+              "nanomaggies": 8005.716258047541,
+              "formal_sigma": 43.67993454244878,
+              "local_sky_vega_nanomaggies_per_pixel": 2.337568759918213,
+              "aperture_weighted_input_count": 47.32020997375327,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                70,
+                28
+              ],
+              "nanomaggies": 126.21608037308408,
+              "formal_sigma": 43.004954419157635,
+              "local_sky_vega_nanomaggies_per_pixel": 2.7904348373413086,
+              "aperture_weighted_input_count": 48.033187772925764,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                70,
+                49
+              ],
+              "nanomaggies": 128.91876433982898,
+              "formal_sigma": 43.04170968733475,
+              "local_sky_vega_nanomaggies_per_pixel": -2.08478045463562,
+              "aperture_weighted_input_count": 47.9044502617801,
+              "minimum_aperture_input_count": 44
+            },
+            {
+              "offset_arcsec": [
+                70,
+                70
+              ],
+              "nanomaggies": -5.055544257899869,
+              "formal_sigma": 42.93718535044715,
+              "local_sky_vega_nanomaggies_per_pixel": -1.4356181621551514,
+              "aperture_weighted_input_count": 48.54883924660535,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                91,
+                -35
+              ],
+              "nanomaggies": 2.7799385738225637,
+              "formal_sigma": 42.16352840860626,
+              "local_sky_vega_nanomaggies_per_pixel": 0.19039472937583923,
+              "aperture_weighted_input_count": 49.22382198952879,
+              "minimum_aperture_input_count": 46
+            },
+            {
+              "offset_arcsec": [
+                91,
+                -14
+              ],
+              "nanomaggies": -30.22322176672795,
+              "formal_sigma": 41.980893030769955,
+              "local_sky_vega_nanomaggies_per_pixel": 1.7823351621627808,
+              "aperture_weighted_input_count": 49.345867949278535,
+              "minimum_aperture_input_count": 47
+            },
+            {
+              "offset_arcsec": [
+                91,
+                7
+              ],
+              "nanomaggies": 68.82842210634254,
+              "formal_sigma": 43.03536135967237,
+              "local_sky_vega_nanomaggies_per_pixel": 1.9346719980239868,
+              "aperture_weighted_input_count": 48.40478260869565,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                91,
+                28
+              ],
+              "nanomaggies": -196.15734703912412,
+              "formal_sigma": 42.714523536560364,
+              "local_sky_vega_nanomaggies_per_pixel": 5.92035698890686,
+              "aperture_weighted_input_count": 47.926233085988656,
+              "minimum_aperture_input_count": 45
+            },
+            {
+              "offset_arcsec": [
+                91,
+                49
+              ],
+              "nanomaggies": 56.72052417198817,
+              "formal_sigma": 42.79015653021661,
+              "local_sky_vega_nanomaggies_per_pixel": -1.3816674947738647,
+              "aperture_weighted_input_count": 47.90336685614342,
+              "minimum_aperture_input_count": 46
+            }
+          ],
+          "control_median_vega_nanomaggies": 0.32687421265506655,
+          "control_mad_sigma_vega_nanomaggies": 83.60935053933561,
+          "signed_excess_aperture_ujy": 8.976283257175583,
+          "adopted_scatter_aperture_ujy": 14.017840007085939,
+          "nominal_five_scatter_aperture_ujy": 70.0892000354297,
+          "nominal_positive_upper_aperture_ujy": 79.06548329260528,
+          "ab_offset_mag": 3.339
+        }
+      }
+    },
+    "neo11": {
+      "product": {
+        "path": "data/raw/wise_history/neo11.tar.gz",
+        "url": "https://unwise.me/cutout_fits?version=neo11&ra=53.18866983298658&dec=-27.812539402767552&size=100&bands=12&file_img_m=on&file_invvar_m=on&file_n_m=on",
+        "sha256": "39b224af2bdf31d417acfa70b37c23a92b50a4ec7e1ea1f48f0d9d52c5aeafa7"
+      },
+      "measurements": {
+        "W1": {
+          "tile": "0523m273",
+          "pixel_scale_arcsec": 2.7500000000003997,
+          "raw_aperture_vega_nanomaggies": -5.994743986262216,
+          "tile_first_last_mjd": [
+            55219.19205365,
+            60328.6597517
+          ],
+          "coadd_epoch_header": -1,
+          "celestial_frame": "ICRS",
+          "target": {
+            "nanomaggies": -5.994743986262216,
+            "formal_sigma": 4.959282450400243,
+            "local_sky_vega_nanomaggies_per_pixel": -0.6286571025848389,
+            "aperture_weighted_input_count": 319.00130662020905,
+            "minimum_aperture_input_count": 311
+          },
+          "controls": [
+            {
+              "offset_arcsec": [
+                -98,
+                -35
+              ],
+              "nanomaggies": -31.351398808887392,
+              "formal_sigma": 4.950766041808257,
+              "local_sky_vega_nanomaggies_per_pixel": 0.15650774538516998,
+              "aperture_weighted_input_count": 324.31526016615646,
+              "minimum_aperture_input_count": 314
+            },
+            {
+              "offset_arcsec": [
+                -98,
+                -14
+              ],
+              "nanomaggies": -3.1315782957100953,
+              "formal_sigma": 4.982913429276648,
+              "local_sky_vega_nanomaggies_per_pixel": -0.006178963463753462,
+              "aperture_weighted_input_count": 322.6103839441537,
+              "minimum_aperture_input_count": 314
+            },
+            {
+              "offset_arcsec": [
+                -98,
+                7
+              ],
+              "nanomaggies": 64.23106874178961,
+              "formal_sigma": 4.995419539856563,
+              "local_sky_vega_nanomaggies_per_pixel": -0.40729084610939026,
+              "aperture_weighted_input_count": 319.32169358358794,
+              "minimum_aperture_input_count": 311
+            },
+            {
+              "offset_arcsec": [
+                -98,
+                28
+              ],
+              "nanomaggies": -19.388332670623505,
+              "formal_sigma": 5.0263658570495915,
+              "local_sky_vega_nanomaggies_per_pixel": -0.30450597405433655,
+              "aperture_weighted_input_count": 320.8674225904927,
+              "minimum_aperture_input_count": 314
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                -56
+              ],
+              "nanomaggies": 7.09231707827694,
+              "formal_sigma": 4.967987267312385,
+              "local_sky_vega_nanomaggies_per_pixel": -0.013903251849114895,
+              "aperture_weighted_input_count": 314.3750547045952,
+              "minimum_aperture_input_count": 306
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                -35
+              ],
+              "nanomaggies": 84.18614096104822,
+              "formal_sigma": 4.986763099573767,
+              "local_sky_vega_nanomaggies_per_pixel": -0.18427753448486328,
+              "aperture_weighted_input_count": 319.35951134380457,
+              "minimum_aperture_input_count": 313
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                -14
+              ],
+              "nanomaggies": 115.27312232517164,
+              "formal_sigma": 4.946072023320195,
+              "local_sky_vega_nanomaggies_per_pixel": -0.31642624735832214,
+              "aperture_weighted_input_count": 321.3959790209791,
+              "minimum_aperture_input_count": 312
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                7
+              ],
+              "nanomaggies": 234.24754936736292,
+              "formal_sigma": 4.922865619777918,
+              "local_sky_vega_nanomaggies_per_pixel": 0.0007209778414107859,
+              "aperture_weighted_input_count": 321.4864864864865,
+              "minimum_aperture_input_count": 311
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                28
+              ],
+              "nanomaggies": -8.253028725561354,
+              "formal_sigma": 4.982097897735593,
+              "local_sky_vega_nanomaggies_per_pixel": -0.4222385883331299,
+              "aperture_weighted_input_count": 321.1822552447553,
+              "minimum_aperture_input_count": 315
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                49
+              ],
+              "nanomaggies": 204.23492154442232,
+              "formal_sigma": 4.942049068003867,
+              "local_sky_vega_nanomaggies_per_pixel": -0.21831676363945007,
+              "aperture_weighted_input_count": 322.36949891067536,
+              "minimum_aperture_input_count": 315
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                70
+              ],
+              "nanomaggies": -27.783539135503464,
+              "formal_sigma": 4.913552656220897,
+              "local_sky_vega_nanomaggies_per_pixel": 0.9721781611442566,
+              "aperture_weighted_input_count": 325.4997817546923,
+              "minimum_aperture_input_count": 318
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                -77
+              ],
+              "nanomaggies": 1.0219262356375474,
+              "formal_sigma": 5.041864888450373,
+              "local_sky_vega_nanomaggies_per_pixel": -0.15223313868045807,
+              "aperture_weighted_input_count": 318.0326512842838,
+              "minimum_aperture_input_count": 307
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                -56
+              ],
+              "nanomaggies": -3.283247496426839,
+              "formal_sigma": 5.0270463740175595,
+              "local_sky_vega_nanomaggies_per_pixel": -0.16271231323480606,
+              "aperture_weighted_input_count": 315.1360454943133,
+              "minimum_aperture_input_count": 298
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                -35
+              ],
+              "nanomaggies": 25.959111911325174,
+              "formal_sigma": 5.022543710721735,
+              "local_sky_vega_nanomaggies_per_pixel": -0.5340743958950043,
+              "aperture_weighted_input_count": 319.1685589519651,
+              "minimum_aperture_input_count": 311
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                -14
+              ],
+              "nanomaggies": 115.48158771020397,
+              "formal_sigma": 4.9516393284935365,
+              "local_sky_vega_nanomaggies_per_pixel": -0.38902680575847626,
+              "aperture_weighted_input_count": 323.49540078843626,
+              "minimum_aperture_input_count": 314
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                7
+              ],
+              "nanomaggies": -21.872644693786164,
+              "formal_sigma": 4.934438016235181,
+              "local_sky_vega_nanomaggies_per_pixel": 0.09036021679639816,
+              "aperture_weighted_input_count": 324.6705933682374,
+              "minimum_aperture_input_count": 313
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                28
+              ],
+              "nanomaggies": -0.993961396845587,
+              "formal_sigma": 5.00171780315841,
+              "local_sky_vega_nanomaggies_per_pixel": -0.21365632861852646,
+              "aperture_weighted_input_count": 321.95161290322585,
+              "minimum_aperture_input_count": 315
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                49
+              ],
+              "nanomaggies": 14.395305063943438,
+              "formal_sigma": 4.931664879587318,
+              "local_sky_vega_nanomaggies_per_pixel": 0.32756899297237396,
+              "aperture_weighted_input_count": 322.77054195804203,
+              "minimum_aperture_input_count": 318
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                70
+              ],
+              "nanomaggies": 58.3108053367447,
+              "formal_sigma": 4.927592288735035,
+              "local_sky_vega_nanomaggies_per_pixel": 0.2990396320819855,
+              "aperture_weighted_input_count": 323.444687363358,
+              "minimum_aperture_input_count": 315
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -98
+              ],
+              "nanomaggies": 283.9204877782153,
+              "formal_sigma": 4.952296694128599,
+              "local_sky_vega_nanomaggies_per_pixel": -0.15753790736198425,
+              "aperture_weighted_input_count": 324.17765168048885,
+              "minimum_aperture_input_count": 314
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -77
+              ],
+              "nanomaggies": 4.313660768309124,
+              "formal_sigma": 4.952050841902005,
+              "local_sky_vega_nanomaggies_per_pixel": -0.4269261062145233,
+              "aperture_weighted_input_count": 322.02574171029664,
+              "minimum_aperture_input_count": 313
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -56
+              ],
+              "nanomaggies": -1.7731393595904477,
+              "formal_sigma": 4.96166330736482,
+              "local_sky_vega_nanomaggies_per_pixel": -0.5962677001953125,
+              "aperture_weighted_input_count": 317.7631118881119,
+              "minimum_aperture_input_count": 311
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -35
+              ],
+              "nanomaggies": 4.87424043391222,
+              "formal_sigma": 5.015010901897155,
+              "local_sky_vega_nanomaggies_per_pixel": -0.4520062804222107,
+              "aperture_weighted_input_count": 318.97947598253273,
+              "minimum_aperture_input_count": 309
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -14
+              ],
+              "nanomaggies": -1.4733654842884454,
+              "formal_sigma": 4.950258764351888,
+              "local_sky_vega_nanomaggies_per_pixel": -0.31172649562358856,
+              "aperture_weighted_input_count": 322.86736474694584,
+              "minimum_aperture_input_count": 311
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                7
+              ],
+              "nanomaggies": 4.876214273365926,
+              "formal_sigma": 4.921297848321927,
+              "local_sky_vega_nanomaggies_per_pixel": -0.12872359156608582,
+              "aperture_weighted_input_count": 325.5359333917616,
+              "minimum_aperture_input_count": 312
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                28
+              ],
+              "nanomaggies": -9.739765649316487,
+              "formal_sigma": 4.9769745180126455,
+              "local_sky_vega_nanomaggies_per_pixel": 0.425498366355896,
+              "aperture_weighted_input_count": 325.2979002624673,
+              "minimum_aperture_input_count": 312
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                49
+              ],
+              "nanomaggies": 435.9234045492198,
+              "formal_sigma": 4.952960550199101,
+              "local_sky_vega_nanomaggies_per_pixel": -0.0435703881084919,
+              "aperture_weighted_input_count": 324.0585408475317,
+              "minimum_aperture_input_count": 312
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                70
+              ],
+              "nanomaggies": -21.56389515957347,
+              "formal_sigma": 5.020918125002402,
+              "local_sky_vega_nanomaggies_per_pixel": 1.0833529233932495,
+              "aperture_weighted_input_count": 319.35891844744884,
+              "minimum_aperture_input_count": 310
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                91
+              ],
+              "nanomaggies": 20.988130092436883,
+              "formal_sigma": 5.028492057834939,
+              "local_sky_vega_nanomaggies_per_pixel": 0.2861022800207138,
+              "aperture_weighted_input_count": 319.7335368512865,
+              "minimum_aperture_input_count": 314
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                -98
+              ],
+              "nanomaggies": -12.562211264137549,
+              "formal_sigma": 4.98394921713569,
+              "local_sky_vega_nanomaggies_per_pixel": -0.014003613498061895,
+              "aperture_weighted_input_count": 323.0837331007414,
+              "minimum_aperture_input_count": 312
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                -77
+              ],
+              "nanomaggies": 30.50727959133593,
+              "formal_sigma": 4.931934206212407,
+              "local_sky_vega_nanomaggies_per_pixel": -0.24605277180671692,
+              "aperture_weighted_input_count": 324.3234265734265,
+              "minimum_aperture_input_count": 314
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                -56
+              ],
+              "nanomaggies": 46.48787309107496,
+              "formal_sigma": 4.977678429992354,
+              "local_sky_vega_nanomaggies_per_pixel": -0.09424432553350925,
+              "aperture_weighted_input_count": 318.01393728223,
+              "minimum_aperture_input_count": 310
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                -35
+              ],
+              "nanomaggies": 90.541348795464,
+              "formal_sigma": 5.0240168838234744,
+              "local_sky_vega_nanomaggies_per_pixel": -1.0066736936569214,
+              "aperture_weighted_input_count": 317.64413432184904,
+              "minimum_aperture_input_count": 310
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                49
+              ],
+              "nanomaggies": -12.985613165170323,
+              "formal_sigma": 4.930611517444226,
+              "local_sky_vega_nanomaggies_per_pixel": 0.39171114563941956,
+              "aperture_weighted_input_count": 320.7502179598954,
+              "minimum_aperture_input_count": 311
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                70
+              ],
+              "nanomaggies": 123.05097669137665,
+              "formal_sigma": 4.967282272359922,
+              "local_sky_vega_nanomaggies_per_pixel": 0.23033109307289124,
+              "aperture_weighted_input_count": 321.1910161360663,
+              "minimum_aperture_input_count": 310
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                91
+              ],
+              "nanomaggies": 7.520684107402227,
+              "formal_sigma": 4.957683508916619,
+              "local_sky_vega_nanomaggies_per_pixel": -0.1126416027545929,
+              "aperture_weighted_input_count": 322.0945945945946,
+              "minimum_aperture_input_count": 312
+            },
+            {
+              "offset_arcsec": [
+                7,
+                -98
+              ],
+              "nanomaggies": 17.898361724467925,
+              "formal_sigma": 4.9809885088582115,
+              "local_sky_vega_nanomaggies_per_pixel": -0.22664189338684082,
+              "aperture_weighted_input_count": 326.1356301788051,
+              "minimum_aperture_input_count": 313
+            },
+            {
+              "offset_arcsec": [
+                7,
+                -77
+              ],
+              "nanomaggies": -11.189666837039923,
+              "formal_sigma": 4.962474516720643,
+              "local_sky_vega_nanomaggies_per_pixel": 0.14369507879018784,
+              "aperture_weighted_input_count": 324.089838639337,
+              "minimum_aperture_input_count": 315
+            },
+            {
+              "offset_arcsec": [
+                7,
+                -56
+              ],
+              "nanomaggies": 123.98860765019731,
+              "formal_sigma": 5.018328710305964,
+              "local_sky_vega_nanomaggies_per_pixel": -0.018882914446294308,
+              "aperture_weighted_input_count": 318.0563318777293,
+              "minimum_aperture_input_count": 308
+            },
+            {
+              "offset_arcsec": [
+                7,
+                -35
+              ],
+              "nanomaggies": -14.664930497031705,
+              "formal_sigma": 5.092127250311572,
+              "local_sky_vega_nanomaggies_per_pixel": -0.3083192855119705,
+              "aperture_weighted_input_count": 313.1393621668851,
+              "minimum_aperture_input_count": 306
+            },
+            {
+              "offset_arcsec": [
+                7,
+                49
+              ],
+              "nanomaggies": -7.372346590732995,
+              "formal_sigma": 4.941033780560562,
+              "local_sky_vega_nanomaggies_per_pixel": -0.12114521861076355,
+              "aperture_weighted_input_count": 322.5436300174521,
+              "minimum_aperture_input_count": 315
+            },
+            {
+              "offset_arcsec": [
+                7,
+                70
+              ],
+              "nanomaggies": 15.041830522778591,
+              "formal_sigma": 4.978543826865698,
+              "local_sky_vega_nanomaggies_per_pixel": -0.22020944952964783,
+              "aperture_weighted_input_count": 321.86893840104847,
+              "minimum_aperture_input_count": 310
+            },
+            {
+              "offset_arcsec": [
+                7,
+                91
+              ],
+              "nanomaggies": 38.47743013216022,
+              "formal_sigma": 4.951790642140148,
+              "local_sky_vega_nanomaggies_per_pixel": -0.5137915015220642,
+              "aperture_weighted_input_count": 322.0959441779329,
+              "minimum_aperture_input_count": 315
+            },
+            {
+              "offset_arcsec": [
+                28,
+                -98
+              ],
+              "nanomaggies": 4.685124767593534,
+              "formal_sigma": 4.9963119237075615,
+              "local_sky_vega_nanomaggies_per_pixel": -0.1869129315018654,
+              "aperture_weighted_input_count": 319.54071803852895,
+              "minimum_aperture_input_count": 310
+            },
+            {
+              "offset_arcsec": [
+                28,
+                -77
+              ],
+              "nanomaggies": -12.322935993438243,
+              "formal_sigma": 4.928504778294708,
+              "local_sky_vega_nanomaggies_per_pixel": -0.002432730281725526,
+              "aperture_weighted_input_count": 320.6781961471103,
+              "minimum_aperture_input_count": 311
+            },
+            {
+              "offset_arcsec": [
+                28,
+                -56
+              ],
+              "nanomaggies": 1.8436205368604006,
+              "formal_sigma": 4.962833642230609,
+              "local_sky_vega_nanomaggies_per_pixel": -0.018957198597490788,
+              "aperture_weighted_input_count": 319.4149540883253,
+              "minimum_aperture_input_count": 307
+            },
+            {
+              "offset_arcsec": [
+                28,
+                -35
+              ],
+              "nanomaggies": 4.854903631372216,
+              "formal_sigma": 5.026010209365535,
+              "local_sky_vega_nanomaggies_per_pixel": -0.6536689400672913,
+              "aperture_weighted_input_count": 315.4372275501308,
+              "minimum_aperture_input_count": 308
+            },
+            {
+              "offset_arcsec": [
+                28,
+                28
+              ],
+              "nanomaggies": -5.80145996780405,
+              "formal_sigma": 4.985752066745661,
+              "local_sky_vega_nanomaggies_per_pixel": 0.1726604700088501,
+              "aperture_weighted_input_count": 320.4411508282476,
+              "minimum_aperture_input_count": 315
+            },
+            {
+              "offset_arcsec": [
+                28,
+                49
+              ],
+              "nanomaggies": 11.055378873821025,
+              "formal_sigma": 4.974135071679643,
+              "local_sky_vega_nanomaggies_per_pixel": -0.5576930642127991,
+              "aperture_weighted_input_count": 319.49497597204015,
+              "minimum_aperture_input_count": 313
+            },
+            {
+              "offset_arcsec": [
+                28,
+                70
+              ],
+              "nanomaggies": -23.162582662738394,
+              "formal_sigma": 5.010263178377269,
+              "local_sky_vega_nanomaggies_per_pixel": -0.3094119727611542,
+              "aperture_weighted_input_count": 321.5876198779424,
+              "minimum_aperture_input_count": 314
+            },
+            {
+              "offset_arcsec": [
+                28,
+                91
+              ],
+              "nanomaggies": 48.16250364381222,
+              "formal_sigma": 4.982150967109798,
+              "local_sky_vega_nanomaggies_per_pixel": -0.6574035584926605,
+              "aperture_weighted_input_count": 320.8355924792304,
+              "minimum_aperture_input_count": 313
+            },
+            {
+              "offset_arcsec": [
+                49,
+                -77
+              ],
+              "nanomaggies": -7.207844378955571,
+              "formal_sigma": 4.947911262289796,
+              "local_sky_vega_nanomaggies_per_pixel": 0.22482259571552277,
+              "aperture_weighted_input_count": 323.4302528334786,
+              "minimum_aperture_input_count": 313
+            },
+            {
+              "offset_arcsec": [
+                49,
+                -56
+              ],
+              "nanomaggies": 58.9146320928739,
+              "formal_sigma": 4.978648667020098,
+              "local_sky_vega_nanomaggies_per_pixel": -0.36319710314273834,
+              "aperture_weighted_input_count": 320.8373310074139,
+              "minimum_aperture_input_count": 310
+            },
+            {
+              "offset_arcsec": [
+                49,
+                -35
+              ],
+              "nanomaggies": -16.43227270754905,
+              "formal_sigma": 5.0407692333183105,
+              "local_sky_vega_nanomaggies_per_pixel": -0.29911062121391296,
+              "aperture_weighted_input_count": 313.3298429319371,
+              "minimum_aperture_input_count": 304
+            },
+            {
+              "offset_arcsec": [
+                49,
+                -14
+              ],
+              "nanomaggies": 42.37016146749626,
+              "formal_sigma": 4.9987211724527905,
+              "local_sky_vega_nanomaggies_per_pixel": -0.5020291209220886,
+              "aperture_weighted_input_count": 313.4040052242055,
+              "minimum_aperture_input_count": 303
+            },
+            {
+              "offset_arcsec": [
+                49,
+                7
+              ],
+              "nanomaggies": 72.74138095846146,
+              "formal_sigma": 4.995371680442831,
+              "local_sky_vega_nanomaggies_per_pixel": 1.3056402802467346,
+              "aperture_weighted_input_count": 318.15310586176724,
+              "minimum_aperture_input_count": 311
+            },
+            {
+              "offset_arcsec": [
+                49,
+                28
+              ],
+              "nanomaggies": 67.29226807714153,
+              "formal_sigma": 4.957228838245369,
+              "local_sky_vega_nanomaggies_per_pixel": 0.5120602697134018,
+              "aperture_weighted_input_count": 319.68878219118295,
+              "minimum_aperture_input_count": 310
+            },
+            {
+              "offset_arcsec": [
+                49,
+                49
+              ],
+              "nanomaggies": -3.3729704947226664,
+              "formal_sigma": 4.92146930635157,
+              "local_sky_vega_nanomaggies_per_pixel": 0.09158584475517273,
+              "aperture_weighted_input_count": 320.76017505470463,
+              "minimum_aperture_input_count": 312
+            },
+            {
+              "offset_arcsec": [
+                49,
+                70
+              ],
+              "nanomaggies": -16.123201007069447,
+              "formal_sigma": 4.986178729434956,
+              "local_sky_vega_nanomaggies_per_pixel": -0.19419830292463303,
+              "aperture_weighted_input_count": 321.23614142295946,
+              "minimum_aperture_input_count": 312
+            },
+            {
+              "offset_arcsec": [
+                49,
+                91
+              ],
+              "nanomaggies": 8.110300387405319,
+              "formal_sigma": 4.942850460157541,
+              "local_sky_vega_nanomaggies_per_pixel": -0.34724870324134827,
+              "aperture_weighted_input_count": 320.70357454228423,
+              "minimum_aperture_input_count": 312
+            },
+            {
+              "offset_arcsec": [
+                70,
+                -77
+              ],
+              "nanomaggies": 88.99876458120653,
+              "formal_sigma": 4.948765712909033,
+              "local_sky_vega_nanomaggies_per_pixel": -0.0031114545417949557,
+              "aperture_weighted_input_count": 322.23722149410224,
+              "minimum_aperture_input_count": 313
+            },
+            {
+              "offset_arcsec": [
+                70,
+                -56
+              ],
+              "nanomaggies": -24.68025090186684,
+              "formal_sigma": 5.001564192802231,
+              "local_sky_vega_nanomaggies_per_pixel": 0.36771076917648315,
+              "aperture_weighted_input_count": 321.38307155322866,
+              "minimum_aperture_input_count": 314
+            },
+            {
+              "offset_arcsec": [
+                70,
+                -35
+              ],
+              "nanomaggies": -28.022949031151736,
+              "formal_sigma": 5.015910075806616,
+              "local_sky_vega_nanomaggies_per_pixel": 0.04337286576628685,
+              "aperture_weighted_input_count": 318.63465735486693,
+              "minimum_aperture_input_count": 308
+            },
+            {
+              "offset_arcsec": [
+                70,
+                -14
+              ],
+              "nanomaggies": 10.50705760234484,
+              "formal_sigma": 5.0395716468740615,
+              "local_sky_vega_nanomaggies_per_pixel": 0.3829007148742676,
+              "aperture_weighted_input_count": 315.20017444395995,
+              "minimum_aperture_input_count": 308
+            },
+            {
+              "offset_arcsec": [
+                70,
+                7
+              ],
+              "nanomaggies": 8543.686943957835,
+              "formal_sigma": 5.053114394654738,
+              "local_sky_vega_nanomaggies_per_pixel": 1.3799545764923096,
+              "aperture_weighted_input_count": 317.41644794400696,
+              "minimum_aperture_input_count": 306
+            },
+            {
+              "offset_arcsec": [
+                70,
+                28
+              ],
+              "nanomaggies": 110.45601566559003,
+              "formal_sigma": 5.007512676102034,
+              "local_sky_vega_nanomaggies_per_pixel": 1.8013752698898315,
+              "aperture_weighted_input_count": 317.8432314410481,
+              "minimum_aperture_input_count": 307
+            },
+            {
+              "offset_arcsec": [
+                70,
+                49
+              ],
+              "nanomaggies": 20.08954875024012,
+              "formal_sigma": 4.980413255152972,
+              "local_sky_vega_nanomaggies_per_pixel": 0.5270162224769592,
+              "aperture_weighted_input_count": 320.6143106457242,
+              "minimum_aperture_input_count": 311
+            },
+            {
+              "offset_arcsec": [
+                70,
+                70
+              ],
+              "nanomaggies": 18.77166748309025,
+              "formal_sigma": 4.992563298130021,
+              "local_sky_vega_nanomaggies_per_pixel": 0.042373139411211014,
+              "aperture_weighted_input_count": 321.96145422689443,
+              "minimum_aperture_input_count": 312
+            },
+            {
+              "offset_arcsec": [
+                91,
+                -35
+              ],
+              "nanomaggies": 17.79752583196961,
+              "formal_sigma": 4.954788845917523,
+              "local_sky_vega_nanomaggies_per_pixel": 0.19336342066526413,
+              "aperture_weighted_input_count": 320.12609075043633,
+              "minimum_aperture_input_count": 310
+            },
+            {
+              "offset_arcsec": [
+                91,
+                -14
+              ],
+              "nanomaggies": -10.009128180941865,
+              "formal_sigma": 4.982781775516385,
+              "local_sky_vega_nanomaggies_per_pixel": 1.1551637649536133,
+              "aperture_weighted_input_count": 314.5631832094447,
+              "minimum_aperture_input_count": 304
+            },
+            {
+              "offset_arcsec": [
+                91,
+                7
+              ],
+              "nanomaggies": 24.278912328827523,
+              "formal_sigma": 5.061323145195599,
+              "local_sky_vega_nanomaggies_per_pixel": 1.1790587902069092,
+              "aperture_weighted_input_count": 314.84086956521736,
+              "minimum_aperture_input_count": 309
+            },
+            {
+              "offset_arcsec": [
+                91,
+                28
+              ],
+              "nanomaggies": -59.93426085596352,
+              "formal_sigma": 4.968252463284056,
+              "local_sky_vega_nanomaggies_per_pixel": 1.642880380153656,
+              "aperture_weighted_input_count": 318.82453077258845,
+              "minimum_aperture_input_count": 310
+            },
+            {
+              "offset_arcsec": [
+                91,
+                49
+              ],
+              "nanomaggies": 62.338907966022326,
+              "formal_sigma": 4.960131361333954,
+              "local_sky_vega_nanomaggies_per_pixel": 0.24221666157245636,
+              "aperture_weighted_input_count": 320.75207695671185,
+              "minimum_aperture_input_count": 314
+            }
+          ],
+          "control_median_vega_nanomaggies": 7.520684107402227,
+          "control_mad_sigma_vega_nanomaggies": 30.40268182965144,
+          "signed_excess_aperture_ujy": -4.085601978894154,
+          "adopted_scatter_aperture_ujy": 9.190478924240665,
+          "nominal_five_scatter_aperture_ujy": 45.952394621203325,
+          "nominal_positive_upper_aperture_ujy": 45.952394621203325,
+          "ab_offset_mag": 2.699
+        },
+        "W2": {
+          "tile": "0523m273",
+          "pixel_scale_arcsec": 2.7500000000003997,
+          "raw_aperture_vega_nanomaggies": 46.13491316643303,
+          "tile_first_last_mjd": [
+            55219.19205365,
+            60328.6597517
+          ],
+          "coadd_epoch_header": -1,
+          "celestial_frame": "ICRS",
+          "target": {
+            "nanomaggies": 46.13491316643303,
+            "formal_sigma": 19.003310709965515,
+            "local_sky_vega_nanomaggies_per_pixel": -1.634896993637085,
+            "aperture_weighted_input_count": 309.3654181184669,
+            "minimum_aperture_input_count": 299
+          },
+          "controls": [
+            {
+              "offset_arcsec": [
+                -98,
+                -35
+              ],
+              "nanomaggies": -30.924863697524053,
+              "formal_sigma": 18.897520967942572,
+              "local_sky_vega_nanomaggies_per_pixel": 0.973867654800415,
+              "aperture_weighted_input_count": 316.6165282028858,
+              "minimum_aperture_input_count": 304
+            },
+            {
+              "offset_arcsec": [
+                -98,
+                -14
+              ],
+              "nanomaggies": -72.74039207454081,
+              "formal_sigma": 19.099605662518325,
+              "local_sky_vega_nanomaggies_per_pixel": 1.1949518918991089,
+              "aperture_weighted_input_count": 313.1640488656196,
+              "minimum_aperture_input_count": 304
+            },
+            {
+              "offset_arcsec": [
+                -98,
+                7
+              ],
+              "nanomaggies": 70.58440147022957,
+              "formal_sigma": 19.07203025792401,
+              "local_sky_vega_nanomaggies_per_pixel": -1.161583662033081,
+              "aperture_weighted_input_count": 313.1366215626364,
+              "minimum_aperture_input_count": 305
+            },
+            {
+              "offset_arcsec": [
+                -98,
+                28
+              ],
+              "nanomaggies": -59.31139447678019,
+              "formal_sigma": 19.307311638624284,
+              "local_sky_vega_nanomaggies_per_pixel": -0.45373962819576263,
+              "aperture_weighted_input_count": 310.7845617095508,
+              "minimum_aperture_input_count": 301
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                -56
+              ],
+              "nanomaggies": 28.292452106758216,
+              "formal_sigma": 18.961634244491467,
+              "local_sky_vega_nanomaggies_per_pixel": 0.03359023481607437,
+              "aperture_weighted_input_count": 307.42013129102844,
+              "minimum_aperture_input_count": 297
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                -35
+              ],
+              "nanomaggies": 70.17194978193737,
+              "formal_sigma": 19.12891447896939,
+              "local_sky_vega_nanomaggies_per_pixel": -0.509732186794281,
+              "aperture_weighted_input_count": 309.2251308900524,
+              "minimum_aperture_input_count": 299
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                -14
+              ],
+              "nanomaggies": 95.08416665796143,
+              "formal_sigma": 18.80753529603492,
+              "local_sky_vega_nanomaggies_per_pixel": -0.3147209882736206,
+              "aperture_weighted_input_count": 317.13417832167835,
+              "minimum_aperture_input_count": 309
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                7
+              ],
+              "nanomaggies": 239.0950080010534,
+              "formal_sigma": 18.828999046524334,
+              "local_sky_vega_nanomaggies_per_pixel": -1.110231876373291,
+              "aperture_weighted_input_count": 314.6085440278989,
+              "minimum_aperture_input_count": 302
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                28
+              ],
+              "nanomaggies": -33.021098638873234,
+              "formal_sigma": 18.98291910540191,
+              "local_sky_vega_nanomaggies_per_pixel": -1.112736701965332,
+              "aperture_weighted_input_count": 316.9711538461539,
+              "minimum_aperture_input_count": 304
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                49
+              ],
+              "nanomaggies": 257.5461913987442,
+              "formal_sigma": 18.93098835619637,
+              "local_sky_vega_nanomaggies_per_pixel": -1.5942686796188354,
+              "aperture_weighted_input_count": 314.68671023965135,
+              "minimum_aperture_input_count": 305
+            },
+            {
+              "offset_arcsec": [
+                -77,
+                70
+              ],
+              "nanomaggies": -105.14915202686815,
+              "formal_sigma": 18.84789274852527,
+              "local_sky_vega_nanomaggies_per_pixel": 2.388743042945862,
+              "aperture_weighted_input_count": 316.19816673941506,
+              "minimum_aperture_input_count": 302
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                -77
+              ],
+              "nanomaggies": -40.99617802416101,
+              "formal_sigma": 19.177569787942645,
+              "local_sky_vega_nanomaggies_per_pixel": 0.6263377070426941,
+              "aperture_weighted_input_count": 312.5994775794514,
+              "minimum_aperture_input_count": 302
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                -56
+              ],
+              "nanomaggies": -71.04418981783552,
+              "formal_sigma": 19.12997071676003,
+              "local_sky_vega_nanomaggies_per_pixel": 0.08774955198168755,
+              "aperture_weighted_input_count": 310.1417322834646,
+              "minimum_aperture_input_count": 296
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                -35
+              ],
+              "nanomaggies": 43.12912260989347,
+              "formal_sigma": 19.17036182684376,
+              "local_sky_vega_nanomaggies_per_pixel": -0.8982628285884857,
+              "aperture_weighted_input_count": 312.19170305676863,
+              "minimum_aperture_input_count": 302
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                -14
+              ],
+              "nanomaggies": 140.8681646544992,
+              "formal_sigma": 18.82609417974812,
+              "local_sky_vega_nanomaggies_per_pixel": -0.818202793598175,
+              "aperture_weighted_input_count": 318.8155935173018,
+              "minimum_aperture_input_count": 305
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                7
+              ],
+              "nanomaggies": -47.4243261978766,
+              "formal_sigma": 18.933368989257303,
+              "local_sky_vega_nanomaggies_per_pixel": 0.027537385001778603,
+              "aperture_weighted_input_count": 315.335514834206,
+              "minimum_aperture_input_count": 305
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                28
+              ],
+              "nanomaggies": 1.0884116473435241,
+              "formal_sigma": 19.080202185275166,
+              "local_sky_vega_nanomaggies_per_pixel": -1.0112948417663574,
+              "aperture_weighted_input_count": 316.69616390584133,
+              "minimum_aperture_input_count": 304
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                49
+              ],
+              "nanomaggies": 7.320454311591607,
+              "formal_sigma": 18.915730220515304,
+              "local_sky_vega_nanomaggies_per_pixel": 0.6225982904434204,
+              "aperture_weighted_input_count": 313.5581293706294,
+              "minimum_aperture_input_count": 302
+            },
+            {
+              "offset_arcsec": [
+                -56,
+                70
+              ],
+              "nanomaggies": 8.21242837405499,
+              "formal_sigma": 18.824748494587276,
+              "local_sky_vega_nanomaggies_per_pixel": 1.4950605630874634,
+              "aperture_weighted_input_count": 316.54962833406205,
+              "minimum_aperture_input_count": 306
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -98
+              ],
+              "nanomaggies": 303.30545435473323,
+              "formal_sigma": 18.87232071244431,
+              "local_sky_vega_nanomaggies_per_pixel": -0.9434379935264587,
+              "aperture_weighted_input_count": 316.62680052378875,
+              "minimum_aperture_input_count": 308
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -77
+              ],
+              "nanomaggies": -25.28266444117014,
+              "formal_sigma": 18.84555137093712,
+              "local_sky_vega_nanomaggies_per_pixel": 0.29631149768829346,
+              "aperture_weighted_input_count": 315.7831588132636,
+              "minimum_aperture_input_count": 302
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -56
+              ],
+              "nanomaggies": 8.898428215380804,
+              "formal_sigma": 19.020774392942887,
+              "local_sky_vega_nanomaggies_per_pixel": -0.4994632601737976,
+              "aperture_weighted_input_count": 307.78540209790214,
+              "minimum_aperture_input_count": 298
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -35
+              ],
+              "nanomaggies": 17.68335075216529,
+              "formal_sigma": 19.170291766994303,
+              "local_sky_vega_nanomaggies_per_pixel": 0.8514612913131714,
+              "aperture_weighted_input_count": 310.81048034934497,
+              "minimum_aperture_input_count": 302
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                -14
+              ],
+              "nanomaggies": -13.735946683236111,
+              "formal_sigma": 18.87806803122615,
+              "local_sky_vega_nanomaggies_per_pixel": -0.5700272917747498,
+              "aperture_weighted_input_count": 315.94415357766144,
+              "minimum_aperture_input_count": 306
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                7
+              ],
+              "nanomaggies": -17.08950165714379,
+              "formal_sigma": 18.906804277389853,
+              "local_sky_vega_nanomaggies_per_pixel": -0.7945929765701294,
+              "aperture_weighted_input_count": 314.7865907099036,
+              "minimum_aperture_input_count": 305
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                28
+              ],
+              "nanomaggies": -54.695689122250045,
+              "formal_sigma": 19.193270949417286,
+              "local_sky_vega_nanomaggies_per_pixel": 0.45740294456481934,
+              "aperture_weighted_input_count": 312.8674540682415,
+              "minimum_aperture_input_count": 304
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                49
+              ],
+              "nanomaggies": 457.4002731858211,
+              "formal_sigma": 19.026641103561793,
+              "local_sky_vega_nanomaggies_per_pixel": -0.17329135537147522,
+              "aperture_weighted_input_count": 314.5915246832678,
+              "minimum_aperture_input_count": 307
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                70
+              ],
+              "nanomaggies": 6.036325483686394,
+              "formal_sigma": 19.233077991337172,
+              "local_sky_vega_nanomaggies_per_pixel": 2.244490623474121,
+              "aperture_weighted_input_count": 311.430004361099,
+              "minimum_aperture_input_count": 302
+            },
+            {
+              "offset_arcsec": [
+                -35,
+                91
+              ],
+              "nanomaggies": 48.81233974165041,
+              "formal_sigma": 19.260439904104658,
+              "local_sky_vega_nanomaggies_per_pixel": 0.7921741604804993,
+              "aperture_weighted_input_count": 311.4596598342783,
+              "minimum_aperture_input_count": 299
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                -98
+              ],
+              "nanomaggies": 45.02706450153785,
+              "formal_sigma": 18.979978016780294,
+              "local_sky_vega_nanomaggies_per_pixel": -1.284908950328827,
+              "aperture_weighted_input_count": 316.0392498909727,
+              "minimum_aperture_input_count": 308
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                -77
+              ],
+              "nanomaggies": 24.694778056056407,
+              "formal_sigma": 18.875446757352563,
+              "local_sky_vega_nanomaggies_per_pixel": 0.8514612913131714,
+              "aperture_weighted_input_count": 314.48120629370624,
+              "minimum_aperture_input_count": 306
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                -56
+              ],
+              "nanomaggies": 85.28234672288835,
+              "formal_sigma": 19.02778549298687,
+              "local_sky_vega_nanomaggies_per_pixel": 0.2600187063217163,
+              "aperture_weighted_input_count": 309.72386759581883,
+              "minimum_aperture_input_count": 295
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                -35
+              ],
+              "nanomaggies": 118.25139659624777,
+              "formal_sigma": 19.30086753677134,
+              "local_sky_vega_nanomaggies_per_pixel": -0.24660874903202057,
+              "aperture_weighted_input_count": 306.6088094199739,
+              "minimum_aperture_input_count": 297
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                49
+              ],
+              "nanomaggies": -25.093672418460983,
+              "formal_sigma": 18.92349834163106,
+              "local_sky_vega_nanomaggies_per_pixel": 0.5832997709512711,
+              "aperture_weighted_input_count": 310.922406277245,
+              "minimum_aperture_input_count": 303
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                70
+              ],
+              "nanomaggies": 168.34399664493986,
+              "formal_sigma": 19.09289750298255,
+              "local_sky_vega_nanomaggies_per_pixel": 0.2789262756705284,
+              "aperture_weighted_input_count": 310.6245093763628,
+              "minimum_aperture_input_count": 297
+            },
+            {
+              "offset_arcsec": [
+                -14,
+                91
+              ],
+              "nanomaggies": -15.471387587211751,
+              "formal_sigma": 19.017170858649383,
+              "local_sky_vega_nanomaggies_per_pixel": 0.09961801767349243,
+              "aperture_weighted_input_count": 312.32476024411505,
+              "minimum_aperture_input_count": 303
+            },
+            {
+              "offset_arcsec": [
+                7,
+                -98
+              ],
+              "nanomaggies": -8.997144716998767,
+              "formal_sigma": 19.070011393603043,
+              "local_sky_vega_nanomaggies_per_pixel": -0.16867512464523315,
+              "aperture_weighted_input_count": 315.59616223288265,
+              "minimum_aperture_input_count": 308
+            },
+            {
+              "offset_arcsec": [
+                7,
+                -77
+              ],
+              "nanomaggies": -72.60635227102924,
+              "formal_sigma": 18.93805760031831,
+              "local_sky_vega_nanomaggies_per_pixel": 1.6110783815383911,
+              "aperture_weighted_input_count": 315.61665939816834,
+              "minimum_aperture_input_count": 306
+            },
+            {
+              "offset_arcsec": [
+                7,
+                -56
+              ],
+              "nanomaggies": 186.87629301422905,
+              "formal_sigma": 19.090290581231073,
+              "local_sky_vega_nanomaggies_per_pixel": 1.1684507131576538,
+              "aperture_weighted_input_count": 312.5646288209607,
+              "minimum_aperture_input_count": 301
+            },
+            {
+              "offset_arcsec": [
+                7,
+                -35
+              ],
+              "nanomaggies": -48.321887301350074,
+              "formal_sigma": 19.43470523899359,
+              "local_sky_vega_nanomaggies_per_pixel": 1.7886288166046143,
+              "aperture_weighted_input_count": 305.1035386631717,
+              "minimum_aperture_input_count": 293
+            },
+            {
+              "offset_arcsec": [
+                7,
+                49
+              ],
+              "nanomaggies": -108.97981046085005,
+              "formal_sigma": 18.926501979587904,
+              "local_sky_vega_nanomaggies_per_pixel": -0.8128810524940491,
+              "aperture_weighted_input_count": 313.7255671902269,
+              "minimum_aperture_input_count": 301
+            },
+            {
+              "offset_arcsec": [
+                7,
+                70
+              ],
+              "nanomaggies": 10.036901813966256,
+              "formal_sigma": 19.146798712319143,
+              "local_sky_vega_nanomaggies_per_pixel": -1.381908655166626,
+              "aperture_weighted_input_count": 310.5570117955439,
+              "minimum_aperture_input_count": 302
+            },
+            {
+              "offset_arcsec": [
+                7,
+                91
+              ],
+              "nanomaggies": 13.459088912992566,
+              "formal_sigma": 19.078920102721412,
+              "local_sky_vega_nanomaggies_per_pixel": -0.678090512752533,
+              "aperture_weighted_input_count": 309.6092455298735,
+              "minimum_aperture_input_count": 296
+            },
+            {
+              "offset_arcsec": [
+                28,
+                -98
+              ],
+              "nanomaggies": -11.378724798192215,
+              "formal_sigma": 18.94789279430242,
+              "local_sky_vega_nanomaggies_per_pixel": 0.7258245348930359,
+              "aperture_weighted_input_count": 314.792469352014,
+              "minimum_aperture_input_count": 300
+            },
+            {
+              "offset_arcsec": [
+                28,
+                -77
+              ],
+              "nanomaggies": 20.1565619731023,
+              "formal_sigma": 18.76883310294663,
+              "local_sky_vega_nanomaggies_per_pixel": 1.0448864698410034,
+              "aperture_weighted_input_count": 312.9741681260946,
+              "minimum_aperture_input_count": 304
+            },
+            {
+              "offset_arcsec": [
+                28,
+                -56
+              ],
+              "nanomaggies": 52.524836046368264,
+              "formal_sigma": 18.934286651755823,
+              "local_sky_vega_nanomaggies_per_pixel": 0.16048240661621094,
+              "aperture_weighted_input_count": 311.1254919108002,
+              "minimum_aperture_input_count": 301
+            },
+            {
+              "offset_arcsec": [
+                28,
+                -35
+              ],
+              "nanomaggies": -67.54236830954935,
+              "formal_sigma": 19.255294290064388,
+              "local_sky_vega_nanomaggies_per_pixel": 1.278156578540802,
+              "aperture_weighted_input_count": 305.1556233653008,
+              "minimum_aperture_input_count": 293
+            },
+            {
+              "offset_arcsec": [
+                28,
+                28
+              ],
+              "nanomaggies": -13.082815733738247,
+              "formal_sigma": 19.143196579068217,
+              "local_sky_vega_nanomaggies_per_pixel": -1.0577720701694489,
+              "aperture_weighted_input_count": 309.90671316477767,
+              "minimum_aperture_input_count": 299
+            },
+            {
+              "offset_arcsec": [
+                28,
+                49
+              ],
+              "nanomaggies": 33.2288184809832,
+              "formal_sigma": 19.029348055673765,
+              "local_sky_vega_nanomaggies_per_pixel": -2.776726007461548,
+              "aperture_weighted_input_count": 311.5321100917431,
+              "minimum_aperture_input_count": 303
+            },
+            {
+              "offset_arcsec": [
+                28,
+                70
+              ],
+              "nanomaggies": -26.25945137349176,
+              "formal_sigma": 19.267724028154323,
+              "local_sky_vega_nanomaggies_per_pixel": -2.10978102684021,
+              "aperture_weighted_input_count": 310.4694856146469,
+              "minimum_aperture_input_count": 303
+            },
+            {
+              "offset_arcsec": [
+                28,
+                91
+              ],
+              "nanomaggies": 27.52262586796725,
+              "formal_sigma": 19.158134800700456,
+              "local_sky_vega_nanomaggies_per_pixel": -1.1761949062347412,
+              "aperture_weighted_input_count": 310.03279405334496,
+              "minimum_aperture_input_count": 294
+            },
+            {
+              "offset_arcsec": [
+                49,
+                -77
+              ],
+              "nanomaggies": 15.236625256361785,
+              "formal_sigma": 19.001735638181074,
+              "local_sky_vega_nanomaggies_per_pixel": 1.0761739015579224,
+              "aperture_weighted_input_count": 310.8653007846556,
+              "minimum_aperture_input_count": 298
+            },
+            {
+              "offset_arcsec": [
+                49,
+                -56
+              ],
+              "nanomaggies": 96.50587628395468,
+              "formal_sigma": 19.03670175990603,
+              "local_sky_vega_nanomaggies_per_pixel": 0.2684330642223358,
+              "aperture_weighted_input_count": 311.0867858700392,
+              "minimum_aperture_input_count": 302
+            },
+            {
+              "offset_arcsec": [
+                49,
+                -35
+              ],
+              "nanomaggies": -55.1160875617722,
+              "formal_sigma": 19.200365922797726,
+              "local_sky_vega_nanomaggies_per_pixel": 0.17903771996498108,
+              "aperture_weighted_input_count": 306.46989528795814,
+              "minimum_aperture_input_count": 296
+            },
+            {
+              "offset_arcsec": [
+                49,
+                -14
+              ],
+              "nanomaggies": 40.67718746724688,
+              "formal_sigma": 19.0524182437304,
+              "local_sky_vega_nanomaggies_per_pixel": -0.18757139146327972,
+              "aperture_weighted_input_count": 306.442751414889,
+              "minimum_aperture_input_count": 296
+            },
+            {
+              "offset_arcsec": [
+                49,
+                7
+              ],
+              "nanomaggies": 159.18605220474208,
+              "formal_sigma": 19.15691528336547,
+              "local_sky_vega_nanomaggies_per_pixel": 1.301016926765442,
+              "aperture_weighted_input_count": 308.1347331583552,
+              "minimum_aperture_input_count": 294
+            },
+            {
+              "offset_arcsec": [
+                49,
+                28
+              ],
+              "nanomaggies": 44.162336528623165,
+              "formal_sigma": 18.97760453705528,
+              "local_sky_vega_nanomaggies_per_pixel": -0.2817358672618866,
+              "aperture_weighted_input_count": 310.5019642077696,
+              "minimum_aperture_input_count": 303
+            },
+            {
+              "offset_arcsec": [
+                49,
+                49
+              ],
+              "nanomaggies": -72.13679118656819,
+              "formal_sigma": 18.798556059315366,
+              "local_sky_vega_nanomaggies_per_pixel": -1.2445998787879944,
+              "aperture_weighted_input_count": 313.47089715536106,
+              "minimum_aperture_input_count": 298
+            },
+            {
+              "offset_arcsec": [
+                49,
+                70
+              ],
+              "nanomaggies": -30.180606794365342,
+              "formal_sigma": 19.120517051202018,
+              "local_sky_vega_nanomaggies_per_pixel": -1.8484846353530884,
+              "aperture_weighted_input_count": 311.82933216935845,
+              "minimum_aperture_input_count": 305
+            },
+            {
+              "offset_arcsec": [
+                49,
+                91
+              ],
+              "nanomaggies": 5.0558895444796415,
+              "formal_sigma": 18.999134585900528,
+              "local_sky_vega_nanomaggies_per_pixel": -1.056967318058014,
+              "aperture_weighted_input_count": 309.7244986922406,
+              "minimum_aperture_input_count": 303
+            },
+            {
+              "offset_arcsec": [
+                70,
+                -77
+              ],
+              "nanomaggies": 95.82612458055405,
+              "formal_sigma": 18.903885063833926,
+              "local_sky_vega_nanomaggies_per_pixel": 0.6226400136947632,
+              "aperture_weighted_input_count": 313.4552206203582,
+              "minimum_aperture_input_count": 301
+            },
+            {
+              "offset_arcsec": [
+                70,
+                -56
+              ],
+              "nanomaggies": -35.005189886615604,
+              "formal_sigma": 19.105986798736712,
+              "local_sky_vega_nanomaggies_per_pixel": 0.11883802711963654,
+              "aperture_weighted_input_count": 311.84860383944164,
+              "minimum_aperture_input_count": 299
+            },
+            {
+              "offset_arcsec": [
+                70,
+                -35
+              ],
+              "nanomaggies": -2.2943149497847513,
+              "formal_sigma": 19.225522195180343,
+              "local_sky_vega_nanomaggies_per_pixel": -0.8329416811466217,
+              "aperture_weighted_input_count": 307.60934089917066,
+              "minimum_aperture_input_count": 292
+            },
+            {
+              "offset_arcsec": [
+                70,
+                -14
+              ],
+              "nanomaggies": -57.90245123695076,
+              "formal_sigma": 19.275639271670595,
+              "local_sky_vega_nanomaggies_per_pixel": 0.7321058809757233,
+              "aperture_weighted_input_count": 306.25512429132147,
+              "minimum_aperture_input_count": 296
+            },
+            {
+              "offset_arcsec": [
+                70,
+                7
+              ],
+              "nanomaggies": 7835.609970734444,
+              "formal_sigma": 19.242647599777154,
+              "local_sky_vega_nanomaggies_per_pixel": 1.3819458484649658,
+              "aperture_weighted_input_count": 311.1102362204724,
+              "minimum_aperture_input_count": 301
+            },
+            {
+              "offset_arcsec": [
+                70,
+                28
+              ],
+              "nanomaggies": 149.51417142373543,
+              "formal_sigma": 19.036180655153142,
+              "local_sky_vega_nanomaggies_per_pixel": 1.8395081758499146,
+              "aperture_weighted_input_count": 312.46506550218334,
+              "minimum_aperture_input_count": 301
+            },
+            {
+              "offset_arcsec": [
+                70,
+                49
+              ],
+              "nanomaggies": 73.86160644778498,
+              "formal_sigma": 19.10595658816017,
+              "local_sky_vega_nanomaggies_per_pixel": -1.1464130878448486,
+              "aperture_weighted_input_count": 310.06675392670155,
+              "minimum_aperture_input_count": 301
+            },
+            {
+              "offset_arcsec": [
+                70,
+                70
+              ],
+              "nanomaggies": 18.85791212734249,
+              "formal_sigma": 19.115699649916078,
+              "local_sky_vega_nanomaggies_per_pixel": -1.121534824371338,
+              "aperture_weighted_input_count": 312.4586070959265,
+              "minimum_aperture_input_count": 300
+            },
+            {
+              "offset_arcsec": [
+                91,
+                -35
+              ],
+              "nanomaggies": 70.45987304125302,
+              "formal_sigma": 18.860384127398046,
+              "local_sky_vega_nanomaggies_per_pixel": -1.7704569101333618,
+              "aperture_weighted_input_count": 313.32068062827227,
+              "minimum_aperture_input_count": 305
+            },
+            {
+              "offset_arcsec": [
+                91,
+                -14
+              ],
+              "nanomaggies": -29.895739856288184,
+              "formal_sigma": 19.05528058008357,
+              "local_sky_vega_nanomaggies_per_pixel": 0.29492372274398804,
+              "aperture_weighted_input_count": 305.3817227809357,
+              "minimum_aperture_input_count": 294
+            },
+            {
+              "offset_arcsec": [
+                91,
+                7
+              ],
+              "nanomaggies": 51.95727026996054,
+              "formal_sigma": 19.33728629362769,
+              "local_sky_vega_nanomaggies_per_pixel": 0.7301194071769714,
+              "aperture_weighted_input_count": 305.53999999999996,
+              "minimum_aperture_input_count": 291
+            },
+            {
+              "offset_arcsec": [
+                91,
+                28
+              ],
+              "nanomaggies": -105.93071417896834,
+              "formal_sigma": 18.920043766123996,
+              "local_sky_vega_nanomaggies_per_pixel": 3.0252983570098877,
+              "aperture_weighted_input_count": 311.40506329113924,
+              "minimum_aperture_input_count": 298
+            },
+            {
+              "offset_arcsec": [
+                91,
+                49
+              ],
+              "nanomaggies": 66.85400485192184,
+              "formal_sigma": 18.92148448086731,
+              "local_sky_vega_nanomaggies_per_pixel": -1.004502773284912,
+              "aperture_weighted_input_count": 312.57673808482724,
+              "minimum_aperture_input_count": 300
+            }
+          ],
+          "control_median_vega_nanomaggies": 10.036901813966256,
+          "control_mad_sigma_vega_nanomaggies": 63.83788699579505,
+          "signed_excess_aperture_ujy": 6.052147809410219,
+          "adopted_scatter_aperture_ujy": 10.702980952788035,
+          "nominal_five_scatter_aperture_ujy": 53.51490476394018,
+          "nominal_positive_upper_aperture_ujy": 59.567052573350395,
+          "ab_offset_mag": 3.339
+        }
+      }
+    }
+  },
+  "aperture_radius_arcsec": 8.25,
+  "sky_annulus_arcsec": [
+    17.0,
+    25.0
+  ],
+  "limitations": [
+    "The IRSA visit inventory records covering single-exposure frame products as metadata.",
+    "The original and extended stacks share input exposures.",
+    "The 8.25 arcsec aperture blends multiple positions. Fluxes have no aperture correction.",
+    "The local control scatter includes sky structure and source-confusion noise. The five-scatter level describes the empirical aperture noise, without a calibrated false-positive probability.",
+    "These deep stack measurements constrain the time-averaged aperture signal. The individual WISE visits and short flares have no measured sensitivity here."
+  ]
+}

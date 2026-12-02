@@ -676,6 +676,46 @@ leave short flares between sampled times and the 2026 event untested.
 
 ![Observed soft and hard eROSITA count images and ROSAT event maps, with the JWST apertures and nearest Chandra source marked](../figures/jwst_cross_detector/module_b_001_xray_surveys.png)
 
+**WISE and NEOWISE, January 2010 to January 2024.** The IRSA
+position query returns 825 W1/W2 products from 417 distinct
+Level 1b scan frames. A gap longer than 10 days separates 24
+observing windows. The first frame dates to 23 January 2010
+and the last to 10 January 2024. The metadata report frame
+quality 5 or 10 for 392 W1 and 401 W2 products.
+
+We measured the released original WISE and extended unWISE
+neo11 stacks. The target lies on tile 0523m273 in both
+releases. The neo11 headers use `EPOCH=-1` to identify a
+full-depth coadd. We excluded that card when constructing
+the celestial WCS because wcslib otherwise interprets it
+as an old FK4 equinox. The target falls at the same pixel
+coordinates in both releases after this correction. Each
+measurement uses an 8.25″ aperture, a 17″–25″ background
+annulus and 73 local control apertures.
+
+| Stack | Band | Signed aperture excess (µJy) | 5 × aperture scatter (µJy) |
+| --- | --- | ---: | ---: |
+| Original WISE | W1, 3.4 µm | +2.27 ± 15.54 | 77.7 |
+| Original WISE | W2, 4.6 µm | +8.98 ± 14.02 | 70.1 |
+| WISE + NEOWISE-R, neo11 | W1, 3.4 µm | −4.09 ± 9.19 | 46.0 |
+| WISE + NEOWISE-R, neo11 | W2, 4.6 µm | +6.05 ± 10.70 | 53.5 |
+
+The adopted uncertainties account for the measured scatter
+of control apertures. Both stacks show no significant aperture
+excess. The deeper stack's aperture sensitivity is about
+2,000 times the measured October JWST brightening in the
+nearby F356W and F444W passbands. The fluxes use different
+apertures and bandpasses. The stacks share observations and
+blend nearby galaxies. They constrain the time-averaged
+signal, with individual visit limits still unmeasured.
+[WISE single-exposure inventory](https://irsa.ipac.caltech.edu/ibe/docs/wise/merge/merge_p1bm_frm/) ·
+[Lang 2014](https://doi.org/10.1088/0004-6256/147/5/108) ·
+[Meisner, Lang and Schlegel 2017](https://doi.org/10.3847/1538-3881/153/1/38) ·
+[unWISE release and calibration references](https://irsa.ipac.caltech.edu/data/WISE/unWISE/overview.html) ·
+[Visit dates, aperture measurements and archive receipts](../results/jwst_cross_detector/module_b_001_wise_history.json).
+
+![Observed WISE W1 and W2 images at the transient position from the original and extended mission stacks](../figures/jwst_cross_detector/module_b_001_wise_history.png)
+
 **HST F850LP, August 2002 to February 2003.** Five public GOODS-S
 ACS epoch tiles cover the transient position. We used the corrected
 science-image WCS and the paired weight arrays on their native pixel
@@ -1413,15 +1453,43 @@ October–November date window. Four objects appear within
 and first alerted on 30 October. These records demonstrate
 alert activity in the surrounding field. Target pixel coverage,
 local sensitivity and forced photometry remain unknown from
-this query. The TAP Prompt Products Database is scheduled for
+this query. The TAP Prompt Products Database was released on
 30 November 2026 through the Rubin Science Platform. Rubin's
 access policy distinguishes the public database contents from
 the platform access and proprietary visit images.
 [Rubin public alert products](https://prompt-products.lsst.io/products/alerts/index.html) ·
 [Rubin prompt-product release and access](https://prompt-products.lsst.io/access/index.html) ·
-[Prompt Products Database release schedule](https://prompt-products.lsst.io/) ·
+[Rubin release announcement](https://rubinobservatory.org/for-scientists/data-products/recent-data-releases) ·
 [Fink position and time search](https://doc.lsst.fink-broker.org/services/api/conesearch/) ·
 [Target and surrounding-field alert receipts](../results/jwst_cross_detector/module_b_001_rubin_2026_alerts.json).
+
+The public LINCC HATS mirror of the 30 November Prompt
+Products Database snapshot contains 44 catalogued objects within
+120″, with none within 5″ of the JWST position. Searching both
+the product coordinates and the nested light curves yields no
+detection or forced measurement within 5″. From 1 October
+through 29 November, the surrounding 120″ contains 11
+non-withdrawn detections and 62 forced measurements across 26
+forced-photometry visits. The closest detection in that interval is
+26.22″ away on 30 October. The closest forced measurement
+is 35.83″ away. Rubin reports those fluxes at the coordinates
+of its own sources.
+
+We checked seven available Fink science stamps from the 11
+surrounding detections, plus the difference stamp of the closest
+alert. Four science-stamp requests returned an empty response.
+All checked stamps are 30 × 30 pixels, with a projected corner
+radius below 4.4″. Their reference coordinates and pixel scales
+place them well away from the transient. The snapshot and
+stamps leave the optical flux at the JWST position unmeasured.
+[LINCC HATS snapshot](https://data.lsdb.io/hats/rubin_ppdb/) ·
+[Rubin forced-photometry definitions](https://sdm-schemas.lsst.io/ppdb.html) ·
+[Fink alert-stamp API](https://doc.lsst.fink-broker.org/services/api/imagesearch/) ·
+[Snapshot query, light curves and coverage checks](../results/jwst_cross_detector/module_b_001_rubin_ppdb.json).
+
+![Rubin catalogue positions and measured difference-image photometry around the JWST transient, with error bars](../figures/jwst_cross_detector/module_b_001_rubin_ppdb.png)
+
+![Observed science and difference-image stamps for the nearest Rubin alert, 26.22 arcseconds from the JWST source](../figures/jwst_cross_detector/module_b_001_rubin_ppdb_nearest_alert.png)
 
 **Zwicky Transient Facility.** The IRSA archive returns 1,026 released
 quadrants from distinct exposures covering the position between
@@ -1496,11 +1564,11 @@ The timeline summarizes the dates behind the historical comparison
 and the search for independent evidence during the 2026 event.
 The DES z-band measurements, Swift XRT visits, Swift UVOT snapshot,
 Euclid H-band visits, ZTF public image dates, TESS cadence days,
-Las Cumbres r′ measurements, dated VLA images and ALMA datasets
+Las Cumbres r′ measurements, WISE visit metadata, dated VLA images and ALMA datasets
 extend the earlier baseline. The 1990s NVSS mosaic provides an
 earlier radio measurement with an undetermined local observation date.
 The October–November 2026 records keep unreleased DECam footprints,
-nearby Rubin alerts and off-target HST footprints distinct from the
+nearby Rubin alerts and forced measurements and off-target HST footprints distinct from the
 two measured JWST visits, the overlapping MAXI scans and the 11
 November Las Cumbres measurement.
 [Timeline source and date ledger](../results/jwst_cross_detector/module_b_001_cross_survey_timeline.json).
