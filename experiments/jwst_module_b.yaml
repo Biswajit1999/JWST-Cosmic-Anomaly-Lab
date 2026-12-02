@@ -75,6 +75,8 @@ commands:
   - python -m pip install -e ".[rubin]"
   - python scripts/check_jades_103607_rubin_ppdb.py
   - python scripts/measure_jades_103607_wise_history.py
+  - python scripts/download_jades_103607_spherex.py
+  - python scripts/measure_jades_103607_spherex.py
   - python scripts/plot_jades_103607_cross_survey_timeline.py
 inputs:
   older_visits: [jw08060001001, jw08060002001]
@@ -121,6 +123,7 @@ limitations:
   - The public Einstein Probe ESA archive search covers released FXT footprints and product metadata. The WXT product table returned no public rows.
   - Rubin PPDB forced photometry is tied to catalogued positions. The nearby rows and the released alert stamps provide no flux constraint at the JWST position.
   - The original and extended unWISE stacks share exposures. The native apertures blend neighbours and the coadd measurements do not constrain short repeats or individual WISE visits.
+  - SPHEREx Level 2 products constrain earlier near-infrared activity. The fitted amplitudes blend the transient position with nearby galaxies and the historical snapshots sample different narrow passbands.
   - Chandra event counts use fixed windows and a local background. Count bounds omit effective area and point-spread corrections.
   - Spitzer matching uses a local linear image model and fixed artificial point sources to test sensitivity.
   - RapidXMM limits use wide apertures at nearby sky cells and can include unrelated emission.
@@ -200,5 +203,7 @@ outputs:
   - results/jwst_cross_detector/module_b_001_maxi_2026.json
   - results/jwst_cross_detector/module_b_001_rubin_ppdb.json
   - results/jwst_cross_detector/module_b_001_wise_history.json
+  - results/jwst_cross_detector/module_b_001_spherex_products.json
+  - results/jwst_cross_detector/module_b_001_spherex_history.json
   - results/jwst_cross_detector/module_b_001_cross_survey_timeline.json
   - figures/jwst_cross_detector/module_b_*

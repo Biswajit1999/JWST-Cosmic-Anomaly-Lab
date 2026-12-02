@@ -74,6 +74,7 @@ remains open.
 [Observed ROSAT and eROSITA X-ray counts](figures/jwst_cross_detector/module_b_001_xray_surveys.png) ·
 [MAXI X-ray scans during the 2026 JWST visits](figures/jwst_cross_detector/module_b_001_maxi_2026.png) ·
 [Observed WISE infrared images](figures/jwst_cross_detector/module_b_001_wise_history.png) ·
+[Historical SPHEREx measurements and observed detector images](figures/jwst_cross_detector/module_b_001_spherex_history.png) ·
 [Rubin difference-image measurements near the JWST position](figures/jwst_cross_detector/module_b_001_rubin_ppdb.png).
 
 <img src="figures/jwst_cross_detector/module_b_001_november_photometry.png" width="810" alt="Observed JWST images of the October brightening and November fade near JADES 103607, with signed aperture photometry.">

@@ -2,7 +2,8 @@
 
 **Biswajit Jana** · Independent research
 
-Updated 26 November 2026 · DAWN JWST Archive mosaics and MAST calibrated exposures
+Updated 2 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
+and independent archives
 
 ## A rise and fade at JADES 103607
 
@@ -18,9 +19,14 @@ in three filters. No earlier report of the October 2026 transient
 was found in the public records checked through 26 November.
 JADES 103607 was already catalogued. The event's physical cause and
 secure host association remain open.
+Archival observations at the position reach back to 1991. They
+test for earlier activity at survey-specific depths. The October
+near-infrared excess is still awaiting confirmation by a separate
+observatory.
 [November mosaics and FITS receipts](../results/jwst_cross_detector/module_b_001_november_photometry.json) ·
 [Native November measurements](../results/jwst_cross_detector/module_b_001_native_november_fade.json) ·
-[26 November priority check](../results/jwst_cross_detector/module_b_001_priority_20261126.json).
+[26 November priority check](../results/jwst_cross_detector/module_b_001_priority_20261126.json) ·
+[Cross-survey timeline](../figures/jwst_cross_detector/module_b_001_cross_survey_timeline.png).
 
 ## Search
 
@@ -716,6 +722,63 @@ signal, with individual visit limits still unmeasured.
 
 ![Observed WISE W1 and W2 images at the transient position from the original and extended mission stacks](../figures/jwst_cross_detector/module_b_001_wise_history.png)
 
+**SPHEREx, July 2025 to September 2026.** The public IRSA
+Level 2 plane query returned 295 DR1 and 148 QR3 spectral images
+whose published footprints cover the fixed JWST position. The
+products group into three well-sampled periods and four later
+detector images. We compared the TAP timestamps with the FITS
+exposure times. At each position, the detector's spectral
+calibration gives the local wavelength and bandwidth.
+
+We subtract the archived zodiacal-light model and convert
+surface brightness to flux per pixel with the released solid-angle
+map. We sample the local effective PSF on the native detector
+grid and fit its amplitude with a residual background plane.
+The fit uses unflagged pixels and retains pixels flagged only
+as a known source or fully sampled. Eight nearby control
+positions and the fit residuals provide checks on the
+uncertainties. Two-position fits quantify how strongly flux
+at the JWST position covaries with the separate galaxy
+JADES 103483, 1.54″ away.
+[SPHEREx data release guide](https://irsa.ipac.caltech.edu/spherex-archive-documentation/spherex-data-releases/) ·
+[SPHEREx calibration and cutout documentation](https://irsa.ipac.caltech.edu/spherex-archive-documentation/spherex-data-access/) ·
+[IRSA effective PSF tutorial](https://caltech-ipac.github.io/irsa-tutorials/spherex-psf/).
+
+All 443 spectral planes were retrieved. In 34, masking or insufficient
+PSF coverage prevented a fit. Two more lack a calibrated wavelength at
+the position. The remaining 407 yielded signed fluxes.
+
+| UTC observation window | Planes | Usable fits | Channels | Median nominal 5σ channel depth (µJy) |
+| --- | ---: | ---: | ---: | ---: |
+| 21 Jul–15 Aug 2025 | 147 | 138 | 95 | 156 |
+| 18 Jan–7 Feb 2026 | 148 | 128 | 89 | 144 |
+| 21 Jul–5 Aug 2026 | 144 | 137 | 100 | 149 |
+| 27 Aug–4 Sep 2026 | 4 | 4 | 4 | 201 |
+
+The first three windows give unresolved fluxes of +32.1 ± 27.7,
++2.8 ± 22.3 and +5.8 ± 23.7 µJy in the nominal 3.570 µm channel.
+The errors are 1σ. The corresponding nominal 5σ depths are
+111–138 µJy, roughly 4,600–5,700 times the +24.4 ± 3.5 nJy
+JWST F356W brightening. This sensitivity comparison uses nearby
+wavelengths from different passbands. A repeat at the JWST
+amplitude would fall below the SPHEREx sensitivity.
+
+We compared channels populated by at least two exposures in each
+window and sharing at least half of the narrower estimated passband.
+Among 62 eligible differences, the largest was a decrease of
+102 ± 58 µJy at 4.005 µm from January–February to July–August
+2026, or 1.77σ. The sparse late-August to September window
+contributed no qualifying pair. Across the 407 two-position fits,
+the median amplitude correlation between the transient position
+and JADES 103483 was −0.95. Fitting both raised the median
+formal uncertainty at the transient position by a factor of 3.28.
+The unresolved comparison therefore constrains only brighter
+changes in the blended footprint. It provides no evidence of
+earlier variability at the available sensitivity.
+[Signed fluxes, channel comparisons and calibration receipts](../results/jwst_cross_detector/module_b_001_spherex_history.json).
+
+![Signed SPHEREx fluxes with one-sigma error bars and observed detector cutouts near 3.56 microns. The magenta circle and plus mark the JWST position. The teal cross marks JADES 103483.](../figures/jwst_cross_detector/module_b_001_spherex_history.png)
+
 **HST F850LP, August 2002 to February 2003.** Five public GOODS-S
 ACS epoch tiles cover the transient position. We used the corrected
 science-image WCS and the paired weight arrays on their native pixel
@@ -1329,6 +1392,16 @@ The Swift master log also returns zero pointing centers within
 [Swift log query](../results/jwst_cross_detector/module_b_001_swift_coverage.json) ·
 [Observation IDs, footprints and query receipts](../results/jwst_cross_detector/module_b_001_independent_2026_coverage.json).
 
+**SPHEREx.** The public archive contained no spectral plane
+covering the transient from 1 October through 29 November
+2026 as of the 2 December query. The latest covering exposure
+ended on 4 September. We verified FITS headers of public Quick
+Release 3 images observed on 8 and 22 October at other
+coordinates. Those products establish that some October imaging
+was already public. SPHEREx contributes a historical infrared
+baseline at the target.
+[Target footprint query and cutout receipts](../results/jwst_cross_detector/module_b_001_spherex_products.json).
+
 **MAXI/GSC.** We retrieved public per-scan light curves and count
 images from two 48-hour extractions bracketing the JWST visits.
 Each uses a 1.5° source aperture and a 1.6°–3.0° background annulus.
@@ -1564,7 +1637,8 @@ The timeline summarizes the dates behind the historical comparison
 and the search for independent evidence during the 2026 event.
 The DES z-band measurements, Swift XRT visits, Swift UVOT snapshot,
 Euclid H-band visits, ZTF public image dates, TESS cadence days,
-Las Cumbres r′ measurements, WISE visit metadata, dated VLA images and ALMA datasets
+Las Cumbres r′ measurements, WISE visit metadata, SPHEREx Level 2
+measurements, dated VLA images and ALMA datasets
 extend the earlier baseline. The 1990s NVSS mosaic provides an
 earlier radio measurement with an undetermined local observation date.
 The October–November 2026 records keep unreleased DECam footprints,

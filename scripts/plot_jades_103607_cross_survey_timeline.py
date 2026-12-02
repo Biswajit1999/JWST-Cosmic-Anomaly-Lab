@@ -40,6 +40,7 @@ KEYS = (
     "maxi_2026",
     "rubin_ppdb",
     "wise_history",
+    "spherex_history",
 )
 
 
@@ -90,6 +91,11 @@ def collect(data, hashes):
         "Spitzer IRAC": list(irac_windows),
         "WISE L1b metadata": day_list(
             visit["first_last_utc"][0] for visit in data["wise_history"]["coverage"]["groups"]
+        ),
+        "SPHEREx Level 2 measured": day_list(
+            row["start_utc"]
+            for window in data["spherex_history"]["windows"] for row in window["exposures"]
+            if row["status"] == "measured"
         ),
         "HST CANDELS": day_list(
             epoch_start(r) for r in data["hst_f160w_history"]["coverage"] if r["center_weight"] > 0
@@ -246,6 +252,7 @@ def main():
             "ROSAT start days use the nominal spacecraft clock for local events in products with "
             "usable aperture coverage. The eROSITA dates come from local DR1 photons. "
             "WISE markers are group starts from the single-exposure metadata. "
+            "SPHEREx markers are dates of usable spectral-image measurements. "
             "The VLA row uses the dated FITS headers; the 1990s NVSS mosaic has no local observing date. "
             "The 2026 lower panel includes "
             "MAXI scan days as well as public metadata for unreleased DECam images, nearby "
