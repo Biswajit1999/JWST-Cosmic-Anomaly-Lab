@@ -41,6 +41,7 @@ KEYS = (
     "rubin_ppdb",
     "wise_history",
     "spherex_history",
+    "miri_followup",
 )
 
 
@@ -96,6 +97,10 @@ def collect(data, hashes):
             row["start_utc"]
             for window in data["spherex_history"]["windows"] for row in window["exposures"]
             if row["status"] == "measured"
+        ),
+        "JWST MIRI measured": day_list(
+            r["start_utc"] for r in data["miri_followup"]["independent_epochs"]
+            if r["start_utc"] < "2026-10-01"
         ),
         "HST CANDELS": day_list(
             epoch_start(r) for r in data["hst_f160w_history"]["coverage"] if r["center_weight"] > 0
@@ -155,6 +160,10 @@ def collect(data, hashes):
         "JWST NIRCam measured": day_list(
             day for day in jwst_epochs if "2026-10-01" <= day < "2026-11-27"
         ),
+        "JWST MIRI post-fade": day_list(
+            r["start_utc"] for r in data["miri_followup"]["independent_epochs"]
+            if r["start_utc"] >= "2026-10-01"
+        ),
         "MAXI GSC measured": day_list(
             scan["scan_utc"][0]
             for window in data["maxi_2026"]["windows"].values() for scan in window["scans"]
@@ -203,7 +212,7 @@ def write_timeline(history, recent):
     axes[0].xaxis.set_major_formatter(DateFormatter("%Y"))
     axes[0].invert_yaxis()
     style = (
-        ("o", "#17687c"), ("d", "#ac593d"), ("|", "#317344"), ("s", "#365990"),
+        ("o", "#17687c"), ("p", "#216382"), ("d", "#ac593d"), ("|", "#317344"), ("s", "#365990"),
         ("D", "#9f522c"), ("^", "#6d597c"), ("v", "#735784"), ("x", "#585858"),
     )
     for y, ((_, values), (mark, color)) in enumerate(zip(recent.items(), style, strict=True)):
@@ -216,8 +225,8 @@ def write_timeline(history, recent):
         )
     axes[1].set_yticks(range(len(recent)), list(recent), fontsize=9)
     axes[1].set(
-        xlim=(datetime(2026, 9, 30), datetime(2026, 12, 1)),
-        title="2026 coverage and alert records",
+        xlim=(datetime(2026, 9, 30), datetime(2026, 12, 4)),
+        title="2026 event and follow-up coverage",
         xlabel="UTC observation date",
     )
     axes[1].xaxis.set_major_locator(MonthLocator(bymonthday=(1, 9, 17, 25)))
@@ -253,6 +262,7 @@ def main():
             "usable aperture coverage. The eROSITA dates come from local DR1 photons. "
             "WISE markers are group starts from the single-exposure metadata. "
             "SPHEREx markers are dates of usable spectral-image measurements. "
+            "The JWST MIRI marks show usable aperture measurements, including the post-fade observation. "
             "The VLA row uses the dated FITS headers; the 1990s NVSS mosaic has no local observing date. "
             "The 2026 lower panel includes "
             "MAXI scan days as well as public metadata for unreleased DECam images, nearby "

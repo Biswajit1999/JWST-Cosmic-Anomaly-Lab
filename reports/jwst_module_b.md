@@ -343,6 +343,13 @@ also records GOODS-S 21067, 0.221″ away, with best redshift
 [MUSE-Wide observing log](https://musewide.aip.de/dr1/candels-cdfs-26/quality_control/) ·
 [Released CANDELS 10658 spectrum](https://doi.org/10.17876/musewide/dr.1/10658).
 
+The released MUSE-Wide cube also covers the exact JWST transient
+position. The native 0.20″ spaxel at the position contains finite data
+from four exposures in all 3,680 released wavelength layers of the
+cutout. The line measurements below use the published TDOSE extraction.
+[MUSE-Wide DR1 field 26 cube and acknowledgements](https://doi.org/10.17876/musewide/dr.1/126) ·
+[AIP cutout and archive checksum ledger](../data/manifests/downloads.json).
+
 We fit signed model amplitudes for six ultraviolet line complexes
 in the released spectrum. The fits use a local linear continuum,
 a 3 Å observed FWHM for the screen, and the released uncertainties.
@@ -505,6 +512,50 @@ measure a baseline difference at 0.24″.
 
 ![Native F200W images from three epochs and four-band signed flux differences](../figures/jwst_cross_detector/module_b_001_native_november_fade.png)
 
+#### Historical and post-fade JWST/MIRI imaging
+
+The MIRAGE programme GO 10202 observed GOODS-S on 30 November
+and 2 December 2026, after the NIRCam fade. The 30 November F1000W
+mosaic's published outline encloses the source, but its central
+weight is zero and the nearest usable pixel is 7.32″ away. The
+target pixels in all 14 calibrated F1000W detector images carry
+`DO_NOT_USE` and `NO_FLAT_FIELD`. The NIRCam grism from the same
+visit misses the position in the archive geometry. The 30 November
+data provide no target flux or upper limit.
+[MIRAGE programme and visit status](https://www.stsci.edu/jwst-program-info/program/?program=10202) ·
+[JWST pixel flags](https://jwst-pipeline.readthedocs.io/en/stable/jwst/references_general/references_general.html).
+
+On 2 December, one public F770W detector exposure starting at
+16:21:29.908 UTC reaches the target at the edge of the usable field.
+It gives **+0.34 ± 0.11 µJy**, with a nominal five-scatter depth of
+0.55 µJy. The aperture uses 98.4% of its area when pixels carrying
+only the jump-detection flag are retained. Using zero-flag pixels
+leaves 57.3% of the area, below the coverage requirement. The
+single-frame result remains tentative. Any quiescent contribution
+is unknown. The available F560W images yield no target aperture.
+
+The independent historical GO 5407 visits give valid F1000W
+photometry on 19 November 2024 and 18 November 2025. A 0.506″
+aperture and the recommended MIRI annulus and point-source correction
+give **−0.24 ± 0.27 µJy** and **+0.67 ± 0.27 µJy** in the public
+mosaics. The signed 2025 minus 2024 difference is **+0.87 ±
+0.27 µJy** with 69 paired controls. Moving the newer apertures by
+one nominal pixel in the four cardinal directions gives differences
+of +0.65 to +0.95 µJy. The two usable detector exposures
+per visit yield medians of **+0.54 ± 0.33 µJy** and **+0.64 ±
+0.32 µJy**. The corresponding difference is **+0.18 ± 0.57 µJy**.
+The two 2024 detector estimates span **−0.55 to +1.53 µJy**.
+All quoted uncertainties are scaled median absolute deviations
+from nearby control apertures.
+The dependence on the reduction and the individual exposures leaves
+earlier mid-infrared variability unverified. The late F770W exposure
+samples a different band and a different date from the October event.
+[MIRI aperture calibration](https://jwst-docs.stsci.edu/jwst-mid-infrared-instrument/miri-performance/miri-zero-magnitude-flux-densities-aperture-corrections-and-color-corrections) ·
+[Image receipts and coverage query](../results/jwst_cross_detector/module_b_001_miri_followup_products.json) ·
+[Signed fluxes, control apertures and detector checks](../results/jwst_cross_detector/module_b_001_miri_followup.json).
+
+![Observed MIRI cutouts and signed photometry. The magenta circle marks the fixed JWST aperture and the teal cross marks JADES 103483. The late F1000W panel shows the coverage gap.](../figures/jwst_cross_detector/module_b_001_miri_followup.png)
+
 #### Updated publication and registry search
 
 The public TNS snapshot dated 26 November 2026 at 00:00 UTC
@@ -543,8 +594,9 @@ away. The closest ACES entry has no measured redshift.
 [DAWN JWST Archive](https://dawn-cph.github.io/dja/) ·
 [Catalogue and observing-plan checks](../results/jwst_cross_detector/module_b_001_followup_20261126.json).
 
-The GO 12577 archive and DAWN inventory showed no later covering
-exposure than the 24 November visit already measured above. The
+The 26 November GO 12577 archive and DAWN inventory showed no
+later covering exposure than the 24 November visit. The MIRAGE
+observations above were obtained under a separate programme. The
 current GO 12577 schedule lists 3 to 5 January 2027 for observations
 005 and 006. The transient lies outside all twelve corresponding MAST
 planning polygons. The nearest edges of the two pointings are 15.48
@@ -1638,13 +1690,14 @@ and the search for independent evidence during the 2026 event.
 The DES z-band measurements, Swift XRT visits, Swift UVOT snapshot,
 Euclid H-band visits, ZTF public image dates, TESS cadence days,
 Las Cumbres r′ measurements, WISE visit metadata, SPHEREx Level 2
-measurements, dated VLA images and ALMA datasets
+measurements, historical JWST MIRI imaging, dated VLA images and ALMA datasets
 extend the earlier baseline. The 1990s NVSS mosaic provides an
 earlier radio measurement with an undetermined local observation date.
 The October–November 2026 records keep unreleased DECam footprints,
 nearby Rubin alerts and forced measurements and off-target HST footprints distinct from the
 two measured JWST visits, the overlapping MAXI scans and the 11
 November Las Cumbres measurement.
+The December JWST MIRI entry marks the one usable post-fade F770W exposure.
 [Timeline source and date ledger](../results/jwst_cross_detector/module_b_001_cross_survey_timeline.json).
 
 ![Historical and contemporaneous survey records near JADES 103607](../figures/jwst_cross_detector/module_b_001_cross_survey_timeline.png)
