@@ -20,7 +20,9 @@ was found in the public records checked through 26 November.
 JADES 103607 was already catalogued. The event's physical cause and
 secure host association remain open.
 Archival observations at the position reach back to 1991. They
-test for earlier activity at survey-specific depths. The October
+test for earlier activity at survey-specific depths. The J-band aperture
+change from 27 October to 26 December 2002 is 1.5 times the local
+control scatter. The October
 near-infrared excess is still awaiting confirmation by a separate
 observatory.
 [November mosaics and FITS receipts](../results/jwst_cross_detector/module_b_001_november_photometry.json) ·
@@ -1125,6 +1127,80 @@ JWST amplitude remains unconstrained.
 
 ![Observed infrared cutouts from ISAAC and HAWK-I with aperture measurements and local scatter. The magenta circle marks the JWST position and the teal cross marks JADES 103483. Pale grey regions lack usable science pixels.](../figures/jwst_cross_detector/module_b_001_vlt_nir_history.png)
 
+**Nightly ISAAC J-band check in 2002.** The published F13 stack names
+90 raw exposures, 30 each on 26 and 27 October and 26 December UTC.
+After correcting and validating astrometric alignment against the GOODS
+reference images, only 3, 10 and 9 frames on those nights, respectively,
+cover at least 95% of the target aperture. The 26 October frame solutions
+need a median correction of 12.7 arcsec in the reference image's x direction.
+That night's three covering exposures leave too few comparable controls
+for qualified photometry. The registered stacks use a sky pattern derived
+from nearby dithers and matched field apertures for the flux scale.
+They omit separate dark and flat products, so position-dependent residuals
+can remain. The quoted errors use local control scatter.
+[ISAAC survey reduction and calibration](https://doi.org/10.1051/0004-6361/200912940).
+
+| UTC date | Tile | Frames covering at least 95% of the aperture | Signed aperture flux (nJy) |
+| --- | --- | ---: | ---: |
+| 2002-09-15 | F19 | 31 | +21 ± 150 |
+| 2002-09-22 | F19 | 26 | −74 ± 126 |
+| 2002-09-23 | F19 | 16 | +131 ± 200 |
+| 2002-10-26 | F13 | 3 | unavailable |
+| 2002-10-27 | F13 | 10 | −70 ± 214 |
+| 2002-12-26 | F13 | 9 | +432 ± 287 |
+
+The December stack gives +432 ± 287 nJy in the 0.6-arcsec aperture,
++747 ± 236 nJy in the joint Gaussian fit, and +1,020 ± 442 nJy in
+the joint Moffat fit. Two of the 37 coverage-matched Gaussian controls
+have absolute deviations at least as large as the target. The
+27 October to 26 December differences are +441 ± 294 nJy in the
+aperture, +831 ± 302 nJy for the Gaussian and +1,091 ± 611 nJy
+for the Moffat profile. The three individual September comparisons
+have too few matched aperture controls against December. Their
+Gaussian differences are each below 1.6 times the control scatter.
+Splitting the nine December exposures that cover the
+aperture into alternating groups gives +468 ± 315 and +451 ± 258 nJy in
+aperture photometry. The positive signs agree across the splits, with
+both amplitudes below twice their control scatter. The splits reuse a
+common reference and some sky inputs. The evidence isolates 26 December
+as the stronger night in the F13 stack and leaves the flare hypothesis
+unconfirmed. Five times the aperture scatter is 1.07 µJy on 27 October
+and 1.43 µJy on 26 December. The J-band measurements leave excursions
+at the tens-of-nJy scale seen by JWST in other bands unconstrained.
+
+The published F13 Ks stack lists 40 different raw exposures starting
+between 04:33:54 and 05:57:02 UTC on 26 December. Its first listed
+exposure starts less than three minutes after the final listed J
+exposure begins. The Ks raw-frame timings identify a same-night
+comparison. Local coverage and flux at the target still require
+reduction of that sequence.
+[Ks coadd and archive product ID](../results/jwst_cross_detector/module_b_001_vlt_nir_products.json).
+
+The separate Hubble ACS F850LP images starting on 31 October and
+20 December give +7.5 ± 21.6 and −3.7 ± 18.8 nJy differences from
+other optical epochs. The cited Hubble visits are days away from
+the ISAAC snapshots and use a different passband. The nearest of
+19 entries in the preliminary GOODS/HST CDF-S transient list is
+SN 2002kb, 107.2 arcsec away. The list is incomplete.
+[STScI GOODS transient list](https://www.stsci.edu/science/goods/transients.html) ·
+[Hubble aperture measurements](../results/jwst_cross_detector/module_b_001_hst_acs_goods_epochs.json).
+
+The measured Chandra epochs skip 2002. All 2002 entries in the local
+RapidXMM query start in January. These X-ray records leave the September,
+October and December ISAAC observing windows untested.
+[Chandra campaign summary](../results/jwst_cross_detector/module_b_001_chandra_full_history.json) ·
+[RapidXMM observation dates](../results/jwst_cross_detector/module_b_001_rapidxmm.json).
+
+The archive input ledger and nightly result include the raw filenames,
+registered frame coordinates, aperture coverage and comparison samples.
+Install the `rosat` optional dependency for portable decoding of legacy
+Unix-compressed FITS files, or pass the path to a compatible `gzip`
+with `--gzip`.
+[Raw exposure checksums](../results/jwst_cross_detector/module_b_001_isaac_epoch_products.json) ·
+[Nightly photometry and matched differences](../results/jwst_cross_detector/module_b_001_isaac_j_epochs.json).
+
+![Observed nightly ISAAC images, per-pixel frame counts, and signed J-band fluxes with error bars](../figures/jwst_cross_detector/module_b_001_isaac_j_epochs.png)
+
 **Dark Energy Survey, DECam z band.** We screened 6,011 calibrated
 detector records from the DES proposal in 24 date ranges covering
 July 2013 through June 2019. Detector footprints contain the
@@ -1812,7 +1888,7 @@ and the search for independent evidence during the 2026 event.
 The DES z-band measurements, Swift XRT visits, Swift UVOT snapshot,
 Euclid H-band visits, ZTF public image dates, TESS cadence days,
 Las Cumbres r′ measurements, WISE visit metadata, SPHEREx Level 2
-measurements, VLT MUSE spectra, historical JWST MIRI imaging, dated VLA images and ALMA datasets
+measurements, VLT ISAAC nightly images, VLT MUSE spectra, historical JWST MIRI imaging, dated VLA images and ALMA datasets
 extend the earlier baseline. The 1990s NVSS mosaic provides an
 earlier radio measurement with an undetermined local observation date.
 The October–November 2026 records keep unreleased DECam footprints,

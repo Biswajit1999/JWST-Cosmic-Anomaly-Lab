@@ -1,7 +1,7 @@
 experiment: goods-s-nircam-module-b-epoch-search
 status: executed
 date: 2026-11-23
-last_execution: 2026-11-27
+last_execution: 2026-12-03
 prior_snapshot: 2c83389
 commands:
   - python scripts/search_jwst_module_b.py
@@ -85,6 +85,8 @@ commands:
   - python scripts/check_jades_103607_miri_stage3.py
   - python scripts/download_jades_103607_vlt_nir.py
   - python scripts/measure_jades_103607_vlt_nir.py
+  - python scripts/download_jades_103607_isaac_epochs.py
+  - python scripts/measure_jades_103607_isaac_epochs.py
   - python scripts/plot_jades_103607_cross_survey_timeline.py
 inputs:
   older_visits: [jw08060001001, jw08060002001]
@@ -137,6 +139,7 @@ limitations:
   - RapidXMM limits use wide apertures at nearby sky cells and can include unrelated emission.
   - VISTA pawprint polygons do not qualify local coverage in every image. The H-band pilot samples three blocks and omits per-pixel confidence weighting.
   - The GOODS/ISAAC and HUGS comparisons use calibrated coadded science pixels without ancillary weight maps. Product dates bracket all contributing observations and cannot identify the exact local exposure dates in the broad mosaics. Statistical errors come from local spatial controls.
+  - The ISAAC nightly reduction estimates sky patterns from dithered science frames without a separate flat or dark. Registration and photometric scaling use the Phase 3 mosaics based on the same raw inputs. Alternating splits share some sky estimates.
 outputs:
   - reports/jwst_module_b.md
   - results/jwst_cross_detector/module_b_products.json
@@ -222,5 +225,7 @@ outputs:
   - results/jwst_cross_detector/module_b_001_miri_stage3.json
   - results/jwst_cross_detector/module_b_001_vlt_nir_products.json
   - results/jwst_cross_detector/module_b_001_vlt_nir_history.json
+  - results/jwst_cross_detector/module_b_001_isaac_epoch_products.json
+  - results/jwst_cross_detector/module_b_001_isaac_j_epochs.json
   - results/jwst_cross_detector/module_b_001_cross_survey_timeline.json
   - figures/jwst_cross_detector/module_b_*
