@@ -601,6 +601,20 @@ leaves 57.3% of the area, below the coverage requirement. The
 single-frame result remains tentative. Any quiescent contribution
 is unknown. The available F560W images yield no target aperture.
 
+The public stage-3 F770W mosaic released by 3 December gives
+**+0.196 ± 0.079 µJy** at the same position, with a nominal
+five-scatter depth of **0.395 µJy**. Seven of 52 local control
+apertures are at least as far from their median as the target.
+The FITS context plane assigns every pixel touching the target
+aperture to the same 16:21:29.908 UTC exposure, one of eight
+association members. The mosaic and detector estimates share
+that exposure. The resampled measurement keeps the post-fade
+signal below three times the local scatter.
+[JWST resampling context documentation](https://jwst-pipeline.readthedocs.io/en/stable/jwst/resample/main.html#context-image) ·
+[Mosaic photometry and contributing input identifiers](../results/jwst_cross_detector/module_b_001_miri_stage3.json).
+
+![Observed MIRI F770W mosaic, its per-pixel exposure count, and detector and mosaic flux estimates from the same exposure](../figures/jwst_cross_detector/module_b_001_miri_stage3.png)
+
 The independent historical GO 5407 visits give valid F1000W
 photometry on 19 November 2024 and 18 November 2025. A 0.506″
 aperture and the recommended MIRI annulus and point-source correction

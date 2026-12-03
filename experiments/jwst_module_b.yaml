@@ -82,6 +82,7 @@ commands:
   - python scripts/measure_jades_103607_spherex.py
   - python scripts/download_jades_103607_miri_followup.py
   - python scripts/measure_jades_103607_miri_followup.py
+  - python scripts/check_jades_103607_miri_stage3.py
   - python scripts/plot_jades_103607_cross_survey_timeline.py
 inputs:
   older_visits: [jw08060001001, jw08060002001]
@@ -215,5 +216,6 @@ outputs:
   - results/jwst_cross_detector/module_b_001_spherex_history.json
   - results/jwst_cross_detector/module_b_001_miri_followup_products.json
   - results/jwst_cross_detector/module_b_001_miri_followup.json
+  - results/jwst_cross_detector/module_b_001_miri_stage3.json
   - results/jwst_cross_detector/module_b_001_cross_survey_timeline.json
   - figures/jwst_cross_detector/module_b_*
