@@ -2,7 +2,7 @@
 
 **Biswajit Jana** · Independent research
 
-Updated 2 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
+Updated 3 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
 and independent archives
 
 ## A rise and fade at JADES 103607
@@ -366,6 +366,73 @@ the host redshift unresolved.
 [Catalogue checks and signed fits](../results/jwst_cross_detector/module_b_001_optical_host.json).
 
 ![Released MUSE spectrum and line search around the candidate host photometric redshift](../figures/jwst_cross_detector/module_b_001_optical_host.png)
+
+##### Exact-position MUSE spectra from 2015 and 2017
+
+We extracted spectra directly from the MUSE-Wide cube at the JWST
+coordinate and at the published NIRSpec position of JADES 103483,
+1.559″ away. A joint fit uses a wavelength-dependent, pixel-integrated
+Gaussian profile for each position and a tilted local background.
+The fit uses the calibrated variance and spaxels with at least three
+contributing exposures. Twelve shifted pairs of positions provide
+local error checks. The closer CANDELS 10658 centroid, 0.209″ from
+the transient, also has a separate single-position extraction.
+The MUSE spatial resolution blends light at those two closest
+positions. The median correlation between the transient position
+and JADES 103483 amplitudes is −0.25 in the AIP cube.
+[MUSE-Wide cube and credits](https://doi.org/10.17876/musewide/dr.1/126) ·
+[Field PSF and observing log](https://musewide.aip.de/dr1/candels-cdfs-26/quality_control/) ·
+[Exact-position fits](../results/jwst_cross_detector/module_b_001_muse_cube.json).
+
+An independent ESO exact-position query returned four Phase 3
+cube polygons. The 14 October 2015 and 22 September 2017 cubes
+have usable pixels at both positions. Both 5 November 2015 cubes
+have zero finite science pixels at the two coordinates, despite
+their metadata polygons. We checked the observing dates and raw
+exposure IDs against the FITS headers and DataLink. The AIP and
+ESO October 2015 products share the original observations. The
+2017 block comprises four separate exposures under 099.A-0060(A).
+Its fitted spatial width is 1.04″ from the ESO combined-cube
+quality measurements. We inflate the ESO errors with the local
+control scatter before comparing the observations.
+[ESO archive access and cutout service](https://archive.eso.org/cms/eso-data/programmatic-access.html) ·
+[September 2017 ESO cube](https://archive.eso.org/dataset/ADP.2017-10-16T16:04:50.863) ·
+[ESO query, raw IDs and FITS receipts](../results/jwst_cross_detector/module_b_001_muse_eso_products.json).
+
+| Observing date and reduction | C III] at the transient position, trial z = 1.918 (10⁻¹⁸ erg cm⁻² s⁻¹) |
+| --- | ---: |
+| 14 Oct 2015 · AIP MUSE-Wide | +16.34 ± 5.37 |
+| 14 Oct 2015 · ESO Phase 3 | +10.36 ± 5.00 |
+| 22 Sep 2017 · ESO Phase 3 | +3.94 ± 2.52 |
+
+The two reductions place the earlier feature at about 2.1–3.0 times
+its local uncertainty. At the nearby JADES 103483 position the same
+2015 fits give +1.66 ± 6.58 and −7.99 ± 10.39 in the table's
+units. The 2017 transient-position fit is 1.56 times its uncertainty.
+Excluding wavelengths within 3 Å of the 5577.34 Å airglow line
+gives scores of 3.09, 1.84 and 1.54 in the order shown above.
+The 2017 difference from the 2015 estimate is 1.15 times the combined
+uncertainty using ESO for both dates and 2.09 using the AIP reference.
+These results leave both the line identification and historical
+variability unresolved. No trial redshift from 1.850 to 2.600
+passes both formal thresholds of 5 and 3.5 for distinct complexes
+in either usable ESO cube. The highest 2017 grid response is O III]
+at z = 2.244. The fixed fit gives +5.36 ± 1.89 in the table's
+units after the local line-specific error check. At the same
+redshift, the 2015 fits give +2.36 ± 5.22 in the AIP cube and
+−5.18 ± 5.39 in the ESO cube. This trial is selected from the
+2017 data and has no corroborating line at the required strength.
+
+In 2017 the point-source-equivalent nominal five-scatter upper
+level for C III] at the catalogue trial z = 2.47 is
+6.65 × 10⁻¹⁸ erg cm⁻² s⁻¹. Lyα at the neighboring galaxy's
+reported NIRSpec redshift falls in the terrestrial oxygen A band.
+The spectra sample optical emission around both positions in the
+years before the 2026 event.
+[ESO MUSE atmospheric bands](https://www.eso.org/sci/facilities/paranal/instruments/muse/doc/ESO-261650_MUSE_User_Manual_P116.pdf#page=106) ·
+[Line fits, error estimates and independent comparisons](../results/jwst_cross_detector/module_b_001_muse_eso.json).
+
+![Observed 2015 and 2017 MUSE line residuals, extracted spectra and signed line fluxes with error bars. The magenta plus marks the transient position and the teal cross denotes JADES 103483.](../figures/jwst_cross_detector/module_b_001_muse_eso.png)
 
 #### Additional visits before the brightening
 
@@ -1690,7 +1757,7 @@ and the search for independent evidence during the 2026 event.
 The DES z-band measurements, Swift XRT visits, Swift UVOT snapshot,
 Euclid H-band visits, ZTF public image dates, TESS cadence days,
 Las Cumbres r′ measurements, WISE visit metadata, SPHEREx Level 2
-measurements, historical JWST MIRI imaging, dated VLA images and ALMA datasets
+measurements, VLT MUSE spectra, historical JWST MIRI imaging, dated VLA images and ALMA datasets
 extend the earlier baseline. The 1990s NVSS mosaic provides an
 earlier radio measurement with an undetermined local observation date.
 The October–November 2026 records keep unreleased DECam footprints,

@@ -23,6 +23,9 @@ commands:
   - python scripts/measure_jwst_brightening_joint_errors.py
   - python scripts/measure_jwst_brightening_native_fade.py
   - python scripts/audit_jades_103607_optical_host.py
+  - python scripts/measure_jades_103607_muse_cube.py
+  - python scripts/download_jades_103607_muse_eso.py
+  - python scripts/measure_jades_103607_muse_eso.py
   - python scripts/check_jades_103607_priority.py
   - python scripts/check_jades_103607_followup.py
   - python scripts/audit_jades_103607_grism_host_coverage.py
@@ -155,6 +158,9 @@ outputs:
   - results/jwst_cross_detector/module_b_001_joint_epoch_errors.json
   - results/jwst_cross_detector/module_b_001_native_november_fade.json
   - results/jwst_cross_detector/module_b_001_optical_host.json
+  - results/jwst_cross_detector/module_b_001_muse_cube.json
+  - results/jwst_cross_detector/module_b_001_muse_eso_products.json
+  - results/jwst_cross_detector/module_b_001_muse_eso.json
   - results/jwst_cross_detector/module_b_001_priority_20261126.json
   - results/jwst_cross_detector/module_b_001_followup_20261126.json
   - results/jwst_cross_detector/module_b_001_grism_host_coverage.json

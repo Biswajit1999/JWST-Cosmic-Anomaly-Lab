@@ -1,0 +1,148 @@
+{
+  "executed_utc": "2026-12-03T09:05:31.770528+00:00",
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "source_sha256": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
+  "script_sha256": "f4fb2185e6324f6f1b605809165ecc295c79577ed130dd6bfc2041b0c4213b10",
+  "search": {
+    "path": "data/raw/musewide/eso_covering_muse_phase3.csv",
+    "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+100+dp_id%2Cinstrument_name%2Cdataproduct_type%2Cobs_collection%2Cproposal_id%2Cs_ra%2Cs_dec%2Ct_min%2Ct_max%2Ct_exptime%2Cs_region+FROM+ivoa.ObsCore+WHERE+instrument_name%3D%27MUSE%27+AND+1%3DINTERSECTS%28s_region%2CPOINT%28%27ICRS%27%2C53.18866983298658%2C-27.812539402767552%29%29+ORDER+BY+t_min",
+    "sha256": "6a04dcab4faef48b55d277669cd870b550d6a31cd617c2d2532a1db29d3a382d"
+  },
+  "cutout_radius_deg": 0.003,
+  "band_meters": "4.75e-7 9.35e-7",
+  "storage_cap_mib": 40000,
+  "products": [
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-08-08T10:10:02.367",
+        "instrument_name": "MUSE",
+        "dataproduct_type": "cube",
+        "obs_collection": "MUSE",
+        "proposal_id": "096.A-0090(A)",
+        "s_ra": "53.195905",
+        "s_dec": "-27.814676",
+        "t_min": "57309.12227248",
+        "t_max": "57309.16792061",
+        "t_exptime": "3335.907",
+        "s_region": "POLYGON J2000 53.208468999999994 -27.825565 53.183278 -27.825564 53.183280999999994 -27.803731 53.208466 -27.803731"
+      },
+      "datalink": {
+        "product": {
+          "path": "data/raw/musewide/datalink_ADP.2016-08-08T10-10-02.367.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-08-08T10%3A10%3A02.367",
+          "sha256": "bd2a58cac2d6b8605fd8a98ea285a8e014850a7e0a03bb35a3082355c5423feb"
+        },
+        "raw_exposure_ids": [
+          "MUSE.2015-10-14T02:56:04.342",
+          "MUSE.2015-10-14T03:13:00.343",
+          "MUSE.2015-10-14T03:29:54.341",
+          "MUSE.2015-10-14T03:46:48.341"
+        ]
+      },
+      "cutout": {
+        "path": "data/raw/musewide/eso_ADP.2016-08-08T10-10-02.367.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-08-08T10%3A10%3A02.367&CIRCLE=53.18866983298658+-27.812539402767552+0.003&BAND=4.75e-7+9.35e-7",
+        "sha256": "c48785f24f930ed1590b5e7d33630f3ac40e17950a8a908fb607856ec9d1858e"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-08-19T16:08:08.771",
+        "instrument_name": "MUSE",
+        "dataproduct_type": "cube",
+        "obs_collection": "MUSE",
+        "proposal_id": "096.A-0090(A)",
+        "s_ra": "53.179284",
+        "s_dec": "-27.819926",
+        "t_min": "57331.11136034",
+        "t_max": "57331.13352468",
+        "t_exptime": "1714.394",
+        "s_region": "POLYGON J2000 53.191692 -27.830842 53.166814 -27.830842 53.166816999999995 -27.808953 53.191689 -27.808953"
+      },
+      "datalink": {
+        "product": {
+          "path": "data/raw/musewide/datalink_ADP.2016-08-19T16-08-08.771.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-08-19T16%3A08%3A08.771",
+          "sha256": "87c746fcab9c8a531a34fbce04f2fcab1e0e2c29a5e3513229d50ede564fd1cc"
+        },
+        "raw_exposure_ids": [
+          "MUSE.2015-11-05T02:40:21.533",
+          "MUSE.2015-11-05T02:57:16.533"
+        ]
+      },
+      "cutout": {
+        "path": "data/raw/musewide/eso_ADP.2016-08-19T16-08-08.771.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-08-19T16%3A08%3A08.771&CIRCLE=53.18866983298658+-27.812539402767552+0.003&BAND=4.75e-7+9.35e-7",
+        "sha256": "ec96a2b91a8880a5aaf3f5e38565be4df88773ef13f2083fee0efdfb51b929ec"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-08-19T16:08:08.777",
+        "instrument_name": "MUSE",
+        "dataproduct_type": "cube",
+        "obs_collection": "MUSE",
+        "proposal_id": "096.A-0090(A)",
+        "s_ra": "53.179721",
+        "s_dec": "-27.820345",
+        "t_min": "57331.2546242",
+        "t_max": "57331.27703163",
+        "t_exptime": "1727.963",
+        "s_region": "POLYGON J2000 53.192066 -27.831262 53.167314000000005 -27.831262 53.167316 -27.809373 53.192063000000005 -27.809373"
+      },
+      "datalink": {
+        "product": {
+          "path": "data/raw/musewide/datalink_ADP.2016-08-19T16-08-08.777.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-08-19T16%3A08%3A08.777",
+          "sha256": "1b0260bb1da2bb7926c792a5c7d54b8b97330a9c1f6e49c5d5d2624d9a1cdba6"
+        },
+        "raw_exposure_ids": [
+          "MUSE.2015-11-05T06:06:39.531",
+          "MUSE.2015-11-05T06:23:55.533"
+        ]
+      },
+      "cutout": {
+        "path": "data/raw/musewide/eso_ADP.2016-08-19T16-08-08.777.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-08-19T16%3A08%3A08.777&CIRCLE=53.18866983298658+-27.812539402767552+0.003&BAND=4.75e-7+9.35e-7",
+        "sha256": "6e64325f805b854ff7ea48d6cffbeb99eaf64c14b9ad6d9461a34c4b45466ca5"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2017-10-16T16:04:50.863",
+        "instrument_name": "MUSE",
+        "dataproduct_type": "cube",
+        "obs_collection": "MUSE",
+        "proposal_id": "099.A-0060(A)",
+        "s_ra": "53.196043",
+        "s_dec": "-27.81481",
+        "t_min": "58018.26021573",
+        "t_max": "58018.30594548",
+        "t_exptime": "3355.287",
+        "s_region": "POLYGON J2000 53.208702 -27.825976 53.183323 -27.825976 53.183324999999996 -27.803588 53.208698999999996 -27.803588"
+      },
+      "datalink": {
+        "product": {
+          "path": "data/raw/musewide/datalink_ADP.2017-10-16T16-04-50.863.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2017-10-16T16%3A04%3A50.863",
+          "sha256": "99ad373099c93e1a8920d531163ae325f1fefc1e5fea33c5747f7810b538b239"
+        },
+        "raw_exposure_ids": [
+          "MUSE.2017-09-22T06:14:42.639",
+          "MUSE.2017-09-22T06:31:41.336",
+          "MUSE.2017-09-22T06:48:37.828",
+          "MUSE.2017-09-22T07:05:33.690"
+        ]
+      },
+      "cutout": {
+        "path": "data/raw/musewide/eso_ADP.2017-10-16T16-04-50.863.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2017-10-16T16%3A04%3A50.863&CIRCLE=53.18866983298658+-27.812539402767552+0.003&BAND=4.75e-7+9.35e-7",
+        "sha256": "fbeafeb108eae3bd2126e2f328f491e6044838f571cb347b093e9de191c069f1"
+      }
+    }
+  ],
+  "scope": "Four observed Phase 3 footprints in the current exact-position inventory. The cutout footprint metadata alone cannot establish local pixel validity. Exposure identifiers distinguish duplicate processing and separate observations."
+}

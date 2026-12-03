@@ -42,6 +42,7 @@ KEYS = (
     "wise_history",
     "spherex_history",
     "miri_followup",
+    "muse_eso",
 )
 
 
@@ -104,6 +105,9 @@ def collect(data, hashes):
         ),
         "HST CANDELS": day_list(
             epoch_start(r) for r in data["hst_f160w_history"]["coverage"] if r["center_weight"] > 0
+        ),
+        "VLT MUSE spectra": day_list(
+            r["date_utc"] for r in data["muse_eso"]["cube_measurements"] if r["status"] == "measured"
         ),
         "VISTA VIDEO H-band pilot": day_list(
             r["start_utc"]
@@ -263,6 +267,7 @@ def main():
             "WISE markers are group starts from the single-exposure metadata. "
             "SPHEREx markers are dates of usable spectral-image measurements. "
             "The JWST MIRI marks show usable aperture measurements, including the post-fade observation. "
+            "The VLT MUSE markers are dates of exact-position spectral extractions. "
             "The VLA row uses the dated FITS headers; the 1990s NVSS mosaic has no local observing date. "
             "The 2026 lower panel includes "
             "MAXI scan days as well as public metadata for unreleased DECam images, nearby "
