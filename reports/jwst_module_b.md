@@ -1084,6 +1084,47 @@ apertures without PSF matching or confidence-map weighting.
 
 ![Three observed VISTA H-band cutouts centered on the transient position](../figures/jwst_cross_detector/module_b_001_vista_video_coverage.png)
 
+**VLT GOODS/ISAAC and HUGS HAWK-I near-infrared images.** We measured
+15 of 21 public science cutouts whose ESO archive footprints include the
+JWST position. Six yielded no usable target aperture, including
+the late-2001 ISAAC Tile 14 products. The earliest usable dated ISAAC
+tile is the January–February 2002 Ks coadd, with −21.5 ± 131.1 nJy in
+a 0.6-arcsec aperture. The broader GOODS mosaic includes observations
+from 1999, and its header gives the date range of the whole product.
+We calibrated the science pixels with the FITS zeropoints and measured
+local control scatter without the ancillary weight maps.
+[GOODS/ISAAC release](https://archive.eso.org/cms/eso-data/data-packages/goods-isaac-final-data-release-version-2-0.html) ·
+[HUGS survey](https://doi.org/10.1051/0004-6361/201423543).
+
+The strongest single-product point-source fit is in the October–December
+2002 ISAAC J coadd. Simultaneous fits at the JWST position and JADES 103483
+give +177 ± 50 nJy with a Gaussian profile and +256 ± 67 nJy with
+a Moffat profile at the JWST position. The target lies near a tile
+boundary, and the aperture gives +104 ± 91 nJy.
+Against the September 2002 J tile, paired spatial controls give
++171 ± 93 nJy and +273 ± 141 nJy for the two respective profile fits.
+Both differences are below twice the local scatter. The positive
+single-coadd fit therefore does not establish a historical flare.
+The largest absolute Ks aperture difference among the disjoint coadds
+is −738 ± 246 nJy between the 2002 ISAAC Tile 13 stack and HUGS GD2.
+It drops to −154 ± 244 nJy or −294 ± 283 nJy in the two joint fits,
+which makes the apparent difference sensitive to extraction method.
+
+The seeing-homogenized HUGS Ks mosaic gives +83.6 ± 31.1 nJy, with
+a nominal aperture depth of 156 nJy at five times the local scatter.
+Its natural-seeing counterpart reprocesses overlapping observations
+and gives +79.7 ± 34.1 nJy. The most precise same-band comparison
+between two disjoint HUGS tiles gives −38.5 ± 49.0 nJy for the Gaussian
+fit, equivalent to a nominal five-scatter depth of 245 nJy.
+These depths exceed the +37.8 ± 3.8 nJy JWST F200W excess in a
+different passband. Coadd averaging can further dilute a short flare.
+No repeat is established in the sampled images, and a repeat at the
+JWST amplitude remains unconstrained.
+[FITS cutout inventory and checksums](../results/jwst_cross_detector/module_b_001_vlt_nir_products.json) ·
+[Signed photometry, paired comparisons and control values](../results/jwst_cross_detector/module_b_001_vlt_nir_history.json).
+
+![Observed infrared cutouts from ISAAC and HAWK-I with aperture measurements and local scatter. The magenta circle marks the JWST position and the teal cross marks JADES 103483. Pale grey regions lack usable science pixels.](../figures/jwst_cross_detector/module_b_001_vlt_nir_history.png)
+
 **Dark Energy Survey, DECam z band.** We screened 6,011 calibrated
 detector records from the DES proposal in 24 date ranges covering
 July 2013 through June 2019. Detector footprints contain the

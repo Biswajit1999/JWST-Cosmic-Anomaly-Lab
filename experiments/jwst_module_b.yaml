@@ -83,6 +83,8 @@ commands:
   - python scripts/download_jades_103607_miri_followup.py
   - python scripts/measure_jades_103607_miri_followup.py
   - python scripts/check_jades_103607_miri_stage3.py
+  - python scripts/download_jades_103607_vlt_nir.py
+  - python scripts/measure_jades_103607_vlt_nir.py
   - python scripts/plot_jades_103607_cross_survey_timeline.py
 inputs:
   older_visits: [jw08060001001, jw08060002001]
@@ -134,6 +136,7 @@ limitations:
   - Spitzer matching uses a local linear image model and fixed artificial point sources to test sensitivity.
   - RapidXMM limits use wide apertures at nearby sky cells and can include unrelated emission.
   - VISTA pawprint polygons do not qualify local coverage in every image. The H-band pilot samples three blocks and omits per-pixel confidence weighting.
+  - The GOODS/ISAAC and HUGS comparisons use calibrated coadded science pixels without ancillary weight maps. Product dates bracket all contributing observations and cannot identify the exact local exposure dates in the broad mosaics. Statistical errors come from local spatial controls.
 outputs:
   - reports/jwst_module_b.md
   - results/jwst_cross_detector/module_b_products.json
@@ -217,5 +220,7 @@ outputs:
   - results/jwst_cross_detector/module_b_001_miri_followup_products.json
   - results/jwst_cross_detector/module_b_001_miri_followup.json
   - results/jwst_cross_detector/module_b_001_miri_stage3.json
+  - results/jwst_cross_detector/module_b_001_vlt_nir_products.json
+  - results/jwst_cross_detector/module_b_001_vlt_nir_history.json
   - results/jwst_cross_detector/module_b_001_cross_survey_timeline.json
   - figures/jwst_cross_detector/module_b_*

@@ -1,0 +1,376 @@
+{
+  "executed_utc": "2026-12-03T09:36:41.374840+00:00",
+  "script_sha256": "3e17923152e3a4a779642a0afc3a7eba66ef809038c4e68079fa6e95b19ba749",
+  "source_sha256": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "cutout_radius_deg": 0.007,
+  "inventory_receipts": {
+    "GOODS_ISAAC": {
+      "status": "archived live response",
+      "product": {
+        "path": "data/raw/vlt_nir/GOODS_ISAAC_exact_position.csv",
+        "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+dp_id%2Cinstrument_name%2Cobs_collection%2Ct_min%2Ct_max%2Ct_exptime%2Cem_min%2Cem_max%2Cs_ra%2Cs_dec%2Cs_region+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27GOODS_ISAAC%27+AND+1%3DINTERSECTS%28s_region%2CPOINT%28%27ICRS%27%2C53.18866983298658%2C-27.812539402767552%29%29+ORDER+BY+t_min",
+        "sha256": "9cf65994a6f19a275b144873851d92aac5fc2d89e3840c25d19d80dbe5e324da"
+      }
+    },
+    "HUGS": {
+      "status": "reused exact-position IDs from 3 December 2026",
+      "reason": "ConnectTimeout",
+      "product": null
+    }
+  },
+  "products": [
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-12-12T10:41:18.987",
+        "instrument_name": "ISAAC",
+        "obs_collection": "GOODS_ISAAC",
+        "t_min": "51472.15617",
+        "t_max": "53749.175133",
+        "t_exptime": "9810.0",
+        "em_min": "2.025E-6",
+        "em_max": "2.299E-6",
+        "s_ra": "53.126613",
+        "s_dec": "-27.790006",
+        "s_region": "POLYGON J2000 53.259713000000005 -27.938687 52.993571 -27.938695 52.99392400000001 -27.641239 53.259339 -27.641231"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-12-12T10-41-18.987.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A41%3A18.987&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "02c4e8db359b03f7738807461d1edabd5e347eeb8c2aea6bd7ce637b60e30aa1"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-12-12T10:41:19.493",
+        "instrument_name": "ISAAC",
+        "obs_collection": "GOODS_ISAAC",
+        "t_min": "51479.200371",
+        "t_max": "53782.091305",
+        "t_exptime": "9000.0",
+        "em_min": "1.103E-6",
+        "em_max": "1.392E-6",
+        "s_ra": "53.12666",
+        "s_dec": "-27.789818",
+        "s_region": "POLYGON J2000 53.259570999999994 -27.938313 52.993807000000004 -27.93832 52.994158999999996 -27.641239 53.259198 -27.641231"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-12-12T10-41-19.493.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A41%3A19.493&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "10264d0d6c61d4a5a35c8fb845b11dd734aeb66cc8d17e6095579243ca382b21"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-12-12T10:41:19.447",
+        "instrument_name": "ISAAC",
+        "obs_collection": "GOODS_ISAAC",
+        "t_min": "52182.317116",
+        "t_max": "54104.143222",
+        "t_exptime": "13800.0",
+        "em_min": "1.505E-6",
+        "em_max": "1.801E-6",
+        "s_ra": "53.126567",
+        "s_dec": "-27.811422",
+        "s_region": "POLYGON J2000 53.259715 -27.939687 52.993475000000004 -27.939695 52.99378 -27.683071 53.259390999999994 -27.683064"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-12-12T10-41-19.447.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A41%3A19.447&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "5ffbd75ebcaa294d6a72fe1011189f0ef6431dafb29d5e3e3aa4d537e0eae221"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-12-12T10:41:18.460",
+        "instrument_name": "ISAAC",
+        "obs_collection": "GOODS_ISAAC",
+        "t_min": "52182.317116",
+        "t_max": "52262.288719",
+        "t_exptime": "14280.0",
+        "em_min": "1.505E-6",
+        "em_max": "1.801E-6",
+        "s_ra": "53.162079",
+        "s_dec": "-27.790521",
+        "s_region": "POLYGON J2000 53.188845 -27.813657 53.135375999999994 -27.813672 53.135371000000006 -27.767422 53.188817 -27.767407"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-12-12T10-41-18.460.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A41%3A18.460&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "81adbca1a4c107890768a997dff27e62fb6ff641bc08785bad0ca8e72b5a9fa9"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-12-12T10:41:19.480",
+        "instrument_name": "ISAAC",
+        "obs_collection": "GOODS_ISAAC",
+        "t_min": "52182.371832",
+        "t_max": "52227.100411",
+        "t_exptime": "21690.0",
+        "em_min": "2.025E-6",
+        "em_max": "2.299E-6",
+        "s_ra": "53.162314",
+        "s_dec": "-27.790521",
+        "s_region": "POLYGON J2000 53.189268999999996 -27.813823 53.135423 -27.813838 53.135418 -27.767255 53.189240999999996 -27.76724"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-12-12T10-41-19.480.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A41%3A19.480&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "daed4a383fde362148f44bbd8794cf569df6246b9133d32d333cd51ff8052779"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-12-12T10:41:19.547",
+        "instrument_name": "ISAAC",
+        "obs_collection": "GOODS_ISAAC",
+        "t_min": "52182.371832",
+        "t_max": "53281.28361",
+        "t_exptime": "91182.0",
+        "em_min": "2.025E-6",
+        "em_max": "2.299E-6",
+        "s_ra": "53.16213",
+        "s_dec": "-27.79033",
+        "s_region": "POLYGON J2000 53.198744000000005 -27.822027 53.128074999999995 -27.822047 53.128072 -27.759589 53.1987 -27.759568"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-12-12T10-41-19.547.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A41%3A19.547&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "6f5a6703eb3e874d943fcf28ce8164b9b809ef487f6c1f161899c7dcc4b582c0"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-12-12T10:41:18.687",
+        "instrument_name": "ISAAC",
+        "obs_collection": "GOODS_ISAAC",
+        "t_min": "52219.139297",
+        "t_max": "52232.183048",
+        "t_exptime": "12600.0",
+        "em_min": "1.103E-6",
+        "em_max": "1.392E-6",
+        "s_ra": "53.162149",
+        "s_dec": "-27.790521",
+        "s_region": "POLYGON J2000 53.188704 -27.813532 53.135659000000004 -27.813547 53.135653000000005 -27.767547 53.188676 -27.767532"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-12-12T10-41-18.687.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A41%3A18.687&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "de587511fa66d24c7e6ccc38099ba6165ddf1baada60b5cee830a1375684ed36"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-12-12T10:41:18.667",
+        "instrument_name": "ISAAC",
+        "obs_collection": "GOODS_ISAAC",
+        "t_min": "52299.03261",
+        "t_max": "52321.06547",
+        "t_exptime": "20160.0",
+        "em_min": "2.025E-6",
+        "em_max": "2.299E-6",
+        "s_ra": "53.186194",
+        "s_dec": "-27.832387",
+        "s_region": "POLYGON J2000 53.212999999999994 -27.855726 53.159463 -27.855751 53.159447 -27.809084 53.21296100000001 -27.80906"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-12-12T10-41-18.667.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A41%3A18.667&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "36babc9ec20175398d72987ebd2ef2dce552792770a72f71c843a41a52030e59"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-12-12T10:41:18.560",
+        "instrument_name": "ISAAC",
+        "obs_collection": "GOODS_ISAAC",
+        "t_min": "52532.295837",
+        "t_max": "52540.260064",
+        "t_exptime": "16200.0",
+        "em_min": "1.103E-6",
+        "em_max": "1.392E-6",
+        "s_ra": "53.185652",
+        "s_dec": "-27.831846",
+        "s_region": "POLYGON J2000 53.212198 -27.855102 53.159180000000006 -27.855126 53.159165 -27.808626 53.21216 -27.808602"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-12-12T10-41-18.560.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A41%3A18.560&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "955ee6e74b1aa183acb15b049adc3f96bdb764f5a274170b21aef4a2486dcf08"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-12-12T10:41:19.073",
+        "instrument_name": "ISAAC",
+        "obs_collection": "GOODS_ISAAC",
+        "t_min": "52573.146403",
+        "t_max": "52634.248986",
+        "t_exptime": "21150.0",
+        "em_min": "2.025E-6",
+        "em_max": "2.299E-6",
+        "s_ra": "53.20906",
+        "s_dec": "-27.789958",
+        "s_region": "POLYGON J2000 53.23595400000001 -27.813335 53.182249999999996 -27.813368 53.182224000000005 -27.766618 53.235905 -27.766585"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-12-12T10-41-19.073.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A41%3A19.073&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "776e1c3539a308fa624df41878ba4c0de9849ceb7e3cac7d78dd9f0a369fd314"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-12-12T10:41:18.680",
+        "instrument_name": "ISAAC",
+        "obs_collection": "GOODS_ISAAC",
+        "t_min": "52573.327612",
+        "t_max": "52634.189623",
+        "t_exptime": "10800.0",
+        "em_min": "1.103E-6",
+        "em_max": "1.392E-6",
+        "s_ra": "53.211109",
+        "s_dec": "-27.790123",
+        "s_region": "POLYGON J2000 53.239204 -27.813373 53.183098 -27.813409 53.183071999999996 -27.766909 53.239155 -27.766874"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-12-12T10-41-18.680.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A41%3A18.680&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "a439d197814acfb44fcf5927726cc1bb407242104be938b9fc0b50691f587fc5"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-12-12T10:41:18.853",
+        "instrument_name": "ISAAC",
+        "obs_collection": "GOODS_ISAAC",
+        "t_min": "52607.11308",
+        "t_max": "52607.320951",
+        "t_exptime": "14400.0",
+        "em_min": "1.505E-6",
+        "em_max": "1.801E-6",
+        "s_ra": "53.208989",
+        "s_dec": "-27.790125",
+        "s_region": "POLYGON J2000 53.235670999999996 -27.813293 53.182390999999996 -27.813326 53.182366 -27.766993 53.235623000000004 -27.76696"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-12-12T10-41-18.853.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A41%3A18.853&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "db01b48ebf4eefe09809ec9227fc3ceaaf8640659dbeba177bbe26d788010762"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-12-12T10:41:18.773",
+        "instrument_name": "ISAAC",
+        "obs_collection": "GOODS_ISAAC",
+        "t_min": "53390.027113",
+        "t_max": "53604.39618",
+        "t_exptime": "17280.0",
+        "em_min": "1.505E-6",
+        "em_max": "1.801E-6",
+        "s_ra": "53.185511",
+        "s_dec": "-27.832054",
+        "s_region": "POLYGON J2000 53.212244999999996 -27.855227 53.15885 -27.855251 53.158834999999996 -27.808918 53.21220700000001 -27.808894"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-12-12T10-41-18.773.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A41%3A18.773&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "9a231b6d57463efc7dfaeb4ee000ae8b58a21ffe80b231b1cac96bfda841979e"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-09-29T13:05:48.740",
+        "obs_collection": "HUGS"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-09-29T13-05-48.740.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-09-29T13%3A05%3A48.740&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "3b0c364cf43e7b8f01b704b0a933e8fd98935db424e865e1e314f1f29f0cd57f"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-09-29T13:05:48.790",
+        "obs_collection": "HUGS"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-09-29T13-05-48.790.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-09-29T13%3A05%3A48.790&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "f4465a405841ee7693a3f8415714eca97b4fc5026001e2d59bc7c3ef68798fe3"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-09-29T13:05:48.797",
+        "obs_collection": "HUGS"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-09-29T13-05-48.797.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-09-29T13%3A05%3A48.797&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "3f5f2ff23a48c4e4b9c3f7470c53fae2b6ca33af4718aac419249ac29a390197"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-09-29T13:05:48.693",
+        "obs_collection": "HUGS"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-09-29T13-05-48.693.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-09-29T13%3A05%3A48.693&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "deb1dff895220aa6a24f0c2a79b333fa5c8b89d73d30e0a06811ace131adb918"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-09-29T13:05:48.687",
+        "obs_collection": "HUGS"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-09-29T13-05-48.687.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-09-29T13%3A05%3A48.687&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "f969c284e5228425f6bc5279ce5f1a034b5dd519351fa980c825686b32f5d024"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-09-29T13:05:48.783",
+        "obs_collection": "HUGS"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-09-29T13-05-48.783.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-09-29T13%3A05%3A48.783&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "0103ef226f2e81a05464861d0e5f36144977dc3bdc4995b109cda2c78e038558"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-09-29T13:05:48.767",
+        "obs_collection": "HUGS"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-09-29T13-05-48.767.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-09-29T13%3A05%3A48.767&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "4db1e6c41bb2821f8b776a640d83bb8878f33ec1106f857f4380a4ac23e1996a"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-09-29T13:05:48.777",
+        "obs_collection": "HUGS"
+      },
+      "science": {
+        "path": "data/raw/vlt_nir/ADP.2014-09-29T13-05-48.777.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-09-29T13%3A05%3A48.777&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "bb282cf2624a3ffec1d854f43679f9181ceaa212d6ff10cc1d69216abfc76c4b"
+      }
+    }
+  ],
+  "scope": "Exact-position Phase 3 geometry candidates in two imaging releases. Footprints refer to archival metadata. Pixel validity and coadd overlap require the FITS files."
+}
