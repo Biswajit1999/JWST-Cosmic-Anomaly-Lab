@@ -71,14 +71,14 @@ def open_raw(path, gzip_program):
     return fits.open(BytesIO(content))
 
 
-def raw_frame(product, tile, gzip_program):
+def raw_frame(product, tile, gzip_program, *, band="J"):
     path = verified_path(product)
     with open_raw(path, gzip_program) as hdus:
         h = hdus[0].header
         if (h["ARCFILE"], h["OBJECT"], h["ESO INS FILT1 NAME"], h["ESO DPR TYPE"]) != (
             product["id"] + ".fits",
             tile,
-            "J",
+            band,
             "OBJECT",
         ):
             raise ValueError(f"Unexpected ISAAC exposure identity for {path.name}")
@@ -159,16 +159,16 @@ def center_slices(shape, width):
     return tuple(slice((size - width) // 2, (size + width) // 2) for size in shape)
 
 
-def sky_frames(frames):
+def sky_frames(frames, *, donor_count=12, min_offset=22):
     raw = np.asarray([frame["data"] for frame in frames], np.float32)
     level = np.median(raw[:, ::4, ::4], axis=(1, 2))
     timestamps = np.array([frame["mjd"] for frame in frames])
     offsets = np.array([frame["offset_xy"] for frame in frames])
     for i, image in enumerate(raw):
         separation = np.hypot(*(offsets - offsets[i]).T)
-        possible = np.flatnonzero(separation >= 22)
+        possible = np.flatnonzero(separation >= min_offset)
         order = np.argsort(abs(timestamps[possible] - timestamps[i]))
-        indices = possible[order[:12]]
+        indices = possible[order[:donor_count]]
         if len(indices) < 6:
             yield None
             continue
@@ -186,7 +186,8 @@ def sky_frames(frames):
 
 
 def calibrator_positions(image, target_xy, scale):
-    feature = highpass(image, 200)
+    # Clipping flattens bright source cores and turns several pixels into tied maxima.
+    feature = highpass(image, np.inf)
     peaks = (feature == maximum_filter(feature, size=13)) & (feature > 13)
     y, x = np.nonzero(peaks)
     positions = []
@@ -194,10 +195,13 @@ def calibrator_positions(image, target_xy, scale):
         px, py = x[i], y[i]
         if np.hypot(px - target_xy[0], py - target_xy[1]) * scale < 10:
             continue
+        if any(np.hypot(px - xx, py - yy) * scale < 4.2 for xx, yy, _ in positions):
+            continue
         value, fraction = aperture(image, px, py, *(np.array([1.05, 1.65, 2.1]) / scale))
-        if np.isfinite(value) and value > 0 and fraction > 0.99:
+        width = growth_fwhm(image, px, py, scale)
+        if np.isfinite(value) and value > 0 and fraction > 0.99 and 0.2 <= width <= 1.5:
             positions.append((float(px), float(py), float(value)))
-        if len(positions) == 65:
+        if len(positions) == 100:
             break
     return positions
 
@@ -237,7 +241,7 @@ def calibrate(image, anchors, scale):
     )
 
 
-def register(raw, ref, image, target_xy, anchors, scale):
+def register(raw, ref, image, target_xy, anchors, scale, *, sky_reducer=sky_frames):
     crop = center_slices(image.shape, 700)
     origin = np.array([bound.start for bound in crop])
     template = highpass(image[crop], 20)
@@ -246,7 +250,7 @@ def register(raw, ref, image, target_xy, anchors, scale):
         grouped[frame["template"]].append(frame)
     records, coadds = [], defaultdict(list)
     for frames in grouped.values():
-        for frame, reduced in zip(frames, sky_frames(frames), strict=True):
+        for frame, reduced in zip(frames, sky_reducer(frames), strict=True):
             matrix, offset = affine_between(ref, frame["frame"], image.shape)
             xy = (matrix @ target_xy[::-1] + offset)[::-1]
             record = {key: frame[key] for key in ("id", "utc", "mjd", "ob", "template", "time_s")}
@@ -381,7 +385,7 @@ def coadd_epoch(date, members, positions, scale):
     )
 
 
-def reduce_tile(tile, target, neighbor, controls, gzip_program):
+def reduce_tile(tile, target, neighbor, controls, gzip_program, *, sky_reducer=sky_frames):
     with fits.open(verified_path(tile["reference"])) as hdus:
         header = hdus[0].header
         ref = world(header)
@@ -404,8 +408,13 @@ def reduce_tile(tile, target, neighbor, controls, gzip_program):
             message="Note: astropy.io.fits uses zero-based indexing.",
             category=VerifyWarning,
         )
-        frames = [raw_frame(item, tile["tile"], gzip_program) for item in tile["raw"]]
-    records, coadds = register(frames, ref, ref_image, positions[0], anchors, scale)
+        frames = [
+            raw_frame(item, tile["tile"], gzip_program, band=tile.get("band", "J"))
+            for item in tile["raw"]
+        ]
+    records, coadds = register(
+        frames, ref, ref_image, positions[0], anchors, scale, sky_reducer=sky_reducer
+    )
     night_results, images = [], []
     for date in sorted({r["utc"][:10] for r in records}):
         members = coadds.get(date)

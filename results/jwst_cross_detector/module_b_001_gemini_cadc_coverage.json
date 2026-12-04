@@ -1,0 +1,93 @@
+{
+  "executed_utc": "2026-12-04T10:37:47.521401+00:00",
+  "script_sha256": "0ad837dd59a7c1000d5b8a03295b40f226c886224a02fadc852e62f1475fb289",
+  "source_sha256": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "window_start_end_exclusive_utc": {
+    "isaac_season": [
+      "2002-09-15",
+      "2002-12-27"
+    ],
+    "jwst_event": [
+      "2026-10-01",
+      "2026-12-01"
+    ]
+  },
+  "archive_control_latest_utc": "2026-12-04T06:17:56.400",
+  "results": {
+    "isaac_season_position": {
+      "query": "SELECT TOP 500 obs_id,instrument_name,dataproduct_type,calib_level,t_min,t_max,s_ra,s_dec,s_region,obs_publisher_did FROM ivoa.ObsCore WHERE obs_collection='GEMINI' AND t_min<52635.0 AND (t_min>=52532.0 OR t_max>=52532.0) AND INTERSECTS(s_region,POINT('ICRS',53.18866983298658,-27.812539402767552))=1",
+      "receipt": {
+        "path": "data/raw/metadata/module_b_001_gemini_cadc_coverage_isaac_season_position.vot",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+500+obs_id%2Cinstrument_name%2Cdataproduct_type%2Ccalib_level%2Ct_min%2Ct_max%2Cs_ra%2Cs_dec%2Cs_region%2Cobs_publisher_did+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27GEMINI%27+AND+t_min%3C52635.0+AND+%28t_min%3E%3D52532.0+OR+t_max%3E%3D52532.0%29+AND+INTERSECTS%28s_region%2CPOINT%28%27ICRS%27%2C53.18866983298658%2C-27.812539402767552%29%29%3D1",
+        "sha256": "271113255ec20c32dd47852389026bf910aca054e0bba7014016ffe40d80305c"
+      },
+      "status": "measured metadata",
+      "records": []
+    },
+    "isaac_season_nearby_centers": {
+      "query": "SELECT TOP 500 obs_id,instrument_name,dataproduct_type,calib_level,t_min,t_max,s_ra,s_dec,s_region,obs_publisher_did FROM ivoa.ObsCore WHERE obs_collection='GEMINI' AND t_min<52635.0 AND (t_min>=52532.0 OR t_max>=52532.0) AND s_ra BETWEEN 52.99994456363365 AND 53.377395102339506 AND s_dec BETWEEN -27.97920606943422 AND -27.645872736100884 AND CONTAINS(POINT('ICRS',s_ra,s_dec),CIRCLE('ICRS',53.18866983298658,-27.812539402767552,0.166666666667))=1",
+      "status": "ReadTimeout",
+      "records": null
+    },
+    "jwst_event_position": {
+      "query": "SELECT TOP 500 obs_id,instrument_name,dataproduct_type,calib_level,t_min,t_max,s_ra,s_dec,s_region,obs_publisher_did FROM ivoa.ObsCore WHERE obs_collection='GEMINI' AND t_min<61375.0 AND (t_min>=61314.0 OR t_max>=61314.0) AND INTERSECTS(s_region,POINT('ICRS',53.18866983298658,-27.812539402767552))=1",
+      "receipt": {
+        "path": "data/raw/metadata/module_b_001_gemini_cadc_coverage_jwst_event_position.vot",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+500+obs_id%2Cinstrument_name%2Cdataproduct_type%2Ccalib_level%2Ct_min%2Ct_max%2Cs_ra%2Cs_dec%2Cs_region%2Cobs_publisher_did+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27GEMINI%27+AND+t_min%3C61375.0+AND+%28t_min%3E%3D61314.0+OR+t_max%3E%3D61314.0%29+AND+INTERSECTS%28s_region%2CPOINT%28%27ICRS%27%2C53.18866983298658%2C-27.812539402767552%29%29%3D1",
+        "sha256": "c78c9201e15d577af4cdda4f356b9052012318488263731cd5e083fdb419caaf"
+      },
+      "status": "measured metadata",
+      "records": []
+    },
+    "jwst_event_nearby_centers": {
+      "query": "SELECT TOP 500 obs_id,instrument_name,dataproduct_type,calib_level,t_min,t_max,s_ra,s_dec,s_region,obs_publisher_did FROM ivoa.ObsCore WHERE obs_collection='GEMINI' AND t_min<61375.0 AND (t_min>=61314.0 OR t_max>=61314.0) AND s_ra BETWEEN 52.99994456363365 AND 53.377395102339506 AND s_dec BETWEEN -27.97920606943422 AND -27.645872736100884 AND CONTAINS(POINT('ICRS',s_ra,s_dec),CIRCLE('ICRS',53.18866983298658,-27.812539402767552,0.166666666667))=1",
+      "receipt": {
+        "path": "data/raw/metadata/module_b_001_gemini_cadc_coverage_jwst_event_nearby_centers.vot",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+500+obs_id%2Cinstrument_name%2Cdataproduct_type%2Ccalib_level%2Ct_min%2Ct_max%2Cs_ra%2Cs_dec%2Cs_region%2Cobs_publisher_did+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27GEMINI%27+AND+t_min%3C61375.0+AND+%28t_min%3E%3D61314.0+OR+t_max%3E%3D61314.0%29+AND+s_ra+BETWEEN+52.99994456363365+AND+53.377395102339506+AND+s_dec+BETWEEN+-27.97920606943422+AND+-27.645872736100884+AND+CONTAINS%28POINT%28%27ICRS%27%2Cs_ra%2Cs_dec%29%2CCIRCLE%28%27ICRS%27%2C53.18866983298658%2C-27.812539402767552%2C0.166666666667%29%29%3D1",
+        "sha256": "587c3209bdaf966a87efa0433efade1b4305f7a5122e5e7f7d8e889f90d514b7"
+      },
+      "status": "measured metadata",
+      "records": []
+    },
+    "archive_control": {
+      "query": "SELECT TOP 4 obs_id,instrument_name,t_min,t_max FROM ivoa.ObsCore WHERE obs_collection='GEMINI' AND t_min>=61314.0 ORDER BY t_min DESC",
+      "receipt": {
+        "path": "data/raw/metadata/module_b_001_gemini_cadc_coverage_archive_control.vot",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+4+obs_id%2Cinstrument_name%2Ct_min%2Ct_max+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27GEMINI%27+AND+t_min%3E%3D61314.0+ORDER+BY+t_min+DESC",
+        "sha256": "8875bf60c1ef838d9422d08de18bf386a67932bc528cc041810496058ac6f6c6"
+      },
+      "status": "measured metadata",
+      "records": [
+        {
+          "obs_id": "GN-2026B-Q-231-34-020",
+          "instrument_name": "GNIRS",
+          "t_min": 61378.2624583333,
+          "t_max": 61378.2656990741
+        },
+        {
+          "obs_id": "GN-2026B-Q-231-34-019",
+          "instrument_name": "GNIRS",
+          "t_min": 61378.2588414352,
+          "t_max": 61378.2620821759
+        },
+        {
+          "obs_id": "GN-2026B-Q-231-34-018",
+          "instrument_name": "GNIRS",
+          "t_min": 61378.2552939815,
+          "t_max": 61378.2585347222
+        },
+        {
+          "obs_id": "GN-2026B-Q-231-34-017",
+          "instrument_name": "GNIRS",
+          "t_min": 61378.2516770833,
+          "t_max": 61378.2549178241
+        }
+      ]
+    }
+  },
+  "scope": "CADC public Gemini metadata only. Position uses published footprints. A center within ten arcminutes does not imply local detector coverage. The recent archive control establishes ingestion of some Gemini products, with separate completeness and release timing for each program. No pixel sensitivity was measured."
+}

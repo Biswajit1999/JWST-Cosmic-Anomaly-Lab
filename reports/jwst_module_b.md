@@ -2,7 +2,7 @@
 
 **Biswajit Jana** · Independent research
 
-Updated 3 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
+Updated 4 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
 and independent archives
 
 ## A rise and fade at JADES 103607
@@ -21,7 +21,7 @@ JADES 103607 was already catalogued. The event's physical cause and
 secure host association remain open.
 Archival observations at the position reach back to 1991. They
 test for earlier activity at survey-specific depths. The J-band aperture
-change from 27 October to 26 December 2002 is 1.5 times the local
+change from 27 October to 26 December 2002 is 1.6 times the local
 control scatter. The October
 near-infrared excess is still awaiting confirmation by a separate
 observatory.
@@ -1130,51 +1130,77 @@ JWST amplitude remains unconstrained.
 **Nightly ISAAC J-band check in 2002.** The published F13 stack names
 90 raw exposures, 30 each on 26 and 27 October and 26 December UTC.
 After correcting and validating astrometric alignment against the GOODS
-reference images, only 3, 10 and 9 frames on those nights, respectively,
+reference images, only 4, 10 and 9 frames on those nights, respectively,
 cover at least 95% of the target aperture. The 26 October frame solutions
 need a median correction of 12.7 arcsec in the reference image's x direction.
-That night's three covering exposures leave too few comparable controls
+That night's four covering exposures leave too few comparable controls
 for qualified photometry. The registered stacks use a sky pattern derived
 from nearby dithers and matched field apertures for the flux scale.
+The revised calibration selects compact reference sources at least
+4.2 arcsec apart. Unclipped peaks prevent multiple pixels in a bright
+source core from counting as separate calibrators.
 They omit separate dark and flat products, so position-dependent residuals
 can remain. The quoted errors use local control scatter.
 [ISAAC survey reduction and calibration](https://doi.org/10.1051/0004-6361/200912940).
 
 | UTC date | Tile | Frames covering at least 95% of the aperture | Signed aperture flux (nJy) |
 | --- | --- | ---: | ---: |
-| 2002-09-15 | F19 | 31 | +21 ± 150 |
-| 2002-09-22 | F19 | 26 | −74 ± 126 |
-| 2002-09-23 | F19 | 16 | +131 ± 200 |
-| 2002-10-26 | F13 | 3 | unavailable |
-| 2002-10-27 | F13 | 10 | −70 ± 214 |
-| 2002-12-26 | F13 | 9 | +432 ± 287 |
+| 2002-09-15 | F19 | 36 | +34 ± 117 |
+| 2002-09-22 | F19 | 29 | −57 ± 113 |
+| 2002-09-23 | F19 | 18 | +59 ± 188 |
+| 2002-10-26 | F13 | 4 | unavailable |
+| 2002-10-27 | F13 | 10 | −67 ± 212 |
+| 2002-12-26 | F13 | 9 | +415 ± 267 |
 
-The December stack gives +432 ± 287 nJy in the 0.6-arcsec aperture,
-+747 ± 236 nJy in the joint Gaussian fit, and +1,020 ± 442 nJy in
+The December stack gives +415 ± 267 nJy in the 0.6-arcsec aperture,
++604 ± 194 nJy in the joint Gaussian fit, and +867 ± 364 nJy in
 the joint Moffat fit. Two of the 37 coverage-matched Gaussian controls
 have absolute deviations at least as large as the target. The
-27 October to 26 December differences are +441 ± 294 nJy in the
-aperture, +831 ± 302 nJy for the Gaussian and +1,091 ± 611 nJy
+27 October to 26 December differences are +417 ± 263 nJy in the
+aperture, +657 ± 252 nJy for the Gaussian and +1,059 ± 500 nJy
 for the Moffat profile. The three individual September comparisons
 have too few matched aperture controls against December. Their
-Gaussian differences are each below 1.6 times the control scatter.
+Gaussian differences are each below twice the control scatter.
 Splitting the nine December exposures that cover the
-aperture into alternating groups gives +468 ± 315 and +451 ± 258 nJy in
+aperture into alternating groups gives +450 ± 303 and +449 ± 261 nJy in
 aperture photometry. The positive signs agree across the splits, with
 both amplitudes below twice their control scatter. The splits reuse a
 common reference and some sky inputs. The evidence isolates 26 December
 as the stronger night in the F13 stack and leaves the flare hypothesis
-unconfirmed. Five times the aperture scatter is 1.07 µJy on 27 October
-and 1.43 µJy on 26 December. The J-band measurements leave excursions
+unconfirmed. Five times the aperture scatter is 1.06 µJy on 27 October
+and 1.34 µJy on 26 December. The J-band measurements leave excursions
 at the tens-of-nJy scale seen by JWST in other bands unconstrained.
 
-The published F13 Ks stack lists 40 different raw exposures starting
-between 04:33:54 and 05:57:02 UTC on 26 December. Its first listed
-exposure starts less than three minutes after the final listed J
-exposure begins. The Ks raw-frame timings identify a same-night
-comparison. Local coverage and flux at the target still require
-reduction of that sequence.
-[Ks coadd and archive product ID](../results/jwst_cross_detector/module_b_001_vlt_nir_products.json).
+The 40 F13 Ks exposures from 26 December use different photons from the
+J sequence. The last J frame with 95% aperture coverage ends at a
+nominal 04:28:05 UTC. The first Ks frame with comparable coverage starts
+at 04:44:37 UTC, a gap of 16 min 32 s. Twelve Ks frames qualify, each
+combining 90 s of integration. The nominal windows use the FITS starts
+and detector integration times. They do not provide simultaneous
+coverage in the two filters.
+
+The original 26-arcsec control grid supplies 18 apertures with
+comparable coverage, below the 20-control threshold. Extending the
+same grid to 38 arcsec yields a Ks aperture flux of −564 ± 631 nJy.
+The alternate background estimate using wider dither separations gives
+−311 ± 515 nJy. The errors describe local spatial scatter. In frames
+that cover the target, the median relative scatter of individual
+field-source flux-scale estimates is about 25%. The two reductions
+share raw frames and the mosaic flux reference.
+
+The nominal five-scatter Ks aperture depth is 3.16 µJy in the
+standard stack. Synthetic point sources inserted into that observed
+coadd first reach 90% recovery among the 30 tested controls at
+7.5 µJy for a Gaussian and 10 µJy for a Moffat profile on the tested
+flux grid. At 2 µJy or below, neither profile is recovered at the
+target or any control. Those are image-level sensitivities. The
+negative Ks estimates and this depth leave a counterpart on the
+scale of the J residual unconstrained and establish no historical
+flare or source class.
+[Ks raw exposure checksums](../results/jwst_cross_detector/module_b_001_isaac_ks_products.json) ·
+[Frame timing and measurements](../results/jwst_cross_detector/module_b_001_isaac_ks_same_night.json).
+
+![Observed Ks-band cutout, coverage map, local exposure times, and simulated sensitivity](../figures/jwst_cross_detector/module_b_001_isaac_ks_same_night.png)
 
 The separate Hubble ACS F850LP images starting on 31 October and
 20 December give +7.5 ± 21.6 and −3.7 ± 18.8 nJy differences from
@@ -1641,6 +1667,17 @@ The Swift master log also returns zero pointing centers within
 [XMM-Newton Science Archive](https://www.cosmos.esa.int/web/xmm-newton/xsa) ·
 [Swift log query](../results/jwst_cross_detector/module_b_001_swift_coverage.json) ·
 [Observation IDs, footprints and query receipts](../results/jwst_cross_detector/module_b_001_independent_2026_coverage.json).
+
+**Gemini through CADC.** No public Gemini footprint in the CADC
+collection covers the position from 1 October through 30 November 2026.
+The separate center query returns zero records within 10 arcminutes.
+An archive-ingestion control returns other Gemini observations through
+4 December. The footprint query for 15 September through 26 December
+2002 also returns zero. Its separate center query timed out and has
+unknown results. These checks record the state of the CADC public
+metadata and give no flux limit at the target.
+[CADC Gemini collection](https://www4.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/gemini/) ·
+[TAP queries and receipts](../results/jwst_cross_detector/module_b_001_gemini_cadc_coverage.json).
 
 **SPHEREx.** The public archive contained no spectral plane
 covering the transient from 1 October through 29 November

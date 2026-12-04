@@ -79,6 +79,7 @@ remains open.
 [Post-fade MIRI mosaic and per-pixel exposure coverage](figures/jwst_cross_detector/module_b_001_miri_stage3.png) ·
 [Historical VLT/ISAAC and HAWK-I infrared images with flux uncertainties](figures/jwst_cross_detector/module_b_001_vlt_nir_history.png) ·
 [Nightly VLT/ISAAC J-band images and detector coverage in 2002](figures/jwst_cross_detector/module_b_001_isaac_j_epochs.png) ·
+[Same-night VLT/ISAAC Ks image, timing and sensitivity](figures/jwst_cross_detector/module_b_001_isaac_ks_same_night.png) ·
 [Historical VLT/MUSE spectra and line images](figures/jwst_cross_detector/module_b_001_muse_eso.png) ·
 [Rubin difference-image measurements near the JWST position](figures/jwst_cross_detector/module_b_001_rubin_ppdb.png).
 

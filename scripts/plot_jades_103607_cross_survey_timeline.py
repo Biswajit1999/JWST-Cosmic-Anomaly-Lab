@@ -44,6 +44,7 @@ KEYS = (
     "miri_followup",
     "muse_eso",
     "isaac_j_epochs",
+    "isaac_ks_same_night",
 )
 
 
@@ -91,9 +92,12 @@ def collect(data, hashes):
         "HST ACS F850LP": day_list(
             r["selected"]["first_input_date"] for r in data["hst_acs_goods_epochs"]["epochs"]
         ),
-        "VLT ISAAC J-band measured": day_list(
-            night["utc_date"] for tile in data["isaac_j_epochs"]["tiles"]
-            for night in tile["nights"] if night["status"] == "measured"
+        "VLT ISAAC J and Ks measured": day_list(
+            night["utc_date"]
+            for tile in [*data["isaac_j_epochs"]["tiles"],
+                         data["isaac_ks_same_night"]["ks_reductions"]["standard"]]
+            for night in tile["nights"]
+            if night["status"] == "measured"
         ),
         "Spitzer IRAC": list(irac_windows),
         "WISE L1b metadata": day_list(
@@ -273,7 +277,7 @@ def main():
             "SPHEREx markers are dates of usable spectral-image measurements. "
             "The JWST MIRI marks show usable aperture measurements, including the post-fade observation. "
             "The VLT MUSE markers are dates of exact-position spectral extractions. "
-            "The VLT ISAAC markers are dates of usable nightly J-band flux measurements. "
+            "The VLT ISAAC markers are dates of usable nightly J or Ks flux measurements. "
             "The VLA row uses the dated FITS headers; the 1990s NVSS mosaic has no local observing date. "
             "The 2026 lower panel includes "
             "MAXI scan days as well as public metadata for unreleased DECam images, nearby "
