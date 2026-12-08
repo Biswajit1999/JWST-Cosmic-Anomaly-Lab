@@ -1,0 +1,1334 @@
+{
+  "executed_utc": "2026-12-08T20:21:21.314374+00:00",
+  "script_sha256": "c363669fb02a570b8764676ca8a53b8423c3571837384f7986116aeebb75e6fc",
+  "position_source_sha256": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "raw_query_scope": {
+    "start_end_utc": [
+      "2002-12-18",
+      "2003-01-03"
+    ],
+    "rectangle_deg": [
+      52.98867,
+      53.38867,
+      -28.01254,
+      -27.61254
+    ]
+  },
+  "calibrated_query_scope": {
+    "latest_start_exclusive_utc": "2006-01-01",
+    "includes_goods_coadds": true
+  },
+  "discovery_tap_endpoint": "https://archive.eso.org/tap_obs/sync",
+  "raw_discovery_adql": "SELECT dp_id,filter_path,exposure,dp_tech FROM dbo.raw WHERE instrument='VIMOS' AND dp_cat='SCIENCE' AND mjd_obs>=52626 AND mjd_obs<52642 AND ra BETWEEN 52.98867 AND 53.38867 AND dec BETWEEN -28.01254 AND -27.61254 ORDER BY mjd_obs, dp_id",
+  "calibrated_discovery_adql": "SELECT TOP 100 dp_id,obs_collection,instrument_name,em_min,em_max,t_min,t_max FROM ivoa.ObsCore WHERE INTERSECTS(s_region,POINT('ICRS',53.188669833,-27.812539403))=1 AND instrument_name='VIMOS' AND dataproduct_type='image' ORDER BY t_min",
+  "calibrated_selection_sha256": "315697675604760a89bfb7679977713c315839d9744189842b71bfd153309469",
+  "selection_note": "Pinned IDs from earlier live TAP queries. The time-ordered Phase 3 top-100 response extends to MJD 55797.33768357, beyond the pilot cutoff.",
+  "raw": [
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T01:55:40.087",
+        "filter_path": "I",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T01-55-40.087.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T01:55:40.087",
+        "sha256": "25aaa4b756703cabfbc4f31c66db2868049ca8bd4943db64be342474b71658fd"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T01:55:40.088",
+        "filter_path": "I",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T01-55-40.088.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T01:55:40.088",
+        "sha256": "fb635c6b9467a6d4ed3226845e53a26567e2979c7b931607a208759b64cb4eaf"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T01:55:58.895",
+        "filter_path": "I",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T01-55-58.895.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T01:55:58.895",
+        "sha256": "1729067c5e587df6ef88a38ea2f233ba0fb4cca5c38d6f6de179e897292c7afe"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T01:55:58.896",
+        "filter_path": "I",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T01-55-58.896.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T01:55:58.896",
+        "sha256": "8bfd3cca2436447905f2cb93c0a37d8bbdaae0c1181e24967496cc37892a4305"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:02:12.188",
+        "filter_path": "V",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-02-12.188.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:02:12.188",
+        "sha256": "bf6ca0031618cd95755163369e511128a8bc7933357daad8f9f181c01f8e2310"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:02:12.189",
+        "filter_path": "V",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-02-12.189.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:02:12.189",
+        "sha256": "c4dc8926563dc39883cf979be4ff156e49ca4ac8bcf2ab3ccc2025afeb3b3cfd"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:02:30.973",
+        "filter_path": "V",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-02-30.973.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:02:30.973",
+        "sha256": "603c51b338f04bb6925c3d3a7b34b32272c00ccbacd2172a19efb70294a18c0a"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:02:30.974",
+        "filter_path": "V",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-02-30.974.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:02:30.974",
+        "sha256": "a6263a9108966e1773e7a8d83437ea56eec0547b91eb92ece1c826410ebaec8f"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:07:18.085",
+        "filter_path": "U",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-07-18.085.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:07:18.085",
+        "sha256": "50fff82bbace72563f4b981aa37a83b93fd7a66b873176fcee480b7f74045926"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:07:18.086",
+        "filter_path": "U",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-07-18.086.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:07:18.086",
+        "sha256": "aff5debdf983fae6875c61214328a15f162badc3e23de865b623818b804f04eb"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:07:36.861",
+        "filter_path": "U",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-07-36.861.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:07:36.861",
+        "sha256": "3e5ef59c7b4e575857da621a193dae5cea33df52987693b8ceff3b35c6b8dd70"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:07:36.862",
+        "filter_path": "U",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-07-36.862.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:07:36.862",
+        "sha256": "4b7dc856a92dba59369687e0a63b407c77a1d724c916175eb53d0be0903efb72"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:29:25.288",
+        "filter_path": "I",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-29-25.288.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:29:25.288",
+        "sha256": "ccab661baf7f687537ff41a250c38cbf35dc7ddcec87bac857f83a6a9106a510"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:29:25.289",
+        "filter_path": "I",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-29-25.289.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:29:25.289",
+        "sha256": "5242ffb4d69e42132dd7fcfd83bb515868881cb012d4db03ab8276843b972411"
+      },
+      "pixels": {
+        "path": "data/raw/vimos_2002/VIMOS.2002-12-21T02-29-25.289.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/VIMOS.2002-12-21T02:29:25.289",
+        "sha256": "279e042455a59b9baebcd35a2aea9eb376cb50416ef9841e463c10af0b8a02ae"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:29:44.041",
+        "filter_path": "I",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-29-44.041.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:29:44.041",
+        "sha256": "daf80a10d39aaafd7073af84b8feecfb948ee6e8c44c38f8c7b563e849104a6a"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:29:44.042",
+        "filter_path": "I",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-29-44.042.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:29:44.042",
+        "sha256": "4c46269f20008f07397929e37a48f9045fc27752e2301cfe7787809f514c04de"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:34:30.008",
+        "filter_path": "V",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-34-30.008.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:34:30.008",
+        "sha256": "7fd002ad06ed46e55d2d104278cb306bebd2d589ee72ffd46d61c42cf888bccd"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:34:30.009",
+        "filter_path": "V",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-34-30.009.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:34:30.009",
+        "sha256": "96ce324eabb5505de2773e3b64ed192f801f18383b4e575d456afdabc1e6d44f"
+      },
+      "pixels": {
+        "path": "data/raw/vimos_2002/VIMOS.2002-12-21T02-34-30.009.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/VIMOS.2002-12-21T02:34:30.009",
+        "sha256": "875a62da504241d9bc2a5696878b5848bf7b5af7363ea62f7bdbb5b7668b4e1a"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:34:48.765",
+        "filter_path": "V",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-34-48.765.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:34:48.765",
+        "sha256": "d330204649e8491466f46cf3c170f8b6e97f83adfff89a74d81703428459c8da"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:34:48.766",
+        "filter_path": "V",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-34-48.766.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:34:48.766",
+        "sha256": "10f4e14d7cae2e47895b85f95e7a4464e2ce78317cce98373a7977636025b5fa"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:39:35.977",
+        "filter_path": "U",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-39-35.977.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:39:35.977",
+        "sha256": "7f9a1ec997900b7df6a8645a18a74ca4c5e5f30c72dfe07708f8bfa30a75d438"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:39:35.978",
+        "filter_path": "U",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-39-35.978.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:39:35.978",
+        "sha256": "138bd9618ac7a86502b6dbe3b11373ca72c1edc38d35644b5c3a057107ab7a56"
+      },
+      "pixels": {
+        "path": "data/raw/vimos_2002/VIMOS.2002-12-21T02-39-35.978.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/VIMOS.2002-12-21T02:39:35.978",
+        "sha256": "a66bb177e008e470cbaf2ae2d01c90da5495749d7b3f0bc47d475a9f5c99ba81"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:39:54.713",
+        "filter_path": "U",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-39-54.713.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:39:54.713",
+        "sha256": "60189433764888811aadd1418e11da0d8b2061b40487b86dd34772029ce0f213"
+      },
+      "pixels": null
+    },
+    {
+      "metadata": {
+        "dp_id": "VIMOS.2002-12-21T02:39:54.714",
+        "filter_path": "U",
+        "prog_id": "60.A-9031(A)"
+      },
+      "header": {
+        "path": "data/raw/metadata/VIMOS.2002-12-21T02-39-54.714.html",
+        "url": "https://archive.eso.org/hdr?DpId=VIMOS.2002-12-21T02:39:54.714",
+        "sha256": "5d3eb132260eace1f019758684b9df9612cd2ffb69bf8c593bb469da17202c60"
+      },
+      "pixels": null
+    }
+  ],
+  "calibrated": [
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-12-12T10:29:35.883",
+        "obs_collection": "GOODS_VIMOS_IMAG",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "52963.098479",
+        "t_max": "54362.308836"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2014-12-12T10-29-35.883.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A29%3A35.883&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "1cec50c476a3cc4dcf855c3710ac9acb8a65ec1ee21c74eb821730a1efbd0180"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T10:46:47.012",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "52963.11204569",
+        "t_max": "52963.1226599"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T10-46-47.012.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T10%3A46%3A47.012&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "0fc31a671a836dd9693f661648e8ebce4adb11976c74c4c7508bad45e9be07a2"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T10:46:47.019",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "52963.12538072",
+        "t_max": "52963.13602386"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T10-46-47.019.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T10%3A46%3A47.019&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "ea0d990e4f41211e5beaedf703959022b382b8a112d22adc1dd0afcf7447c727"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T10:46:47.050",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "52963.19539678",
+        "t_max": "52963.20601336"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T10-46-47.050.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T10%3A46%3A47.050&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "094e54fee5fe832928a39e628e6ca470efe5a2da9f17f46854297da250ef4b55"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T10:46:47.058",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "52963.20877263",
+        "t_max": "52963.21939357"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T10-46-47.058.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T10%3A46%3A47.058&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "f0c1955caf01c114b6c4f1b53957c759783b183283bc88433d30992d4923bcfa"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2014-12-12T10:29:35.890",
+        "obs_collection": "GOODS_VIMOS_IMAG",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53228.333182",
+        "t_max": "54035.368005"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2014-12-12T10-29-35.890.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A29%3A35.890&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "f6eb624fc99a5f3f92a60c9a6cf7ed44be8c7dc4e5f7727cf369963c388e68d6"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:54.263",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53265.37289454",
+        "t_max": "53265.37520935"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-54.263.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A54.263&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "782c36b4ebf26d7d0d1ad7e9d6bf69842af3a6b0810776af020d678710eba515"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:54.630",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53271.32012952",
+        "t_max": "53271.32937334"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-54.630.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A54.630&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "5c6ee35026388a4894223687f200059ddb6f90da1450b39298ed11ce90c67272"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:54.647",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.04E-7",
+        "em_max": "5.91E-7",
+        "t_min": "53271.37489619",
+        "t_max": "53271.38274165"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-54.647.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A54.647&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "af6fb55e1d32099fca67105f4594d3ec3264905149e0740e5ea008810b385234"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:54.666",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.04E-7",
+        "em_max": "5.91E-7",
+        "t_min": "53272.36944883",
+        "t_max": "53272.37729522"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-54.666.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A54.666&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "1d62c0d60f55b45c47710cae0afe3af580fed50eeef4565d0ce8f79510619dcf"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:54.790",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53284.31940668",
+        "t_max": "53284.33670392"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-54.790.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A54.790&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "a3f3fd1f3f7ec846a0488bff112d4e83638401b6c2cfb772753d80f425c2de2f"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:55.083",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53290.22693547",
+        "t_max": "53290.2631611"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-55.083.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A55.083&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "766a8529bb7acd636d88225cfdfee4786ed347a53119d41904bb0087c1563714"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:55.094",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "7.34E-7",
+        "em_max": "9.19E-7",
+        "t_min": "53290.26683264",
+        "t_max": "53290.30301255"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-55.094.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A55.094&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "0550fb188f28b31f8f6b80f60d1bdcb505bb4bca12ed3061e4f939843262f2d2"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:55.118",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53290.3326103",
+        "t_max": "53290.34184496"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-55.118.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A55.118&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "9567dfabc62f8b1277c1a641ebbb0e155104805fb9a450cd0d50665092905b46"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:55.163",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53292.30870535",
+        "t_max": "53292.31931764"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-55.163.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A55.163&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "52ec30b319b3497614b1645a7f56b8c3caa508d0c47c5d274318cb4f7fa35185"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:55.182",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53292.33590717",
+        "t_max": "53292.34651877"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-55.182.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A55.182&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "560c4174cc5c7082582172812626de302f3df8dd8ed1ff6c592d8601bc01d302"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:55.262",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53298.31828402",
+        "t_max": "53298.32843088"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-55.262.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A55.262&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "deb3b89cb7ee16572dac7084912f58c80468fd83f424b89a53ea0b05e9419747"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:55.346",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53308.16975864",
+        "t_max": "53308.18036815"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-55.346.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A55.346&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "5319c86a13e8557f62ba337cce7eac323370ea58817ffe4796f6be2d8bc1e901"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:55.354",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53308.18258528",
+        "t_max": "53308.19319456"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-55.354.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A55.354&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "4da0084070d9bcdc4af9ef079da323be8454d2c006ec3941ad4e00801c7f6572"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:55.393",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "7.34E-7",
+        "em_max": "9.19E-7",
+        "t_min": "53312.16938252",
+        "t_max": "53312.17163946"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-55.393.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A55.393&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "015f74768747fd92b7f2a97fa26848c2ec64375f8f9916eea7137dbeebf0463d"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:55.401",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "7.34E-7",
+        "em_max": "9.19E-7",
+        "t_min": "53312.17416392",
+        "t_max": "53312.17642086"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-55.401.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A55.401&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "5529851435dacb5f772d652823a109a5fad97be3dcad8a4f784f3e01d1e30591"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:55.734",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53322.26622101",
+        "t_max": "53322.2899021"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-55.734.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A55.734&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "1c41445e156aa83d0def3ee30a311ee2ec4a94a31924cf8537940433429d5cc4"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:55.742",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53322.29330396",
+        "t_max": "53322.30486646"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-55.742.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A55.742&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "56243b9d715eda8462b08065a3ba48fa8c82d8af3e4ad4e543c9bb7954d26b4d"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:55.846",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.04E-7",
+        "em_max": "5.91E-7",
+        "t_min": "53325.15290768",
+        "t_max": "53325.16074967"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-55.846.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A55.846&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "b7cc9bc91693f0ebfdc20eda557472ab0543a6b20cddf6932bc6520c23b3d09f"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:55.917",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "7.34E-7",
+        "em_max": "9.19E-7",
+        "t_min": "53344.20233528",
+        "t_max": "53344.23855152"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-55.917.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A55.917&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "48e395ebf770cbd6d15fa281e09b33c2b12abea725fd636fdbe413c4b1ff7f7f"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:55.994",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53347.14207077",
+        "t_max": "53347.14991659"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-55.994.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A55.994&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "b7f87b592df67f76845ac3c2d6a08c69746ee2cb3b7bedb924910252c32cabbb"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:55.998",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53347.15243363",
+        "t_max": "53347.16028014"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-55.998.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A55.998&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "18c9f49b810b47c1c7cf6a80e341ad02e8e8f4343ddf57c07c372ac229eddd98"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T12:31:56.002",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53347.16285912",
+        "t_max": "53347.17070616"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T12-31-56.002.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T12%3A31%3A56.002&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "69619f2fb0487eac49989b53c207c2e3c44a00d506dcfd84daf67a90dc938bd3"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:04.126",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "7.34E-7",
+        "em_max": "9.19E-7",
+        "t_min": "53383.065888",
+        "t_max": "53383.07756897"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-04.126.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A04.126&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "dc2f419b80eae2e9f4ac4431d6231015ee5d98247d59b01a4a04531f249e0d63"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.080",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53566.39860308",
+        "t_max": "53566.40207549"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.080.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.080&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "06f4d1f64def37fe50e4fe536104d6a0ade87733cf30d3fcd7ef033e0cf2daee"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.110",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53566.41787472",
+        "t_max": "53566.42134712"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.110.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.110&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "ae9051aaf4abae23af2e02e786db1d18a740563f5ecd7617321d9519b776e3a8"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.318",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53591.40592287",
+        "t_max": "53591.41377889"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.318.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.318&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "8db33b08a280cad226781842b9a701bb9a48c8bdcbccc2cd8d513b3ea6c3f1bb"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.351",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53596.39290939",
+        "t_max": "53596.40076764"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.351.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.351&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "b6e1de6dcf83e32548f3e8de7802122415d384288d5a8e1bbf9882a7d8b3fc16"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.418",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53619.32243995",
+        "t_max": "53619.35825971"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.418.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.418&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "446a664a2eed442c99536ae3476c517bf308baad7a30a422fbb4c8c38d4e5a43"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.535",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53619.3617424",
+        "t_max": "53619.39757807"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.535.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.535&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "c34e767b110f3fa1199d34023e958729c1efd626a939db93484287c9990bbabb"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.431",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53620.29198011",
+        "t_max": "53620.32784686"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.431.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.431&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "ceffae06fbafa5c927955a17f362f77a8386e1cfc91f401c7d11b630443d61d0"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.479",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53621.33710039",
+        "t_max": "53621.37292238"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.479.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.479&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "13488070dcd4deba9c0588e13ae22af0fb5dc53f59fc1448d007b8c217997cd1"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.507",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "7.34E-7",
+        "em_max": "9.19E-7",
+        "t_min": "53624.30776819",
+        "t_max": "53624.34401551"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.507.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.507&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "cc85c72c2d21cb987019f2492cb3ea988d56ffdf2843d8bd677849a5298db749"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.605",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53625.38616086",
+        "t_max": "53625.40985968"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.605.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.605&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "b4e1df0cc76d8b08d52bda159e57b3b57dd3d8bc70f5c8b6e2aaa3e2c27eddbf"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.700",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53651.36153067",
+        "t_max": "53651.39740098"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.700.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.700&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "bb6a5cb17b1f5dd38e305689f614bcf9f7085ab212d3e8923335d01479b51f39"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.718",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53653.35313841",
+        "t_max": "53653.38898454"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.718.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.718&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "4dc6398db66574b0337dc3060c2b7a3b5982e2919c8f4f1ba178dc1a04bb5ee2"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.571",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53654.27087611",
+        "t_max": "53654.28243877"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.571.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.571&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "a34b56975f999af3b96a0156f38a3cea964c015c1cc4fdb30f299b05480036b1"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.725",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53654.29041714",
+        "t_max": "53654.31413065"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.725.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.725&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "a79f3b0c1d58d9248b7dd8897ae09842487155e6ee1fb9c69b19c059c9abf132"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.738",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53654.31652678",
+        "t_max": "53654.35239389"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.738.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.738&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "6e2a5d4d03fab9a317fe0626a6a818553f7bf5d74f9f0e499d1f6b23fd904b6e"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.765",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53654.35493079",
+        "t_max": "53654.36649342"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.765.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.765&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "3619f8c682f8e33f1641bbfe65b8640198d3dc406f9bc223369cfabafdbd37a4"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.777",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53655.26466827",
+        "t_max": "53655.3005136"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.777.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.777&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "ca80f9aeacc20ba32aaa303de3cbbaffbb7a95be118b3bdbd62f615ba348cf5e"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.703",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53655.34046305",
+        "t_max": "53655.37629922"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.703.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.703&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "692cbf4571902b47ae5e5cbe28cdf0f2bfc64be626252fae2a77519302cafab4"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.711",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53670.23504353",
+        "t_max": "53670.24660622"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.711.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.711&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "19aa18f1f9944fb1388084b29cb59e25300a9e05baf0c0add77585388185a01d"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.759",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53670.25285734",
+        "t_max": "53670.27655901"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.759.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.759&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "048dc673c8ec78eb5d01f81da922d8d484ffee18e39f505aed29af3ffeb7de4a"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.770",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53672.27317278",
+        "t_max": "53672.30898758"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.770.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.770&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "79abc02af5e37d2e8978476b27598f82060d0ba0b36975d05e449e97795d6313"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.819",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53672.31172615",
+        "t_max": "53672.34762717"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.819.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.819&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "c87eaa60c5cd3b1a645e51a43b1ebb4d201b4526112fd81a8f5f1ce0214140fa"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.753",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53672.35048139",
+        "t_max": "53672.36204404"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.753.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.753&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "5aac9914418473fdb06c5f1d7247c82b7c53f0c7221e9ce5b5fda483df9a29cb"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.893",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "7.34E-7",
+        "em_max": "9.19E-7",
+        "t_min": "53678.33098251",
+        "t_max": "53678.34879593"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.893.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.893&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "58461d102541d8aec2a7ab9dd2e0e1cec17b6326bad9dd2525d5012a29b047d5"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.913",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "5.79E-7",
+        "em_max": "7.13E-7",
+        "t_min": "53684.34340568",
+        "t_max": "53684.3442003"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.913.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.913&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "fd43a82fcfa3ca8370e7c41deaac98bf825f844765c5ded7aafe1ee69c1f5a5a"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.958",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53706.17908246",
+        "t_max": "53706.21496304"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.958.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.958&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "d1373631b54d6147d4d7b10f37d4c4eb4ed79b9dbf7b4ce141e499cb716b4b6b"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.970",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53706.21596956",
+        "t_max": "53706.25181494"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.970.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.970&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "41d81ed20cc5f5a06c854bb062afb65a1bd281987cb6b9963ba4e026e2f2f2aa"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.979",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53708.11508881",
+        "t_max": "53708.15092667"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.979.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.979&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "84e7594f5dfcadabd62d412f11cfcb638d2bf933be2bd44be01ba365c0622a59"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.993",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53708.15183262",
+        "t_max": "53708.18767189"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.993.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.993&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "753844cc49a32cdb6e3d516ca9efa2573c0cb76a1e1a0394e0e941e98e3dcd7e"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.966",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53708.1896175",
+        "t_max": "53708.22543026"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.966.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.966&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "4b7a62b8f8a9e93be9d4f11d8e73477c9d9b12fb115c54f386001276c8d24d56"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2018-03-22T15:04:05.910",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53708.22643541",
+        "t_max": "53708.26226874"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2018-03-22T15-04-05.910.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2018-03-22T15%3A04%3A05.910&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "13b6bf9441460bed3d597a344d5c160aaa67cf665dba13ef5e643f442e1c02c0"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2020-02-07T13:19:41.005",
+        "obs_collection": "VIMOS",
+        "instrument_name": "VIMOS",
+        "em_min": "3.64E-7",
+        "em_max": "3.95E-7",
+        "t_min": "53713.01871544",
+        "t_max": "53713.03425773"
+      },
+      "science": {
+        "path": "data/raw/vimos_history/ADP.2020-02-07T13-19-41.005.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2020-02-07T13%3A19%3A41.005&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+        "sha256": "747c27a66c469c948577548e41753473e4b71f6d7f9f54be4573f876eea7e9a5"
+      }
+    }
+  ]
+}

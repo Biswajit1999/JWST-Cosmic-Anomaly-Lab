@@ -1202,6 +1202,54 @@ flare or source class.
 
 ![Observed Ks-band cutout, coverage map, local exposure times, and simulated sensitivity](../figures/jwst_cross_detector/module_b_001_isaac_ks_same_night.png)
 
+**VLT/VIMOS optical imaging from 2002 to 2007.** Within the 18 December
+2002 to 3 January 2003 ESO pointing-center search, 24 raw VIMOS science
+quadrants come from 21 December. Three 120-second U, V and I frames
+nominally place the JWST coordinate on CCD-60A, 0.93 arcsec from the
+active detector edge after excluding prescan and overscan columns.
+The downloaded detector pixels show structure near that edge. These
+images precede the ISAAC J-band residual by five days. The raw header
+astrometry and incomplete local sky annulus leave their photometric
+sensitivity unqualified.
+[ESO VIMOS pipeline and pre-imaging documentation](https://ftp.eso.org/pub/dfs/pipelines/vimos/vimos-pipeline-manual-5.0.pdf).
+
+We measured 54 calibrated U, V, R and I observing blocks on 31 nights
+from 20 November 2003 to 9 December 2005. Five additional geometry hits
+fail the usable aperture or sky-annulus check. The 0.6-arcsec aperture
+measurements use the scatter among common local sky apertures. The
+nominal five-scatter depths span 25.15–26.97 mag in U, 25.90–26.02 in V,
+24.06–26.58 in R and 24.10–25.37 in I on the release's Vega system.
+These are aperture depths before a point-source aperture correction
+or a completeness test.
+[ESO VIMOS observing-block release](https://doi.eso.org/10.18727/archive/60).
+
+The four R observing blocks on 20 November 2003 give the strongest
+nightly aperture signal, +13.29 ± 3.33 trillionths of the Vega R
+reference flux. After smoothing to an approximate common seeing FWHM
+of 1.5 arcsec, those four blocks are brighter than the weighted mean
+of the 16 later R blocks by +3.75 ± 2.31 trillionths of the reference
+flux using 65 shared controls. The excess above the later baseline is
+1.63 times the control scatter. The night was selected after examining
+the series. This comparison leaves an earlier flare unconfirmed.
+
+The longer GOODS coadds measure **+21.6 ± 3.4 nJy in U** and
+**+47.3 ± 6.5 nJy in R** in the same aperture. Their product dates span
+2004–2006 in U and 2003–2007 in R. They establish earlier optical light
+within the aperture. GOODS-S 21067 lies 0.22 arcsec from the JWST
+coordinate, compared with the VIMOS seeing FWHM of 0.7–0.8 arcsec.
+Two fixed-position fits leave the JWST-position component below three
+times the control scatter for both Gaussian and Moffat profiles in
+both bands. The component estimates depend on profile shape and
+nominal astrometry. The aperture light can include the optical
+neighbor, and the coadds can reuse some dated observing blocks.
+[GOODS/VIMOS data release](https://www.eso.org/sci/observing/phase3/data_releases/goods_vimos_im_dr1.pdf) ·
+[Raw and calibrated product receipts](../results/jwst_cross_detector/module_b_001_vimos_products.json) ·
+[Per-block measurements, control apertures and seeing-matched comparison](../results/jwst_cross_detector/module_b_001_vimos_history.json).
+
+![Observed VIMOS pixels near JADES 103607, including three raw edge exposures from 21 December 2002 and calibrated historical images. The magenta circle marks the JWST aperture.](../figures/jwst_cross_detector/module_b_001_vimos_history.png)
+
+![Signed VIMOS optical aperture measurements by date, with local control scatter as error bars.](../figures/jwst_cross_detector/module_b_001_vimos_history_epochs.png)
+
 The separate Hubble ACS F850LP images starting on 31 October and
 20 December give +7.5 ± 21.6 and −3.7 ± 18.8 nJy differences from
 other optical epochs. The cited Hubble visits are days away from
@@ -1925,7 +1973,8 @@ and the search for independent evidence during the 2026 event.
 The DES z-band measurements, Swift XRT visits, Swift UVOT snapshot,
 Euclid H-band visits, ZTF public image dates, TESS cadence days,
 Las Cumbres r′ measurements, WISE visit metadata, SPHEREx Level 2
-measurements, VLT ISAAC nightly images, VLT MUSE spectra, historical JWST MIRI imaging, dated VLA images and ALMA datasets
+measurements, VLT ISAAC nightly images, VLT VIMOS optical imaging,
+VLT MUSE spectra, historical JWST MIRI imaging, dated VLA images and ALMA datasets
 extend the earlier baseline. The 1990s NVSS mosaic provides an
 earlier radio measurement with an undetermined local observation date.
 The October–November 2026 records keep unreleased DECam footprints,

@@ -1,7 +1,7 @@
 experiment: goods-s-nircam-module-b-epoch-search
 status: executed
 date: 2026-11-23
-last_execution: 2026-12-04
+last_execution: 2026-12-08
 prior_snapshot: 2c83389
 commands:
   - python scripts/search_jwst_module_b.py
@@ -90,6 +90,8 @@ commands:
   - python scripts/download_jades_103607_isaac_ks.py
   - python scripts/measure_jades_103607_isaac_ks.py
   - python scripts/check_jades_103607_gemini_cadc.py
+  - python scripts/download_jades_103607_vimos.py
+  - python scripts/measure_jades_103607_vimos.py
   - python scripts/plot_jades_103607_cross_survey_timeline.py
 inputs:
   older_visits: [jw08060001001, jw08060002001]
@@ -145,6 +147,7 @@ limitations:
   - The ISAAC nightly reduction estimates sky patterns from dithered science frames without a separate flat or dark. Registration and photometric scaling use the Phase 3 mosaics based on the same raw inputs. Alternating splits share some sky estimates.
   - The ISAAC Ks sky variants share the same pixels and flux reference. Injection trials operate on the registered coadd and describe recovery at the measured epoch for assumed point-source profiles.
   - The Gemini queries use CADC public geometry and observing dates. The archive control checks metadata ingestion without establishing completeness for all programs.
+  - The 2002 VIMOS imaging has nominal coverage at a detector edge. Calibrated VIMOS apertures use local sky controls and omit PSF matching and confidence maps. The GOODS coadds blend optical emission within ground-based seeing.
 outputs:
   - reports/jwst_module_b.md
   - results/jwst_cross_detector/module_b_products.json
@@ -235,5 +238,8 @@ outputs:
   - results/jwst_cross_detector/module_b_001_isaac_ks_products.json
   - results/jwst_cross_detector/module_b_001_isaac_ks_same_night.json
   - results/jwst_cross_detector/module_b_001_gemini_cadc_coverage.json
+  - results/jwst_cross_detector/module_b_001_vimos_phase3_selection.csv
+  - results/jwst_cross_detector/module_b_001_vimos_products.json
+  - results/jwst_cross_detector/module_b_001_vimos_history.json
   - results/jwst_cross_detector/module_b_001_cross_survey_timeline.json
   - figures/jwst_cross_detector/module_b_*
