@@ -46,6 +46,7 @@ KEYS = (
     "isaac_j_epochs",
     "isaac_ks_same_night",
     "vimos_history",
+    "sofi_history",
 )
 
 
@@ -92,6 +93,10 @@ def collect(data, hashes):
         ),
         "HST ACS F850LP": day_list(
             r["selected"]["first_input_date"] for r in data["hst_acs_goods_epochs"]["epochs"]
+        ),
+        "NTT SOFI near-infrared measured": day_list(
+            row["utc_date"] for row in data["sofi_history"]["sequences"]
+            if row["reductions"]["standard"]["result"]["status"] == "measured"
         ),
         "VLT ISAAC J and Ks measured": day_list(
             night["utc_date"]
@@ -284,6 +289,7 @@ def main():
             "The VLT MUSE markers are dates of exact-position spectral extractions. "
             "The VLT ISAAC markers are dates of usable nightly J or Ks flux measurements. "
             "The VLT VIMOS markers are dates with usable calibrated optical apertures. "
+            "The NTT SOFI markers are dates with usable registered near-infrared apertures. "
             "The VLA row uses the dated FITS headers; the 1990s NVSS mosaic has no local observing date. "
             "The 2026 lower panel includes "
             "MAXI scan days as well as public metadata for unreleased DECam images, nearby "

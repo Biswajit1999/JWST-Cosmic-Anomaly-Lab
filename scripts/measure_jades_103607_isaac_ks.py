@@ -40,7 +40,7 @@ SKY_SETTINGS = dict(
 )
 
 
-def recovered_apertures(image, point, seeing_pixels, profile, radii):
+def recovered_apertures(image, point, seeing_pixels, profile, radii, fluxes):
     x, y = point
     half = int(np.ceil(radii[2])) + 2
     x0, y0 = round(x) - half, round(y) - half
@@ -50,10 +50,10 @@ def recovered_apertures(image, point, seeing_pixels, profile, radii):
     jy, ix = np.indices(stamp.shape)
     center = (x - x0, y - y0)
     psf = psf_integral(ix.ravel(), jy.ravel(), center, seeing_pixels, profile).reshape(stamp.shape)
-    return np.asarray([aperture(stamp + flux * psf, *center, *radii)[0] for flux in FLUXES_NJY])
+    return np.asarray([aperture(stamp + flux * psf, *center, *radii)[0] for flux in fluxes])
 
 
-def recovery(image, target_xy, control_xy, measurement, scale):
+def recovery(image, target_xy, control_xy, measurement, scale, *, fluxes=FLUXES_NJY):
     baseline = measurement["aperture"]
     seeing = measurement["effective_fwhm_arcsec"]
     if baseline.get("signed_njy") is None or seeing is None or baseline["error_njy"] <= 0:
@@ -67,7 +67,7 @@ def recovery(image, target_xy, control_xy, measurement, scale):
     for profile in ("gaussian", "moffat"):
         simulated = np.asarray(
             [
-                recovered_apertures(image, point, seeing / scale, profile, radii)
+                recovered_apertures(image, point, seeing / scale, profile, radii, fluxes)
                 for point in positions
             ]
         )
@@ -84,7 +84,7 @@ def recovery(image, target_xy, control_xy, measurement, scale):
                 target_recovered=bool(detections[0, i]),
                 target_aperture_increment_njy=float(simulated[0, i] - simulated[0, 0]),
             )
-            for i, flux in enumerate(FLUXES_NJY)
+            for i, flux in enumerate(fluxes)
         ]
     return dict(
         threshold_njy_above_control_median=5 * baseline["error_njy"],

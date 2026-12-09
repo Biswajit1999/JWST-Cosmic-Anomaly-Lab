@@ -2,7 +2,7 @@
 
 **Biswajit Jana** · Independent research
 
-Updated 4 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
+Updated 9 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
 and independent archives
 
 ## A rise and fade at JADES 103607
@@ -1086,6 +1086,46 @@ apertures without PSF matching or confidence-map weighting.
 
 ![Three observed VISTA H-band cutouts centered on the transient position](../figures/jwst_cross_detector/module_b_001_vista_video_coverage.png)
 
+**NTT/SOFI near-infrared imaging in 1998 and 2001.** We retrieved 60 H
+frames from 4 August 1998 (ESO 60.A-9005(A)) and ten each in J and Ks
+from 6 February 2001 (164.O-0561(B)). The reduction used the ESO
+row-crosstalk correction, local sky estimates from dithered science
+frames and GOODS/ISAAC images to set the astrometry and flux scale.
+We rejected frames with ambiguous alignments after estimating the
+common pointing offset across the dither sequence. Each accepted
+frame contributes at least 95% of the source aperture, with 60 s
+of nominal integration per frame.
+[ESO SOFI reduction manual](https://www.eso.org/sci/facilities/lasilla/instruments/sofi/doc/manual/sofiman_2p30.pdf) ·
+[ESO Imaging Survey near-infrared observations](https://doi.org/10.1051/0004-6361:20054528).
+
+| UTC date | Band | Usable frames | Aperture flux (µJy) | Five times control scatter (µJy) | First tested flux with ≥90% recovery, Gaussian / Moffat (µJy) |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 1998-08-04 | H | 30 | −0.43 ± 0.57 | 2.86 | 7.5 / 15 |
+| 2001-02-06 | J | 5 | −0.35 ± 0.83 | 4.13 | 15 / 20 |
+| 2001-02-06 | Ks | 5 | +0.24 ± 2.19 | 10.97 | 30 / 50 |
+
+The errors are spatial scatter in coverage-matched apertures. Increasing
+the minimum dither distance for sky estimation gives −0.55 ± 0.56 µJy
+in H and reproduces the J and Ks estimates. The median within-frame
+scatter in flux-scale estimates among the reference sources is 37–40%
+in the standard reduction. Separate dark, flat, illumination and bad-pixel
+calibrations were omitted. The recovery tests add model point sources
+to the observed registered stacks. They describe sensitivity to an
+average source signal over the exposures and leave brief flares and
+losses during sky subtraction untested.
+
+The measurements yield no significant excess at the JWST position.
+A 0.5 µJy injection was recovered in none of the 604 J-band controls
+for either profile, leaving a repeat at the scale of the December 2002
+ISAAC residual unconstrained. A separate pointing-center query found
+74 nominal Ks candidates from 9 November 1998 and 58 nominal J
+candidates from 10 November 1998. Their calibrated detector coverage
+and sensitivity remain unverified.
+[ESO product inventory and checksums](../results/jwst_cross_detector/module_b_001_sofi_products.json) ·
+[Per-frame astrometry, signed photometry and injection trials](../results/jwst_cross_detector/module_b_001_sofi_history.json).
+
+![Observed NTT/SOFI near-infrared images, contributing exposure counts and simulated detection sensitivity at the transient position. The magenta circle marks the target aperture, and the cyan cross marks nearby JADES 103483.](../figures/jwst_cross_detector/module_b_001_sofi_history.png)
+
 **VLT GOODS/ISAAC and HUGS HAWK-I near-infrared images.** We measured
 15 of 21 public science cutouts whose ESO archive footprints include the
 JWST position. Six yielded no usable target aperture, including
@@ -1973,7 +2013,8 @@ and the search for independent evidence during the 2026 event.
 The DES z-band measurements, Swift XRT visits, Swift UVOT snapshot,
 Euclid H-band visits, ZTF public image dates, TESS cadence days,
 Las Cumbres r′ measurements, WISE visit metadata, SPHEREx Level 2
-measurements, VLT ISAAC nightly images, VLT VIMOS optical imaging,
+measurements, NTT SOFI near-infrared imaging, VLT ISAAC nightly images,
+VLT VIMOS optical imaging,
 VLT MUSE spectra, historical JWST MIRI imaging, dated VLA images and ALMA datasets
 extend the earlier baseline. The 1990s NVSS mosaic provides an
 earlier radio measurement with an undetermined local observation date.

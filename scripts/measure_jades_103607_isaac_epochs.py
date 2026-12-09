@@ -120,7 +120,8 @@ def highpass(image, clip_sigma):
     return np.clip(feature / scatter, -clip_sigma, clip_sigma)
 
 
-def alignment(image, matrix, offset, origin_yx, template):
+def alignment(image, matrix, offset, origin_yx, template, *, expected_yx=None,
+              search_radius=SEARCH_PIXELS):
     patch = affine_transform(
         image,
         matrix,
@@ -133,14 +134,19 @@ def alignment(image, matrix, offset, origin_yx, template):
     )
     xcorr = fftconvolve(highpass(patch, 12), template[::-1, ::-1], mode="full")
     center = np.array(template.shape) - 1
-    r = SEARCH_PIXELS
-    window = xcorr[center[0] - r : center[0] + r + 1, center[1] - r : center[1] + r + 1]
+    r = search_radius
+    search_center = center if expected_yx is None else center + np.rint(expected_yx).astype(int)
+    yc, xc = search_center
+    window = xcorr[yc - r : yc + r + 1, xc - r : xc + r + 1]
+    ny, nx = center
+    background = xcorr[ny - SEARCH_PIXELS : ny + SEARCH_PIXELS + 1,
+                       nx - SEARCH_PIXELS : nx + SEARCH_PIXELS + 1]
     peak = np.array(np.unravel_index(np.argmax(window), window.shape))
     margin = np.hypot(*np.indices(window.shape) - peak[:, None, None]) > 4
     strongest = float(window[tuple(peak)])
     competing = float(np.max(window[margin]))
     significance = finite(
-        (strongest - np.median(window)) / max(robust_sigma(window.ravel(), 50), 1e-6)
+        (strongest - np.median(background)) / max(robust_sigma(background.ravel(), 50), 1e-6)
     )
     ratio = finite(strongest / competing) if competing > 0 else None
     if min(peak.min(), 2 * r - peak.max()) < 1 or significance < 6 or (ratio and ratio < 1.17):
@@ -152,7 +158,7 @@ def alignment(image, matrix, offset, origin_yx, template):
         subpixel.append(
             np.clip(0.5 * (left - right) / min(left + right - 2 * strongest, -1e-9), -0.5, 0.5)
         )
-    return peak - r + subpixel, significance, ratio
+    return peak - r + subpixel + (search_center - center), significance, ratio
 
 
 def center_slices(shape, width):
@@ -241,7 +247,8 @@ def calibrate(image, anchors, scale):
     )
 
 
-def register(raw, ref, image, target_xy, anchors, scale, *, sky_reducer=sky_frames):
+def register(raw, ref, image, target_xy, anchors, scale, *, sky_reducer=sky_frames,
+             aligner=alignment):
     crop = center_slices(image.shape, 700)
     origin = np.array([bound.start for bound in crop])
     template = highpass(image[crop], 20)
@@ -259,7 +266,7 @@ def register(raw, ref, image, target_xy, anchors, scale, *, sky_reducer=sky_fram
             if reduced is None:
                 record["status"] = "insufficient jitter offsets for sky"
                 continue
-            shift, snr, contrast = alignment(reduced, matrix, offset, origin, template)
+            shift, snr, contrast = aligner(reduced, matrix, offset, origin, template)
             record.update(alignment_snr=snr, alignment_peak_ratio=contrast)
             if shift is None:
                 record["status"] = "ambiguous reference alignment"

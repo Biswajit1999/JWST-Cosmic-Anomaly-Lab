@@ -77,6 +77,7 @@ remains open.
 [Historical SPHEREx measurements and observed detector images](figures/jwst_cross_detector/module_b_001_spherex_history.png) ·
 [Historical and post-fade JWST/MIRI images](figures/jwst_cross_detector/module_b_001_miri_followup.png) ·
 [Post-fade MIRI mosaic and per-pixel exposure coverage](figures/jwst_cross_detector/module_b_001_miri_stage3.png) ·
+[Observed NTT/SOFI near-infrared images from 1998 and 2001](figures/jwst_cross_detector/module_b_001_sofi_history.png) ·
 [Historical VLT/ISAAC and HAWK-I infrared images with flux uncertainties](figures/jwst_cross_detector/module_b_001_vlt_nir_history.png) ·
 [Nightly VLT/ISAAC J-band images and detector coverage in 2002](figures/jwst_cross_detector/module_b_001_isaac_j_epochs.png) ·
 [Same-night VLT/ISAAC Ks image, timing and sensitivity](figures/jwst_cross_detector/module_b_001_isaac_ks_same_night.png) ·

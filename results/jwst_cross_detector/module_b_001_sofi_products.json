@@ -1,0 +1,1730 @@
+{
+  "executed_utc": "2026-12-08T20:38:13.927334+00:00",
+  "script_sha256": "55dc0d6387697d10143a246a81c93cc0fe9489b9783155015d5815f2a54cc666",
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "position_source_sha256": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
+  "query_receipts": {
+    "1998-08-04": {
+      "path": "data/raw/metadata/module_b_001_sofi_products_1998-08-04.csv",
+      "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+dp_id%2Cra%2Cdec%2Cfilter_path%2Cdate_obs%2Cexposure%2Cprog_id%2Cdp_tech%2Cdp_type%2Ctarget+FROM+dbo.raw+WHERE+instrument%3D%27SOFI%27+AND+dp_cat%3D%27SCIENCE%27+AND+target%3D%27SOFI_AXAF4%27+AND+mjd_obs%3E%3D51029+AND+mjd_obs%3C51030+ORDER+BY+mjd_obs%2Cdp_id",
+      "sha256": "8f408bd838aad0f54bd946674e0a96c227c46504a25cd4701895d8a603db0f3e"
+    },
+    "2001-02-06": {
+      "path": "data/raw/metadata/module_b_001_sofi_products_2001-02-06.csv",
+      "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+dp_id%2Cra%2Cdec%2Cfilter_path%2Cdate_obs%2Cexposure%2Cprog_id%2Cdp_tech%2Cdp_type%2Ctarget+FROM+dbo.raw+WHERE+instrument%3D%27SOFI%27+AND+dp_cat%3D%27SCIENCE%27+AND+target%3D%27CAL2C_2_1%27+AND+mjd_obs%3E%3D51946+AND+mjd_obs%3C51947+ORDER+BY+mjd_obs%2Cdp_id",
+      "sha256": "68eb5ac48a09210b047221a6ae777b94b63055ea9bb5bc34ae4166eaffdc91fe"
+    },
+    "phase3": {
+      "path": "data/raw/metadata/module_b_001_sofi_products_phase3.csv",
+      "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+120+dp_id%2Cobs_collection%2Cinstrument_name%2Cem_min%2Cem_max%2Ct_min%2Ct_max%2Ct_exptime+FROM+ivoa.ObsCore+WHERE+INTERSECTS%28s_region%2CPOINT%28%27ICRS%27%2C53.188669833%2C-27.812539403%29%29%3D1+AND+instrument_name%3D%27SOFI%27+AND+dataproduct_type%3D%27image%27+ORDER+BY+t_min",
+      "sha256": "35b85913d5a2892ebce0db3b8f4b4764e48163fe547573b6f3969e3a6ca4b588"
+    },
+    "november1998": {
+      "path": "data/raw/metadata/module_b_001_sofi_products_november1998.csv",
+      "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+500+dp_id%2Cra%2Cdec%2Cfilter_path%2Cdate_obs%2Cexposure%2Cprog_id%2Cdp_tech%2Cdp_type%2Ctarget+FROM+dbo.raw+WHERE+instrument%3D%27SOFI%27+AND+dp_cat%3D%27SCIENCE%27+AND+target%3D%27SOFI_AXAF2%27+AND+mjd_obs%3E%3D51126+AND+mjd_obs%3C51128+ORDER+BY+mjd_obs%2Cdp_id",
+      "sha256": "260dc3fbf3d4db1bd0945e2b61baebb23a9f4a063ebc65f90feb5e9224b7690b"
+    }
+  },
+  "phase3_position_matches": [],
+  "november_1998_inventory": {
+    "per_date": [
+      {
+        "utc_date": "1998-11-09",
+        "filter_paths": [
+          "KS,OPEN"
+        ],
+        "total_frames": 193,
+        "nominal_square_candidate_ids": [
+          "ONTT.1998-11-09T03:25:45.240",
+          "ONTT.1998-11-09T03:33:44.341",
+          "ONTT.1998-11-09T03:35:03.792",
+          "ONTT.1998-11-09T03:36:23.983",
+          "ONTT.1998-11-09T03:40:23.385",
+          "ONTT.1998-11-09T03:41:43.278",
+          "ONTT.1998-11-09T03:49:43.128",
+          "ONTT.1998-11-09T03:51:02.839",
+          "ONTT.1998-11-09T03:55:02.935",
+          "ONTT.1998-11-09T03:56:22.647",
+          "ONTT.1998-11-09T03:57:42.628",
+          "ONTT.1998-11-09T04:04:22.129",
+          "ONTT.1998-11-09T04:07:01.846",
+          "ONTT.1998-11-09T04:09:41.207",
+          "ONTT.1998-11-09T04:11:01.234",
+          "ONTT.1998-11-09T04:19:00.764",
+          "ONTT.1998-11-09T04:23:00.297",
+          "ONTT.1998-11-09T04:25:40.406",
+          "ONTT.1998-11-09T04:33:39.856",
+          "ONTT.1998-11-09T04:37:39.323",
+          "ONTT.1998-11-09T04:38:59.341",
+          "ONTT.1998-11-09T04:40:18.836",
+          "ONTT.1998-11-09T04:41:39.081",
+          "ONTT.1998-11-09T04:51:59.259",
+          "ONTT.1998-11-09T04:53:19.231",
+          "ONTT.1998-11-09T04:54:40.143",
+          "ONTT.1998-11-09T05:11:02.059",
+          "ONTT.1998-11-09T05:16:20.764",
+          "ONTT.1998-11-09T05:19:00.652",
+          "ONTT.1998-11-09T05:20:19.711",
+          "ONTT.1998-11-09T05:23:00.542",
+          "ONTT.1998-11-09T05:25:39.317",
+          "ONTT.1998-11-09T05:32:18.855",
+          "ONTT.1998-11-09T05:33:38.624",
+          "ONTT.1998-11-09T05:37:39.121",
+          "ONTT.1998-11-09T05:40:18.141",
+          "ONTT.1998-11-09T05:41:38.038",
+          "ONTT.1998-11-09T05:46:57.111",
+          "ONTT.1998-11-09T05:52:17.786",
+          "ONTT.1998-11-09T05:54:56.369",
+          "ONTT.1998-11-09T05:56:15.676",
+          "ONTT.1998-11-09T06:01:36.351",
+          "ONTT.1998-11-09T06:09:35.301",
+          "ONTT.1998-11-09T06:10:54.923",
+          "ONTT.1998-11-09T06:18:54.310",
+          "ONTT.1998-11-09T06:24:15.050",
+          "ONTT.1998-11-09T06:25:34.980",
+          "ONTT.1998-11-09T06:26:53.544",
+          "ONTT.1998-11-09T06:41:29.676",
+          "ONTT.1998-11-09T06:46:48.956",
+          "ONTT.1998-11-09T07:10:57.392",
+          "ONTT.1998-11-09T07:12:17.127",
+          "ONTT.1998-11-09T07:17:36.619",
+          "ONTT.1998-11-09T07:18:55.483",
+          "ONTT.1998-11-09T07:22:57.442",
+          "ONTT.1998-11-09T07:24:15.293",
+          "ONTT.1998-11-09T07:25:35.054",
+          "ONTT.1998-11-09T07:26:54.811",
+          "ONTT.1998-11-09T07:33:35.542",
+          "ONTT.1998-11-09T07:38:54.609",
+          "ONTT.1998-11-09T07:40:14.542",
+          "ONTT.1998-11-09T07:41:34.157",
+          "ONTT.1998-11-09T07:42:54.300",
+          "ONTT.1998-11-09T07:48:13.827",
+          "ONTT.1998-11-09T07:54:53.720",
+          "ONTT.1998-11-09T07:56:13.608",
+          "ONTT.1998-11-09T07:57:33.040",
+          "ONTT.1998-11-09T08:01:33.065",
+          "ONTT.1998-11-09T08:02:52.610",
+          "ONTT.1998-11-09T08:05:32.670",
+          "ONTT.1998-11-09T08:12:12.552",
+          "ONTT.1998-11-09T08:16:11.436",
+          "ONTT.1998-11-09T08:17:32.124",
+          "ONTT.1998-11-09T08:20:11.484"
+        ]
+      },
+      {
+        "utc_date": "1998-11-10",
+        "filter_paths": [
+          "J,OPEN"
+        ],
+        "total_frames": 160,
+        "nominal_square_candidate_ids": [
+          "ONTT.1998-11-10T03:16:51.475",
+          "ONTT.1998-11-10T03:18:10.861",
+          "ONTT.1998-11-10T03:24:50.647",
+          "ONTT.1998-11-10T03:26:10.342",
+          "ONTT.1998-11-10T03:31:30.334",
+          "ONTT.1998-11-10T03:32:49.817",
+          "ONTT.1998-11-10T03:39:29.995",
+          "ONTT.1998-11-10T03:40:49.261",
+          "ONTT.1998-11-10T03:47:29.389",
+          "ONTT.1998-11-10T03:55:28.497",
+          "ONTT.1998-11-10T03:58:08.246",
+          "ONTT.1998-11-10T04:02:07.572",
+          "ONTT.1998-11-10T04:07:27.574",
+          "ONTT.1998-11-10T04:10:07.844",
+          "ONTT.1998-11-10T04:12:46.861",
+          "ONTT.1998-11-10T04:16:46.269",
+          "ONTT.1998-11-10T04:18:06.619",
+          "ONTT.1998-11-10T04:23:03.344",
+          "ONTT.1998-11-10T04:28:22.853",
+          "ONTT.1998-11-10T04:31:02.402",
+          "ONTT.1998-11-10T04:39:02.211",
+          "ONTT.1998-11-10T04:43:01.952",
+          "ONTT.1998-11-10T04:44:21.545",
+          "ONTT.1998-11-10T05:10:50.312",
+          "ONTT.1998-11-10T05:16:09.611",
+          "ONTT.1998-11-10T05:17:28.243",
+          "ONTT.1998-11-10T05:18:47.676",
+          "ONTT.1998-11-10T05:24:07.960",
+          "ONTT.1998-11-10T05:25:28.026",
+          "ONTT.1998-11-10T05:29:27.179",
+          "ONTT.1998-11-10T05:32:07.309",
+          "ONTT.1998-11-10T05:34:47.356",
+          "ONTT.1998-11-10T05:40:06.682",
+          "ONTT.1998-11-10T05:46:46.201",
+          "ONTT.1998-11-10T05:49:25.368",
+          "ONTT.1998-11-10T05:50:45.201",
+          "ONTT.1998-11-10T05:52:04.791",
+          "ONTT.1998-11-10T05:56:05.721",
+          "ONTT.1998-11-10T05:58:44.026",
+          "ONTT.1998-11-10T06:05:24.547",
+          "ONTT.1998-11-10T06:06:43.860",
+          "ONTT.1998-11-10T06:10:45.144",
+          "ONTT.1998-11-10T06:13:23.333",
+          "ONTT.1998-11-10T06:18:08.780",
+          "ONTT.1998-11-10T06:20:49.299",
+          "ONTT.1998-11-10T06:24:48.909",
+          "ONTT.1998-11-10T06:27:29.052",
+          "ONTT.1998-11-10T06:28:47.671",
+          "ONTT.1998-11-10T06:31:28.219",
+          "ONTT.1998-11-10T06:36:47.841",
+          "ONTT.1998-11-10T06:42:06.879",
+          "ONTT.1998-11-10T06:43:26.675",
+          "ONTT.1998-11-10T06:44:47.323",
+          "ONTT.1998-11-10T06:51:26.232",
+          "ONTT.1998-11-10T06:56:46.150",
+          "ONTT.1998-11-10T06:58:05.962",
+          "ONTT.1998-11-10T07:02:05.715",
+          "ONTT.1998-11-10T07:07:25.120"
+        ]
+      }
+    ],
+    "assumed_full_side_arcsec": 296.96,
+    "status": "pointing-center screen only; no images measured"
+  },
+  "reference": {
+    "J": {
+      "id": "ADP.2014-12-12T10:41:19.493",
+      "path": "data/raw/sofi_history/ADP.2014-12-12T10-41-19.493_ref.fits",
+      "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A41%3A19.493&CIRCLE=53.18866983298658+-27.812539402767552+0.036",
+      "sha256": "dc922056a7ecf59f347dbb900db9ed2b276da81b1050b702f7574f771ef8322f"
+    },
+    "H": {
+      "id": "ADP.2014-12-12T10:41:19.447",
+      "path": "data/raw/sofi_history/ADP.2014-12-12T10-41-19.447_ref.fits",
+      "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A41%3A19.447&CIRCLE=53.18866983298658+-27.812539402767552+0.036",
+      "sha256": "0ecf9ae551887935e7db827141ea44db4400071bcea996fab4a0fe180401926b"
+    },
+    "Ks": {
+      "id": "ADP.2014-12-12T10:41:18.987",
+      "path": "data/raw/sofi_history/ADP.2014-12-12T10-41-18.987_ref.fits",
+      "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-12-12T10%3A41%3A18.987&CIRCLE=53.18866983298658+-27.812539402767552+0.036",
+      "sha256": "4be4e285141aa14a9b41be276cbe6d5ffc2233b219e8c19a5b622a9713bf81a7"
+    }
+  },
+  "raw": [
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T01:47:23.021",
+        "ra": "53.19583",
+        "dec": "-27.80639",
+        "filter_path": "J,OPEN",
+        "date_obs": "2001-02-06T01:47:23.0322",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T01-47-23.021.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T01:47:23.021",
+        "sha256": "8e0c979b7b9354a609f4f17cb59e1be884f8fad59e000487e7cc2dea63f5b003"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T01:48:33.264",
+        "ra": "53.19583",
+        "dec": "-27.80639",
+        "filter_path": "J,OPEN",
+        "date_obs": "2001-02-06T01:48:33.2383",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T01-48-33.264.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T01:48:33.264",
+        "sha256": "ac770539cc3f6bbf225a7af30ca6113fb797f5a440bc82be3f89d4a7724237a9"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T01:49:43.334",
+        "ra": "53.20503",
+        "dec": "-27.80977",
+        "filter_path": "J,OPEN",
+        "date_obs": "2001-02-06T01:49:43.3437",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T01-49-43.334.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T01:49:43.334",
+        "sha256": "93dfb947d08bd91e91d0026c20021299cb54424c69de33e42026c07eb84b696e"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T01:50:53.837",
+        "ra": "53.18809",
+        "dec": "-27.80671",
+        "filter_path": "J,OPEN",
+        "date_obs": "2001-02-06T01:50:53.8119",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T01-50-53.837.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T01:50:53.837",
+        "sha256": "9f4690e342067424f51f21cde786a7d9a4c402a89b420dc3c4ab8aac86f026b2"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T01:52:04.944",
+        "ra": "53.19957",
+        "dec": "-27.79672",
+        "filter_path": "J,OPEN",
+        "date_obs": "2001-02-06T01:52:04.9237",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T01-52-04.944.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T01:52:04.944",
+        "sha256": "2e1115935e53a42a3973ecd7e02aaf6ccf59177da7cd8fb15f0c2646c9884ad8"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T01:53:15.965",
+        "ra": "53.19957",
+        "dec": "-27.79672",
+        "filter_path": "J,OPEN",
+        "date_obs": "2001-02-06T01:53:15.9875",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T01-53-15.965.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T01:53:15.965",
+        "sha256": "276c45d87dbba9a2e48bc9834e6b19c2d03b05ea8b6c436ee14212914d93ae77"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T01:54:26.381",
+        "ra": "53.19192",
+        "dec": "-27.79753",
+        "filter_path": "J,OPEN",
+        "date_obs": "2001-02-06T01:54:26.3778",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T01-54-26.381.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T01:54:26.381",
+        "sha256": "74b77496211bda7e73a4166cfbc7fe8c98c2693ada9bb91ec6cb42df6d0b187c"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T01:55:37.488",
+        "ra": "53.18809",
+        "dec": "-27.81348",
+        "filter_path": "J,OPEN",
+        "date_obs": "2001-02-06T01:55:37.4994",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T01-55-37.488.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T01:55:37.488",
+        "sha256": "fea0d8efef2c6acc10a8ddd46c179a0709b63ff61ec989ed22bd028ce4884713"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T01:56:48.854",
+        "ra": "53.18609",
+        "dec": "-27.79761",
+        "filter_path": "J,OPEN",
+        "date_obs": "2001-02-06T01:56:48.8845",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T01-56-48.854.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T01:56:48.854",
+        "sha256": "fb56fdaadf9115f01f1b079106ee2538822a6e826b5e07ba0929b780025a2ec2"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T01:57:59.443",
+        "ra": "53.18609",
+        "dec": "-27.79761",
+        "filter_path": "J,OPEN",
+        "date_obs": "2001-02-06T01:57:59.4831",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T01-57-59.443.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T01:57:59.443",
+        "sha256": "1a7cf712fd2a467cc964875ebb15d3f8e80e01f6ddd3d0ce5aeefd95cdec6755"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T01:59:26.707",
+        "ra": "53.19583",
+        "dec": "-27.80639",
+        "filter_path": "KS,OPEN",
+        "date_obs": "2001-02-06T01:59:26.6974",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T01-59-26.707.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T01:59:26.707",
+        "sha256": "6c196df14c3982cb7f62ab3f07c36c2c99778ae4f0d9a04865c09f107f16aa0c"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T02:00:37.555",
+        "ra": "53.19583",
+        "dec": "-27.80639",
+        "filter_path": "KS,OPEN",
+        "date_obs": "2001-02-06T02:00:37.5871",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T02-00-37.555.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T02:00:37.555",
+        "sha256": "1c826e14cd05818655c3e2306cba3781a7fefe04fac05735ee21e336fc574560"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T02:01:48.749",
+        "ra": "53.20366",
+        "dec": "-27.79922",
+        "filter_path": "KS,OPEN",
+        "date_obs": "2001-02-06T02:01:48.7100",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T02-01-48.749.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T02:01:48.749",
+        "sha256": "fd410bdb61aea2de3357614affb4698edb6aa26f191a2626aadb38f7f745b368"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T02:02:59.770",
+        "ra": "53.20366",
+        "dec": "-27.79922",
+        "filter_path": "KS,OPEN",
+        "date_obs": "2001-02-06T02:02:59.7608",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T02-02-59.770.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T02:02:59.770",
+        "sha256": "05e3cf88e8fd9a3baaa26f0d8e4b21533aef2e12e0db2b7a272a52b5c0a9dab0"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T02:04:10.704",
+        "ra": "53.18928",
+        "dec": "-27.80051",
+        "filter_path": "KS,OPEN",
+        "date_obs": "2001-02-06T02:04:10.7328",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T02-04-10.704.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T02:04:10.704",
+        "sha256": "113b8690758616d5ad4492bc9b67e2e3e393442b831290a739af868b67d7ee54"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T02:05:21.725",
+        "ra": "53.18928",
+        "dec": "-27.80051",
+        "filter_path": "KS,OPEN",
+        "date_obs": "2001-02-06T02:05:21.7346",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T02-05-21.725.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T02:05:21.725",
+        "sha256": "a3e6792eb4f11da3d6b1cb616a40e5d91c92a44ca399b2f503a94d579fe53282"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T02:06:31.968",
+        "ra": "53.19174",
+        "dec": "-27.81235",
+        "filter_path": "KS,OPEN",
+        "date_obs": "2001-02-06T02:06:31.9566",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T02-06-31.968.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T02:06:31.968",
+        "sha256": "1006d499810b6a7fe021090d025c11b58ec8e73802183459ac4c7bc5d74de78f"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T02:07:43.075",
+        "ra": "53.18591",
+        "dec": "-27.81066",
+        "filter_path": "KS,OPEN",
+        "date_obs": "2001-02-06T02:07:43.0792",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T02-07-43.075.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T02:07:43.075",
+        "sha256": "0be7f21c399f739d8430a57f9186869528e905f66c9141ae39c42605bb70dffc"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T02:08:53.664",
+        "ra": "53.18591",
+        "dec": "-27.81066",
+        "filter_path": "KS,OPEN",
+        "date_obs": "2001-02-06T02:08:53.6505",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T02-08-53.664.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T02:08:53.664",
+        "sha256": "ec95ef02f6ca705b0e67539bb0849e0c6ef7a30afd37c533e3fa706dfcab060a"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.2001-02-06T02:10:04.685",
+        "ra": "53.18955",
+        "dec": "-27.80558",
+        "filter_path": "KS,OPEN",
+        "date_obs": "2001-02-06T02:10:04.6924",
+        "exposure": "10.0",
+        "prog_id": "164.O-0561(B)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "CAL2C_2_1"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.2001-02-06T02-10-04.685.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.2001-02-06T02:10:04.685",
+        "sha256": "8701c92b8a933a906ca241b15c5f4a9aae50ddb404755467e1d1c8983090c91e"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:26:33.907",
+        "ra": "53.16066",
+        "dec": "-27.8472",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-26-33.907.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:26:33.907",
+        "sha256": "568d2d3b585ccaaa2c5b2a89d774314521408f05812177a46a5fbca106bb7a02"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:27:58.319",
+        "ra": "53.16376",
+        "dec": "-27.85144",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-27-58.319.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:27:58.319",
+        "sha256": "59fd3b18f761f770b945a51521683d843ed0b656dc42f74b901213148f8a073c"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:29:18.106",
+        "ra": "53.15577",
+        "dec": "-27.84095",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-29-18.106.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:29:18.106",
+        "sha256": "439ba5351efae634a76f715aa72de87116677ac09b1e45cc45027b1381b8c097"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:30:38.909",
+        "ra": "53.16101",
+        "dec": "-27.844",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-30-38.909.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:30:38.909",
+        "sha256": "babe272a0bea761bcc5a7b5c0f7cbb9dbb45d5e96004056a70c79126cfc40ed1"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:31:58.056",
+        "ra": "53.1589",
+        "dec": "-27.85123",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-31-58.056.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:31:58.056",
+        "sha256": "c779af03a4dad127185ff863d3da4f427b04e55bf682f11ab111ebdfb9ffd45f"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:33:18.833",
+        "ra": "53.15626",
+        "dec": "-27.84727",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-33-18.833.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:33:18.833",
+        "sha256": "356506ddbfe81a263480b4daf0df292c33efdaf992328d0bcf12cd41385ecc3f"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:34:38.819",
+        "ra": "53.16614",
+        "dec": "-27.8482",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-34-38.819.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:34:38.819",
+        "sha256": "d4ffdc593ee168b10a71d37f804b95cf1900f1aebc65c08a040f60018934e78c"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:35:59.365",
+        "ra": "53.16548",
+        "dec": "-27.84372",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-35-59.365.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:35:59.365",
+        "sha256": "f791e7e2b839adcc012167dad59321629462b715ac2b04760764725de257f6c5"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:37:18.452",
+        "ra": "53.15401",
+        "dec": "-27.85256",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-37-18.452.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:37:18.452",
+        "sha256": "7ba7cad38e7e6fc4f73c369b9c1255b686276c9a4f2cb5674e059da30f8e1093"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:38:37.583",
+        "ra": "53.15498",
+        "dec": "-27.84409",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-38-37.583.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:38:37.583",
+        "sha256": "94d3f0fb930429da40b91926a9ce1d0efca488062af380dd59179cacbb67f523"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:39:57.455",
+        "ra": "53.16755",
+        "dec": "-27.85266",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-39-57.455.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:39:57.455",
+        "sha256": "f57d585c6811750218b884eeaf7896f6c3f0f07e04c765767926dfd36f127399"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:41:18.819",
+        "ra": "53.16148",
+        "dec": "-27.84783",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-41-18.819.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:41:18.819",
+        "sha256": "78e6a0917b3928aa5479505f0c14aef8792832404d358dd84e039b57439a84b8"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:42:38.140",
+        "ra": "53.16328",
+        "dec": "-27.85247",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-42-38.140.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:42:38.140",
+        "sha256": "ad11551766c370e0d28b127c5365ec172464eb2678204b2dc2f9c29405f1d30b"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:43:58.919",
+        "ra": "53.1579",
+        "dec": "-27.84194",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-43-58.919.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:43:58.919",
+        "sha256": "8f2775a9c984c73314144206f4d8bba512ff66f7034ee0cf0862f12ac3d03a78"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:45:17.345",
+        "ra": "53.1621",
+        "dec": "-27.84174",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-45-17.345.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:45:17.345",
+        "sha256": "bdfbb5ce0cae5fc1e22e3c374eaf7f3e9fe8cd3de9c5d0b9d20e26f23b4dd55a"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:46:37.798",
+        "ra": "53.1541",
+        "dec": "-27.84101",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-46-37.798.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:46:37.798",
+        "sha256": "f6db9ed94ec0d6471fe51e39b84af4de0984408ea606fd7cc62e9b189f3c7bde"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:47:57.379",
+        "ra": "53.15699",
+        "dec": "-27.84997",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-47-57.379.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:47:57.379",
+        "sha256": "4295d738d6e320100d913ce2331cfd8e1978744402553bfe9f0c6cbdb5c7f0a9"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:49:17.598",
+        "ra": "53.16763",
+        "dec": "-27.84818",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-49-17.598.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:49:17.598",
+        "sha256": "4aac580df3f1f0af114f06ec601c17e9a3f43f2958ea0d2bd98abed7c284ac1c"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:50:37.191",
+        "ra": "53.16584",
+        "dec": "-27.84217",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-50-37.191.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:50:37.191",
+        "sha256": "89513c09456e70122423a73290bac343ec348a9ab8189eaa2c92a7eaa34e99fd"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:51:57.552",
+        "ra": "53.16411",
+        "dec": "-27.84554",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-51-57.552.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:51:57.552",
+        "sha256": "9dea42f64516476ce7179224eb148710759def6db9d4f1b9f751b626a9e75f2b"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:53:16.836",
+        "ra": "53.15524",
+        "dec": "-27.84699",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-53-16.836.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:53:16.836",
+        "sha256": "c7ff0f589aeb457e030e0b62b74a173fa5049d4922c51c786edd260f8094c6c2"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:54:37.285",
+        "ra": "53.15972",
+        "dec": "-27.84511",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-54-37.285.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:54:37.285",
+        "sha256": "4d651bebff2263539e2a1a23253b9a082e3fa670920829bb11c8706a2b6b3023"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:55:57.321",
+        "ra": "53.16702",
+        "dec": "-27.85175",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-55-57.321.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:55:57.321",
+        "sha256": "43b722e6ea65b4edef513480a9ec91d31783c4bf1ddf00de7b0d3adeae1eb3a7"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:57:16.620",
+        "ra": "53.16173",
+        "dec": "-27.85245",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-57-16.620.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:57:16.620",
+        "sha256": "6391d9fc4f1368aeb6cdb9b96dde32ab78fbfe3040522f6aabd3c452372c6897"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:58:36.430",
+        "ra": "53.1632",
+        "dec": "-27.84929",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-58-36.430.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:58:36.430",
+        "sha256": "2b57f5091e9554ff68d52f9af46b4ed8da71640d6e22fe1a01bab06be4785414"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T08:59:56.415",
+        "ra": "53.15835",
+        "dec": "-27.85321",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T08-59-56.415.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T08:59:56.415",
+        "sha256": "9b4a441d97e59eb395754bb7c8d8c7d7ccfc12aa552343c3f8329ebdfe4511bb"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:01:16.721",
+        "ra": "53.15529",
+        "dec": "-27.84129",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-01-16.721.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:01:16.721",
+        "sha256": "9cf5cc70775b9efb0e18d4841b44b4155cc36bb6a996b91e575efc65fb157630"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:02:36.700",
+        "ra": "53.16209",
+        "dec": "-27.84101",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-02-36.700.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:02:36.700",
+        "sha256": "97d07962108c854e357a19e2087a4ce5415a6b94ff8b4e6e5c011d7080253856"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:03:56.919",
+        "ra": "53.15936",
+        "dec": "-27.84861",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-03-56.919.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:03:56.919",
+        "sha256": "0f50c05b49d88310685f5f8ea56a3af10c390fa41b5b9b1ea0b5b4846bd9414f"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:05:16.429",
+        "ra": "53.15442",
+        "dec": "-27.85272",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-05-16.429.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:05:16.429",
+        "sha256": "9bfacfc97f5368d80b3fd21dc1a3f57d0b4918062b79e6392aba9575c377b043"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:06:36.486",
+        "ra": "53.16682",
+        "dec": "-27.84621",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-06-36.486.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:06:36.486",
+        "sha256": "8ebc4c45ba2d551ad781ca521192832a8ddcbf9ef47680ed961878845f424384"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:07:55.899",
+        "ra": "53.15608",
+        "dec": "-27.84477",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-07-55.899.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:07:55.899",
+        "sha256": "946cb5bbb50ea1ec110708d19a591456a279b60782be7b0ed7fb2e4a0f07a073"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:09:16.085",
+        "ra": "53.16127",
+        "dec": "-27.84528",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-09-16.085.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:09:16.085",
+        "sha256": "22d7b50b7d3b8b38888116eb900a3b3626d2cac77dc562226e50c592e0adc29d"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:10:36.257",
+        "ra": "53.16613",
+        "dec": "-27.85135",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-10-36.257.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:10:36.257",
+        "sha256": "a9e0ae5438505205f816d0259ea5744a042984984fbc95fbaf794a0adbfb80ce"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:11:55.036",
+        "ra": "53.15409",
+        "dec": "-27.8485",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-11-55.036.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:11:55.036",
+        "sha256": "0fee7b53153d671ea51df158a9e50c9557c09aad2d8e780a0c93204f1f237ec3"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:13:15.915",
+        "ra": "53.1589",
+        "dec": "-27.84233",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-13-15.915.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:13:15.915",
+        "sha256": "b642dc0f3a70f0a8c49056984ae3fc2577f2a18b70d8f581736af51d97f5dead"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:14:35.505",
+        "ra": "53.16553",
+        "dec": "-27.84247",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-14-35.505.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:14:35.505",
+        "sha256": "743ecfec44e7568e61c2ed7563f71fdf963ab84721358e55fe0c9952aac03066"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:15:55.462",
+        "ra": "53.15978",
+        "dec": "-27.85313",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-15-55.462.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:15:55.462",
+        "sha256": "1678898555a880bf5cac804ccdd4cb598fd22c17e87e861a47ae11875fd7c526"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:17:15.774",
+        "ra": "53.16334",
+        "dec": "-27.84814",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-17-15.774.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:17:15.774",
+        "sha256": "a0f33a62ad968bcffc964fc7abdf6db0939ad825bd3c6e8a6ac02c6b9caea8f8"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:18:35.246",
+        "ra": "53.15832",
+        "dec": "-27.84931",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-18-35.246.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:18:35.246",
+        "sha256": "485429de10c885664ac3652ee215bc5fe1c322ac8a1a9bf5eb7a0284328ed676"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:19:55.014",
+        "ra": "53.15379",
+        "dec": "-27.85296",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-19-55.014.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:19:55.014",
+        "sha256": "2537f6ef1ba6e6a26423341fb7340fb90d6c0291c5785d195a0b90ea8be2d99e"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:21:14.537",
+        "ra": "53.16715",
+        "dec": "-27.84669",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-21-14.537.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:21:14.537",
+        "sha256": "67b3fd881fc099b654d2c3d9fd09606c55e5b773439306c77b78ee1cadc9a23f"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:22:34.064",
+        "ra": "53.15429",
+        "dec": "-27.84526",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-22-34.064.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:22:34.064",
+        "sha256": "f0021b6809dc2490084496033ef17cda1c65729763acaebaf369d30b5001b102"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:23:54.930",
+        "ra": "53.16238",
+        "dec": "-27.84496",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-23-54.930.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:23:54.930",
+        "sha256": "0c0dbc13023500611d5c81262fdc612bd679ba0f33ae2d280d776e095cde857f"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:25:14.945",
+        "ra": "53.16557",
+        "dec": "-27.85142",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-25-14.945.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:25:14.945",
+        "sha256": "44efa0a8e31b3681f7a17aa16655c5ed8a66e777a5392baa5cd9521c336574f2"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:26:34.853",
+        "ra": "53.15466",
+        "dec": "-27.84912",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-26-34.853.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:26:34.853",
+        "sha256": "7aa06384f5b8fe19e447df4f713c9e385f294e75d85d369d03568cec8c1f351f"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:27:53.940",
+        "ra": "53.15593",
+        "dec": "-27.84172",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-27-53.940.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:27:53.940",
+        "sha256": "eb3e9ea18b9b05cf636f2879ff254989abf61711c74685ad4589bdd635b458a6"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:29:14.192",
+        "ra": "53.16564",
+        "dec": "-27.84303",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-29-14.192.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:29:14.192",
+        "sha256": "976d377c1ed00c87e55e5166bb5d9cbf317619a8cacb289ff3786af9896f2dcd"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:30:45.738",
+        "ra": "53.15804",
+        "dec": "-27.84489",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-30-45.738.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:30:45.738",
+        "sha256": "3856b408a33def607483d1d48e736abb917e8454c9e3dddacec0d32b1582b2d8"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:32:05.364",
+        "ra": "53.16208",
+        "dec": "-27.84154",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-32-05.364.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:32:05.364",
+        "sha256": "0e75383fe29c6d2fbb1614e576531683e2bc1c7fbb105dabf6572374dd64fc34"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:33:25.341",
+        "ra": "53.15956",
+        "dec": "-27.84795",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-33-25.341.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:33:25.341",
+        "sha256": "30cbf1e04d9a3a78f4361e3251003de7165c2712dd4542f5be5b892913ba02e4"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:34:44.991",
+        "ra": "53.16089",
+        "dec": "-27.85255",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-34-44.991.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:34:44.991",
+        "sha256": "106e5a7978a05ad16faa7b2aad67c414aa63912805495895a9b43d7992b45acb"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:36:05.212",
+        "ra": "53.16538",
+        "dec": "-27.84695",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-36-05.212.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:36:05.212",
+        "sha256": "6ffeffccbff6a941542b8b380606c487f1f1b67ad19ea695b28ae68096787c94"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:37:24.952",
+        "ra": "53.15378",
+        "dec": "-27.85323",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-37-24.952.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:37:24.952",
+        "sha256": "c77fdbec40fa70befad92b4b201449185400a3fd1f6b1fd5c8ea5d411cf8e56b"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:38:45.189",
+        "ra": "53.1543",
+        "dec": "-27.8454",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-38-45.189.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:38:45.189",
+        "sha256": "b1994f4bdc31f56342f141adf9da9f4faf0b667008868cb2ba9be512831e6917"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:40:05.512",
+        "ra": "53.16574",
+        "dec": "-27.85053",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-40-05.512.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:40:05.512",
+        "sha256": "b225d5f7ccc96c4e3f8f1c4e1908824459d2a4280ff26b258d570b49d5a7972c"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:41:24.920",
+        "ra": "53.15774",
+        "dec": "-27.851",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-41-24.920.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:41:24.920",
+        "sha256": "f4d9cd1483bd4355a6b9006fb01c762577f6b40af862901c075783594158c54c"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:42:44.630",
+        "ra": "53.1615",
+        "dec": "-27.84539",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-42-44.630.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:42:44.630",
+        "sha256": "5d0b4104c3a0889ae3fa1f8e240d83007112763a7ca69a30c471100641d8ca48"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:44:04.539",
+        "ra": "53.16747",
+        "dec": "-27.85327",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-44-04.539.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:44:04.539",
+        "sha256": "45ce0c8b3edf692537fe95ac0d643c7f4615110fe60395c421024b0ad5262e22"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-08-04T09:45:24.552",
+        "ra": "53.16651",
+        "dec": "-27.84154",
+        "filter_path": "H,OPEN",
+        "date_obs": "",
+        "exposure": "60.0",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "OTHER",
+        "target": "SOFI_AXAF4"
+      },
+      "image": {
+        "path": "data/raw/sofi_history/ONTT.1998-08-04T09-45-24.552.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-08-04T09:45:24.552",
+        "sha256": "e80f160e03497cd430073321e55efe6ff67b836afc9eaf02d3c17d7375d3e494"
+      }
+    }
+  ]
+}
