@@ -47,6 +47,7 @@ KEYS = (
     "isaac_ks_same_night",
     "vimos_history",
     "sofi_history",
+    "askap",
 )
 
 
@@ -199,6 +200,10 @@ def collect(data, hashes):
             row["first_utc"] for row in data["lco_r_history"]["epochs"]
             if "2026-10-01" <= row["first_utc"] < "2026-11-27"
         ),
+        "ASKAP footprints · sign-in required": day_list(
+            r["archive_utc_range"][0]
+            for r in data["askap"]["event_archive"]["calibrated_restored_stokes_i_products"]
+        ),
         "DECam covers target · unreleased": data["decam_2026_coverage"][
             "containing_observation_dates_utc"
         ],
@@ -236,7 +241,7 @@ def write_timeline(history, recent):
     axes[0].invert_yaxis()
     style = (
         ("o", "#17687c"), ("p", "#216382"), ("d", "#ac593d"), ("|", "#317344"), ("s", "#365990"),
-        ("D", "#9f522c"), ("^", "#6d597c"), ("v", "#735784"), ("x", "#585858"),
+        ("P", "#46667d"), ("D", "#9f522c"), ("^", "#6d597c"), ("v", "#735784"), ("x", "#585858"),
     )
     for y, ((_, values), (mark, color)) in enumerate(zip(recent.items(), style, strict=True)):
         axes[1].scatter(
@@ -290,6 +295,7 @@ def main():
             "The VLT ISAAC markers are dates of usable nightly J or Ks flux measurements. "
             "The VLT VIMOS markers are dates with usable calibrated optical apertures. "
             "The NTT SOFI markers are dates with usable registered near-infrared apertures. "
+            "ASKAP markers use released Stokes I product footprints with unmeasured sensitivity. "
             "The VLA row uses the dated FITS headers; the 1990s NVSS mosaic has no local observing date. "
             "The 2026 lower panel includes "
             "MAXI scan days as well as public metadata for unreleased DECam images, nearby "

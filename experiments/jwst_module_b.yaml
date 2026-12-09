@@ -1,7 +1,7 @@
 experiment: goods-s-nircam-module-b-epoch-search
 status: executed
 date: 2026-11-23
-last_execution: 2026-12-09
+last_execution: 2026-12-10
 prior_snapshot: 2c83389
 commands:
   - python scripts/search_jwst_module_b.py
@@ -94,6 +94,7 @@ commands:
   - python scripts/measure_jades_103607_vimos.py
   - python scripts/download_jades_103607_sofi.py
   - python scripts/measure_jades_103607_sofi.py
+  - python scripts/measure_jades_103607_askap.py
   - python scripts/plot_jades_103607_cross_survey_timeline.py
 inputs:
   older_visits: [jw08060001001, jw08060002001]
@@ -151,6 +152,7 @@ limitations:
   - The Gemini queries use CADC public geometry and observing dates. The archive control checks metadata ingestion without establishing completeness for all programs.
   - The 2002 VIMOS imaging has nominal coverage at a detector edge. Calibrated VIMOS apertures use local sky controls and omit PSF matching and confidence maps. The GOODS coadds blend optical emission within ground-based seeing.
   - The SOFI flux scale uses field sources in the ISAAC reference images. Separate dark, flat, illumination and bad-pixel calibrations are omitted. The point-source trials constrain the observed registered coadd.
+  - Correlated RACS-low cutouts provide one historical radio constraint. CASDA 2026 image access requires authentication. The initial AS331 source catalogue does not provide forced photometry at arbitrary positions.
 outputs:
   - reports/jwst_module_b.md
   - results/jwst_cross_detector/module_b_products.json
@@ -246,5 +248,6 @@ outputs:
   - results/jwst_cross_detector/module_b_001_vimos_history.json
   - results/jwst_cross_detector/module_b_001_sofi_products.json
   - results/jwst_cross_detector/module_b_001_sofi_history.json
+  - results/jwst_cross_detector/module_b_001_askap.json
   - results/jwst_cross_detector/module_b_001_cross_survey_timeline.json
   - figures/jwst_cross_detector/module_b_*

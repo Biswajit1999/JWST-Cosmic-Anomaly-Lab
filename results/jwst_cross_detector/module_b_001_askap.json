@@ -1,0 +1,487 @@
+{
+  "executed_utc": "2026-12-09T18:59:42.421827+00:00",
+  "script_sha256": "58d4b2e46a37a2243cf4cfbfb98e56cd7f8e6e3ec0263ee5134b9640e7b78cc3",
+  "source_sha256": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
+  "vla_inventory_sha256": "20b3b7070abb8163a01090ebc057ef9e16b170ccd5a94444093562af52cb3893",
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "neighboring_position_separation_arcsec": 1.536822372003027,
+  "historical_listing": {
+    "path": "data/raw/metadata/module_b_001_askap_racs.vot",
+    "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/sia/v2query?POS=CIRCLE+53.188669833+-27.812539403+0.04&COLLECTION=RACS&MAXREC=100",
+    "sha256": "2f97e1828084db006054840231a372f9dba0af1b076fcfe53810b2d9392b1cee"
+  },
+  "historical_measurements": [
+    {
+      "name": "RACS-DR1_0317-31A",
+      "target_signed_flux_ujy": -51.65206445626355,
+      "local_error_ujy": 355.99195905809484,
+      "residual_score": -0.14509334590850795,
+      "neighbor_signed_flux_ujy": -18.713005562573052,
+      "neighbor_beam_fwhm_ratio": 0.06147289488008894,
+      "frequency_ghz": 0.887491,
+      "restoring_beam_arcsec": [
+        24.99999999999984,
+        24.99999999999984
+      ],
+      "restoring_beam_pa_deg": 0.0,
+      "control_count": 239,
+      "beam_fit_scatter_ujy": 285.31650343977196,
+      "published_rms_ujy_beam": null,
+      "inner_control_count": 75,
+      "inner_beam_fit_scatter_ujy": 355.99195905809484,
+      "five_scatter_depth_ujy": 1779.9597952904742,
+      "recovery_90pct_5scatter_ujy": 2200.647278976748,
+      "flux_increment_to_cross_5scatter_on_target_ujy": 1831.6118597467378,
+      "fits_start_utc": null,
+      "fits_end_utc": null,
+      "science": {
+        "path": "data/raw/cross_detector/askap/RACS-DR1_0317-31A.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=casda%3ARACS%2FRACS-DR1_0317-31A.fits&CIRCLE=53.188669833+-27.812539403+0.11",
+        "sha256": "0204c1b928fc4faf3743700b16929dc1165db86e4557e5a316047cff112c96d4"
+      },
+      "rms": null,
+      "archive_mjd_range": [
+        null,
+        null
+      ],
+      "fits_creation_date": "2020-10-16T23:25:10",
+      "footprint": "Polygon ICRS 54.81189782328265 -26.44849034035765 55.3970289349174 -36.09634672583179 43.43350356508261 -36.09634672583181 44.01863467671737 -26.44849034035765"
+    },
+    {
+      "name": "RACS-DR1_0337-25A",
+      "target_signed_flux_ujy": -49.355727215411406,
+      "local_error_ujy": 360.2957406096409,
+      "residual_score": -0.1369867074528794,
+      "neighbor_signed_flux_ujy": -17.506016503826594,
+      "neighbor_beam_fwhm_ratio": 0.06147289488008894,
+      "frequency_ghz": 0.887491,
+      "restoring_beam_arcsec": [
+        24.99999999999984,
+        24.99999999999984
+      ],
+      "restoring_beam_pa_deg": 0.0,
+      "control_count": 239,
+      "beam_fit_scatter_ujy": 284.41086365434217,
+      "published_rms_ujy_beam": null,
+      "inner_control_count": 75,
+      "inner_beam_fit_scatter_ujy": 360.2957406096409,
+      "five_scatter_depth_ujy": 1801.4787030482046,
+      "recovery_90pct_5scatter_ujy": 2224.4491664666907,
+      "flux_increment_to_cross_5scatter_on_target_ujy": 1850.834430263616,
+      "fits_start_utc": null,
+      "fits_end_utc": null,
+      "science": {
+        "path": "data/raw/cross_detector/askap/RACS-DR1_0337-25A.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=casda%3ARACS%2FRACS-DR1_0337-25A.fits&CIRCLE=53.188669833+-27.812539403+0.11",
+        "sha256": "70ca783af75f59d26636f8f1a366e01e07f20fb191c7444cadaa89be4c96633b"
+      },
+      "rms": null,
+      "archive_mjd_range": [
+        null,
+        null
+      ],
+      "fits_creation_date": "2020-10-16T21:51:07",
+      "footprint": "Polygon ICRS 59.471217849132344 -20.231151496338498 59.89237414487639 -29.850910080795387 48.78885835512358 -29.850910080795387 49.21001465086764 -20.231151496338498"
+    },
+    {
+      "name": "RACS-DR1_0345-31A",
+      "target_signed_flux_ujy": -46.30375377758736,
+      "local_error_ujy": 363.3350824154015,
+      "residual_score": -0.12744091065956636,
+      "neighbor_signed_flux_ujy": -19.435290108236103,
+      "neighbor_beam_fwhm_ratio": 0.06147289488008894,
+      "frequency_ghz": 0.887491,
+      "restoring_beam_arcsec": [
+        24.99999999999984,
+        24.99999999999984
+      ],
+      "restoring_beam_pa_deg": 0.0,
+      "control_count": 239,
+      "beam_fit_scatter_ujy": 281.39118254344055,
+      "published_rms_ujy_beam": null,
+      "inner_control_count": 75,
+      "inner_beam_fit_scatter_ujy": 363.3350824154015,
+      "five_scatter_depth_ujy": 1816.6754120770074,
+      "recovery_90pct_5scatter_ujy": 2241.932367812218,
+      "flux_increment_to_cross_5scatter_on_target_ujy": 1862.9791658545948,
+      "fits_start_utc": null,
+      "fits_end_utc": null,
+      "science": {
+        "path": "data/raw/cross_detector/askap/RACS-DR1_0345-31A.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=casda%3ARACS%2FRACS-DR1_0345-31A.fits&CIRCLE=53.188669833+-27.812539403+0.11",
+        "sha256": "bc5c3c22aca571d9ed41d7e1111972e0882bf22deaff8048efa04d19b4df4bdf"
+      },
+      "rms": null,
+      "archive_mjd_range": [
+        null,
+        null
+      ],
+      "fits_creation_date": "2020-10-16T22:46:25",
+      "footprint": "Polygon ICRS 61.87072698995266 -26.44849034035765 62.45585810158741 -36.09634672583179 50.49233273175263 -36.09634672583181 51.07746384338734 -26.44849034035765"
+    }
+  ],
+  "historical_stamp_correlations": [
+    {
+      "first": "RACS-DR1_0317-31A",
+      "second": "RACS-DR1_0337-25A",
+      "common_pixels": 44521,
+      "pearson_r": 0.9999779736615029
+    },
+    {
+      "first": "RACS-DR1_0317-31A",
+      "second": "RACS-DR1_0345-31A",
+      "common_pixels": 44521,
+      "pearson_r": 0.999969708317415
+    },
+    {
+      "first": "RACS-DR1_0337-25A",
+      "second": "RACS-DR1_0345-31A",
+      "common_pixels": 44521,
+      "pearson_r": 0.9999712548900629
+    }
+  ],
+  "initial_as331_catalogue": {
+    "script_sha256": "9973533252b06cc514d611b0061d8c81e16d1a90a79d25162216310ad8ba2127",
+    "archive_record": {
+      "path": "data/raw/metadata/module_b_001_as331_initial.json",
+      "url": "https://zenodo.org/api/records/23224747",
+      "sha256": "7e3cb7b4543c519177b7af1d043e343980c7a0a4c9259faff7e362ccb6fbaec1"
+    },
+    "zip_directory": {
+      "path": "data/raw/cross_detector/askap/as331/zip_directory_1097946772_1097950867.bin",
+      "url": "https://zenodo.org/records/23224747/files/pipeline-runs.zip",
+      "sha256": "a56e14639246add82b692ce8438244ad6317f1eb2b3a5e4b0b0ceee4531613e2",
+      "byte_range_inclusive": [
+        1097946772,
+        1097950867
+      ]
+    },
+    "publisher_whole_archive_checksum": "md5:4a08fe346217f4b226e8fd3c41054448",
+    "members": [
+      {
+        "name": "pipeline-runs/casda-as331-filtered/images.parquet",
+        "header": {
+          "path": "data/raw/cross_detector/askap/as331/images.parquet_header_169600390_169600419.bin",
+          "url": "https://zenodo.org/records/23224747/files/pipeline-runs.zip",
+          "sha256": "26abef353d4f47546bf7ccd58190d9fc0ea90ecb44073493e4849b333f603249",
+          "byte_range_inclusive": [
+            169600390,
+            169600419
+          ]
+        },
+        "compressed_data": {
+          "path": "data/raw/cross_detector/askap/as331/images.parquet_169600497_169610351.bin",
+          "url": "https://zenodo.org/records/23224747/files/pipeline-runs.zip",
+          "sha256": "9bc6c1747e8647543b80818200f937607c5252797d079e58f44c776c09570366",
+          "byte_range_inclusive": [
+            169600497,
+            169610351
+          ]
+        },
+        "archive_crc32": "308f2da4",
+        "uncompressed_bytes": 28187
+      },
+      {
+        "name": "pipeline-runs/casda-as331-filtered/sources.parquet",
+        "header": {
+          "path": "data/raw/cross_detector/askap/as331/sources.parquet_header_165_194.bin",
+          "url": "https://zenodo.org/records/23224747/files/pipeline-runs.zip",
+          "sha256": "c19220bbdb2f39389b8135b77861626e6a70ef8ee94a0a85080d11bd4516002a",
+          "byte_range_inclusive": [
+            165,
+            194
+          ]
+        },
+        "compressed_data": {
+          "path": "data/raw/cross_detector/askap/as331/sources.parquet_273_20061670.bin",
+          "url": "https://zenodo.org/records/23224747/files/pipeline-runs.zip",
+          "sha256": "4c5755adcf8f1393a426af1a69a6a2813e814665a91487dc6120784c8de438b0",
+          "byte_range_inclusive": [
+            273,
+            20061670
+          ]
+        },
+        "archive_crc32": "6a4037cb",
+        "uncompressed_bytes": 22122878
+      }
+    ],
+    "ecdfs_images": [
+      {
+        "filename": "image.i.ECDFS.SB83866.cont.taylor.0.restored.conv.filtered.fits",
+        "start_utc": "2026-04-19T07:48:03.500000+00:00",
+        "field_median_image_rms_ujy_per_beam": 58.930811064783484,
+        "beam_arcsec": [
+          18.0,
+          12.399999999999984
+        ]
+      },
+      {
+        "filename": "image.i.ECDFS.SB84127.cont.taylor.0.restored.conv.filtered.fits",
+        "start_utc": "2026-05-02T05:45:26.500000+00:00",
+        "field_median_image_rms_ujy_per_beam": 56.13804387394339,
+        "beam_arcsec": [
+          12.799999999999981,
+          10.299999999999995
+        ]
+      },
+      {
+        "filename": "image.i.ECDFS.SB84627.cont.taylor.0.restored.conv.filtered.fits",
+        "start_utc": "2026-05-21T05:39:22.800000+00:00",
+        "field_median_image_rms_ujy_per_beam": 59.78739136480726,
+        "beam_arcsec": [
+          18.0,
+          12.499999999999991
+        ]
+      },
+      {
+        "filename": "image.i.ECDFS.SB85629.cont.taylor.0.restored.conv.filtered.fits",
+        "start_utc": "2026-06-14T22:22:56.700000+00:00",
+        "field_median_image_rms_ujy_per_beam": 51.43976159160957,
+        "beam_arcsec": [
+          13.299999999999983,
+          10.50000000000001
+        ]
+      },
+      {
+        "filename": "image.i.ECDFS.SB86990.cont.taylor.0.restored.conv.filtered.fits",
+        "start_utc": "2026-07-26T22:45:14.500000+00:00",
+        "field_median_image_rms_ujy_per_beam": 51.33077138452791,
+        "beam_arcsec": [
+          14.600000000000014,
+          11.800000000000008
+        ]
+      },
+      {
+        "filename": "image.i.ECDFS.SB87344.cont.taylor.0.restored.conv.filtered.fits",
+        "start_utc": "2026-08-07T22:05:14.500000+00:00",
+        "field_median_image_rms_ujy_per_beam": 47.433117288164794,
+        "beam_arcsec": [
+          12.300000000000011,
+          10.50000000000001
+        ]
+      },
+      {
+        "filename": "image.i.ECDFS.SB87643.cont.taylor.0.restored.conv.filtered.fits",
+        "start_utc": "2026-08-19T21:06:53.300000+00:00",
+        "field_median_image_rms_ujy_per_beam": 48.38821041630581,
+        "beam_arcsec": [
+          11.999999999999988,
+          10.299999999999995
+        ]
+      },
+      {
+        "filename": "image.i.ECDFS.SB87949.cont.taylor.0.restored.conv.filtered.fits",
+        "start_utc": "2026-09-01T20:24:47.200000+00:00",
+        "field_median_image_rms_ujy_per_beam": 50.69651160738431,
+        "beam_arcsec": [
+          11.900000000000015,
+          10.100000000000016
+        ]
+      },
+      {
+        "filename": "image.i.ECDFS.SB88302.cont.taylor.0.restored.conv.filtered.fits",
+        "start_utc": "2026-09-13T20:00:55.100000+00:00",
+        "field_median_image_rms_ujy_per_beam": 49.729220336303115,
+        "beam_arcsec": [
+          12.399999999999984,
+          10.299999999999995
+        ]
+      }
+    ],
+    "catalogue_rows": 132919,
+    "closest_sources": [
+      {
+        "id": 100812,
+        "position_icrs_deg": [
+          53.20240049401451,
+          -27.826289680917686
+        ],
+        "separation_arcsec": 66.0420821753173,
+        "total_measurements": 9,
+        "sourcefinder_detections": 3
+      },
+      {
+        "id": 100645,
+        "position_icrs_deg": [
+          53.187172242083456,
+          -27.790921247945956
+        ],
+        "separation_arcsec": 77.97133774007403,
+        "total_measurements": 9,
+        "sourcefinder_detections": 4
+      },
+      {
+        "id": 94576,
+        "position_icrs_deg": [
+          53.15724840423468,
+          -27.833489471816257
+        ],
+        "separation_arcsec": 125.28459619174991,
+        "total_measurements": 9,
+        "sourcefinder_detections": 9
+      },
+      {
+        "id": 87712,
+        "position_icrs_deg": [
+          53.18403241589137,
+          -27.861806860729068
+        ],
+        "separation_arcsec": 177.97617582766458,
+        "total_measurements": 9,
+        "sourcefinder_detections": 9
+      },
+      {
+        "id": 103642,
+        "position_icrs_deg": [
+          53.155507,
+          -27.858327
+        ],
+        "separation_arcsec": 195.74525086115358,
+        "total_measurements": 9,
+        "sourcefinder_detections": 1
+      }
+    ],
+    "sources_within_25_arcsec": 0,
+    "point_source_limit_ujy": null,
+    "scope": "The initial public pipeline run ends before the NIRCam event. Source matching uses the published source positions. The image-table RMS is field-wide. An empty match does not supply a forced measurement at the target."
+  },
+  "event_archive": {
+    "archive_listing": {
+      "path": "data/raw/metadata/module_b_001_askap_event.vot",
+      "url": "https://casda.csiro.au/casda_vo_tools/sia2/query?POS=CIRCLE+53.18866983298658+-27.812539402767552+0.0003&TIME=61314.0+61375.0&MAXREC=500",
+      "sha256": "3ea747fc13cd80f375df930ac3781c9a6a2369de96eb82c9633438ce1077d2d3"
+    },
+    "window_utc": [
+      "2026-10-01",
+      "2026-12-01"
+    ],
+    "jwst_windows_sha256": "f26fa52acae75a132f08950c4c2d6fc52cb28f249b5d60ca8da0b954d1b273ce",
+    "rows_per_collection": {
+      "Radio monitoring of the Rubin Deep Drilling Fields": 31,
+      "ASKAP Calibrators": 93,
+      "VAST": 40
+    },
+    "calibrated_restored_stokes_i_products": [
+      {
+        "product_id": "cube-652897",
+        "observation_id": "ASKAP-89499",
+        "survey": "VAST",
+        "filename": "image.i.VAST_0317-31.SB89499.cont.taylor.0.restored.conv.fits",
+        "archive_utc_range": [
+          "2026-10-21T18:47:40.000",
+          "2026-10-21T18:59:56.000"
+        ],
+        "published_release": "2026-11-11T06:23:15.836Z",
+        "nominal_resolution_arcsec": 16.400000000000016,
+        "archive_reference_frequency_mhz": 887.4910004999999,
+        "footprint": "POLYGON ICRS 54.496366805308 -35.506843106138 44.246844119546 -35.50378987383 44.690659625981 -27.075517273176 54.059423573451 -27.078308771139",
+        "days_after_last_october_jwst_integration": 11.69097266204335,
+        "days_before_first_november_jwst_integration": 33.97241550925537,
+        "pixel_value": null,
+        "point_source_limit_ujy": null,
+        "access": {
+          "public_datalink": {
+            "path": "data/raw/metadata/module_b_001_askap_cube-652897.vot",
+            "url": "https://casda.csiro.au/casda_vo_tools/datalink/links?ID=cube-652897",
+            "sha256": "83d4e34a453f67cb26c80eb30522d6c755f8cbae61d38e156c368e0c7cf517bd"
+          },
+          "authenticated_datalink": "https://data.csiro.au/casda_vo_proxy/vo/datalink/links?ID=cube-652897",
+          "anonymous_http_status": 401
+        }
+      },
+      {
+        "product_id": "cube-654078",
+        "observation_id": "ASKAP-89554",
+        "survey": "VAST",
+        "filename": "image.i.VAST_0345-31.SB89554.cont.taylor.0.restored.conv.fits",
+        "archive_utc_range": [
+          "2026-10-24T17:03:45.400",
+          "2026-10-24T17:15:51.400"
+        ],
+        "published_release": "2026-11-11T06:25:11.386Z",
+        "nominal_resolution_arcsec": 12.399999999999984,
+        "archive_reference_frequency_mhz": 887.4910004999999,
+        "footprint": "POLYGON ICRS 61.555203099673 -35.506851598690005 51.305657646735 -35.503798353107 51.749475035799 -27.075507975257 61.118258014222 -27.078299484829",
+        "days_after_last_october_jwst_integration": 14.618812939814234,
+        "days_before_first_november_jwst_integration": 31.04469097222318,
+        "pixel_value": null,
+        "point_source_limit_ujy": null,
+        "access": {
+          "public_datalink": {
+            "path": "data/raw/metadata/module_b_001_askap_cube-654078.vot",
+            "url": "https://casda.csiro.au/casda_vo_tools/datalink/links?ID=cube-654078",
+            "sha256": "e7bcd72db81238eb3ed892681e9f4422f1bd1906200788119dce3ba59774df13"
+          },
+          "authenticated_datalink": "https://data.csiro.au/casda_vo_proxy/vo/datalink/links?ID=cube-654078",
+          "anonymous_http_status": 401
+        }
+      },
+      {
+        "product_id": "cube-658140",
+        "observation_id": "ASKAP-90007",
+        "survey": "Radio monitoring of the Rubin Deep Drilling Fields",
+        "filename": "image.i.ECDFS.SB90007.cont.taylor.0.restored.conv.fits",
+        "archive_utc_range": [
+          "2026-11-14T14:20:08.800",
+          "2026-11-14T17:20:17.800"
+        ],
+        "published_release": "2026-11-16T02:38:46.422Z",
+        "nominal_resolution_arcsec": 11.900000000000015,
+        "archive_reference_frequency_mhz": 943.4910004999998,
+        "footprint": "POLYGON ICRS 57.276272162836 -31.162253069081995 48.871658920195 -31.159232162992 49.11442038319 -24.846344417555 57.039320559835 -24.849193376255",
+        "days_after_last_october_jwst_integration": 35.505194884259254,
+        "days_before_first_november_jwst_integration": 10.04160763888649,
+        "pixel_value": null,
+        "point_source_limit_ujy": null,
+        "access": {
+          "public_datalink": {
+            "path": "data/raw/metadata/module_b_001_askap_cube-658140.vot",
+            "url": "https://casda.csiro.au/casda_vo_tools/datalink/links?ID=cube-658140",
+            "sha256": "f7c3cbcd75570e9240ecb6969dcd3f5f020e8076f24f36413f2311cf00025ce9"
+          },
+          "authenticated_datalink": "https://data.csiro.au/casda_vo_proxy/vo/datalink/links?ID=cube-658140",
+          "anonymous_http_status": 401
+        }
+      },
+      {
+        "product_id": "cube-658147",
+        "observation_id": "ASKAP-90007",
+        "survey": "Radio monitoring of the Rubin Deep Drilling Fields",
+        "filename": "image.i.ECDFS.SB90007.cont.taylor.0.highres.restored.conv.fits",
+        "archive_utc_range": [
+          "2026-11-14T14:20:08.800",
+          "2026-11-14T17:20:17.800"
+        ],
+        "published_release": "2026-11-16T02:38:46.422Z",
+        "nominal_resolution_arcsec": 8.499999999999995,
+        "archive_reference_frequency_mhz": 943.4910004999998,
+        "footprint": "POLYGON ICRS 57.276272162836 -31.162253069081995 48.871658920195 -31.159232162992 49.11442038319 -24.846344417555 57.039320559835 -24.849193376255",
+        "days_after_last_october_jwst_integration": 35.505194884259254,
+        "days_before_first_november_jwst_integration": 10.04160763888649,
+        "pixel_value": null,
+        "point_source_limit_ujy": null,
+        "access": {
+          "public_datalink": {
+            "path": "data/raw/metadata/module_b_001_askap_cube-658147.vot",
+            "url": "https://casda.csiro.au/casda_vo_tools/datalink/links?ID=cube-658147",
+            "sha256": "8f396eca0152c477085a11a0f27ad493f5ba4f6620f1e0cb1dedb9f0a240df13"
+          },
+          "authenticated_datalink": "https://data.csiro.au/casda_vo_proxy/vo/datalink/links?ID=cube-658147",
+          "anonymous_http_status": 401
+        }
+      }
+    ],
+    "live_portal": {
+      "receipt": {
+        "path": "data/raw/metadata/module_b_001_askap_data_central.html",
+        "url": "https://apps.datacentral.org.au/askap-rubin-ddf/",
+        "sha256": "7ff2f51e8091b7782906d93073022b1a5ca0ecfe9a1bc167bfa1df1c27b17611"
+      },
+      "title": "Coming Soon: ASKAP Rubin Deep Drilling Fields Archive"
+    }
+  },
+  "scope": "RACS-low DR1 coadds can share observations. The local dates are absent from the released cutouts. The target and its near neighbor are unresolved. Flux errors are estimated from local control positions and the measured amplitudes describe compact emission in the coadds. CASDA archive geometry and access status describe the 2026 products. No radio flux or sensitivity is assigned to the 2026 products."
+}

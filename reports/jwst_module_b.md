@@ -2,7 +2,7 @@
 
 **Biswajit Jana** · Independent research
 
-Updated 9 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
+Updated 10 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
 and independent archives
 
 ## A rise and fade at JADES 103607
@@ -1827,6 +1827,57 @@ JWST event unknown.
 [Einstein Probe release description](https://ep.bao.ac.cn/ep/cms/article/view?id=196) ·
 [ESA archive queries and footprints](../results/jwst_cross_detector/module_b_001_einstein_probe_coverage.json).
 
+**ASKAP radio coverage.** The public CASDA footprint query returned
+164 products intersecting a 1.08-arcsec-radius circle around the target
+between 1 October and 1 December 2026. Four released restored Stokes I
+images contain the exact target coordinate and trace three observing
+blocks.
+
+| UTC date | ASKAP block | Reference frequency | Restored image resolution |
+| --- | --- | ---: | ---: |
+| 21 October 2026 | VAST 89499 | 887.5 MHz | 16.4 arcsec |
+| 24 October 2026 | VAST 89554 | 887.5 MHz | 12.4 arcsec |
+| 14 November 2026 | Rubin deep drilling 90007 | 943.5 MHz | 11.9 and 8.5 arcsec |
+
+The first block began 11.69 days after the last October JWST
+integration. The last block ended 10.04 days before the November
+visit. The two November images use the same observations. The four
+authenticated DataLink endpoints returned HTTP 401 without a
+CASDA sign-in. The survey portal displayed its launch page, leaving
+the target radio flux and image sensitivity unmeasured for these scans.
+[ASKAP monitoring programme](https://arxiv.org/abs/2610.13011) ·
+[VAST survey and data access](https://vast-survey.org/Survey/) ·
+[Product footprints, timing and access results](../results/jwst_cross_detector/module_b_001_askap.json).
+
+The programme's initial public source catalogue contains nine
+ECDFS epochs from 19 April to 13 September 2026. The nearest
+catalogued radio source is 66.04 arcsec from the JWST coordinate.
+The field-wide median image noise spans 47–60 µJy/beam. The pipeline
+catalogue stores light curves for detected sources, so the positional
+search supplies no forced flux or local sensitivity for this target.
+[Initial ASKAP monitoring release](https://doi.org/10.5281/zenodo.23224747).
+
+The public RACS-low DR1 FITS cutouts provide a longer-term radio
+baseline at 887.5 MHz with 25-arcsec resolution. Fits to the restoring
+beam with a local planar background give −52 ± 356, −49 ± 360 and
+−46 ± 363 µJy. Each fit uses 239 control positions selected to avoid
+nearby W-CDFS catalogue components. The 90% recovery amplitudes
+for a unit-peak beam-shaped source on the measured control residuals
+are 2.20–2.24 mJy. The three aligned cutouts have pairwise pixel
+correlation exceeding 0.99996 and provide one historical test. Their
+headers supply a processing date in 2020 with the local observing
+times unspecified. The beam blends the transient position with
+JADES 103483, 1.56 arcseconds away.
+[RACS-low data release](https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/racs/) ·
+[RACS DR1 source catalogue](https://doi.org/10.1017/pasa.2021.47).
+
+ASKAP is operated by CSIRO at Inyarrimanha Ilgari Bundara, the Murchison
+Radio-astronomy Observatory. We acknowledge the Wajarri Yamaji People
+as the Traditional Owners and native title holders of the observatory
+site. This work uses CASDA data and CADC cutouts.
+
+![Observed ASKAP RACS-low Stokes I cutouts with fixed-position fluxes and control scatter. The cross marks the JWST position and the circle shows the restoring beam.](../figures/jwst_cross_detector/module_b_001_askap.png)
+
 **Blanco/DECam.** The NOIRLab query screened 374 individual
 calibrated-detector footprints from 1 October through 26 November
 2026. The four corners in each public metadata record were ordered
@@ -2018,7 +2069,7 @@ VLT VIMOS optical imaging,
 VLT MUSE spectra, historical JWST MIRI imaging, dated VLA images and ALMA datasets
 extend the earlier baseline. The 1990s NVSS mosaic provides an
 earlier radio measurement with an undetermined local observation date.
-The October–November 2026 records keep unreleased DECam footprints,
+The October–November 2026 records include ASKAP restored-image footprints, unreleased DECam footprints,
 nearby Rubin alerts and forced measurements and off-target HST footprints distinct from the
 two measured JWST visits, the overlapping MAXI scans and the 11
 November Las Cumbres measurement.

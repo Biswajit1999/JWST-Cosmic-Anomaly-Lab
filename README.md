@@ -70,6 +70,7 @@ remains open.
 [Observed TESS field images and optical light curves](figures/jwst_cross_detector/module_b_001_tess_history.png) ·
 [Observed Las Cumbres optical images and measurements](figures/jwst_cross_detector/module_b_001_lco_r_history.png) ·
 [Observed ALMA millimeter images and measurements](figures/jwst_cross_detector/module_b_001_alma_continuum.png) ·
+[Observed historical ASKAP FITS cutouts](figures/jwst_cross_detector/module_b_001_askap.png) ·
 [Observed VLA radio images from six archival products](figures/jwst_cross_detector/module_b_001_vla_radio_history.png) ·
 [Observed ROSAT and eROSITA X-ray counts](figures/jwst_cross_detector/module_b_001_xray_surveys.png) ·
 [MAXI X-ray scans during the 2026 JWST visits](figures/jwst_cross_detector/module_b_001_maxi_2026.png) ·
