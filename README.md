@@ -67,6 +67,7 @@ snapshot has no entry within 5 arcsec. Its physical cause remains open.
 [Observed Hubble and JWST images of the optical counterpart](figures/jwst_cross_detector/module_b_001_hst_optical_scene.png) ·
 [Five Hubble optical epochs from 2002–2003 with flux uncertainties](figures/jwst_cross_detector/module_b_001_hst_acs_f850lp_registered.png) ·
 [Host spectra and follow-up coverage](reports/jwst_module_b.md#additional-host-spectra-and-planned-coverage) ·
+[Historical Hubble and ESO spectroscopy coverage](reports/jwst_module_b.md#historical-hubble-grism-and-eso-catalogue-coverage) ·
 [Historical cross-survey comparison](reports/jwst_module_b.md#historical-cross-survey-comparison) ·
 [Observed TESS field images and optical light curves](figures/jwst_cross_detector/module_b_001_tess_history.png) ·
 [Observed Las Cumbres optical images and measurements](figures/jwst_cross_detector/module_b_001_lco_r_history.png) ·

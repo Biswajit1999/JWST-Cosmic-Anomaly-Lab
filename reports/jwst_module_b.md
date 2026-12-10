@@ -339,6 +339,41 @@ measurements are described below.
 
 #### Optical host spectroscopy
 
+##### Historical Hubble grism and ESO catalogue coverage
+
+The 3D-HST geometry places the transient coordinate 16.19 arcsec
+inside GOODS-S pointing 08 and 5.96 arcsec outside pointing 27.
+Both resolved optical components, HLF 90752 and 90713, fall in
+pointing 08. These are direct-image polygons. The wavelength
+coverage and contamination of each dispersed trace require a
+separate detector-level extraction.
+
+The CLEAR GOODS-S spectroscopic catalogue and published CLEAR 1D
+file list contain no entry for 3D-HST source 21067. Among 2,577
+GOODS-S catalogue rows, the nearest extraction is source 21199,
+4.185 arcsec from the transient. Within 15 arcsec, Morris et al.
+list two HST G141 redshifts. The closest is 4.278 arcsec away.
+The Balestra et al. VIMOS catalogue lists a target 2.733 arcsec
+away without a measured redshift. Its nearest reported redshift
+is 4.055 arcsec away and carries flag C. These catalogue distances
+also exclude direct matches to either HLF optical centroid.
+
+The published MUSE HUDF DR2 median exposure map places the JWST
+position 34.15 arcsec from its nearest exposed pixel centre.
+It also excludes both HLF positions. The shallower MUSE-Wide
+observations discussed below provide the optical spectra at the
+transient position.
+[3D-HST release](https://archive.stsci.edu/hlsp/3dhst) ·
+[CLEAR release](https://doi.org/10.17909/9cjs-wy94) ·
+[Morris et al.](https://doi.org/10.1088/0004-6256/149/6/178) ·
+[Balestra et al.](https://arxiv.org/abs/1001.1115) ·
+[MUSE HUDF DR2 exposure map](https://amused.univ-lyon1.fr/project/UDF/download) ·
+[Cross-matches and product checksums](../results/jwst_cross_detector/module_b_001_legacy_spectra.json).
+
+![Published MUSE HUDF exposure map and 3D-HST WFC3 field footprints around the JWST position.](../figures/jwst_cross_detector/module_b_001_legacy_spectra.png)
+
+##### MUSE-Wide optical spectra
+
 A MUSE-Wide DR1 pointing covers the sky position. Its archived
 TDOSE spectrum for CANDELS 10658, 0.209″ from the brightening,
 comes from October 2015 observations. The extraction precedes
