@@ -1226,6 +1226,49 @@ apertures without PSF matching or confidence-map weighting.
 
 ![Three observed VISTA H-band cutouts centered on the transient position](../figures/jwst_cross_detector/module_b_001_vista_video_coverage.png)
 
+**VST/OmegaCAM optical imaging from 2012 to 2017.** The exact-position
+ESO query returned 11 images and 16 catalogue products. We measured
+all six VST-ATLAS images and five KiDS DR5 coadds in a 1″ radius aperture,
+using 72 nearby apertures per image to estimate local scatter. We used
+positive VST-ATLAS confidence and KiDS positive weight with zero mask
+flags. The KiDS quality pixels were extracted from the archived auxiliary
+FITS arrays on the parent science grid. Fluxes use the published
+photometric systems, including the KiDS `DMAG` correction and the AB
+conversion for ATLAS products with Vega zeropoints.
+[KiDS DR5 image formats](https://kids.strw.leidenuniv.nl/DR5/format.php) ·
+[VST-ATLAS photometric calibration](https://academic.oup.com/mnras/article/451/4/4238/1103881) ·
+[ESO product query, checksums, and DataLink progenitors](../results/jwst_cross_detector/module_b_001_omegacam_products.json).
+
+| UTC date | KiDS band | Signed aperture flux (µJy) | First tested total flux with ≥90% recovery, Gaussian / Moffat (µJy) |
+| --- | --- | ---: | ---: |
+| 29 Dec 2012 | i | +0.209 ± 0.388 | 3.00 / 3.00 |
+| 6 Jan 2016 | g | −0.046 ± 0.097 | 0.75 / 1.00 |
+| 12 Jan 2016 | r | −0.073 ± 0.091 | 0.75 / 0.75 |
+| 4 Feb 2016 | u | +0.129 ± 0.216 | 1.50 / 2.20 |
+| 4 Sep 2017 | i | +0.137 ± 0.272 | 2.20 / 2.20 |
+
+The two KiDS i visits each integrate for 1,200 s and use disjoint
+progenitors. After matching the seeing to approximately 1.1″ and fitting
+the relative shift and flux scale from six nearby sources, the
+late-minus-early difference is **−0.146 ± 0.303 µJy**. It is
+**−0.062 ± 0.290 µJy** when smoothed to 1.35″. The corresponding
+VST-ATLAS i-band difference on 1 and 25 October 2012 is
+**−0.335 ± 1.268 µJy** at 1.1″. The ATLAS pair uses its header astrometry
+and photometry because only one source passed the local alignment check.
+Across all 11 individual measurements the largest absolute departure
+is 1.63 times the local scatter, in ATLAS g.
+
+In the KiDS i difference, at least 90% of local point-source injections pass
+the five-scatter detection threshold at the first tested total fluxes
+of 2.2 µJy (Gaussian) and 3.0 µJy (Moffat). Injections use the final
+resampled pixels and omit added source shot noise. The results constrain
+earlier optical activity in those sampled bands and visits. The October
+2026 rise occurred 9–14 years later in near-infrared bands, with unmeasured
+optical flux during the event.
+[Per-visit photometry, matched differences, and recovery counts](../results/jwst_cross_detector/module_b_001_omegacam_history.json).
+
+![Observed VST-ATLAS and KiDS i-band images, matched differences, and signed optical photometry with empirical uncertainties](../figures/jwst_cross_detector/module_b_001_omegacam_history.png)
+
 **NTT/SOFI near-infrared imaging in 1998 and 2001.** We retrieved 60 H
 frames from 4 August 1998 (ESO 60.A-9005(A)) and ten each in J and Ks
 from 6 February 2001 (164.O-0561(B)). The reduction used the ESO
