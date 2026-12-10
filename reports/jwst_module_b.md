@@ -19,6 +19,10 @@ in three filters. The public Transient Name Server snapshot
 from 10 December has no entry within 5 arcsec of this position.
 JADES 103607 was already catalogued. The event's physical cause and
 secure host association remain open.
+Archival Hubble imaging resolves a pre-existing optical core
+within 0.04–0.05 arcsec of the JWST F200W excess after local
+registration. Five registered Hubble epochs from 2002–2003 show
+no significant optical variation at the position.
 Archival observations at the position reach back to 1991. They
 test for earlier activity at survey-specific depths. The J-band aperture
 change from 27 October to 26 December 2002 is 1.6 times the local
@@ -914,25 +918,46 @@ earlier variability at the available sensitivity.
 
 ![Signed SPHEREx fluxes with one-sigma error bars and observed detector cutouts near 3.56 microns. The magenta circle and plus mark the JWST position. The teal cross marks JADES 103483.](../figures/jwst_cross_detector/module_b_001_spherex_history.png)
 
+**Pre-existing optical light in HST F606W and F814W.** The Gaia-corrected
+HLF v2.1 positions put optical components 90752 and 90713 at 0.083 and
+0.744 arcsec from the pinned JWST coordinate. The earlier comparison used
+the original catalogue columns without the Gaia correction. In the
+archival Hubble mosaics, the brighter optical core lies 0.039 arcsec
+(F606W) and 0.045 arcsec (F814W) from the October 2026 F200W difference
+core after a local cross-band shift. Five surrounding galaxy cores give
+a 68th-percentile registration residual of about 0.013 arcsec in both
+bands. Differences in galaxy structure between bands also affect
+centroids. The F606W aperture at the JWST position contains
+32.22 ± 0.93 nJy within a radius of 0.12 arcsec, with uncertainty from
+587 local apertures. These multi-epoch optical mosaics identify light
+that predates the brightening. The measured proximity leaves the host
+redshift and the possibility of superposed sources open.
+[HLF catalogue and Gaia correction](https://arxiv.org/html/1908.05682) ·
+[Hubble image products and measurements](../results/jwst_cross_detector/module_b_001_hst_optical_scene.json).
+
+![Observed archival Hubble optical images, the 2025 JWST F200W image and the October 2026 F200W excess at the same position.](../figures/jwst_cross_detector/module_b_001_hst_optical_scene.png)
+
 **HST F850LP, August 2002 to February 2003.** Five public GOODS-S
-ACS epoch tiles cover the transient position. We used the corrected
-science-image WCS and the paired weight arrays on their native pixel
-indices. The legacy weight headers can retain a different WCS, so
-the matching of zero-weight regions to missing science pixels was
-verified for each tile. Differential photometry uses a 0.20-arcsec
-aperture and a median reference formed from the other four epochs.
-Each measurement has 85–94 nearby control apertures.
+ACS epoch tiles cover the transient position. We paired science and
+weight arrays at native pixel indices, then measured 0.25–0.33 arcsec
+shifts from surrounding cores to align the science images to the F814W
+scene. The RMS residual offsets across the matched cores range from
+0.023 to 0.050 arcsec. Differences use a 0.20-arcsec aperture and a
+median reference formed from the other four epochs.
 
-The largest positive excess was +15.7 ± 20.2 nJy on 22 September 2002.
-All five differences are smaller than their local control scatter,
-which runs from 18.8 to 27.7 nJy. This constrains only optical variation
-visible at the sampled dates and depth. The optical band differs from
-the near-infrared discovery bands, and the epoch reductions have
-unmatched PSFs.
+The largest positive residual was +38.4 ± 24.4 nJy on 22 September 2002.
+All five differences are within 1.6 times the local control scatter.
+Injected point sources with Gaussian FWHM of 0.09 or 0.13 arcsec
+reached 90% recovery at the tested flux of 120 nJy on 20 December and
+180 nJy in the four other epochs. The trials sample the registered
+difference images. The epochs have unmatched PSFs and constrain optical
+variation at the sampled times, with a different passband from the
+near-infrared brightening.
 [MAST GOODS v0.5 tiles](https://archive.stsci.edu/pub/hlsp/goods/v05/) ·
-[ACS measurements and file receipts](../results/jwst_cross_detector/module_b_001_hst_acs_goods_epochs.json).
+[Registered ACS measurements, recovery and file receipts](../results/jwst_cross_detector/module_b_001_hst_acs_f850lp_registered.json) ·
+[Original ACS measurements before local registration](../results/jwst_cross_detector/module_b_001_hst_acs_goods_epochs.json).
 
-![Five original GOODS-S Hubble optical epochs and signed difference photometry](../figures/jwst_cross_detector/module_b_001_hst_acs_goods_epochs.png)
+![Five registered GOODS-S Hubble optical epochs and signed difference photometry with error bars.](../figures/jwst_cross_detector/module_b_001_hst_acs_f850lp_registered.png)
 
 **HST F160W, October 2010 to February 2012.** The target has
 positive central weight in ten of the 13 public CANDELS epoch mosaics
@@ -1196,7 +1221,7 @@ common control apertures. A larger background mesh gives
 +73 ± 31 nJy for the full night. The weak positive signal in
 the full stack shows no significant change across the two time
 groups. Hubble Legacy Fields resolves components 90752 and 90713
-at 0.202 and 0.488 arcsec from the transient coordinate. They have
+at Gaia-corrected distances of 0.083 and 0.744 arcsec from the transient coordinate. They have
 F606W total fluxes of 66.8 ± 4.2 and 27.3 ± 4.5 nJy, respectively.
 Their separation is below the SUSI2 seeing of about 0.91 arcsec,
 so persistent optical light can contribute to the ground-based
@@ -1374,14 +1399,14 @@ neighbor, and the coadds can reuse some dated observing blocks.
 
 ![Signed VIMOS optical aperture measurements by date, with local control scatter as error bars.](../figures/jwst_cross_detector/module_b_001_vimos_history_epochs.png)
 
-The separate Hubble ACS F850LP images starting on 31 October and
-20 December give +7.5 ± 21.6 and −3.7 ± 18.8 nJy differences from
+The registered Hubble ACS F850LP images starting on 31 October and
+20 December give −29.1 ± 22.7 and +6.9 ± 16.8 nJy differences from
 other optical epochs. The cited Hubble visits are days away from
 the ISAAC snapshots and use a different passband. The nearest of
 19 entries in the preliminary GOODS/HST CDF-S transient list is
 SN 2002kb, 107.2 arcsec away. The list is incomplete.
 [STScI GOODS transient list](https://www.stsci.edu/science/goods/transients.html) ·
-[Hubble aperture measurements](../results/jwst_cross_detector/module_b_001_hst_acs_goods_epochs.json).
+[Registered Hubble aperture measurements](../results/jwst_cross_detector/module_b_001_hst_acs_f850lp_registered.json).
 
 The measured Chandra epochs skip 2002. All 2002 entries in the local
 RapidXMM query start in January. These X-ray records leave the September,
@@ -1823,14 +1848,18 @@ historical frequency and physical class of the JWST event open.
 
 #### Independent observations during the 2026 event
 
-A MAST query from 1 October through 26 November 2026 returned 19
-HST catalogue products in a 4-arcmin position search. The Hubble
-images from 25–26 October fall between the two JWST visits. Their
-published footprints all miss the transient. The closest edge is
-22.94 arcsec away. The other result was a COS spectrum whose
-aperture also missed the position. The Chandra and XMM-Newton
+The MAST Hubble search on 10 December 2026 covered 1 October through
+10 December within 8 arcmin. All 25 public product footprints could be
+parsed, and each missed the position. The nearest edge, 22.94 arcsec
+away, belongs to a WFC3 F336W mosaic from 25 October. The six additional
+products compared with the November query are WFC3 images or grism
+products from 8 November, with footprint edges at least 294 arcsec away.
+These observations give no Hubble flux constraint on the event.
+[Expanded MAST Hubble query and footprints](../results/jwst_cross_detector/module_b_001_hst_20261210_coverage.json).
+
+The Chandra and XMM-Newton
 pointing logs returned no pointing centers within 0.5 degrees in
-the tested date window. The separate RapidXMM positional query also
+the original 1 October through 26 November date window. The separate RapidXMM positional query also
 returned zero pointed or slew observations overlapping this interval.
 The Swift master log also returns zero pointing centers within
 0.5 degrees for the same interval.

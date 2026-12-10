@@ -45,10 +45,10 @@ def optional(row, key):
     return None if isinstance(value, float) and not np.isfinite(value) else value
 
 
-def hst(sky, bounds):
+def hst(sky, bounds, *, radius_arcmin=4):
     Observations.TIMEOUT = 50
     table = Observations.query_criteria(
-        obs_collection="HST", coordinates=sky, radius=4 * u.arcmin, t_min=bounds
+        obs_collection="HST", coordinates=sky, radius=radius_arcmin * u.arcmin, t_min=bounds
     )
     result = []
     for row in table:

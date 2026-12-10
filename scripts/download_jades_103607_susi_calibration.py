@@ -61,10 +61,10 @@ def inputs(cache):
     hlf_query = {
         "-source": HLF, "-c": f"{ra} {dec}", "-c.rs": 10, "-out.max": 100, "-sort": "_r",
         "-oc.form": "d", "-out.add": "_r,_RAJ2000,_DEJ2000",
-        "-out": "Seq,F606W,e_F606W,F775W,e_F775W,F814W,e_F814W,Flag,Use1",
+        "-out": "Seq,RAGdeg,DEGdeg,F606W,e_F606W,F775W,e_F775W,F814W,e_F814W,Flag,Use1",
     }
     hlf_url = VIZIER + "?" + urlencode(hlf_query)
-    hlf = cache.fetch(hlf_url, f"metadata/{TAG}_hlf.tsv", survey="CDS / HST Hubble Legacy Fields",
+    hlf = cache.fetch(hlf_url, f"metadata/{TAG}_hlf_gaia.tsv", survey="CDS / HST Hubble Legacy Fields",
                       version="HLF GOODS-S v2.1", kind="optical_scene_catalogue")
     return dict(eso=receipt(p, url), ps1=receipt(ps1, ps1_url), hlf=receipt(hlf, hlf_url)), {
         "flat": twilight, "bias_before": preceding, "bias_after": following,

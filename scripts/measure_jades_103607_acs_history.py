@@ -68,7 +68,7 @@ def stamp(cache, ep, tile, grid):
         x, y = wcs.wcs_world2pix(grid.ra.deg, grid.dec.deg, 0)
         xmin, xmax = int(np.floor(x.min())) - 2, int(np.ceil(x.max())) + 3
         ymin, ymax = int(np.floor(y.min())) - 2, int(np.ceil(y.max())) + 3
-        n = len(PIXEL) // 2
+        n = grid.shape[0] // 2
         if not (0 <= xmin < xmax <= counts.shape[1] and 0 <= ymin < ymax <= counts.shape[0]):
             return dict(tile=tile, status="local grid crosses tile edge", products=products), None
         if not weight[round(y[n, n]), round(x[n, n])] > 0:

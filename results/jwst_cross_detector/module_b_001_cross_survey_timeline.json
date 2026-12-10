@@ -1,8 +1,8 @@
 {
-  "executed_utc": "2026-12-10T14:20:56.555124+00:00",
-  "script_sha256": "9b40b8a9a1796bab9b04436b1a9550a49b259d8c3aa13ed15ad460d516aad4df",
+  "executed_utc": "2026-12-10T18:22:42.111985+00:00",
+  "script_sha256": "47222dc3d7ab5b80e7338cd25d9d97fbc7753ad1b8f5fcb76f6f32adbe48f64c",
   "input_result_sha256": {
-    "module_b_001_hst_acs_goods_epochs.json": "3a69bb4b342fb7649bdc217b565ea9df2b1b4f1f8bf6bb941eee537cf01cf3bc",
+    "module_b_001_hst_acs_f850lp_registered.json": "699ca238ef5d29818eb8c4dddd015c782cd212b013fdb98823390115131b34b4",
     "module_b_001_hst_f160w_history.json": "b4d261215bbfd509c83af9dc3054e8140e5e3001cdd139e22cbd67b58d98a218",
     "module_b_001_spitzer_epochs.json": "4f67e20ffc7c4d389116690319216210bc344d334b92774540cfeda940355694",
     "module_b_001_vista_video_coverage.json": "a333ad1540f7d9d9127765a870b836b08db28f15a180fe1c6529370d70b07995",
@@ -11,7 +11,7 @@
     "module_b_001_meerkat.json": "5ef2bf171973e403e4a358019fb50ab0251a1cb0541761b168aa283e7cedaee8",
     "module_b_001_euclid_dr1_h_history.json": "54ebe86bd80864fcc1749c59644d0c769ca7720e402cacf14d867f8cc4d17754",
     "module_b_001_native_november_fade.json": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
-    "module_b_001_independent_2026_coverage.json": "999b6e0b4e377fbfde1df6669b737fd9294293f06aed8ed5087f74f180e22a24",
+    "module_b_001_hst_20261210_coverage.json": "0df4eab4acde2aaee12e4c72dca22090b3e70634976a1b95a0a9cb5d0ed1e763",
     "module_b_001_decam_2026_coverage.json": "6a69a882975dd3bd4f23bdc3400c9fd811e3a777d22c40fcab1f47d5927c4382",
     "module_b_001_rubin_2026_alerts.json": "4c949ae60ce1e4e41e914f8155fcfdad1dcee9f8fa72c3983755f6df48dc6f45",
     "module_b_001_des_z_history.json": "1b411a4c6bcad4a7e07f772d5e6d3790aeadb8a53f2b8a723610dacf6b7417dd",
@@ -34,7 +34,7 @@
     "module_b_001_vimos_history.json": "6e77362c920a63441dbbb4ddf68184dfe47e845f613bf5d6bb0a65a27298d424",
     "module_b_001_sofi_history.json": "18b4c8b8cb109578d3174ac568b74be9e51c48afd4c3e77db0576a29e857aacf",
     "module_b_001_sofi_november.json": "5a67fa7026a65aa576e3142953e02ce0cf6c066fcf7deb143901f3b7baa6a5df",
-    "module_b_001_susi_red_1998_flux.json": "058e3b2287d6d8b0688832aa6fb1e3ac2805cd65c4c7155cfe2eeebadc99f931",
+    "module_b_001_susi_red_1998_flux.json": "e031f28033578fd9850f13bb09ecb2b0b448e427d93f2f8c54d159842a17765b",
     "module_b_001_askap.json": "06d030c1bb0c6e31a017049425bb8d2b1984fab29dcbbb8185382bafd153115c",
     "module_b_001_atca.json": "861954ab82e45b8ac337d9a920e5dc6e61d315ebc63b268012e133c6f71278e7",
     "module_b_001_chandra_1999_events.json": "8236028c76acfff7b14bda3b78a86eb6ba30c3884b14f22cc21309e50e6666bc",
@@ -1244,7 +1244,8 @@
     ],
     "HST archives \u00b7 footprints miss": [
       "2026-10-25",
-      "2026-10-26"
+      "2026-10-26",
+      "2026-11-08"
     ]
   },
   "scope": "Observation-start days or published Spitzer months. MeerKAT endpoints enclose the contributing observations in a single published coadd. Marks do not imply continuous exposure, equal depth or common flux limits. The DES dates are from usable FITS exposure headers on measured nights. ZTF dates are public footprint metadata. TESS dates contain usable optical cadences. Las Cumbres dates come from calibrated r-prime flux measurements. ALMA marks record the start dates of historical datasets that yielded continuum measurements, some spanning multiple dates. ROSAT start days use the nominal spacecraft clock for local events in products with usable aperture coverage. The eROSITA dates come from local DR1 photons. WISE markers are group starts from the single-exposure metadata. SPHEREx markers are dates of usable spectral-image measurements. The JWST MIRI marks show usable aperture measurements, including the post-fade observation. The VLT MUSE markers are dates of exact-position spectral extractions. The VLT ISAAC markers are dates of usable nightly J or Ks flux measurements. The VLT VIMOS markers are dates with usable calibrated optical apertures. The NTT SOFI markers are dates with usable registered near-infrared apertures. ASKAP markers use released Stokes I product footprints with unmeasured sensitivity. ATCA circles are raw file start days from nearby nominal pointings, without a target measurement. The NTT SUSI mark is a night with calibrated WB #825 aperture photometry. The VLA row uses the dated FITS headers; the 1990s NVSS mosaic has no local observing date. The 2026 lower panel includes MAXI scan days as well as public metadata for unreleased DECam images, nearby Rubin alerts and PPDB photometry at distinct coordinates, and HST products whose footprints miss the position."

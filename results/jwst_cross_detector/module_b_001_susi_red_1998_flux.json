@@ -1,9 +1,9 @@
 {
-  "executed_utc": "2026-12-10T14:18:23.097150+00:00",
-  "script_sha256": "e28cffb4ca7d656e4dd3dd290b4c8e4fd9a9a71bbc98236c77898a6f17292835",
+  "executed_utc": "2026-12-10T14:52:45.636880+00:00",
+  "script_sha256": "10577efc26b2c910fb17c256c7cb441bb8c085a67785750aa239895091010a62",
   "inputs": {
     "module_b_001_susi_red_1998.json": "507fc0ef378565acdc86f062b403c70ecc50e44554414497f6a81f4d7abb83ce",
-    "module_b_001_susi_red_1998_calibration.json": "6e4110fa64667304dace568b182041e3e4717f38508b43fa472c723c4affb768",
+    "module_b_001_susi_red_1998_calibration.json": "179a66260d026d19ed7e87800816292cea6e9b262914c43b08d96624797eedff",
     "module_b_001_muse_cube.json": "7ed73a70b0b07e93e4b2a117ef725041d9c399fa147147e648a78527bdcf5576"
   },
   "position_icrs_deg": [
@@ -20558,19 +20558,23 @@
   },
   "historical_hlf_scene": {
     "catalogue": {
-      "path": "data/raw/metadata/module_b_001_susi_red_1998_calibration_hlf.tsv",
-      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F244%2F16%2Fcatv21&-c=53.18866983298658+-27.812539402767552&-c.rs=10&-out.max=100&-sort=_r&-oc.form=d&-out.add=_r%2C_RAJ2000%2C_DEJ2000&-out=Seq%2CF606W%2Ce_F606W%2CF775W%2Ce_F775W%2CF814W%2Ce_F814W%2CFlag%2CUse1",
-      "sha256": "1f566f9ecc08f481f64441c4bbe017e442846ef2d7938d999d85951f7c974adf"
+      "path": "data/raw/metadata/module_b_001_susi_red_1998_calibration_hlf_gaia.tsv",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F244%2F16%2Fcatv21&-c=53.18866983298658+-27.812539402767552&-c.rs=10&-out.max=100&-sort=_r&-oc.form=d&-out.add=_r%2C_RAJ2000%2C_DEJ2000&-out=Seq%2CRAGdeg%2CDEGdeg%2CF606W%2Ce_F606W%2CF775W%2Ce_F775W%2CF814W%2Ce_F814W%2CFlag%2CUse1",
+      "sha256": "deca79828dc78bb3945f8615c1800e2b00c27ebe91a4bdf0d9edf8ff6787606d"
     },
     "search_radius_arcsec": 10,
     "sources": [
       {
         "hlf_id": 90752,
         "position_icrs_deg": [
+          53.18868637,
+          -27.81255722
+        ],
+        "original_hlf_fk5_deg": [
           53.18865585,
           -27.81248474
         ],
-        "separation_arcsec": 0.20175991662392825,
+        "separation_arcsec": 0.08298701308367892,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -20590,10 +20594,14 @@
       {
         "hlf_id": 90713,
         "position_icrs_deg": [
+          53.18867874,
+          -27.81274605
+        ],
+        "original_hlf_fk5_deg": [
           53.18864822,
           -27.81267357
         ],
-        "separation_arcsec": 0.48788004455455436,
+        "separation_arcsec": 0.7444704469876,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -20613,10 +20621,14 @@
       {
         "hlf_id": 90648,
         "position_icrs_deg": [
+          53.18831253,
+          -27.81283569
+        ],
+        "original_hlf_fk5_deg": [
           53.18828201,
           -27.81276321
         ],
-        "separation_arcsec": 1.4744758309694381,
+        "separation_arcsec": 1.559506049827981,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -20636,10 +20648,14 @@
       {
         "hlf_id": 90746,
         "position_icrs_deg": [
+          53.18799591,
+          -27.81235313
+        ],
+        "original_hlf_fk5_deg": [
           53.18796539,
           -27.81228065
         ],
-        "separation_arcsec": 2.428769946847326,
+        "separation_arcsec": 2.248194592636688,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -20659,10 +20675,14 @@
       {
         "hlf_id": 90537,
         "position_icrs_deg": [
+          53.18934631,
+          -27.81299019
+        ],
+        "original_hlf_fk5_deg": [
           53.1893158,
           -27.81291771
         ],
-        "separation_arcsec": 2.4668522916532316,
+        "separation_arcsec": 2.696892596238756,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -20682,10 +20702,14 @@
       {
         "hlf_id": 90263,
         "position_icrs_deg": [
+          53.18803024,
+          -27.81320763
+        ],
+        "original_hlf_fk5_deg": [
           53.18799973,
           -27.81313515
         ],
-        "separation_arcsec": 3.025278106113938,
+        "separation_arcsec": 3.151901252453838,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -20703,35 +20727,16 @@
         }
       },
       {
-        "hlf_id": 90207,
-        "position_icrs_deg": [
-          53.18891144,
-          -27.81340408
-        ],
-        "separation_arcsec": 3.2064916509878074,
-        "sextractor_flag": 0,
-        "fluxes": {
-          "F606W": {
-            "flux_njy": 120.40396000000001,
-            "error_njy": 3.88517
-          },
-          "F775W": {
-            "flux_njy": 106.93295,
-            "error_njy": 10.130490000000002
-          },
-          "F814W": {
-            "flux_njy": 97.23818,
-            "error_njy": 6.49949
-          }
-        }
-      },
-      {
         "hlf_id": 90678,
         "position_icrs_deg": [
+          53.18766022,
+          -27.81274414
+        ],
+        "original_hlf_fk5_deg": [
           53.1876297,
           -27.81267166
         ],
-        "separation_arcsec": 3.3459596973525354,
+        "separation_arcsec": 3.298141435803592,
         "sextractor_flag": 3,
         "fluxes": {
           "F606W": {
@@ -20749,12 +20754,43 @@
         }
       },
       {
+        "hlf_id": 90207,
+        "position_icrs_deg": [
+          53.18894196,
+          -27.81347656
+        ],
+        "original_hlf_fk5_deg": [
+          53.18891144,
+          -27.81340408
+        ],
+        "separation_arcsec": 3.483258394052844,
+        "sextractor_flag": 0,
+        "fluxes": {
+          "F606W": {
+            "flux_njy": 120.40396000000001,
+            "error_njy": 3.88517
+          },
+          "F775W": {
+            "flux_njy": 106.93295,
+            "error_njy": 10.130490000000002
+          },
+          "F814W": {
+            "flux_njy": 97.23818,
+            "error_njy": 6.49949
+          }
+        }
+      },
+      {
         "hlf_id": 90243,
         "position_icrs_deg": [
+          53.18775558,
+          -27.81328773
+        ],
+        "original_hlf_fk5_deg": [
           53.18772507,
           -27.81321526
         ],
-        "separation_arcsec": 3.8690275494757222,
+        "separation_arcsec": 3.9663500289869082,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -20774,10 +20810,14 @@
       {
         "hlf_id": 90135,
         "position_icrs_deg": [
+          53.18743896,
+          -27.8123188
+        ],
+        "original_hlf_fk5_deg": [
           53.18740845,
           -27.81224632
         ],
-        "separation_arcsec": 4.152678981755832,
+        "separation_arcsec": 3.998909212074047,
         "sextractor_flag": 2,
         "fluxes": {
           "F606W": {
@@ -20795,58 +20835,16 @@
         }
       },
       {
-        "hlf_id": 90036,
-        "position_icrs_deg": [
-          53.1892395,
-          -27.81376839
-        ],
-        "separation_arcsec": 4.781743384031406,
-        "sextractor_flag": 0,
-        "fluxes": {
-          "F606W": {
-            "flux_njy": 48.328610000000005,
-            "error_njy": 3.9214800000000003
-          },
-          "F775W": {
-            "flux_njy": 57.69659000000001,
-            "error_njy": 10.67514
-          },
-          "F814W": {
-            "flux_njy": 52.032230000000006,
-            "error_njy": 6.390560000000001
-          }
-        }
-      },
-      {
-        "hlf_id": 89734,
-        "position_icrs_deg": [
-          53.18883896,
-          -27.81393814
-        ],
-        "separation_arcsec": 5.064168134845299,
-        "sextractor_flag": 0,
-        "fluxes": {
-          "F606W": {
-            "flux_njy": 113.46875,
-            "error_njy": 5.55543
-          },
-          "F775W": {
-            "flux_njy": 150.50495,
-            "error_njy": 14.56031
-          },
-          "F814W": {
-            "flux_njy": 151.37639000000001,
-            "error_njy": 9.29536
-          }
-        }
-      },
-      {
         "hlf_id": 91560,
         "position_icrs_deg": [
+          53.18860245,
+          -27.81118393
+        ],
+        "original_hlf_fk5_deg": [
           53.18857193,
           -27.81111145
         ],
-        "separation_arcsec": 5.150073451946523,
+        "separation_arcsec": 4.884416649742139,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -20864,12 +20862,43 @@
         }
       },
       {
+        "hlf_id": 90036,
+        "position_icrs_deg": [
+          53.18927002,
+          -27.81384087
+        ],
+        "original_hlf_fk5_deg": [
+          53.1892395,
+          -27.81376839
+        ],
+        "separation_arcsec": 5.060040713277032,
+        "sextractor_flag": 0,
+        "fluxes": {
+          "F606W": {
+            "flux_njy": 48.328610000000005,
+            "error_njy": 3.9214800000000003
+          },
+          "F775W": {
+            "flux_njy": 57.69659000000001,
+            "error_njy": 10.67514
+          },
+          "F814W": {
+            "flux_njy": 52.032230000000006,
+            "error_njy": 6.390560000000001
+          }
+        }
+      },
+      {
         "hlf_id": 90214,
         "position_icrs_deg": [
+          53.18703842,
+          -27.81270218
+        ],
+        "original_hlf_fk5_deg": [
           53.1870079,
           -27.8126297
         ],
-        "separation_arcsec": 5.301773443905985,
+        "separation_arcsec": 5.227565667071694,
         "sextractor_flag": 3,
         "fluxes": {
           "F606W": {
@@ -20887,35 +20916,43 @@
         }
       },
       {
-        "hlf_id": 90825,
+        "hlf_id": 89734,
         "position_icrs_deg": [
-          53.19043732,
-          -27.81224442
+          53.18886948,
+          -27.81401062
         ],
-        "separation_arcsec": 5.727218499024864,
+        "original_hlf_fk5_deg": [
+          53.18883896,
+          -27.81393814
+        ],
+        "separation_arcsec": 5.334395257944859,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
-            "flux_njy": 94.33337999999999,
-            "error_njy": 4.64768
+            "flux_njy": 113.46875,
+            "error_njy": 5.55543
           },
           "F775W": {
-            "flux_njy": 146.29299,
-            "error_njy": 12.708500000000003
+            "flux_njy": 150.50495,
+            "error_njy": 14.56031
           },
           "F814W": {
-            "flux_njy": 141.10066,
-            "error_njy": 7.806649999999999
+            "flux_njy": 151.37639000000001,
+            "error_njy": 9.29536
           }
         }
       },
       {
         "hlf_id": 91425,
         "position_icrs_deg": [
+          53.18961716,
+          -27.81119537
+        ],
+        "original_hlf_fk5_deg": [
           53.18958664,
           -27.81112289
         ],
-        "separation_arcsec": 5.875912499196816,
+        "separation_arcsec": 5.701760939752105,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -20933,12 +20970,43 @@
         }
       },
       {
+        "hlf_id": 90825,
+        "position_icrs_deg": [
+          53.19046783,
+          -27.81231689
+        ],
+        "original_hlf_fk5_deg": [
+          53.19043732,
+          -27.81224442
+        ],
+        "separation_arcsec": 5.780820590591532,
+        "sextractor_flag": 0,
+        "fluxes": {
+          "F606W": {
+            "flux_njy": 94.33337999999999,
+            "error_njy": 4.64768
+          },
+          "F775W": {
+            "flux_njy": 146.29299,
+            "error_njy": 12.708500000000003
+          },
+          "F814W": {
+            "flux_njy": 141.10066,
+            "error_njy": 7.806649999999999
+          }
+        }
+      },
+      {
         "hlf_id": 91188,
         "position_icrs_deg": [
+          53.18693924,
+          -27.8120079
+        ],
+        "original_hlf_fk5_deg": [
           53.18690872,
           -27.81193542
         ],
-        "separation_arcsec": 6.014409503336846,
+        "separation_arcsec": 5.8331847073455725,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -20956,35 +21024,16 @@
         }
       },
       {
-        "hlf_id": 91281,
-        "position_icrs_deg": [
-          53.1904068,
-          -27.81149864
-        ],
-        "separation_arcsec": 6.680362532503534,
-        "sextractor_flag": 0,
-        "fluxes": {
-          "F606W": {
-            "flux_njy": 58.350170000000006,
-            "error_njy": 3.6310000000000002
-          },
-          "F775W": {
-            "flux_njy": 102.82992000000002,
-            "error_njy": 9.33167
-          },
-          "F814W": {
-            "flux_njy": 107.80439000000001,
-            "error_njy": 6.209010000000001
-          }
-        }
-      },
-      {
         "hlf_id": 90950,
         "position_icrs_deg": [
+          53.1866684,
+          -27.81206322
+        ],
+        "original_hlf_fk5_deg": [
           53.18663788,
           -27.81199074
         ],
-        "separation_arcsec": 6.764787110535015,
+        "separation_arcsec": 6.599361749745873,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -21002,12 +21051,43 @@
         }
       },
       {
+        "hlf_id": 91281,
+        "position_icrs_deg": [
+          53.19043732,
+          -27.81157112
+        ],
+        "original_hlf_fk5_deg": [
+          53.1904068,
+          -27.81149864
+        ],
+        "separation_arcsec": 6.620003225935462,
+        "sextractor_flag": 0,
+        "fluxes": {
+          "F606W": {
+            "flux_njy": 58.350170000000006,
+            "error_njy": 3.6310000000000002
+          },
+          "F775W": {
+            "flux_njy": 102.82992000000002,
+            "error_njy": 9.33167
+          },
+          "F814W": {
+            "flux_njy": 107.80439000000001,
+            "error_njy": 6.209010000000001
+          }
+        }
+      },
+      {
         "hlf_id": 90982,
         "position_icrs_deg": [
+          53.19085693,
+          -27.81227875
+        ],
+        "original_hlf_fk5_deg": [
           53.19082642,
           -27.81220627
         ],
-        "separation_arcsec": 6.970789746571034,
+        "separation_arcsec": 7.0269300960731655,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -21027,10 +21107,14 @@
       {
         "hlf_id": 90951,
         "position_icrs_deg": [
+          53.18637466,
+          -27.81237793
+        ],
+        "original_hlf_fk5_deg": [
           53.18634415,
           -27.81230545
         ],
-        "separation_arcsec": 7.453012080279259,
+        "separation_arcsec": 7.331203263211398,
         "sextractor_flag": 2,
         "fluxes": {
           "F606W": {
@@ -21048,58 +21132,16 @@
         }
       },
       {
-        "hlf_id": 89692,
-        "position_icrs_deg": [
-          53.18687439,
-          -27.81394958
-        ],
-        "separation_arcsec": 7.64558202193239,
-        "sextractor_flag": 0,
-        "fluxes": {
-          "F606W": {
-            "flux_njy": 110.60026,
-            "error_njy": 5.0107800000000005
-          },
-          "F775W": {
-            "flux_njy": 226.97381000000001,
-            "error_njy": 13.325770000000002
-          },
-          "F814W": {
-            "flux_njy": 289.17284,
-            "error_njy": 8.85964
-          }
-        }
-      },
-      {
-        "hlf_id": 90986,
-        "position_icrs_deg": [
-          53.18622589,
-          -27.81225395
-        ],
-        "separation_arcsec": 7.849386322577666,
-        "sextractor_flag": 2,
-        "fluxes": {
-          "F606W": {
-            "flux_njy": 19.389540000000004,
-            "error_njy": 6.8989
-          },
-          "F775W": {
-            "flux_njy": 25.562240000000003,
-            "error_njy": 19.68002
-          },
-          "F814W": {
-            "flux_njy": 17.28356,
-            "error_njy": 10.92931
-          }
-        }
-      },
-      {
         "hlf_id": 91514,
         "position_icrs_deg": [
+          53.18793106,
+          -27.81052971
+        ],
+        "original_hlf_fk5_deg": [
           53.18790054,
           -27.81045723
         ],
-        "separation_arcsec": 7.885913451367056,
+        "separation_arcsec": 7.607714441360812,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -21117,12 +21159,70 @@
         }
       },
       {
+        "hlf_id": 90986,
+        "position_icrs_deg": [
+          53.18625641,
+          -27.81232643
+        ],
+        "original_hlf_fk5_deg": [
+          53.18622589,
+          -27.81225395
+        ],
+        "separation_arcsec": 7.7227980027434215,
+        "sextractor_flag": 2,
+        "fluxes": {
+          "F606W": {
+            "flux_njy": 19.389540000000004,
+            "error_njy": 6.8989
+          },
+          "F775W": {
+            "flux_njy": 25.562240000000003,
+            "error_njy": 19.68002
+          },
+          "F814W": {
+            "flux_njy": 17.28356,
+            "error_njy": 10.92931
+          }
+        }
+      },
+      {
+        "hlf_id": 89692,
+        "position_icrs_deg": [
+          53.18690491,
+          -27.81402206
+        ],
+        "original_hlf_fk5_deg": [
+          53.18687439,
+          -27.81394958
+        ],
+        "separation_arcsec": 7.750521651910229,
+        "sextractor_flag": 0,
+        "fluxes": {
+          "F606W": {
+            "flux_njy": 110.60026,
+            "error_njy": 5.0107800000000005
+          },
+          "F775W": {
+            "flux_njy": 226.97381000000001,
+            "error_njy": 13.325770000000002
+          },
+          "F814W": {
+            "flux_njy": 289.17284,
+            "error_njy": 8.85964
+          }
+        }
+      },
+      {
         "hlf_id": 91466,
         "position_icrs_deg": [
+          53.18664169,
+          -27.81128311
+        ],
+        "original_hlf_fk5_deg": [
           53.18661118,
           -27.81121063
         ],
-        "separation_arcsec": 8.114880788310112,
+        "separation_arcsec": 7.8840865343636874,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -21142,10 +21242,14 @@
       {
         "hlf_id": 90709,
         "position_icrs_deg": [
+          53.18611908,
+          -27.8127594
+        ],
+        "original_hlf_fk5_deg": [
           53.18608856,
           -27.81268692
         ],
-        "separation_arcsec": 8.236226590273764,
+        "separation_arcsec": 8.16042876434042,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -21165,10 +21269,14 @@
       {
         "hlf_id": 92112,
         "position_icrs_deg": [
+          53.1895256,
+          -27.81032562
+        ],
+        "original_hlf_fk5_deg": [
           53.18949509,
           -27.81025314
         ],
-        "separation_arcsec": 8.639846525849308,
+        "separation_arcsec": 8.422580892843014,
         "sextractor_flag": 3,
         "fluxes": {
           "F606W": {
@@ -21186,35 +21294,16 @@
         }
       },
       {
-        "hlf_id": 90424,
-        "position_icrs_deg": [
-          53.19133759,
-          -27.81304169
-        ],
-        "separation_arcsec": 8.684778731026546,
-        "sextractor_flag": 0,
-        "fluxes": {
-          "F606W": {
-            "flux_njy": 144.25963000000002,
-            "error_njy": 4.030410000000001
-          },
-          "F775W": {
-            "flux_njy": 118.84263,
-            "error_njy": 10.45728
-          },
-          "F814W": {
-            "flux_njy": 117.71702,
-            "error_njy": 6.68104
-          }
-        }
-      },
-      {
         "hlf_id": 92278,
         "position_icrs_deg": [
+          53.1883316,
+          -27.81020927
+        ],
+        "original_hlf_fk5_deg": [
           53.18830109,
           -27.8101368
         ],
-        "separation_arcsec": 8.728699615656195,
+        "separation_arcsec": 8.457331979829945,
         "sextractor_flag": 3,
         "fluxes": {
           "F606W": {
@@ -21232,35 +21321,16 @@
         }
       },
       {
-        "hlf_id": 89404,
-        "position_icrs_deg": [
-          53.18803787,
-          -27.81492424
-        ],
-        "separation_arcsec": 8.818071745068494,
-        "sextractor_flag": 0,
-        "fluxes": {
-          "F606W": {
-            "flux_njy": 0.0,
-            "error_njy": 3.84886
-          },
-          "F775W": {
-            "flux_njy": 11.001930000000002,
-            "error_njy": 12.01861
-          },
-          "F814W": {
-            "flux_njy": 17.28356,
-            "error_njy": 6.172700000000001
-          }
-        }
-      },
-      {
         "hlf_id": 91030,
         "position_icrs_deg": [
+          53.18592072,
+          -27.81225586
+        ],
+        "original_hlf_fk5_deg": [
           53.1858902,
           -27.81218338
         ],
-        "separation_arcsec": 8.943030022963493,
+        "separation_arcsec": 8.8128424077787,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -21278,12 +21348,43 @@
         }
       },
       {
+        "hlf_id": 90424,
+        "position_icrs_deg": [
+          53.1913681,
+          -27.81311417
+        ],
+        "original_hlf_fk5_deg": [
+          53.19133759,
+          -27.81304169
+        ],
+        "separation_arcsec": 8.837246091850812,
+        "sextractor_flag": 0,
+        "fluxes": {
+          "F606W": {
+            "flux_njy": 144.25963000000002,
+            "error_njy": 4.030410000000001
+          },
+          "F775W": {
+            "flux_njy": 118.84263,
+            "error_njy": 10.45728
+          },
+          "F814W": {
+            "flux_njy": 117.71702,
+            "error_njy": 6.68104
+          }
+        }
+      },
+      {
         "hlf_id": 90973,
         "position_icrs_deg": [
+          53.19150162,
+          -27.81233788
+        ],
+        "original_hlf_fk5_deg": [
           53.1914711,
           -27.8122654
         ],
-        "separation_arcsec": 8.973970079188321,
+        "separation_arcsec": 9.045908065412554,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -21301,58 +21402,43 @@
         }
       },
       {
-        "hlf_id": 89342,
+        "hlf_id": 89404,
         "position_icrs_deg": [
-          53.18857193,
-          -27.81505775
+          53.18806839,
+          -27.81499672
         ],
-        "separation_arcsec": 9.071407822450942,
+        "original_hlf_fk5_deg": [
+          53.18803787,
+          -27.81492424
+        ],
+        "separation_arcsec": 9.05125261331047,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
-            "flux_njy": 20.80563,
-            "error_njy": 5.88222
+            "flux_njy": 0.0,
+            "error_njy": 3.84886
           },
           "F775W": {
-            "flux_njy": 23.6015,
-            "error_njy": 19.716330000000003
+            "flux_njy": 11.001930000000002,
+            "error_njy": 12.01861
           },
           "F814W": {
-            "flux_njy": 42.33746,
-            "error_njy": 9.04119
-          }
-        }
-      },
-      {
-        "hlf_id": 90645,
-        "position_icrs_deg": [
-          53.18579102,
-          -27.81277275
-        ],
-        "separation_arcsec": 9.204899746350444,
-        "sextractor_flag": 0,
-        "fluxes": {
-          "F606W": {
-            "flux_njy": null,
-            "error_njy": null
-          },
-          "F775W": {
-            "flux_njy": null,
-            "error_njy": null
-          },
-          "F814W": {
-            "flux_njy": null,
-            "error_njy": null
+            "flux_njy": 17.28356,
+            "error_njy": 6.172700000000001
           }
         }
       },
       {
         "hlf_id": 92230,
         "position_icrs_deg": [
+          53.18825531,
+          -27.81004715
+        ],
+        "original_hlf_fk5_deg": [
           53.18822479,
           -27.80997467
         ],
-        "separation_arcsec": 9.341152532194497,
+        "separation_arcsec": 9.068677609970468,
         "sextractor_flag": 2,
         "fluxes": {
           "F606W": {
@@ -21370,12 +21456,43 @@
         }
       },
       {
+        "hlf_id": 90645,
+        "position_icrs_deg": [
+          53.18582153,
+          -27.81284523
+        ],
+        "original_hlf_fk5_deg": [
+          53.18579102,
+          -27.81277275
+        ],
+        "separation_arcsec": 9.135919637202607,
+        "sextractor_flag": 0,
+        "fluxes": {
+          "F606W": {
+            "flux_njy": null,
+            "error_njy": null
+          },
+          "F775W": {
+            "flux_njy": null,
+            "error_njy": null
+          },
+          "F814W": {
+            "flux_njy": null,
+            "error_njy": null
+          }
+        }
+      },
+      {
         "hlf_id": 91559,
         "position_icrs_deg": [
+          53.18946075,
+          -27.81007576
+        ],
+        "original_hlf_fk5_deg": [
           53.18943024,
           -27.81000328
         ],
-        "separation_arcsec": 9.445642320374452,
+        "separation_arcsec": 9.21973715660361,
         "sextractor_flag": 2,
         "fluxes": {
           "F606W": {
@@ -21393,12 +21510,43 @@
         }
       },
       {
+        "hlf_id": 89342,
+        "position_icrs_deg": [
+          53.18860245,
+          -27.81513023
+        ],
+        "original_hlf_fk5_deg": [
+          53.18857193,
+          -27.81505775
+        ],
+        "separation_arcsec": 9.329445448959715,
+        "sextractor_flag": 0,
+        "fluxes": {
+          "F606W": {
+            "flux_njy": 20.80563,
+            "error_njy": 5.88222
+          },
+          "F775W": {
+            "flux_njy": 23.6015,
+            "error_njy": 19.716330000000003
+          },
+          "F814W": {
+            "flux_njy": 42.33746,
+            "error_njy": 9.04119
+          }
+        }
+      },
+      {
         "hlf_id": 90073,
         "position_icrs_deg": [
+          53.19138336,
+          -27.8137989
+        ],
+        "original_hlf_fk5_deg": [
           53.19135284,
           -27.81372643
         ],
-        "separation_arcsec": 9.552150978122917,
+        "separation_arcsec": 9.757621679267992,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -21418,10 +21566,14 @@
       {
         "hlf_id": 90647,
         "position_icrs_deg": [
+          53.18561554,
+          -27.81283188
+        ],
+        "original_hlf_fk5_deg": [
           53.18558502,
           -27.8127594
         ],
-        "separation_arcsec": 9.85429475343287,
+        "separation_arcsec": 9.782066318543011,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -21441,10 +21593,14 @@
       {
         "hlf_id": 89833,
         "position_icrs_deg": [
+          53.18614197,
+          -27.81419754
+        ],
+        "original_hlf_fk5_deg": [
           53.18611145,
           -27.81412506
         ],
-        "separation_arcsec": 9.947119625972245,
+        "separation_arcsec": 10.020895796213775,
         "sextractor_flag": 0,
         "fluxes": {
           "F606W": {
@@ -21462,7 +21618,7 @@
         }
       }
     ],
-    "scope": "Published HST total fluxes and distinct centroids. The catalogue combines HST epochs and its filter responses and photometric apertures differ from the 1998 SUSI2 measurements."
+    "scope": "Published HST total fluxes and distinct Gaia-corrected centroids. The catalogue combines HST epochs and its filter responses and photometric apertures differ from the 1998 SUSI2 measurements."
   },
   "scope": "WB #825 photometry uses a Pan-STARRS r-equivalent zero point at the adopted stellar color. Injection trials test average coadd signals and use the inferred seeing. The per-night stack leaves short flares unconstrained. Twilight flats and local PS1 residuals qualify the flux scale in the vignetted region. No dedicated dark or fringe subtraction was applied. The within-night difference shares the calibration inputs and omits PSF matching."
 }

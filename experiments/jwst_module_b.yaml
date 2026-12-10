@@ -35,9 +35,12 @@ commands:
   - python scripts/measure_jades_103607_hst_recovery.py
   - python scripts/check_jades_103607_chandra_spitzer_history.py
   - python scripts/measure_jades_103607_acs_history.py
+  - python scripts/audit_jades_103607_hst_scene.py
+  - python scripts/measure_jades_103607_acs_registered.py
   - python scripts/measure_jades_103607_chandra_epochs.py
   - python scripts/measure_jades_103607_spitzer_epochs.py
   - python scripts/check_jades_103607_independent_2026.py
+  - python scripts/check_jades_103607_hst_december.py
   - python scripts/measure_jades_103607_spitzer_neighbor.py
   - python scripts/measure_jades_103607_chandra_events.py --year 1999
   - python scripts/measure_jades_103607_chandra_events.py --year 2000
@@ -163,6 +166,9 @@ limitations:
   - Correlated RACS-low cutouts provide one historical radio constraint. CASDA 2026 image access requires authentication. The initial AS331 source catalogue does not provide forced photometry at arbitrary positions.
   - ATCA legacy raw file metadata use nominal pointing centres and file dates. The ATLAS component catalogues give no target-position sensitivity. The queried public ATCA tables end before the 2026 event.
   - The 1998 SUSI red optical sequence uses Gaia DR3 astrometry, bracketed bias frames, twilight flats and PS1 colour calibration. The target lies in the vignetted strip, checked against three withheld PS1 references. Recovery uses the registered images. The two within-night stacks share calibration and omit PSF matching.
+  - The HLF v2.1 scene comparison uses Gaia-corrected catalogue positions and five surrounding HST and JWST galaxy cores. The archival F606W and F814W stacks blend observing dates. Optical proximity alone leaves foreground overlap and the host redshift open.
+  - The registered HST ACS F850LP comparisons use a common F814W frame and a leave-one-out epoch reference. Recovery trials use Gaussian point sources in the difference images and omit temporal PSF matching.
+  - The December HST search tests public MAST geometry out to 8 arcmin. Only exposures intersecting the position can provide a flux measurement or limit.
 outputs:
   - reports/jwst_module_b.md
   - results/jwst_cross_detector/module_b_products.json
@@ -200,9 +206,12 @@ outputs:
   - results/jwst_cross_detector/module_b_001_hst_injection_recovery.json
   - results/jwst_cross_detector/module_b_001_chandra_spitzer_history.json
   - results/jwst_cross_detector/module_b_001_hst_acs_goods_epochs.json
+  - results/jwst_cross_detector/module_b_001_hst_optical_scene.json
+  - results/jwst_cross_detector/module_b_001_hst_acs_f850lp_registered.json
   - results/jwst_cross_detector/module_b_001_chandra_epochs.json
   - results/jwst_cross_detector/module_b_001_spitzer_epochs.json
   - results/jwst_cross_detector/module_b_001_independent_2026_coverage.json
+  - results/jwst_cross_detector/module_b_001_hst_20261210_coverage.json
   - results/jwst_cross_detector/module_b_001_spitzer_neighbor.json
   - results/jwst_cross_detector/module_b_001_chandra_1999_events.json
   - results/jwst_cross_detector/module_b_001_chandra_2000_events.json

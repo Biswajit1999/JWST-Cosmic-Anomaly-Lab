@@ -128,17 +128,22 @@ def hlf_scene(inventory, target):
         raise ValueError("Unexpected HLF flux units")
     components = []
     for row in csv.DictReader([lines[0], *lines[3:]], delimiter="\t"):
-        coord = SkyCoord(float(row["_RAJ2000"]), float(row["_DEJ2000"]), unit="deg")
+        if not row["RAGdeg"].strip() or not row["DEGdeg"].strip():
+            continue
+        original = [float(row["_RAJ2000"]), float(row["_DEJ2000"])]
+        coord = SkyCoord(float(row["RAGdeg"]), float(row["DEGdeg"]), unit="deg")
         flux = {key: float(row[key]) * 363.1 if row[key].strip() else None
                 for key in (*keys, *(f"e_{k}" for k in keys))}
         components.append(dict(
             hlf_id=int(row["Seq"]), position_icrs_deg=[coord.ra.deg, coord.dec.deg],
+            original_hlf_fk5_deg=original,
             separation_arcsec=float(coord.separation(target).arcsec), sextractor_flag=int(row["Flag"]),
             fluxes={band: {"flux_njy": flux[band], "error_njy": flux[f"e_{band}"]} for band in keys},
         ))
     return dict(
-        catalogue=product, search_radius_arcsec=10, sources=components,
-        scope="Published HST total fluxes and distinct centroids. The catalogue combines HST epochs "
+        catalogue=product, search_radius_arcsec=10,
+        sources=sorted(components, key=lambda row: row["separation_arcsec"]),
+        scope="Published HST total fluxes and distinct Gaia-corrected centroids. The catalogue combines HST epochs "
         "and its filter responses and photometric apertures differ from the 1998 SUSI2 measurements.",
     )
 

@@ -16,7 +16,7 @@ from cosmic_anomaly_lab.visual_evidence import save_figure
 PREFIX = "module_b_001_"
 TAG = PREFIX + "cross_survey_timeline"
 KEYS = (
-    "hst_acs_goods_epochs",
+    "hst_acs_f850lp_registered",
     "hst_f160w_history",
     "spitzer_epochs",
     "vista_video_coverage",
@@ -25,7 +25,7 @@ KEYS = (
     "meerkat",
     "euclid_dr1_h_history",
     "native_november_fade",
-    "independent_2026_coverage",
+    "hst_20261210_coverage",
     "decam_2026_coverage",
     "rubin_2026_alerts",
     "des_z_history",
@@ -96,7 +96,8 @@ def collect(data, hashes):
             r["start_date"] for r in data["rapidxmm"]["observations"] if r["band6_flags"] == 0
         ),
         "HST ACS F850LP": day_list(
-            r["selected"]["first_input_date"] for r in data["hst_acs_goods_epochs"]["epochs"]
+            r["first_input_date"] for r in data["hst_acs_f850lp_registered"]["epochs"]
+            if r["status"] == "covered"
         ),
         "NTT SOFI near-infrared measured": day_list(
             row["utc_date"] for key in ("sofi_history", "sofi_november")
@@ -185,7 +186,6 @@ def collect(data, hashes):
             if r.get("delta") is not None
         ),
     }
-    time_window = data["independent_2026_coverage"]
     jwst_epochs = [
         mjd_utc(product["expstart_mjd"])
         for band in data["native_november_fade"]["bands"].values()
@@ -226,7 +226,7 @@ def collect(data, hashes):
         ),
         "Rubin PPDB · nearby forced": data["rubin_ppdb"]["neighbouring_event_records"]["forced"]["days"],
         "HST archives · footprints miss": day_list(
-            mjd_utc(r["start_mjd"]) for r in time_window["mast_hst"] if r["contains"] is False
+            mjd_utc(r["start_mjd"]) for r in data["hst_20261210_coverage"]["rows"] if r["contains"] is False
         ),
     }
     return history, dates
