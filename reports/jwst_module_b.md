@@ -407,6 +407,51 @@ rates, and the host redshift remains unresolved.
 
 ![Observed Hubble grism detector cutouts and fixed-wavelength measurements with empirical error bars.](../figures/jwst_cross_detector/module_b_001_hst_g141_trace.png)
 
+##### Nearby spectra and line recovery in the 2011 data
+
+We projected the first orders of the Gaia-aligned HLF catalogue
+sources within 35 arcsec. The search returned 535 sources.
+The overlap screen uses entries with catalogue F140W fluxes of at
+least 50 nJy. **HLF 90214**, a galaxy 5.23 arcsec from the JWST
+position with catalogue F140W flux of 991 nJy, projects about two
+detector rows from the candidate trace at the nominal [O II] and
+[Ne III] wavelengths for z = 2.244. Those detector columns
+correspond to **1.391 and 1.437 µm** in the galaxy's own dispersed
+spectrum, respectively. Under the grism WCS, the candidate
+extraction picks up about **27–29%** of the rate of an artificial
+compact line inserted at either projected position. The
+fraction describes a detector response. The strength of any line
+in the neighbouring source at those wavelengths remains unknown.
+For HLF 90752, the nearest optical light, the analogous response
+exceeds 89% at the three tested wavelengths.
+
+The observed bright trace about 8.45 rows below the candidate
+agrees with the predicted first order of HLF 90135. At the
+published CLEAR redshift of the positional match to HLF 90214,
+its predicted [O II] line falls at **1.5066 µm**. It projects to
+the column corresponding to **1.3252 µm** for the candidate.
+The grism-WCS rate at the neighbour is **−0.074 ± 0.353 e⁻/s**.
+The positional matches and the observed traces delimit plausible
+contamination. They leave the weak candidate features unassigned.
+
+The recovery experiment adds artificial signals to the four
+archived science images and carries the same detector flags and
+extraction across all four exposures. Detection requires a
+signed amplitude at least five times the local control scatter.
+For compact signals injected and fitted with the same detector
+coordinates, at least 90% of the 20 spatial trials are recovered at the
+first tested rates of **1.25–1.50 e⁻/s**, depending on line and
+coordinate mapping. Using the other image's header for the
+injection while keeping the extraction fixed raises this to
+**3–5 e⁻/s** across the compact and broader test profiles.
+These are sampled instrumental sensitivity levels with partially
+overlapping controls. The tests do not convert rates to absolute
+flux or constrain when the source brightened in 2026.
+[HLF photometry and astrometry](https://arxiv.org/abs/1908.05682) ·
+[Overlap geometry and recovery trials](../results/jwst_cross_detector/module_b_001_hst_g141_blends.json).
+
+![Observed registered Hubble detector rates, predicted neighbour traces and artificial-line recovery curves.](../figures/jwst_cross_detector/module_b_001_hst_g141_blends.png)
+
 ##### MUSE-Wide optical spectra
 
 A MUSE-Wide DR1 pointing covers the sky position. Its archived

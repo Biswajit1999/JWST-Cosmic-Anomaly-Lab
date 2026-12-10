@@ -69,6 +69,7 @@ snapshot has no entry within 5 arcsec. Its physical cause remains open.
 [Host spectra and follow-up coverage](reports/jwst_module_b.md#additional-host-spectra-and-planned-coverage) ·
 [Historical Hubble and ESO spectroscopy coverage](reports/jwst_module_b.md#historical-hubble-grism-and-eso-catalogue-coverage) ·
 [Observed 2011 Hubble grism pixels and line fits](figures/jwst_cross_detector/module_b_001_hst_g141_trace.png) ·
+[Nearby galaxy traces and line sensitivity](figures/jwst_cross_detector/module_b_001_hst_g141_blends.png) ·
 [Historical cross-survey comparison](reports/jwst_module_b.md#historical-cross-survey-comparison) ·
 [Observed TESS field images and optical light curves](figures/jwst_cross_detector/module_b_001_tess_history.png) ·
 [Observed Las Cumbres optical images and measurements](figures/jwst_cross_detector/module_b_001_lco_r_history.png) ·

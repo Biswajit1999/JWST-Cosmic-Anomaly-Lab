@@ -1,0 +1,4774 @@
+{
+  "executed_utc": "2026-12-10T18:55:29.281297+00:00",
+  "script_sha256": "3a261f9a465349f3222176a737cbc62f01cc9d1ed9c16c142dd3515951a330a1",
+  "g141_products_sha256": "011cad96bba321308bc622d4df133c3e4ef845c2de3d2c5731fe2e34685e1e9c",
+  "optical_scene_sha256": "d34c82c0526ca173b10311c9e42315e7bd422351bdbbafe62a25f4f1d0c732db",
+  "catalogues_sha256": "962e42276fa79c08c4667ed41cc1f3d5d8b788ea24bc10aaa8d305c2f51192cb",
+  "hlf_product": {
+    "path": "data/raw/metadata/module_b_001_hst_g141_blends_hlf.tsv",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F244%2F16%2Fcatv21&-c=53.18866983298658+-27.812539402767552&-c.rs=35&-out.max=1200&-sort=_r&-out=Seq%2CRAGdeg%2CDEGdeg%2CF125W%2CF140W%2CF160W%2Ce_F140W%2CFlag%2CUse1",
+    "sha256": "51d05d919f8d5d6d25a6fcfdb96b4c70a4767a1ada1de316af6e7121890fd36c",
+    "bytes_inclusive": null,
+    "etag": ""
+  },
+  "catalogue_rows": 535,
+  "min_hlf_f140w_njy": 50,
+  "catalogue_radius_arcsec": 35,
+  "fixed_trial_redshift": 2.244,
+  "exposures": [
+    "ibhj08z8q",
+    "ibhj08zfq",
+    "ibhj08zmq",
+    "ibhj08ztq"
+  ],
+  "injected_sigma_pix": {
+    "compact": [
+      1.0,
+      0.85
+    ],
+    "broader": [
+      1.35,
+      1.15
+    ]
+  },
+  "line_results": {
+    "[O II] blend": {
+      "wavelength_a": 12095.254,
+      "recovery": {
+        "grism_header/grism_header/compact": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.18862445127688487,
+          "observed_threshold_e_per_s": 0.9431222563844244,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 3,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 12,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 19,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 1.25,
+          "exact_position_observed_rate_e_per_s": 0.28989050995865623,
+          "exact_position_injection_gain": 0.9999999999999988
+        },
+        "grism_header/grism_header/broader": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.18862445127688487,
+          "observed_threshold_e_per_s": 0.9431222563844244,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6755595272411078
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6755595272411078
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6755595272411078
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.6755595272411078
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 3,
+              "trials": 20,
+              "median_measured_gain": 0.6755595272411078
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 7,
+              "trials": 20,
+              "median_measured_gain": 0.6755595272411078
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 12,
+              "trials": 20,
+              "median_measured_gain": 0.6755595272411078
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6755595272411078
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6755595272411078
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6755595272411078
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6755595272411078
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6755595272411078
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 2.0,
+          "exact_position_observed_rate_e_per_s": 0.28989050995865623,
+          "exact_position_injection_gain": 0.6757006913597116
+        },
+        "grism_header/direct_header/compact": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.18862445127688487,
+          "observed_threshold_e_per_s": 0.9431222563844244,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.37745680120784997
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.37745680120784997
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.37745680120784997
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.37745680120784997
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.37745680120784997
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.37745680120784997
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.37745680120784997
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 3,
+              "trials": 20,
+              "median_measured_gain": 0.37745680120784997
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 9,
+              "trials": 20,
+              "median_measured_gain": 0.37745680120784997
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 18,
+              "trials": 20,
+              "median_measured_gain": 0.37745680120784997
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.37745680120784997
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.37745680120784997
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 3.0,
+          "exact_position_observed_rate_e_per_s": 0.28989050995865623,
+          "exact_position_injection_gain": 0.37579304772219513
+        },
+        "grism_header/direct_header/broader": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.18862445127688487,
+          "observed_threshold_e_per_s": 0.9431222563844244,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32569284306487917
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32569284306487917
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32569284306487917
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32569284306487917
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32569284306487917
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32569284306487917
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.32569284306487917
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 3,
+              "trials": 20,
+              "median_measured_gain": 0.32569284306487917
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 4,
+              "trials": 20,
+              "median_measured_gain": 0.32569284306487917
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 12,
+              "trials": 20,
+              "median_measured_gain": 0.32569284306487917
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.32569284306487917
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.32569284306487917
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 4.0,
+          "exact_position_observed_rate_e_per_s": 0.28989050995865623,
+          "exact_position_injection_gain": 0.3259581572702047
+        },
+        "direct_header/grism_header/compact": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.19991924738562963,
+          "observed_threshold_e_per_s": 0.9995962369281481,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.38103965785034355
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.38103965785034355
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.38103965785034355
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.38103965785034355
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.38103965785034355
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.38103965785034355
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.38103965785034355
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.38103965785034355
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 8,
+              "trials": 20,
+              "median_measured_gain": 0.38103965785034355
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 15,
+              "trials": 20,
+              "median_measured_gain": 0.38103965785034355
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 19,
+              "trials": 20,
+              "median_measured_gain": 0.38103965785034355
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.38103965785034355
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 4.0,
+          "exact_position_observed_rate_e_per_s": 0.2954726640464901,
+          "exact_position_injection_gain": 0.3836937246891001
+        },
+        "direct_header/grism_header/broader": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.19991924738562963,
+          "observed_threshold_e_per_s": 0.9995962369281481,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32895374682525047
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32895374682525047
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32895374682525047
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32895374682525047
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32895374682525047
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.32895374682525047
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.32895374682525047
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.32895374682525047
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 3,
+              "trials": 20,
+              "median_measured_gain": 0.32895374682525047
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 9,
+              "trials": 20,
+              "median_measured_gain": 0.32895374682525047
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 18,
+              "trials": 20,
+              "median_measured_gain": 0.32895374682525047
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.32895374682525047
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 4.0,
+          "exact_position_observed_rate_e_per_s": 0.2954726640464901,
+          "exact_position_injection_gain": 0.33073621387115054
+        },
+        "direct_header/direct_header/compact": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.19991924738562963,
+          "observed_threshold_e_per_s": 0.9995962369281481,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999996
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999996
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999996
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999996
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 10,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999996
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 17,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999996
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999996
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999996
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999996
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999996
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999996
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999996
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 1.5,
+          "exact_position_observed_rate_e_per_s": 0.2954726640464901,
+          "exact_position_injection_gain": 0.999999999999996
+        },
+        "direct_header/direct_header/broader": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.19991924738562963,
+          "observed_threshold_e_per_s": 0.9995962369281481,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6736486450870258
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6736486450870258
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6736486450870258
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.6736486450870258
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.6736486450870258
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 3,
+              "trials": 20,
+              "median_measured_gain": 0.6736486450870258
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 10,
+              "trials": 20,
+              "median_measured_gain": 0.6736486450870258
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 18,
+              "trials": 20,
+              "median_measured_gain": 0.6736486450870258
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6736486450870258
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6736486450870258
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6736486450870258
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6736486450870258
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 2.0,
+          "exact_position_observed_rate_e_per_s": 0.2954726640464901,
+          "exact_position_injection_gain": 0.6742017652291978
+        }
+      },
+      "overlapping_first_orders": [
+        {
+          "hlf_id": 90214,
+          "f140w_njy": 991.00883,
+          "separation_arcsec": 5.227565667070435,
+          "catalogue_flag": 3,
+          "use_flag": 1,
+          "position_icrs_deg": [
+            53.18703842,
+            -27.81270218
+          ],
+          "offsets": {
+            "grism_header": [
+              {
+                "covering_exposure": "ibhj08z8q",
+                "neighbour_wavelength_a": 13909.06836236315,
+                "trace_offset_rows": 2.0067989725068855,
+                "point_line_leak_e_per_s": 0.28689568468116794
+              },
+              {
+                "covering_exposure": "ibhj08zfq",
+                "neighbour_wavelength_a": 13909.249086955573,
+                "trace_offset_rows": 2.0138660299526236,
+                "point_line_leak_e_per_s": 0.2779824775753593
+              },
+              {
+                "covering_exposure": "ibhj08zmq",
+                "neighbour_wavelength_a": 13909.413418521839,
+                "trace_offset_rows": 2.0115480266446184,
+                "point_line_leak_e_per_s": 0.284943114300383
+              },
+              {
+                "covering_exposure": "ibhj08ztq",
+                "neighbour_wavelength_a": 13909.305255761614,
+                "trace_offset_rows": 2.0045302043291713,
+                "point_line_leak_e_per_s": 0.29040349698588086
+              }
+            ],
+            "direct_header": [
+              {
+                "covering_exposure": "ibhj08z8q",
+                "neighbour_wavelength_a": 13909.139725605744,
+                "trace_offset_rows": 2.0042131357839708,
+                "point_line_leak_e_per_s": 0.286170667539888
+              },
+              {
+                "covering_exposure": "ibhj08zfq",
+                "neighbour_wavelength_a": 13909.308859734725,
+                "trace_offset_rows": 2.011273985279786,
+                "point_line_leak_e_per_s": 0.27213716631651086
+              },
+              {
+                "covering_exposure": "ibhj08zmq",
+                "neighbour_wavelength_a": 13909.48243923745,
+                "trace_offset_rows": 2.00896580245751,
+                "point_line_leak_e_per_s": 0.289187231452699
+              },
+              {
+                "covering_exposure": "ibhj08ztq",
+                "neighbour_wavelength_a": 13909.369446254308,
+                "trace_offset_rows": 2.001903748317659,
+                "point_line_leak_e_per_s": 0.2913545026340465
+              }
+            ]
+          },
+          "possible_catalogue_matches": [
+            {
+              "catalogue": "clear",
+              "identification": 21147,
+              "separation_arcsec": 0.27081291430949034,
+              "z_median": 3.040843366954501
+            },
+            {
+              "catalogue": "balestra_2010",
+              "identification": {
+                "GOODS": "J033244.89-274845.4",
+                "z": "2.8038",
+                "q_z": "C",
+                "Res": "L",
+                "Ver": "1"
+              },
+              "separation_arcsec": 0.3099401634553473,
+              "z_median": null
+            },
+            {
+              "catalogue": "balestra_2010",
+              "identification": {
+                "GOODS": "J033244.89-274845.4",
+                "z": "1.1451",
+                "q_z": "C",
+                "Res": "M",
+                "Ver": "2"
+              },
+              "separation_arcsec": 0.3099401634553473,
+              "z_median": null
+            }
+          ]
+        },
+        {
+          "hlf_id": 90752,
+          "f140w_njy": 135.10951,
+          "separation_arcsec": 0.08298701308985534,
+          "catalogue_flag": 0,
+          "use_flag": 1,
+          "position_icrs_deg": [
+            53.18868637,
+            -27.81255722
+          ],
+          "offsets": {
+            "grism_header": [
+              {
+                "covering_exposure": "ibhj08z8q",
+                "neighbour_wavelength_a": 12078.782399987882,
+                "trace_offset_rows": 0.5443093766688207,
+                "point_line_leak_e_per_s": 0.9082892143419976
+              },
+              {
+                "covering_exposure": "ibhj08zfq",
+                "neighbour_wavelength_a": 12078.787315874964,
+                "trace_offset_rows": 0.5441515397470766,
+                "point_line_leak_e_per_s": 0.9228865913661028
+              },
+              {
+                "covering_exposure": "ibhj08zmq",
+                "neighbour_wavelength_a": 12078.783180431063,
+                "trace_offset_rows": 0.5439462371421087,
+                "point_line_leak_e_per_s": 0.9098345524616005
+              },
+              {
+                "covering_exposure": "ibhj08ztq",
+                "neighbour_wavelength_a": 12078.777610972791,
+                "trace_offset_rows": 0.5441258176180099,
+                "point_line_leak_e_per_s": 0.9005799503286217
+              }
+            ],
+            "direct_header": [
+              {
+                "covering_exposure": "ibhj08z8q",
+                "neighbour_wavelength_a": 12078.783560488493,
+                "trace_offset_rows": 0.5442918094822744,
+                "point_line_leak_e_per_s": 0.9132411142836825
+              },
+              {
+                "covering_exposure": "ibhj08zfq",
+                "neighbour_wavelength_a": 12078.78858885104,
+                "trace_offset_rows": 0.5441330484188711,
+                "point_line_leak_e_per_s": 0.9069532448337647
+              },
+              {
+                "covering_exposure": "ibhj08zmq",
+                "neighbour_wavelength_a": 12078.784372513432,
+                "trace_offset_rows": 0.5439279886703616,
+                "point_line_leak_e_per_s": 0.9164249635539183
+              },
+              {
+                "covering_exposure": "ibhj08ztq",
+                "neighbour_wavelength_a": 12078.778808598072,
+                "trace_offset_rows": 0.5441040203462535,
+                "point_line_leak_e_per_s": 0.9206070440868153
+              }
+            ]
+          },
+          "possible_catalogue_matches": []
+        }
+      ]
+    },
+    "[Ne III]": {
+      "wavelength_a": 12553.825840000001,
+      "recovery": {
+        "grism_header/grism_header/compact": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.24206633295110183,
+          "observed_threshold_e_per_s": 1.2103316647555091,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 3,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 11,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 18,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 1.5,
+          "exact_position_observed_rate_e_per_s": 0.016359701726679166,
+          "exact_position_injection_gain": 1.0000000000000016
+        },
+        "grism_header/grism_header/broader": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.24206633295110183,
+          "observed_threshold_e_per_s": 1.2103316647555091,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6760410036433822
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6760410036433822
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6760410036433822
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6760410036433822
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6760410036433822
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.6760410036433822
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 3,
+              "trials": 20,
+              "median_measured_gain": 0.6760410036433822
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 13,
+              "trials": 20,
+              "median_measured_gain": 0.6760410036433822
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6760410036433822
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6760410036433822
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6760410036433822
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6760410036433822
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 2.5,
+          "exact_position_observed_rate_e_per_s": 0.016359701726679166,
+          "exact_position_injection_gain": 0.6701778015708599
+        },
+        "grism_header/direct_header/compact": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.24206633295110183,
+          "observed_threshold_e_per_s": 1.2103316647555091,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3765060716574622
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3765060716574622
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3765060716574622
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3765060716574622
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3765060716574622
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3765060716574622
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3765060716574622
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.3765060716574622
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 3,
+              "trials": 20,
+              "median_measured_gain": 0.3765060716574622
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 7,
+              "trials": 20,
+              "median_measured_gain": 0.3765060716574622
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 18,
+              "trials": 20,
+              "median_measured_gain": 0.3765060716574622
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.3765060716574622
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 4.0,
+          "exact_position_observed_rate_e_per_s": 0.016359701726679166,
+          "exact_position_injection_gain": 0.37002713294922523
+        },
+        "grism_header/direct_header/broader": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.24206633295110183,
+          "observed_threshold_e_per_s": 1.2103316647555091,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32346444327819246
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32346444327819246
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32346444327819246
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32346444327819246
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32346444327819246
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32346444327819246
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32346444327819246
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32346444327819246
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.32346444327819246
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 3,
+              "trials": 20,
+              "median_measured_gain": 0.32346444327819246
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 13,
+              "trials": 20,
+              "median_measured_gain": 0.32346444327819246
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.32346444327819246
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 5.0,
+          "exact_position_observed_rate_e_per_s": 0.016359701726679166,
+          "exact_position_injection_gain": 0.3219789748970053
+        },
+        "direct_header/grism_header/compact": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.2574947019982091,
+          "observed_threshold_e_per_s": 1.2874735099910457,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3717370210713696
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3717370210713696
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.3717370210713696
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.3717370210713696
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.3717370210713696
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.3717370210713696
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.3717370210713696
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 2,
+              "trials": 20,
+              "median_measured_gain": 0.3717370210713696
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 3,
+              "trials": 20,
+              "median_measured_gain": 0.3717370210713696
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 5,
+              "trials": 20,
+              "median_measured_gain": 0.3717370210713696
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 18,
+              "trials": 20,
+              "median_measured_gain": 0.3717370210713696
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.3717370210713696
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 4.0,
+          "exact_position_observed_rate_e_per_s": 0.4966830403038519,
+          "exact_position_injection_gain": 0.3903555100803854
+        },
+        "direct_header/grism_header/broader": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.2574947019982091,
+          "observed_threshold_e_per_s": 1.2874735099910457,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32119550443013306
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32119550443013306
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.32119550443013306
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.32119550443013306
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.32119550443013306
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.32119550443013306
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.32119550443013306
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 2,
+              "trials": 20,
+              "median_measured_gain": 0.32119550443013306
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 2,
+              "trials": 20,
+              "median_measured_gain": 0.32119550443013306
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 4,
+              "trials": 20,
+              "median_measured_gain": 0.32119550443013306
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 11,
+              "trials": 20,
+              "median_measured_gain": 0.32119550443013306
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 19,
+              "trials": 20,
+              "median_measured_gain": 0.32119550443013306
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 5.0,
+          "exact_position_observed_rate_e_per_s": 0.4966830403038519,
+          "exact_position_injection_gain": 0.33183742254751647
+        },
+        "direct_header/direct_header/compact": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.2574947019982091,
+          "observed_threshold_e_per_s": 1.2874735099910457,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 2,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 5,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 8,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 18,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.9999999999999989
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 1.5,
+          "exact_position_observed_rate_e_per_s": 0.4966830403038519,
+          "exact_position_injection_gain": 0.9999999999999976
+        },
+        "direct_header/direct_header/broader": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.2574947019982091,
+          "observed_threshold_e_per_s": 1.2874735099910457,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.674856673761125
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.674856673761125
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.674856673761125
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 0.674856673761125
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 2,
+              "trials": 20,
+              "median_measured_gain": 0.674856673761125
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 3,
+              "trials": 20,
+              "median_measured_gain": 0.674856673761125
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 5,
+              "trials": 20,
+              "median_measured_gain": 0.674856673761125
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 13,
+              "trials": 20,
+              "median_measured_gain": 0.674856673761125
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.674856673761125
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.674856673761125
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.674856673761125
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.674856673761125
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 2.5,
+          "exact_position_observed_rate_e_per_s": 0.4966830403038519,
+          "exact_position_injection_gain": 0.6804037337860226
+        }
+      },
+      "overlapping_first_orders": [
+        {
+          "hlf_id": 90214,
+          "f140w_njy": 991.00883,
+          "separation_arcsec": 5.227565667070435,
+          "catalogue_flag": 3,
+          "use_flag": 1,
+          "position_icrs_deg": [
+            53.18703842,
+            -27.81270218
+          ],
+          "offsets": {
+            "grism_header": [
+              {
+                "covering_exposure": "ibhj08z8q",
+                "neighbour_wavelength_a": 14367.705895551153,
+                "trace_offset_rows": 2.004998599449209,
+                "point_line_leak_e_per_s": 0.29200821532669463
+              },
+              {
+                "covering_exposure": "ibhj08zfq",
+                "neighbour_wavelength_a": 14367.893059931559,
+                "trace_offset_rows": 2.0120497344632895,
+                "point_line_leak_e_per_s": 0.26947713428236975
+              },
+              {
+                "covering_exposure": "ibhj08zmq",
+                "neighbour_wavelength_a": 14368.054242631804,
+                "trace_offset_rows": 2.0097042853751645,
+                "point_line_leak_e_per_s": 0.28768955188239287
+              },
+              {
+                "covering_exposure": "ibhj08ztq",
+                "neighbour_wavelength_a": 14367.93964250394,
+                "trace_offset_rows": 2.002702233102127,
+                "point_line_leak_e_per_s": 0.27620920726877407
+              }
+            ],
+            "direct_header": [
+              {
+                "covering_exposure": "ibhj08z8q",
+                "neighbour_wavelength_a": 14367.777826842868,
+                "trace_offset_rows": 2.00240671970505,
+                "point_line_leak_e_per_s": 0.28878007405754086
+              },
+              {
+                "covering_exposure": "ibhj08zfq",
+                "neighbour_wavelength_a": 14367.953403282769,
+                "trace_offset_rows": 2.009451887199589,
+                "point_line_leak_e_per_s": 0.3162561566560098
+              },
+              {
+                "covering_exposure": "ibhj08zmq",
+                "neighbour_wavelength_a": 14368.123846580036,
+                "trace_offset_rows": 2.0071161542224445,
+                "point_line_leak_e_per_s": 0.2890017032000391
+              },
+              {
+                "covering_exposure": "ibhj08ztq",
+                "neighbour_wavelength_a": 14368.004381979303,
+                "trace_offset_rows": 2.0000696627134857,
+                "point_line_leak_e_per_s": 0.2785924864533994
+              }
+            ]
+          },
+          "possible_catalogue_matches": [
+            {
+              "catalogue": "clear",
+              "identification": 21147,
+              "separation_arcsec": 0.27081291430949034,
+              "z_median": 3.040843366954501
+            },
+            {
+              "catalogue": "balestra_2010",
+              "identification": {
+                "GOODS": "J033244.89-274845.4",
+                "z": "2.8038",
+                "q_z": "C",
+                "Res": "L",
+                "Ver": "1"
+              },
+              "separation_arcsec": 0.3099401634553473,
+              "z_median": null
+            },
+            {
+              "catalogue": "balestra_2010",
+              "identification": {
+                "GOODS": "J033244.89-274845.4",
+                "z": "1.1451",
+                "q_z": "C",
+                "Res": "M",
+                "Ver": "2"
+              },
+              "separation_arcsec": 0.3099401634553473,
+              "z_median": null
+            }
+          ]
+        },
+        {
+          "hlf_id": 90752,
+          "f140w_njy": 135.10951,
+          "separation_arcsec": 0.08298701308985534,
+          "catalogue_flag": 0,
+          "use_flag": 1,
+          "position_icrs_deg": [
+            53.18868637,
+            -27.81255722
+          ],
+          "offsets": {
+            "grism_header": [
+              {
+                "covering_exposure": "ibhj08z8q",
+                "neighbour_wavelength_a": 12537.364716161821,
+                "trace_offset_rows": 0.54435333473441,
+                "point_line_leak_e_per_s": 0.9215202646803476
+              },
+              {
+                "covering_exposure": "ibhj08zfq",
+                "neighbour_wavelength_a": 12537.36954836832,
+                "trace_offset_rows": 0.544196351546816,
+                "point_line_leak_e_per_s": 0.8970797085584606
+              },
+              {
+                "covering_exposure": "ibhj08zmq",
+                "neighbour_wavelength_a": 12537.365365699596,
+                "trace_offset_rows": 0.5439911635182852,
+                "point_line_leak_e_per_s": 0.9130258018308995
+              },
+              {
+                "covering_exposure": "ibhj08ztq",
+                "neighbour_wavelength_a": 12537.35988015021,
+                "trace_offset_rows": 0.5441698934554324,
+                "point_line_leak_e_per_s": 0.9116040830640891
+              }
+            ],
+            "direct_header": [
+              {
+                "covering_exposure": "ibhj08z8q",
+                "neighbour_wavelength_a": 12537.365858312796,
+                "trace_offset_rows": 0.5443359173367526,
+                "point_line_leak_e_per_s": 0.9123721053664002
+              },
+              {
+                "covering_exposure": "ibhj08zfq",
+                "neighbour_wavelength_a": 12537.370803531385,
+                "trace_offset_rows": 0.5441780064470549,
+                "point_line_leak_e_per_s": 0.9265112320740649
+              },
+              {
+                "covering_exposure": "ibhj08zmq",
+                "neighbour_wavelength_a": 12537.366539668263,
+                "trace_offset_rows": 0.5439730640005109,
+                "point_line_leak_e_per_s": 0.9150337740491936
+              },
+              {
+                "covering_exposure": "ibhj08ztq",
+                "neighbour_wavelength_a": 12537.36105928976,
+                "trace_offset_rows": 0.5441482450802368,
+                "point_line_leak_e_per_s": 0.9157845957639502
+              }
+            ]
+          },
+          "possible_catalogue_matches": []
+        }
+      ]
+    },
+    "[O III] 5007": {
+      "wavelength_a": 16246.73056,
+      "recovery": {
+        "grism_header/grism_header/compact": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.20276615560949657,
+          "observed_threshold_e_per_s": 1.013830778047483,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 1,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 8,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 18,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 19,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 1.0
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 1.25,
+          "exact_position_observed_rate_e_per_s": -0.06973266602224866,
+          "exact_position_injection_gain": 1.0
+        },
+        "grism_header/grism_header/broader": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.20276615560949657,
+          "observed_threshold_e_per_s": 1.013830778047483,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6766102031676287
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6766102031676287
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6766102031676287
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6766102031676287
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6766102031676287
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 4,
+              "trials": 20,
+              "median_measured_gain": 0.6766102031676287
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 10,
+              "trials": 20,
+              "median_measured_gain": 0.6766102031676287
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 19,
+              "trials": 20,
+              "median_measured_gain": 0.6766102031676287
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6766102031676287
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6766102031676287
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6766102031676287
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6766102031676287
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 2.0,
+          "exact_position_observed_rate_e_per_s": -0.06973266602224866,
+          "exact_position_injection_gain": 0.6748507183070351
+        },
+        "grism_header/direct_header/compact": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.20276615560949657,
+          "observed_threshold_e_per_s": 1.013830778047483,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3849421486139146
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3849421486139146
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3849421486139146
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3849421486139146
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3849421486139146
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3849421486139146
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3849421486139146
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 2,
+              "trials": 20,
+              "median_measured_gain": 0.3849421486139146
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 9,
+              "trials": 20,
+              "median_measured_gain": 0.3849421486139146
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 14,
+              "trials": 20,
+              "median_measured_gain": 0.3849421486139146
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.3849421486139146
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.3849421486139146
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 4.0,
+          "exact_position_observed_rate_e_per_s": -0.06973266602224866,
+          "exact_position_injection_gain": 0.38806283311981354
+        },
+        "grism_header/direct_header/broader": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.20276615560949657,
+          "observed_threshold_e_per_s": 1.013830778047483,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3318341214702165
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3318341214702165
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3318341214702165
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3318341214702165
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3318341214702165
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3318341214702165
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3318341214702165
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3318341214702165
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 4,
+              "trials": 20,
+              "median_measured_gain": 0.3318341214702165
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 9,
+              "trials": 20,
+              "median_measured_gain": 0.3318341214702165
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 18,
+              "trials": 20,
+              "median_measured_gain": 0.3318341214702165
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.3318341214702165
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 4.0,
+          "exact_position_observed_rate_e_per_s": -0.06973266602224866,
+          "exact_position_injection_gain": 0.3337008536137904
+        },
+        "direct_header/grism_header/compact": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.2297918471635562,
+          "observed_threshold_e_per_s": 1.148959235817781,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3871959603090799
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3871959603090799
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3871959603090799
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3871959603090799
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3871959603090799
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3871959603090799
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3871959603090799
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.3871959603090799
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 6,
+              "trials": 20,
+              "median_measured_gain": 0.3871959603090799
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 9,
+              "trials": 20,
+              "median_measured_gain": 0.3871959603090799
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.3871959603090799
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.3871959603090799
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 4.0,
+          "exact_position_observed_rate_e_per_s": 0.09068361671896402,
+          "exact_position_injection_gain": 0.3711036287707357
+        },
+        "direct_header/grism_header/broader": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.2297918471635562,
+          "observed_threshold_e_per_s": 1.148959235817781,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.33177340641908215
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.33177340641908215
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.33177340641908215
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.33177340641908215
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.33177340641908215
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.33177340641908215
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.33177340641908215
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.33177340641908215
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.33177340641908215
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 7,
+              "trials": 20,
+              "median_measured_gain": 0.33177340641908215
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 17,
+              "trials": 20,
+              "median_measured_gain": 0.33177340641908215
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.33177340641908215
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 5.0,
+          "exact_position_observed_rate_e_per_s": 0.09068361671896402,
+          "exact_position_injection_gain": 0.3218454252660825
+        },
+        "direct_header/direct_header/compact": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.2297918471635562,
+          "observed_threshold_e_per_s": 1.148959235817781,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 1.0000000000000004
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 1.0000000000000004
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 1.0000000000000004
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 1.0000000000000004
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 6,
+              "trials": 20,
+              "median_measured_gain": 1.0000000000000004
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 13,
+              "trials": 20,
+              "median_measured_gain": 1.0000000000000004
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 1.0000000000000004
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 1.0000000000000004
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 1.0000000000000004
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 1.0000000000000004
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 1.0000000000000004
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 1.0000000000000004
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 1.5,
+          "exact_position_observed_rate_e_per_s": 0.09068361671896402,
+          "exact_position_injection_gain": 1.000000000000001
+        },
+        "direct_header/direct_header/broader": {
+          "controls": 20,
+          "control_offsets_pix": [
+            [
+              -20,
+              -14
+            ],
+            [
+              -20,
+              -10
+            ],
+            [
+              -20,
+              10
+            ],
+            [
+              -20,
+              14
+            ],
+            [
+              -10,
+              -14
+            ],
+            [
+              -10,
+              -10
+            ],
+            [
+              -10,
+              10
+            ],
+            [
+              -10,
+              14
+            ],
+            [
+              0,
+              -14
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              14
+            ],
+            [
+              10,
+              -14
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              20,
+              -14
+            ],
+            [
+              20,
+              -10
+            ],
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              14
+            ]
+          ],
+          "observed_control_scatter_e_per_s": 0.2297918471635562,
+          "observed_threshold_e_per_s": 1.148959235817781,
+          "trial_rates": [
+            {
+              "injected_rate_e_per_s": 0.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6773252547609185
+            },
+            {
+              "injected_rate_e_per_s": 0.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6773252547609185
+            },
+            {
+              "injected_rate_e_per_s": 0.5,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6773252547609185
+            },
+            {
+              "injected_rate_e_per_s": 0.75,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6773252547609185
+            },
+            {
+              "injected_rate_e_per_s": 1.0,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6773252547609185
+            },
+            {
+              "injected_rate_e_per_s": 1.25,
+              "recovered": 0,
+              "trials": 20,
+              "median_measured_gain": 0.6773252547609185
+            },
+            {
+              "injected_rate_e_per_s": 1.5,
+              "recovered": 7,
+              "trials": 20,
+              "median_measured_gain": 0.6773252547609185
+            },
+            {
+              "injected_rate_e_per_s": 2.0,
+              "recovered": 18,
+              "trials": 20,
+              "median_measured_gain": 0.6773252547609185
+            },
+            {
+              "injected_rate_e_per_s": 2.5,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6773252547609185
+            },
+            {
+              "injected_rate_e_per_s": 3.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6773252547609185
+            },
+            {
+              "injected_rate_e_per_s": 4.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6773252547609185
+            },
+            {
+              "injected_rate_e_per_s": 5.0,
+              "recovered": 20,
+              "trials": 20,
+              "median_measured_gain": 0.6773252547609185
+            }
+          ],
+          "first_tested_rate_for_90pct_recovery_e_per_s": 2.0,
+          "exact_position_observed_rate_e_per_s": 0.09068361671896402,
+          "exact_position_injection_gain": 0.6747661926263557
+        }
+      },
+      "overlapping_first_orders": [
+        {
+          "hlf_id": 90752,
+          "f140w_njy": 135.10951,
+          "separation_arcsec": 0.08298701308985534,
+          "catalogue_flag": 0,
+          "use_flag": 1,
+          "position_icrs_deg": [
+            53.18868637,
+            -27.81255722
+          ],
+          "offsets": {
+            "grism_header": [
+              {
+                "covering_exposure": "ibhj08z8q",
+                "neighbour_wavelength_a": 16230.3538013775,
+                "trace_offset_rows": 0.5447073314991258,
+                "point_line_leak_e_per_s": 0.9199509366058722
+              },
+              {
+                "covering_exposure": "ibhj08zfq",
+                "neighbour_wavelength_a": 16230.35795969961,
+                "trace_offset_rows": 0.5445572234809788,
+                "point_line_leak_e_per_s": 0.903347435028633
+              },
+              {
+                "covering_exposure": "ibhj08zmq",
+                "neighbour_wavelength_a": 16230.35339672669,
+                "trace_offset_rows": 0.5443529581436906,
+                "point_line_leak_e_per_s": 0.9241021707843855
+              },
+              {
+                "covering_exposure": "ibhj08ztq",
+                "neighbour_wavelength_a": 16230.348586900262,
+                "trace_offset_rows": 0.5445248386436106,
+                "point_line_leak_e_per_s": 0.9100702769455035
+              }
+            ],
+            "direct_header": [
+              {
+                "covering_exposure": "ibhj08z8q",
+                "neighbour_wavelength_a": 16230.354795757838,
+                "trace_offset_rows": 0.5446911203600848,
+                "point_line_leak_e_per_s": 0.9104905180111007
+              },
+              {
+                "covering_exposure": "ibhj08zfq",
+                "neighbour_wavelength_a": 16230.35907141348,
+                "trace_offset_rows": 0.5445400559668769,
+                "point_line_leak_e_per_s": 0.9322401145642079
+              },
+              {
+                "covering_exposure": "ibhj08zmq",
+                "neighbour_wavelength_a": 16230.354424824702,
+                "trace_offset_rows": 0.5443360581595016,
+                "point_line_leak_e_per_s": 0.9063242829665479
+              },
+              {
+                "covering_exposure": "ibhj08ztq",
+                "neighbour_wavelength_a": 16230.349617173179,
+                "trace_offset_rows": 0.5445043893404318,
+                "point_line_leak_e_per_s": 0.9157560744736785
+              }
+            ]
+          },
+          "possible_catalogue_matches": []
+        },
+        {
+          "hlf_id": 90825,
+          "f140w_njy": 127.77489,
+          "separation_arcsec": 5.780820590591712,
+          "catalogue_flag": 0,
+          "use_flag": 1,
+          "position_icrs_deg": [
+            53.19046783,
+            -27.81231689
+          ],
+          "offsets": {
+            "grism_header": [
+              {
+                "covering_exposure": "ibhj08z8q",
+                "neighbour_wavelength_a": 14242.75974357445,
+                "trace_offset_rows": -3.4838750851503164,
+                "point_line_leak_e_per_s": 0.02306872869844004
+              },
+              {
+                "covering_exposure": "ibhj08zfq",
+                "neighbour_wavelength_a": 14242.540871384987,
+                "trace_offset_rows": -3.4914827230437595,
+                "point_line_leak_e_per_s": 0.02121041862882389
+              },
+              {
+                "covering_exposure": "ibhj08zmq",
+                "neighbour_wavelength_a": 14242.368930474935,
+                "trace_offset_rows": -3.4883673715658006,
+                "point_line_leak_e_per_s": 0.025691195587870697
+              },
+              {
+                "covering_exposure": "ibhj08ztq",
+                "neighbour_wavelength_a": 14242.507599542543,
+                "trace_offset_rows": -3.4808647679263913,
+                "point_line_leak_e_per_s": 0.02382648238373225
+              }
+            ],
+            "direct_header": [
+              {
+                "covering_exposure": "ibhj08z8q",
+                "neighbour_wavelength_a": 14242.683800279643,
+                "trace_offset_rows": -3.4809751411155503,
+                "point_line_leak_e_per_s": 0.02294819860182883
+              },
+              {
+                "covering_exposure": "ibhj08zfq",
+                "neighbour_wavelength_a": 14242.477716953348,
+                "trace_offset_rows": -3.488588314187723,
+                "point_line_leak_e_per_s": 0.0215483020042051
+              },
+              {
+                "covering_exposure": "ibhj08zmq",
+                "neighbour_wavelength_a": 14242.29562885913,
+                "trace_offset_rows": -3.485485444870278,
+                "point_line_leak_e_per_s": 0.022666247353696586
+              },
+              {
+                "covering_exposure": "ibhj08ztq",
+                "neighbour_wavelength_a": 14242.439743291201,
+                "trace_offset_rows": -3.477909788404304,
+                "point_line_leak_e_per_s": 0.021425700726328684
+              }
+            ]
+          },
+          "possible_catalogue_matches": []
+        },
+        {
+          "hlf_id": 90973,
+          "f140w_njy": 67.93601,
+          "separation_arcsec": 9.045908065413176,
+          "catalogue_flag": 0,
+          "use_flag": 0,
+          "position_icrs_deg": [
+            53.19150162,
+            -27.81233788
+          ],
+          "offsets": {
+            "grism_header": [
+              {
+                "covering_exposure": "ibhj08z8q",
+                "neighbour_wavelength_a": 13105.96559678819,
+                "trace_offset_rows": -1.1823429403209502,
+                "point_line_leak_e_per_s": 0.638190254404572
+              },
+              {
+                "covering_exposure": "ibhj08zfq",
+                "neighbour_wavelength_a": 13105.697516914917,
+                "trace_offset_rows": -1.1950256946289528,
+                "point_line_leak_e_per_s": 0.6554277102325097
+              },
+              {
+                "covering_exposure": "ibhj08zmq",
+                "neighbour_wavelength_a": 13105.393314073604,
+                "trace_offset_rows": -1.1919741930537384,
+                "point_line_leak_e_per_s": 0.6080614975603307
+              },
+              {
+                "covering_exposure": "ibhj08ztq",
+                "neighbour_wavelength_a": 13105.535721224309,
+                "trace_offset_rows": -1.1792879417725999,
+                "point_line_leak_e_per_s": 0.6469981927401528
+              }
+            ],
+            "direct_header": [
+              {
+                "covering_exposure": "ibhj08z8q",
+                "neighbour_wavelength_a": 13105.865869757268,
+                "trace_offset_rows": -1.1781612492143267,
+                "point_line_leak_e_per_s": 0.6576539262373974
+              },
+              {
+                "covering_exposure": "ibhj08zfq",
+                "neighbour_wavelength_a": 13105.617929562406,
+                "trace_offset_rows": -1.1908672806119966,
+                "point_line_leak_e_per_s": 0.6139543813143322
+              },
+              {
+                "covering_exposure": "ibhj08zmq",
+                "neighbour_wavelength_a": 13105.297932833964,
+                "trace_offset_rows": -1.1878340093849147,
+                "point_line_leak_e_per_s": 0.6536023493498913
+              },
+              {
+                "covering_exposure": "ibhj08ztq",
+                "neighbour_wavelength_a": 13105.448414377357,
+                "trace_offset_rows": -1.1750558947969694,
+                "point_line_leak_e_per_s": 0.6361992769742444
+              }
+            ]
+          },
+          "possible_catalogue_matches": []
+        },
+        {
+          "hlf_id": 90982,
+          "f140w_njy": 60.56508,
+          "separation_arcsec": 7.026930096074506,
+          "catalogue_flag": 0,
+          "use_flag": 1,
+          "position_icrs_deg": [
+            53.19085693,
+            -27.81227875
+          ],
+          "offsets": {
+            "grism_header": [
+              {
+                "covering_exposure": "ibhj08z8q",
+                "neighbour_wavelength_a": 13810.178003077666,
+                "trace_offset_rows": -3.9524667560185662,
+                "point_line_leak_e_per_s": 0.00803034779960382
+              },
+              {
+                "covering_exposure": "ibhj08zfq",
+                "neighbour_wavelength_a": 13809.923093983358,
+                "trace_offset_rows": -3.961782437367674,
+                "point_line_leak_e_per_s": 0.006674875295880789
+              },
+              {
+                "covering_exposure": "ibhj08zmq",
+                "neighbour_wavelength_a": 13809.708469894338,
+                "trace_offset_rows": -3.9581415930432513,
+                "point_line_leak_e_per_s": 0.01008227243768764
+              },
+              {
+                "covering_exposure": "ibhj08ztq",
+                "neighbour_wavelength_a": 13809.865864279709,
+                "trace_offset_rows": -3.948942629266753,
+                "point_line_leak_e_per_s": 0.008422497829055797
+              }
+            ],
+            "direct_header": [
+              {
+                "covering_exposure": "ibhj08z8q",
+                "neighbour_wavelength_a": 13810.088203049274,
+                "trace_offset_rows": -3.9489798513882306,
+                "point_line_leak_e_per_s": 0.007601349897940802
+              },
+              {
+                "covering_exposure": "ibhj08zfq",
+                "neighbour_wavelength_a": 13809.848851624374,
+                "trace_offset_rows": -3.9583044974227732,
+                "point_line_leak_e_per_s": 0.00753310470638896
+              },
+              {
+                "covering_exposure": "ibhj08zmq",
+                "neighbour_wavelength_a": 13809.62191682118,
+                "trace_offset_rows": -3.9546789767513246,
+                "point_line_leak_e_per_s": 0.007399784877317878
+              },
+              {
+                "covering_exposure": "ibhj08ztq",
+                "neighbour_wavelength_a": 13809.785868415081,
+                "trace_offset_rows": -3.9453913442060866,
+                "point_line_leak_e_per_s": 0.007119244196640163
+              }
+            ]
+          },
+          "possible_catalogue_matches": []
+        }
+      ]
+    }
+  },
+  "neighbour_line_checks": [
+    {
+      "hlf_id": 90135,
+      "catalogue_identification": {
+        "catalogue": "clear",
+        "identification": 21199,
+        "separation_arcsec": 0.3119323915953079,
+        "z_median": 1.767769106116429
+      },
+      "line": "[O III] 5007",
+      "wavelength_a": 13861.651948016543,
+      "anchor": "grism_header",
+      "detector_geometry": [
+        {
+          "root": "ibhj08z8q",
+          "candidate_equivalent_wavelength_a": 12527.318235498655,
+          "offset_from_candidate_rows": -8.451154850364333,
+          "point_line_leak_e_per_s": 3.742004969775614e-12
+        },
+        {
+          "root": "ibhj08zfq",
+          "candidate_equivalent_wavelength_a": 12527.295536727597,
+          "offset_from_candidate_rows": -8.44435203029127,
+          "point_line_leak_e_per_s": 2.5360047395395213e-11
+        },
+        {
+          "root": "ibhj08zmq",
+          "candidate_equivalent_wavelength_a": 12527.124644290927,
+          "offset_from_candidate_rows": -8.442072423520244,
+          "point_line_leak_e_per_s": 1.285413858687079e-10
+        },
+        {
+          "root": "ibhj08ztq",
+          "candidate_equivalent_wavelength_a": 12527.094035695838,
+          "offset_from_candidate_rows": -8.449230655853853,
+          "point_line_leak_e_per_s": 4.662825681123195e-12
+        }
+      ],
+      "control_count": 15,
+      "fitted_rate_e_per_s": 0.42433237592881423,
+      "control_scatter_e_per_s": 0.1760766034049624,
+      "raw_per_exposure_rates_e_per_s": [
+        0.2677207662175313,
+        0.9789840467825021,
+        0.5436348314013894,
+        -0.050637853183206176
+      ]
+    },
+    {
+      "hlf_id": 90135,
+      "catalogue_identification": {
+        "catalogue": "clear",
+        "identification": 21199,
+        "separation_arcsec": 0.3119323915953079,
+        "z_median": 1.767769106116429
+      },
+      "line": "[O III] 5007",
+      "wavelength_a": 13861.651948016543,
+      "anchor": "direct_header",
+      "detector_geometry": [
+        {
+          "root": "ibhj08z8q",
+          "candidate_equivalent_wavelength_a": 12527.296090804739,
+          "offset_from_candidate_rows": -8.452345053524368,
+          "point_line_leak_e_per_s": 5.594455454449587e-12
+        },
+        {
+          "root": "ibhj08zfq",
+          "candidate_equivalent_wavelength_a": 12527.282055561764,
+          "offset_from_candidate_rows": -8.44553131329019,
+          "point_line_leak_e_per_s": -3.541944515461637e-12
+        },
+        {
+          "root": "ibhj08zmq",
+          "candidate_equivalent_wavelength_a": 12527.104385071856,
+          "offset_from_candidate_rows": -8.443251449752438,
+          "point_line_leak_e_per_s": 2.432429258014679e-12
+        },
+        {
+          "root": "ibhj08ztq",
+          "candidate_equivalent_wavelength_a": 12527.076662745096,
+          "offset_from_candidate_rows": -8.45037053202941,
+          "point_line_leak_e_per_s": 5.435235594930532e-12
+        }
+      ],
+      "control_count": 15,
+      "fitted_rate_e_per_s": 0.22077521389732221,
+      "control_scatter_e_per_s": 0.2763258238652192,
+      "raw_per_exposure_rates_e_per_s": [
+        0.24102719268529385,
+        -0.1638458216443464,
+        0.22499094402320738,
+        0.4496997448016845
+      ]
+    },
+    {
+      "hlf_id": 90214,
+      "catalogue_identification": {
+        "catalogue": "clear",
+        "identification": 21147,
+        "separation_arcsec": 0.27081291430949034,
+        "z_median": 3.040843366954501
+      },
+      "line": "[O II] blend",
+      "wavelength_a": 15066.284493689858,
+      "anchor": "grism_header",
+      "detector_geometry": [
+        {
+          "root": "ibhj08z8q",
+          "candidate_equivalent_wavelength_a": 13252.30437686621,
+          "offset_from_candidate_rows": 2.0022563422292023,
+          "point_line_leak_e_per_s": 0.29202909073057354
+        },
+        {
+          "root": "ibhj08zfq",
+          "candidate_equivalent_wavelength_a": 13252.10743463364,
+          "offset_from_candidate_rows": 2.0092840048653215,
+          "point_line_leak_e_per_s": 0.28138086039283794
+        },
+        {
+          "root": "ibhj08zmq",
+          "candidate_equivalent_wavelength_a": 13251.951070331843,
+          "offset_from_candidate_rows": 2.0068973919159134,
+          "point_line_leak_e_per_s": 0.28007602438112267
+        },
+        {
+          "root": "ibhj08ztq",
+          "candidate_equivalent_wavelength_a": 13252.075453679263,
+          "offset_from_candidate_rows": 1.9999188519790323,
+          "point_line_leak_e_per_s": 0.28800423978743817
+        }
+      ],
+      "control_count": 15,
+      "fitted_rate_e_per_s": -0.07398756863978098,
+      "control_scatter_e_per_s": 0.35300623787540497,
+      "raw_per_exposure_rates_e_per_s": [
+        -0.019699749309077134,
+        -0.4363535161506382,
+        0.12997534710907394,
+        -0.14600723321471742
+      ]
+    },
+    {
+      "hlf_id": 90214,
+      "catalogue_identification": {
+        "catalogue": "clear",
+        "identification": 21147,
+        "separation_arcsec": 0.27081291430949034,
+        "z_median": 3.040843366954501
+      },
+      "line": "[O II] blend",
+      "wavelength_a": 15066.284493689858,
+      "anchor": "direct_header",
+      "detector_geometry": [
+        {
+          "root": "ibhj08z8q",
+          "candidate_equivalent_wavelength_a": 13252.231590861678,
+          "offset_from_candidate_rows": 1.9996555447135052,
+          "point_line_leak_e_per_s": 0.2899484493002227
+        },
+        {
+          "root": "ibhj08zfq",
+          "candidate_equivalent_wavelength_a": 13252.046232157874,
+          "offset_from_candidate_rows": 2.0066775649995634,
+          "point_line_leak_e_per_s": 0.27880620190990757
+        },
+        {
+          "root": "ibhj08zmq",
+          "candidate_equivalent_wavelength_a": 13251.880589168346,
+          "offset_from_candidate_rows": 2.004300552342329,
+          "point_line_leak_e_per_s": 0.2949150983519244
+        },
+        {
+          "root": "ibhj08ztq",
+          "candidate_equivalent_wavelength_a": 13252.00988731061,
+          "offset_from_candidate_rows": 1.9972772337008564,
+          "point_line_leak_e_per_s": 0.2934744605279568
+        }
+      ],
+      "control_count": 15,
+      "fitted_rate_e_per_s": 0.17851563457410458,
+      "control_scatter_e_per_s": 0.33365318916775716,
+      "raw_per_exposure_rates_e_per_s": [
+        -0.19089215003023483,
+        0.6006010342888469,
+        0.18669969508199552,
+        -0.19654521615788617
+      ]
+    }
+  ],
+  "scope": "Artificial signals are deterministic point-line profiles added to the observed detector pixels, with the extraction geometry and flags as for the observed source. The trials sample overlapping spatial control footprints and add no source Poisson noise. Recovery describes instrumental line rates at three fixed wavelengths in the 2011 data. Projected neighbours demonstrate geometric and extraction cross-talk potential. The targeted neighbour fits use published CLEAR redshifts, which may incorporate the same G141 exposures and broadband photometry. The experiment omits a global contaminant model."
+}
