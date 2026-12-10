@@ -94,7 +94,11 @@ commands:
   - python scripts/measure_jades_103607_vimos.py
   - python scripts/download_jades_103607_sofi.py
   - python scripts/measure_jades_103607_sofi.py
+  - python scripts/download_jades_103607_sofi_november.py
+  - python scripts/measure_jades_103607_sofi.py --november-1998
   - python scripts/measure_jades_103607_askap.py
+  - python scripts/check_jades_103607_atca.py
+  - python scripts/check_jades_103607_susi.py --gzip gzip
   - python scripts/plot_jades_103607_cross_survey_timeline.py
 inputs:
   older_visits: [jw08060001001, jw08060002001]
@@ -152,7 +156,10 @@ limitations:
   - The Gemini queries use CADC public geometry and observing dates. The archive control checks metadata ingestion without establishing completeness for all programs.
   - The 2002 VIMOS imaging has nominal coverage at a detector edge. Calibrated VIMOS apertures use local sky controls and omit PSF matching and confidence maps. The GOODS coadds blend optical emission within ground-based seeing.
   - The SOFI flux scale uses field sources in the ISAAC reference images. Separate dark, flat, illumination and bad-pixel calibrations are omitted. The point-source trials constrain the observed registered coadd.
+  - The November 1998 SOFI target lies near the dithered detector boundary. Each night's photometry uses a reference grid shifted toward the original pointings and controls at comparable depth.
   - Correlated RACS-low cutouts provide one historical radio constraint. CASDA 2026 image access requires authentication. The initial AS331 source catalogue does not provide forced photometry at arbitrary positions.
+  - ATCA legacy raw file metadata use nominal pointing centres and file dates. The ATLAS component catalogues give no target-position sensitivity. The queried public ATCA tables end before the 2026 event.
+  - The 1998 SUSI red optical sequence uses Gaia DR3 fits to verify active silicon coverage. The observed pixels are uncalibrated and provide no target flux or limit.
 outputs:
   - reports/jwst_module_b.md
   - results/jwst_cross_detector/module_b_products.json
@@ -248,6 +255,10 @@ outputs:
   - results/jwst_cross_detector/module_b_001_vimos_history.json
   - results/jwst_cross_detector/module_b_001_sofi_products.json
   - results/jwst_cross_detector/module_b_001_sofi_history.json
+  - results/jwst_cross_detector/module_b_001_sofi_november_products.json
+  - results/jwst_cross_detector/module_b_001_sofi_november.json
   - results/jwst_cross_detector/module_b_001_askap.json
+  - results/jwst_cross_detector/module_b_001_atca.json
+  - results/jwst_cross_detector/module_b_001_susi_red_1998.json
   - results/jwst_cross_detector/module_b_001_cross_survey_timeline.json
   - figures/jwst_cross_detector/module_b_*

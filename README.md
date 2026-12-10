@@ -71,6 +71,7 @@ remains open.
 [Observed Las Cumbres optical images and measurements](figures/jwst_cross_detector/module_b_001_lco_r_history.png) ·
 [Observed ALMA millimeter images and measurements](figures/jwst_cross_detector/module_b_001_alma_continuum.png) ·
 [Observed historical ASKAP FITS cutouts](figures/jwst_cross_detector/module_b_001_askap.png) ·
+[ATCA historical pointings and ATLAS catalogue check](reports/jwst_module_b.md#atca-radio-archive-and-atlas-source-catalogues) ·
 [Observed VLA radio images from six archival products](figures/jwst_cross_detector/module_b_001_vla_radio_history.png) ·
 [Observed ROSAT and eROSITA X-ray counts](figures/jwst_cross_detector/module_b_001_xray_surveys.png) ·
 [MAXI X-ray scans during the 2026 JWST visits](figures/jwst_cross_detector/module_b_001_maxi_2026.png) ·
@@ -79,6 +80,8 @@ remains open.
 [Historical and post-fade JWST/MIRI images](figures/jwst_cross_detector/module_b_001_miri_followup.png) ·
 [Post-fade MIRI mosaic and per-pixel exposure coverage](figures/jwst_cross_detector/module_b_001_miri_stage3.png) ·
 [Observed NTT/SOFI near-infrared images from 1998 and 2001](figures/jwst_cross_detector/module_b_001_sofi_history.png) ·
+[Observed November 1998 SOFI J and Ks images with recovery tests](figures/jwst_cross_detector/module_b_001_sofi_november.png) ·
+[Observed NTT/SUSI red optical image from October 1998](figures/jwst_cross_detector/module_b_001_susi_red_1998.png) ·
 [Historical VLT/ISAAC and HAWK-I infrared images with flux uncertainties](figures/jwst_cross_detector/module_b_001_vlt_nir_history.png) ·
 [Nightly VLT/ISAAC J-band images and detector coverage in 2002](figures/jwst_cross_detector/module_b_001_isaac_j_epochs.png) ·
 [Same-night VLT/ISAAC Ks image, timing and sensitivity](figures/jwst_cross_detector/module_b_001_isaac_ks_same_night.png) ·

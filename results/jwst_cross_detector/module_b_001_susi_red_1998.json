@@ -1,0 +1,1895 @@
+{
+  "executed_utc": "2026-12-10T13:44:40.224303+00:00",
+  "script_sha256": "4b734e29bb68e2f536b59867fde3dea2aa5773e22c2a7d5079815b6df7a5159e",
+  "position_source_sha256": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "tangent_center_icrs_deg": [
+    53.16,
+    -27.77
+  ],
+  "archive_inputs": {
+    "eso": {
+      "path": "data/raw/metadata/module_b_001_susi_red_1998_eso.csv",
+      "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+100+dp_id%2Cinstrument%2Cra%2Cdec%2Cfilter_path%2Cmjd_obs%2Cexposure%2Cprog_id%2Cdp_tech%2Cdp_type%2Ctarget+FROM+dbo.raw+WHERE+instrument+LIKE+%27SUSI%25%27+AND+dp_cat%3D%27SCIENCE%27+AND+dp_tech%3D%27IMAGE%27+AND+mjd_obs%3E%3D51108.0+AND+mjd_obs%3C51109.0+AND+target%3D%27SUSI_AXAF2%27+AND+filter_path%3D%27WB655%23825%27+ORDER+BY+mjd_obs%2Cdp_id",
+      "sha256": "bf9f9fdfa42bf60b37f0dcce96879c9a0bfef3c99b723d0a8fa851053b1a10b9"
+    },
+    "gaia": {
+      "path": "data/raw/metadata/module_b_001_susi_red_1998_gaia.csv",
+      "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+1000+source_id%2Cra%2Cdec%2Cref_epoch%2Cpmra%2Cpmdec%2Cphot_g_mean_mag+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C53.16%2C-27.77%2C0.09%29%29+AND+phot_g_mean_mag%3C21+ORDER+BY+phot_g_mean_mag",
+      "sha256": "2a7630252ea9e5cda872a1d53d7345e0e21ed6a6450ec9fc9429a97864b49d98"
+    }
+  },
+  "frames": [
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T03:26:09.504",
+        "instrument": "SUSI/1.47",
+        "ra": "53.15834888",
+        "dec": "-27.7667",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.14316555",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T03-26-09.504.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T03:26:09.504",
+        "sha256": "7cfb5bfc8c73c46d0ea785ce0e25a33b722d4c7a9696d5606982bb7a2072c007"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1763.133498592481,
+            63.106761761050016
+          ],
+          "min_edge_distance_arcsec": -119.22891997310793,
+          "astrometry_rms_arcsec": 0.055740856097763226,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16127184899782604,
+              0.0010133994199525013
+            ],
+            [
+              -0.0009146394066369496,
+              0.16124225977784556
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -193.1194246351874,
+            -161.71533694664348
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057505242955492864",
+            "5057505242957566592",
+            "5057505174238092288",
+            "5057500501311601792"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "inside active silicon",
+          "target_chip_xy": [
+            690.7156561318578,
+            63.33909839353409
+          ],
+          "min_edge_distance_arcsec": 10.290862661037696,
+          "astrometry_rms_arcsec": 0.05401865284192384,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16116809497251594,
+              0.0010832639467235699
+            ],
+            [
+              -0.0010700509745498708,
+              0.16119995239367735
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -20.101612359578976,
+            -162.62365013471938
+          ],
+          "gaia_source_ids": [
+            "5057502288018933248",
+            "5057501046772168960",
+            "5057501837046157568",
+            "5057501115491648640",
+            "5057501940125385472",
+            "5057502318082683392"
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T03:30:51.926",
+        "instrument": "SUSI/1.47",
+        "ra": "53.15731",
+        "dec": "-27.76782",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.14643433",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T03-30-51.926.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T03:30:51.926",
+        "sha256": "7b466e0bf998b4089c81b21552700778e7b57bc6a59da883af9598acae54c984"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1786.4652837345584,
+            88.39128899909933
+          ],
+          "min_edge_distance_arcsec": -122.99000373801083,
+          "astrometry_rms_arcsec": 0.040763556000441854,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16132822101874952,
+              0.0009593836454214713
+            ],
+            [
+              -0.0009006987661700694,
+              0.16128416459824654
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -197.00374022512378,
+            -165.79953957712053
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057505242955492864",
+            "5057505242957566592",
+            "5057505174238092288",
+            "5057500501311601792"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "inside active silicon",
+          "target_chip_xy": [
+            715.3010466302525,
+            89.04881577276018
+          ],
+          "min_edge_distance_arcsec": 14.435269102568942,
+          "astrometry_rms_arcsec": 0.055749176307031786,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16129833519962625,
+              0.0011814961777383574
+            ],
+            [
+              -0.0010795135310278244,
+              0.16120534895016092
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -24.19375175488597,
+            -166.73545971165467
+          ],
+          "gaia_source_ids": [
+            "5057502288018933248",
+            "5057501046772168960",
+            "5057501837046157568",
+            "5057501115491648640",
+            "5057501940125385472",
+            "5057502318082683392"
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T03:35:34.614",
+        "instrument": "SUSI/1.47",
+        "ra": "53.15979194",
+        "dec": "-27.7656",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.14970618",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T03-35-34.614.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T03:35:34.614",
+        "sha256": "c7cf18c991c5dd25061e02d144336104e2b23b9cf7e4db1ec5a2c373b742fe2a"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1737.716839019961,
+            37.73515717600948
+          ],
+          "min_edge_distance_arcsec": -115.13175445001774,
+          "astrometry_rms_arcsec": 0.0742072996748046,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16123896547040453,
+              0.0010155957364512398
+            ],
+            [
+              -0.0009314293720088203,
+              0.16128892843577183
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -188.9376620002307,
+            -157.62019401118047
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057502528536162176",
+            "5057505242955492864",
+            "5057505242957566592",
+            "5057505174238092288"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "inside active silicon",
+          "target_chip_xy": [
+            665.3008900550709,
+            38.30786723404968
+          ],
+          "min_edge_distance_arcsec": 6.255828198128809,
+          "astrometry_rms_arcsec": 0.05712338480084767,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16129745228483966,
+              0.0011817424447163334
+            ],
+            [
+              -0.0011947131703353936,
+              0.1612475377738783
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -16.06828153280457,
+            -158.53469698327848
+          ],
+          "gaia_source_ids": [
+            "5057502288018933248",
+            "5057501046772168960",
+            "5057501837046157568",
+            "5057501115491648640",
+            "5057501940125385472",
+            "5057502318082683392"
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T03:40:12.162",
+        "instrument": "SUSI/1.47",
+        "ra": "53.15595",
+        "dec": "-27.7656",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.15291854",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T03-40-12.162.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T03:40:12.162",
+        "sha256": "88f55f2e466927c24047ed9d9eaedb2b7182b716c6a7690199b56d30d8bb75c4"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1810.8099243899385,
+            37.15595536928491
+          ],
+          "min_edge_distance_arcsec": -126.91435981165809,
+          "astrometry_rms_arcsec": 0.05182166892419648,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16130045635153004,
+              0.0010238935384523818
+            ],
+            [
+              -0.0009223771620857792,
+              0.161240980454949
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -200.83418384400267,
+            -157.47330440435226
+          ],
+          "gaia_source_ids": [
+            "5057502043204594176",
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057505242955492864",
+            "5057505242957566592",
+            "5057505174238092288",
+            "5057500501311601792"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "inside active silicon",
+          "target_chip_xy": [
+            738.715754431172,
+            38.11770717814587
+          ],
+          "min_edge_distance_arcsec": 6.225174397117115,
+          "astrometry_rms_arcsec": 0.03866335152835544,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16116869028111,
+              0.0010844081130844195
+            ],
+            [
+              -0.000985057365270523,
+              0.16136434599126104
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -27.810858714018586,
+            -158.5756529447481
+          ],
+          "gaia_source_ids": [
+            "5057502288018933248",
+            "5057501046772168960",
+            "5057501837046157568",
+            "5057501115491648640",
+            "5057501940125385472",
+            "5057502318082683392"
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T03:44:49.215",
+        "instrument": "SUSI/1.47",
+        "ra": "53.16112111",
+        "dec": "-27.76797",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.15612517",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T03-44-49.215.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T03:44:49.215",
+        "sha256": "3c8794d84dfcd2030180c7160c6cabb6c8b5c1e54ce3e0963af0480ebce7c182"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1709.1825955062463,
+            85.73495554883539
+          ],
+          "min_edge_distance_arcsec": -110.53203439560691,
+          "astrometry_rms_arcsec": 0.05106568385162911,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16140834057510364,
+              0.0010134820699222945
+            ],
+            [
+              -0.0009323780263072899,
+              0.16128894436256955
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -184.67489025213453,
+            -165.3869876304506
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057502528536162176",
+            "5057505242955492864",
+            "5057505242957566592",
+            "5057505174238092288"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "inside active silicon",
+          "target_chip_xy": [
+            638.3008900550193,
+            86.30786723409281
+          ],
+          "min_edge_distance_arcsec": 13.993428198135762,
+          "astrometry_rms_arcsec": 0.05712338480085098,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16129745228485037,
+              0.0011817424447109887
+            ],
+            [
+              -0.0011947131703744826,
+              0.16124753777386683
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -11.769973958458381,
+            -166.30683605200477
+          ],
+          "gaia_source_ids": [
+            "5057502288018933248",
+            "5057501046772168960",
+            "5057501837046157568",
+            "5057501115491648640",
+            "5057501940125385472",
+            "5057502318082683392"
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T03:49:26.674",
+        "instrument": "SUSI/1.47",
+        "ra": "53.15448388",
+        "dec": "-27.76665",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.1593365",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T03-49-26.674.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T03:49:26.674",
+        "sha256": "9dac5766646802ae8c9b6539e92690237294e70637f1fa693b74f2104eb1afa8"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1834.0696916301972,
+            61.852634958637545
+          ],
+          "min_edge_distance_arcsec": -130.6638342907878,
+          "astrometry_rms_arcsec": 0.06346621803034769,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16123522435453458,
+              0.0010124788341104693
+            ],
+            [
+              -0.001015444635213403,
+              0.16123530535599695
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -204.49093562698485,
+            -161.26292370565955
+          ],
+          "gaia_source_ids": [
+            "5057502043204594176",
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057505552195155456",
+            "5057505242955492864",
+            "5057505242957566592",
+            "5057505174238092288",
+            "5057500501311601792"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "inside active silicon",
+          "target_chip_xy": [
+            761.5257008131275,
+            61.33927583703843
+          ],
+          "min_edge_distance_arcsec": 9.968491264930595,
+          "astrometry_rms_arcsec": 0.05747528394626762,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.1613765361094608,
+              0.0011991646440556694
+            ],
+            [
+              -0.0010715573708010473,
+              0.1611991569225451
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -31.67760857783624,
+            -162.2243125234133
+          ],
+          "gaia_source_ids": [
+            "5057502288018933248",
+            "5057501046772168960",
+            "5057501837046157568",
+            "5057501115491648640",
+            "5057501940125385472",
+            "5057502318082683392"
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T03:54:01.057",
+        "instrument": "SUSI/1.47",
+        "ra": "53.16250305",
+        "dec": "-27.76674",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.16251223",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T03-54-01.057.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T03:54:01.057",
+        "sha256": "d919a0ea3d52a8145c5bb2e8921022517e184e41565ad165e76e9bbdbfba12c3"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1684.1429465781196,
+            59.79499147105343
+          ],
+          "min_edge_distance_arcsec": -106.49564298839287,
+          "astrometry_rms_arcsec": 0.04600640595628831,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16125538811906115,
+              0.001034586561772425
+            ],
+            [
+              -0.0010278066339269177,
+              0.16121812592585513
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -180.35066052447954,
+            -161.0615546217455
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057502528536162176",
+            "5057505242955492864",
+            "5057505174238092288"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "unresolved sky geometry"
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T03:58:36.146",
+        "instrument": "SUSI/1.47",
+        "ra": "53.15315388",
+        "dec": "-27.76788",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.16569613",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T03-58-36.146.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T03:58:36.146",
+        "sha256": "3add8cd4d268be1bbc025da438a89ecf530cc7fb3000d14e716b836721823300"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1857.6982535493455,
+            85.746856949468
+          ],
+          "min_edge_distance_arcsec": -134.4727584721545,
+          "astrometry_rms_arcsec": 0.062484549067261114,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.161226415750458,
+              0.0010471022536480664
+            ],
+            [
+              -0.0010127731675353886,
+              0.16122626217091712
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -208.3114896242099,
+            -165.09570974429892
+          ],
+          "gaia_source_ids": [
+            "5057502043204594176",
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057505242955492864",
+            "5057505242957566592",
+            "5057505174238092288",
+            "5057500501311601792"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "inside active silicon",
+          "target_chip_xy": [
+            785.169467938359,
+            85.47727400092229
+          ],
+          "min_edge_distance_arcsec": 13.859536568948675,
+          "astrometry_rms_arcsec": 0.06650977399896131,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16112085602138515,
+              0.0011129948889644227
+            ],
+            [
+              -0.001101139545395205,
+              0.1612263306926666
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -35.31398549657795,
+            -166.06909754380052
+          ],
+          "gaia_source_ids": [
+            "5057502288018933248",
+            "5057501046772168960",
+            "5057501837046157568",
+            "5057501115491648640",
+            "5057501940125385472",
+            "5057502528536162176",
+            "5057502318082683392"
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T04:03:11.924",
+        "instrument": "SUSI/1.47",
+        "ra": "53.16402611",
+        "dec": "-27.76551",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.16888801",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T04-03-11.924.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T04:03:11.924",
+        "sha256": "c323bb12d1ffc0559bda5a98863eb5bcd8b83f587de87e141c98cf707e076132"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1658.5096051080807,
+            33.78540648278015
+          ],
+          "min_edge_distance_arcsec": -102.36354834342261,
+          "astrometry_rms_arcsec": 0.043458629512673375,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16125226221216157,
+              0.0010501359313677386
+            ],
+            [
+              -0.0009378416967523085,
+              0.16128965203340895
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -176.1855779249886,
+            -157.04630844328432
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057502528536162176",
+            "5057505242955492864",
+            "5057505174238092288"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "unresolved sky geometry"
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T04:07:47.544",
+        "instrument": "SUSI/1.47",
+        "ra": "53.15190805",
+        "dec": "-27.76675",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.17207805",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T04-07-47.544.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T04:07:47.544",
+        "sha256": "cdba948dcba7e29ca9358bac070dc0d9b770c18cedf1caa91c4e216b027e0a06"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1881.2481473868543,
+            60.748238187884624
+          ],
+          "min_edge_distance_arcsec": -138.2690013587609,
+          "astrometry_rms_arcsec": 0.06337635176263616,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16123103052339702,
+              0.0010274954814752607
+            ],
+            [
+              -0.001012955683666075,
+              0.16122639328779487
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -212.089668945068,
+            -161.04108978834273
+          ],
+          "gaia_source_ids": [
+            "5057502043204594176",
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057505242955492864",
+            "5057505242957566592",
+            "5057505174238092288",
+            "5057500501311601792"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "inside active silicon",
+          "target_chip_xy": [
+            808.6483452309965,
+            61.04402293767131
+          ],
+          "min_edge_distance_arcsec": 9.920896497552615,
+          "astrometry_rms_arcsec": 0.05508459036229408,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16134764263712825,
+              0.0012232153949547197
+            ],
+            [
+              -0.0011758007688730168,
+              0.16127665308890624
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -39.25984714547163,
+            -162.04665781440355
+          ],
+          "gaia_source_ids": [
+            "5057502288018933248",
+            "5057501046772168960",
+            "5057501837046157568",
+            "5057501115491648640",
+            "5057501940125385472",
+            "5057502528536162176",
+            "5057502318082683392"
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T04:12:50.442",
+        "instrument": "SUSI/1.47",
+        "ra": "53.16457",
+        "dec": "-27.76676",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.17558382",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T04-12-50.442.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T04:12:50.442",
+        "sha256": "32d04d5f8b5cce0174c5bbc4018dfb03d0ea0a0c9f85c9e39a92f900de111376"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1633.5096820632668,
+            61.16144267410053
+          ],
+          "min_edge_distance_arcsec": -98.33356074859861,
+          "astrometry_rms_arcsec": 0.05680633046626044,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16125067760727066,
+              0.0010500487169905033
+            ],
+            [
+              -0.0011818612548876296,
+              0.16127410328672354
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -172.1804385365567,
+            -161.08566647027752
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057502528536162176",
+            "5057505242955492864",
+            "5057505174238092288"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "inside active silicon",
+          "target_chip_xy": [
+            561.347448949174,
+            60.13467521474395
+          ],
+          "min_edge_distance_arcsec": 9.774309644616725,
+          "astrometry_rms_arcsec": 0.046301086403687394,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16121543646356798,
+              0.0011456013416078598
+            ],
+            [
+              -0.0009964393468175157,
+              0.16134893757352173
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            0.7215627139369263,
+            -162.29580872186312
+          ],
+          "gaia_source_ids": [
+            "5057501222865692416",
+            "5057502288018933248",
+            "5057501046772168960",
+            "5057501115491648640",
+            "5057502318082683392"
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T07:52:09.189",
+        "instrument": "SUSI/1.47",
+        "ra": "53.15846305",
+        "dec": "-27.76674",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.32788413",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T07-52-09.189.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T07:52:09.189",
+        "sha256": "9dea64d93c8b9c4279eaac6f2f71ef4ad034966d2829ea6706dc3072566154d8"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1671.3452730631047,
+            76.79528758317184
+          ],
+          "min_edge_distance_arcsec": -104.4326580177725,
+          "astrometry_rms_arcsec": 0.04791413013632592,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.1611332392927643,
+              0.001128974000515987
+            ],
+            [
+              -0.0010270698315641023,
+              0.16121752207305234
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -178.10765063975964,
+            -163.81664911296002
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057502528536162176",
+            "5057505242955492864",
+            "5057505174238092288"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "unresolved sky geometry"
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T07:56:51.910",
+        "instrument": "SUSI/1.47",
+        "ra": "53.15712111",
+        "dec": "-27.76778",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.33115637",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T07-56-51.910.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T07:56:51.910",
+        "sha256": "638b1f91f690f4e88c15374298baf4b6cc78000e048aa8097e006099ad1c9592"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1696.3452730629062,
+            102.79528758299396
+          ],
+          "min_edge_distance_arcsec": -108.4626580177405,
+          "astrometry_rms_arcsec": 0.04791413013632734,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.1611332392927849,
+              0.001128974000511058
+            ],
+            [
+              -0.0010270698315458548,
+              0.161217522073048
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -182.16533494609442,
+            -167.9826279410723
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057502528536162176",
+            "5057505242955492864",
+            "5057505174238092288"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "unresolved sky geometry"
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T08:01:39.502",
+        "instrument": "SUSI/1.47",
+        "ra": "53.15962111",
+        "dec": "-27.76559",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.33448498",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T08-01-39.502.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T08:01:39.502",
+        "sha256": "3612216b1db40360290fee7f80515e65765a5238ed2b0d301445ff031fa475fb"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1645.070050946683,
+            54.79517271264989
+          ],
+          "min_edge_distance_arcsec": -100.19709221260531,
+          "astrometry_rms_arcsec": 0.04046273026526491,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16130788297839832,
+              0.0011479504383723879
+            ],
+            [
+              -0.001028166804864921,
+              0.16121740199039583
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -174.13734234331983,
+            -160.2950204182916
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057502528536162176",
+            "5057505242955492864",
+            "5057505174238092288"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "inside active silicon",
+          "target_chip_xy": [
+            572.7793918336914,
+            54.945032101891954
+          ],
+          "min_edge_distance_arcsec": 8.937739174824983,
+          "astrometry_rms_arcsec": 0.03576377014210082,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.1613530566479592,
+              0.0012511444029439636
+            ],
+            [
+              -0.0011321471714552138,
+              0.1611911902856079
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -1.2001227581174687,
+            -161.36067600645654
+          ],
+          "gaia_source_ids": [
+            "5057501222865692416",
+            "5057502288018933248",
+            "5057501046772168960",
+            "5057501115491648640",
+            "5057502318082683392"
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T08:06:33.179",
+        "instrument": "SUSI/1.47",
+        "ra": "53.155835",
+        "dec": "-27.76556",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.33788402",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T08-06-33.179.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T08:06:33.179",
+        "sha256": "e07d5921c79279d0bfbbd58961d0d9733beca1fcea0729b0d0e7991771c4d45b"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1719.5208273310288,
+            56.987485588504725
+          ],
+          "min_edge_distance_arcsec": -112.19855736576186,
+          "astrometry_rms_arcsec": 0.08520462988124367,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16123658022410425,
+              0.001114232943397369
+            ],
+            [
+              -0.0011111830655516,
+              0.16124504819677643
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -186.02482808819002,
+            -160.43073888614202
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057502528536162176",
+            "5057505242955492864",
+            "5057505242957566592",
+            "5057505174238092288"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "inside active silicon",
+          "target_chip_xy": [
+            646.7844112281605,
+            56.33936357938643
+          ],
+          "min_edge_distance_arcsec": 9.162505408997093,
+          "astrometry_rms_arcsec": 0.05567933723894401,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16126147773829588,
+              0.001241374736338691
+            ],
+            [
+              -0.0010708538927881575,
+              0.16119886378771375
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -13.083021126764027,
+            -161.54172124096561
+          ],
+          "gaia_source_ids": [
+            "5057502288018933248",
+            "5057501046772168960",
+            "5057501837046157568",
+            "5057501115491648640",
+            "5057501940125385472",
+            "5057502318082683392"
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T08:11:20.514",
+        "instrument": "SUSI/1.47",
+        "ra": "53.16057194",
+        "dec": "-27.76778",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.34120965",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T08-11-20.514.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T08:11:20.514",
+        "sha256": "5e99ef8526c423a34aa2d4f2c477fdfd1b657f9106ce7c87c3e15846473802bc"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1622.2406540908669,
+            107.17921295244338
+          ],
+          "min_edge_distance_arcsec": -96.51699343944775,
+          "astrometry_rms_arcsec": 0.03707828449200791,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16117127447609628,
+              0.001087461200893686
+            ],
+            [
+              -0.0010719330096454428,
+              0.16122886018066204
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -170.28681989379754,
+            -168.69394048267807
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057502528536162176",
+            "5057505174238092288"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "inside active silicon",
+          "target_chip_xy": [
+            549.3666708505924,
+            106.94491319404341
+          ],
+          "min_edge_distance_arcsec": 17.320120006879797,
+          "astrometry_rms_arcsec": 0.042365350569472555,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16111910050064332,
+              0.0011940082607174395
+            ],
+            [
+              -0.0011306561715321872,
+              0.16119151849403077
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            2.647170106315779,
+            -169.76995958613284
+          ],
+          "gaia_source_ids": [
+            "5057501222865692416",
+            "5057502288018933248",
+            "5057501046772168960",
+            "5057501115491648640",
+            "5057502318082683392"
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T08:16:05.545",
+        "instrument": "SUSI/1.47",
+        "ra": "53.15424611",
+        "dec": "-27.76661",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.34450862",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T08-16-05.545.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T08:16:05.545",
+        "sha256": "1bd67b7633501a19a74312070907bce582d27f45781fa2fb53009dd3c41dc3c7"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1745.8940633158531,
+            81.10687906402147
+          ],
+          "min_edge_distance_arcsec": -116.44992300651553,
+          "astrometry_rms_arcsec": 0.05279091093589029,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.1612946934088378,
+              0.0010889457917672369
+            ],
+            [
+              -0.0009147829566985885,
+              0.16124183131762412
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -190.40344159288915,
+            -164.6331990294213
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057505242955492864",
+            "5057505242957566592",
+            "5057505174238092288",
+            "5057500501311601792"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "inside active silicon",
+          "target_chip_xy": [
+            673.5259903018285,
+            82.30737357028967
+          ],
+          "min_edge_distance_arcsec": 13.348548619530696,
+          "astrometry_rms_arcsec": 0.05306633353464716,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16137568966127352,
+              0.00119964056481517
+            ],
+            [
+              -0.001194952069562486,
+              0.16124747736500164
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -17.501133385276486,
+            -165.61951653073672
+          ],
+          "gaia_source_ids": [
+            "5057502288018933248",
+            "5057501046772168960",
+            "5057501837046157568",
+            "5057501115491648640",
+            "5057501940125385472",
+            "5057502318082683392"
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T08:20:56.525",
+        "instrument": "SUSI/1.47",
+        "ra": "53.16175611",
+        "dec": "-27.76661",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.34787645",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T08-20-56.525.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T08:20:56.525",
+        "sha256": "0d4ca0d7794a12c4de3a935fb551349fcffc4a33c3486cf6c31d899dd4df19ea"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1596.573353201451,
+            81.35035489915767
+          ],
+          "min_edge_distance_arcsec": -92.37942453607391,
+          "astrometry_rms_arcsec": 0.03819003762929498,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16124390648237985,
+              0.0010708264481770233
+            ],
+            [
+              -0.0010959815983276166,
+              0.1612279355441173
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -166.23650949887735,
+            -164.51862621068744
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057501837046157568",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057501940125385472",
+            "5057505552195155456",
+            "5057502528536162176",
+            "5057505174238092288"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "unresolved sky geometry"
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T08:25:44.903",
+        "instrument": "SUSI/1.47",
+        "ra": "53.15297388",
+        "dec": "-27.76772",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.35121415",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T08-25-44.903.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T08:25:44.903",
+        "sha256": "26921da249258cd30891c1eeb4911da7646358fababd0bfa71eabd7106ead838"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1769.8940084048645,
+            106.39137799352264
+          ],
+          "min_edge_distance_arcsec": -120.31871415486417,
+          "astrometry_rms_arcsec": 0.05137328769312583,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16129478969248662,
+              0.0010892192522562064
+            ],
+            [
+              -0.00090052273500967,
+              0.1612834397191082
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -194.3022383322478,
+            -168.71782905612918
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057505242955492864",
+            "5057505242957566592",
+            "5057505174238092288",
+            "5057500501311601792"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "inside active silicon",
+          "target_chip_xy": [
+            697.7845809334634,
+            107.30766354164328
+          ],
+          "min_edge_distance_arcsec": 17.378595362912897,
+          "astrometry_rms_arcsec": 0.051103726066813876,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.1612605690154151,
+              0.001241814649816073
+            ],
+            [
+              -0.0011942995454843732,
+              0.1612471226364751
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -21.370067731545202,
+            -169.6221796250821
+          ],
+          "gaia_source_ids": [
+            "5057502288018933248",
+            "5057501046772168960",
+            "5057501837046157568",
+            "5057501115491648640",
+            "5057501940125385472",
+            "5057502318082683392"
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T08:30:32.364",
+        "instrument": "SUSI/1.47",
+        "ra": "53.16309888",
+        "dec": "-27.76551",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.35454125",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T08-30-32.364.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T08:30:32.364",
+        "sha256": "877f1f66a3aa6fc7714be7e140c96bc0bb0d5e9705439410082b40661fc8aa84"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1571.2332242127038,
+            56.2290941440448
+          ],
+          "min_edge_distance_arcsec": -88.29459574308787,
+          "astrometry_rms_arcsec": 0.04464325576215491,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16128247506800186,
+              0.0010420602556915847
+            ],
+            [
+              -0.0009969233945464743,
+              0.1612921493305116
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -162.182650345731,
+            -160.65540373989833
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057501837046157568",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057501940125385472",
+            "5057505552195155456",
+            "5057502528536162176",
+            "5057505174238092288"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "unresolved sky geometry"
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T08:35:27.431",
+        "instrument": "SUSI/1.47",
+        "ra": "53.15178",
+        "dec": "-27.76663",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.35795638",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T08-35-27.431.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T08:35:27.431",
+        "sha256": "dc7b8ad00c3343aa51ee8c0dae278aafcf035588f3830096fb42893e45c4e5f1"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1795.0825068378492,
+            81.10679135512618
+          ],
+          "min_edge_distance_arcsec": -124.3791001022613,
+          "astrometry_rms_arcsec": 0.0402289234223037,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.1611680126060296,
+              0.0010377195230779806
+            ],
+            [
+              -0.0009140540342159241,
+              0.1612421218481976
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -198.10571912315746,
+            -164.58952017727802
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057505552195155456",
+            "5057505242955492864",
+            "5057505242957566592",
+            "5057505174238092288",
+            "5057500501311601792"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "inside active silicon",
+          "target_chip_xy": [
+            721.7157047132507,
+            82.3076029814981
+          ],
+          "min_edge_distance_arcsec": 13.348585600617495,
+          "astrometry_rms_arcsec": 0.0493207105934048,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16116727685624033,
+              0.0010836083423421943
+            ],
+            [
+              -0.0011935668928794042,
+              0.16124830313833324
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -25.11781692965438,
+            -165.56303679493732
+          ],
+          "gaia_source_ids": [
+            "5057502288018933248",
+            "5057501046772168960",
+            "5057501837046157568",
+            "5057501115491648640",
+            "5057501940125385472",
+            "5057502318082683392"
+          ]
+        }
+      ]
+    },
+    {
+      "metadata": {
+        "dp_id": "ONTT.1998-10-22T08:40:15.497",
+        "instrument": "SUSI/1.47",
+        "ra": "53.16438194",
+        "dec": "-27.76658",
+        "filter_path": "WB655#825",
+        "mjd_obs": "51108.36129047",
+        "exposure": "249.999",
+        "prog_id": "60.A-9005(A)",
+        "dp_tech": "IMAGE",
+        "dp_type": "",
+        "target": "SUSI_AXAF2"
+      },
+      "archive": {
+        "path": "data/raw/susi1998/ONTT.1998-10-22T08-40-15.497.fits",
+        "url": "https://dataportal.eso.org/dataPortal/file/ONTT.1998-10-22T08:40:15.497",
+        "sha256": "af80c1982fca5ae3375e8837b36d04d4813af9432942c5d22c533aa36cc7a23c"
+      },
+      "chips": [
+        {
+          "chip": 1,
+          "chip_x_start": 25,
+          "detected_peaks": 120,
+          "status": "outside active silicon",
+          "target_chip_xy": [
+            1548.2331939538965,
+            80.65659543708742
+          ],
+          "min_edge_distance_arcsec": -84.58699086536812,
+          "astrometry_rms_arcsec": 0.04644943907364173,
+          "pix_xy_to_sky_offset_matrix_arcsec": [
+            [
+              0.16128244688418836,
+              0.0010416652465012315
+            ],
+            [
+              -0.0010008473682719186,
+              0.16123214475102643
+            ]
+          ],
+          "sky_offset_zero_xy_arcsec": [
+            -158.49852797198292,
+            -164.60738220300146
+          ],
+          "gaia_source_ids": [
+            "5057502111924074496",
+            "5057502592960426880",
+            "5057501905765640320",
+            "5057501837046157568",
+            "5057502219299457024",
+            "5057501768326676352",
+            "5057501940125385472",
+            "5057505552195155456",
+            "5057502528536162176",
+            "5057505174238092288"
+          ]
+        },
+        {
+          "chip": 2,
+          "chip_x_start": 1097,
+          "detected_peaks": 120,
+          "status": "unresolved sky geometry"
+        }
+      ]
+    }
+  ],
+  "target_flux_njy": null,
+  "scope": "Gaia DR3 matches solve local affine geometry in the uncalibrated optical frames. The target coordinate is projected into active silicon. Exposure times and signed flux limits require calibration, masking and photometry beyond this geometric audit."
+}

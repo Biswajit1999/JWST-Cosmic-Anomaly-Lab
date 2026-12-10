@@ -47,7 +47,10 @@ KEYS = (
     "isaac_ks_same_night",
     "vimos_history",
     "sofi_history",
+    "sofi_november",
+    "susi_red_1998",
     "askap",
+    "atca",
 )
 
 
@@ -96,8 +99,13 @@ def collect(data, hashes):
             r["selected"]["first_input_date"] for r in data["hst_acs_goods_epochs"]["epochs"]
         ),
         "NTT SOFI near-infrared measured": day_list(
-            row["utc_date"] for row in data["sofi_history"]["sequences"]
+            row["utc_date"] for key in ("sofi_history", "sofi_november")
+            for row in data[key]["sequences"]
             if row["reductions"]["standard"]["result"]["status"] == "measured"
+        ),
+        "NTT SUSI optical geometry": day_list(
+            row["metadata"]["dp_id"][5:15] for row in data["susi_red_1998"]["frames"]
+            if any(chip["status"] == "inside active silicon" for chip in row["chips"])
         ),
         "VLT ISAAC J and Ks measured": day_list(
             night["utc_date"]
@@ -164,6 +172,10 @@ def collect(data, hashes):
             row["fits_start_utc"] for row in data["vla_radio_history"]["measurements"]
             if row["fits_start_utc"] is not None
         ),
+        "ATCA C3171 file metadata": day_list(
+            mjd_utc(float(row["t_min"]))
+            for row in data["atca"]["archive"]["c3171_candidate_files"]["rows"]
+        ),
         "ALMA continuum measured": day_list(
             row["start_utc"] for row in data["alma_continuum"]["datasets"]
         ),
@@ -221,7 +233,7 @@ def collect(data, hashes):
 
 
 def write_timeline(history, recent):
-    fig = Figure(figsize=(10.8, 9.25), layout="constrained")
+    fig = Figure(figsize=(10.8, 9.6), layout="constrained")
     axes = fig.subplots(2, 1, gridspec_kw={"height_ratios": (1.8, 1)})
     for y, (name, values) in enumerate(history.items()):
         times = [
@@ -229,12 +241,15 @@ def write_timeline(history, recent):
         ]
         if name == "MeerKAT MIGHTEE coadd":
             axes[0].plot(times, [y] * 2, "o--", color="#226e7f", ms=3, lw=1.15)
+        elif name in ("ATCA C3171 file metadata", "NTT SUSI optical geometry"):
+            axes[0].scatter(times, [y] * len(times), marker="o", s=12,
+                            facecolors="none", edgecolors="#90522e")
         else:
             axes[0].scatter(times, [y] * len(times), marker="|", s=100, color="#226e7f")
     axes[0].set_yticks(range(len(history)), list(history), fontsize=9)
     axes[0].set(
         xlim=(datetime(1990, 1, 1), datetime(2026, 10, 1)),
-        title="Earlier observations at the position",
+        title="Earlier observations and archive records",
     )
     axes[0].xaxis.set_major_locator(YearLocator(4))
     axes[0].xaxis.set_major_formatter(DateFormatter("%Y"))
@@ -296,6 +311,8 @@ def main():
             "The VLT VIMOS markers are dates with usable calibrated optical apertures. "
             "The NTT SOFI markers are dates with usable registered near-infrared apertures. "
             "ASKAP markers use released Stokes I product footprints with unmeasured sensitivity. "
+            "ATCA circles are raw file start days from nearby nominal pointings, without a target measurement. "
+            "The NTT SUSI circle is an optical night with verified CCD coverage and unmeasured flux. "
             "The VLA row uses the dated FITS headers; the 1990s NVSS mosaic has no local observing date. "
             "The 2026 lower panel includes "
             "MAXI scan days as well as public metadata for unreleased DECam images, nearby "

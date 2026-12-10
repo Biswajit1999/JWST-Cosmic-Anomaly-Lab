@@ -1,0 +1,1091 @@
+{
+  "executed_utc": "2026-12-10T13:55:20.206225+00:00",
+  "script_sha256": "6033c36bae13affa504c902c898a3de678b73ce7f905abc0a45c3995d6a50e80",
+  "position_source_sha256": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "archive": {
+    "event_utc_start_end": [
+      "2026-10-01",
+      "2026-12-01"
+    ],
+    "archive_date_controls": {
+      "atoa": {
+        "latest": {
+          "query": "SELECT TOP 5 obs_id,obs_collection,t_min,t_max,s_ra,s_dec,instrument_name FROM ivoa.obscore WHERE instrument_name='ATCA' ORDER BY t_min DESC",
+          "archive": {
+            "path": "data/raw/metadata/module_b_001_atca_atoa_latest.txt",
+            "url": "https://atoavo.atnf.csiro.au/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+5+obs_id%2Cobs_collection%2Ct_min%2Ct_max%2Cs_ra%2Cs_dec%2Cinstrument_name+FROM+ivoa.obscore+WHERE+instrument_name%3D%27ATCA%27+ORDER+BY+t_min+DESC",
+            "sha256": "7cc14cdb514d2fb6bd1cf098b82c725c7398b1ab5116e64d9759ae80a1361fdc"
+          },
+          "rows": [
+            {
+              "obs_id": "2025-08-15_0045.C999",
+              "obs_collection": "C999",
+              "t_min": "60902.031412",
+              "t_max": "60902.119144",
+              "s_ra": "126.361954",
+              "s_dec": "-50.177358",
+              "instrument_name": "ATCA"
+            },
+            {
+              "obs_id": "2025-08-15_0045.C999",
+              "obs_collection": "C999",
+              "t_min": "60902.031412",
+              "t_max": "60902.119144",
+              "s_ra": "127.019918",
+              "s_dec": "-37.518411",
+              "instrument_name": "ATCA"
+            },
+            {
+              "obs_id": "2025-08-14_2111.C999",
+              "obs_collection": "C999",
+              "t_min": "60901.883032",
+              "t_max": "60902.028866",
+              "s_ra": "126.361954",
+              "s_dec": "-50.177358",
+              "instrument_name": "ATCA"
+            },
+            {
+              "obs_id": "2025-08-14_2111.C999",
+              "obs_collection": "C999",
+              "t_min": "60901.883032",
+              "t_max": "60902.028866",
+              "s_ra": "127.019918",
+              "s_dec": "-37.518411",
+              "instrument_name": "ATCA"
+            },
+            {
+              "obs_id": "2025-08-14_2056.C999",
+              "obs_collection": "C999",
+              "t_min": "60901.873079",
+              "t_max": "60901.882569",
+              "s_ra": "126.361954",
+              "s_dec": "-50.177358",
+              "instrument_name": "ATCA"
+            }
+          ]
+        },
+        "latest_start_utc": "2025-08-15T00:45:13.997",
+        "event_product_count": 0,
+        "event_count_evidence": {
+          "query": "SELECT COUNT(*) AS records FROM ivoa.obscore WHERE instrument_name='ATCA' AND t_min<61375.0 AND (t_min>=61314.0 OR t_max>=61314.0)",
+          "archive": {
+            "path": "data/raw/metadata/module_b_001_atca_atoa_event.txt",
+            "url": "https://atoavo.atnf.csiro.au/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+COUNT%28%2A%29+AS+records+FROM+ivoa.obscore+WHERE+instrument_name%3D%27ATCA%27+AND+t_min%3C61375.0+AND+%28t_min%3E%3D61314.0+OR+t_max%3E%3D61314.0%29",
+            "sha256": "a7b0d67f0ad3ef178a2c7695a4cc51bed1d391aa713ea0ec46a8d446ab7fbcd8"
+          },
+          "rows": [
+            {
+              "records": "0"
+            }
+          ]
+        }
+      },
+      "casda": {
+        "latest": {
+          "query": "SELECT TOP 5 obs_id,obs_collection,t_min,t_max,s_ra,s_dec,instrument_name FROM ivoa.obscore WHERE facility_name='ATCA' ORDER BY t_min DESC",
+          "archive": {
+            "path": "data/raw/metadata/module_b_001_atca_casda_latest.txt",
+            "url": "https://casda.csiro.au/casda_vo_tools/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+5+obs_id%2Cobs_collection%2Ct_min%2Ct_max%2Cs_ra%2Cs_dec%2Cinstrument_name+FROM+ivoa.obscore+WHERE+facility_name%3D%27ATCA%27+ORDER+BY+t_min+DESC",
+            "sha256": "09d359d315841224548e71d0a38b1db5ebe63954b99af053c7624c76f53f6551"
+          },
+          "rows": [
+            {
+              "obs_id": "ATCA-40082",
+              "obs_collection": "Unveiling the origin of bright fast X-ray transients with soft spectra",
+              "t_min": "61145.562503681016",
+              "t_max": "61145.64359880602",
+              "s_ra": "172.87715305",
+              "s_dec": "-5.005460377777776",
+              "instrument_name": "C/X-band (4cm)"
+            },
+            {
+              "obs_id": "ATCA-40082",
+              "obs_collection": "Unveiling the origin of bright fast X-ray transients with soft spectra",
+              "t_min": "61145.562503681016",
+              "t_max": "61145.64359880602",
+              "s_ra": "294.85427500000003",
+              "s_dec": "-63.712675",
+              "instrument_name": "C/X-band (4cm)"
+            },
+            {
+              "obs_id": "ATCA-40082",
+              "obs_collection": "Unveiling the origin of bright fast X-ray transients with soft spectra",
+              "t_min": "61145.562503681016",
+              "t_max": "61145.64359880602",
+              "s_ra": "294.85427500000003",
+              "s_dec": "-63.712675",
+              "instrument_name": "C/X-band (4cm)"
+            },
+            {
+              "obs_id": "ATCA-40082",
+              "obs_collection": "Unveiling the origin of bright fast X-ray transients with soft spectra",
+              "t_min": "61145.562503681016",
+              "t_max": "61145.64359880602",
+              "s_ra": "294.85427500000003",
+              "s_dec": "-63.712675",
+              "instrument_name": "C/X-band (4cm)"
+            },
+            {
+              "obs_id": "ATCA-40082",
+              "obs_collection": "Unveiling the origin of bright fast X-ray transients with soft spectra",
+              "t_min": "61145.562503681016",
+              "t_max": "61145.64359880602",
+              "s_ra": "294.85427500000003",
+              "s_dec": "-63.712675",
+              "instrument_name": "C/X-band (4cm)"
+            }
+          ]
+        },
+        "latest_start_utc": "2026-04-15T13:30:00.318",
+        "event_product_count": 0,
+        "event_count_evidence": {
+          "query": "SELECT COUNT(*) AS records FROM ivoa.obscore WHERE facility_name='ATCA' AND t_min<61375.0 AND (t_min>=61314.0 OR t_max>=61314.0)",
+          "archive": {
+            "path": "data/raw/metadata/module_b_001_atca_casda_event.txt",
+            "url": "https://casda.csiro.au/casda_vo_tools/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+COUNT%28%2A%29+AS+records+FROM+ivoa.obscore+WHERE+facility_name%3D%27ATCA%27+AND+t_min%3C61375.0+AND+%28t_min%3E%3D61314.0+OR+t_max%3E%3D61314.0%29",
+            "sha256": "a7b0d67f0ad3ef178a2c7695a4cc51bed1d391aa713ea0ec46a8d446ab7fbcd8"
+          },
+          "rows": [
+            {
+              "records": "0"
+            }
+          ]
+        }
+      }
+    },
+    "historical_pointing_radius_arcmin": 3.3,
+    "historical_programmes": {
+      "query": "SELECT obs_collection,COUNT(*) AS product_rows,MIN(t_min) AS earliest,MAX(t_max) AS latest,MIN(DISTANCE(POINT('ICRS',s_ra,s_dec),POINT('ICRS',53.18866983298658,-27.812539402767552))) AS closest_deg FROM ivoa.obscore WHERE instrument_name='ATCA' AND s_ra BETWEEN 53.12366983298658 AND 53.253669832986574 AND s_dec BETWEEN -27.86753940276755 AND -27.757539402767552 AND DISTANCE(POINT('ICRS',s_ra,s_dec),POINT('ICRS',53.18866983298658,-27.812539402767552))<=0.055 GROUP BY obs_collection ORDER BY obs_collection",
+      "archive": {
+        "path": "data/raw/metadata/module_b_001_atca_historical_programmes.txt",
+        "url": "https://atoavo.atnf.csiro.au/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+obs_collection%2CCOUNT%28%2A%29+AS+product_rows%2CMIN%28t_min%29+AS+earliest%2CMAX%28t_max%29+AS+latest%2CMIN%28DISTANCE%28POINT%28%27ICRS%27%2Cs_ra%2Cs_dec%29%2CPOINT%28%27ICRS%27%2C53.18866983298658%2C-27.812539402767552%29%29%29+AS+closest_deg+FROM+ivoa.obscore+WHERE+instrument_name%3D%27ATCA%27+AND+s_ra+BETWEEN+53.12366983298658+AND+53.253669832986574+AND+s_dec+BETWEEN+-27.86753940276755+AND+-27.757539402767552+AND+DISTANCE%28POINT%28%27ICRS%27%2Cs_ra%2Cs_dec%29%2CPOINT%28%27ICRS%27%2C53.18866983298658%2C-27.812539402767552%29%29%3C%3D0.055+GROUP+BY+obs_collection+ORDER+BY+obs_collection",
+        "sha256": "993464377e5e41dae063013b505d9b39ea79c2b88bb84a1a0012df72b1484525"
+      },
+      "rows": [
+        {
+          "obs_collection": "C1035",
+          "product_rows": "48",
+          "earliest": "52662.161505",
+          "latest": "52664.338032",
+          "closest_deg": "0.020113821196316745"
+        },
+        {
+          "obs_collection": "C1223",
+          "product_rows": "70",
+          "earliest": "52885.601782",
+          "latest": "53592.73037",
+          "closest_deg": "0.019591520647746587"
+        },
+        {
+          "obs_collection": "C1455",
+          "product_rows": "24",
+          "earliest": "53658.51463",
+          "latest": "53877.301319",
+          "closest_deg": "0.036250402024706335"
+        },
+        {
+          "obs_collection": "C2028",
+          "product_rows": "188",
+          "earliest": "54989.828287",
+          "latest": "56885.019514",
+          "closest_deg": "0.019650095147727316"
+        },
+        {
+          "obs_collection": "C2036",
+          "product_rows": "56",
+          "earliest": "55025.788252",
+          "latest": "55026.017303",
+          "closest_deg": "0.0129270519191056"
+        },
+        {
+          "obs_collection": "C2317",
+          "product_rows": "162",
+          "earliest": "55440.735463",
+          "latest": "55444.935023",
+          "closest_deg": "0.011657088592545566"
+        },
+        {
+          "obs_collection": "C2670",
+          "product_rows": "64",
+          "earliest": "56077.839051",
+          "latest": "56157.954236",
+          "closest_deg": "0.019650095147727316"
+        },
+        {
+          "obs_collection": "C3171",
+          "product_rows": "844",
+          "earliest": "58080.31",
+          "latest": "59952.66419",
+          "closest_deg": "0.005579056213664358"
+        },
+        {
+          "obs_collection": "C3181",
+          "product_rows": "29",
+          "earliest": "58762.575509",
+          "latest": "58784.840787",
+          "closest_deg": "0.03580227997075421"
+        },
+        {
+          "obs_collection": "CX175",
+          "product_rows": "6",
+          "earliest": "54940.095301",
+          "latest": "54940.400046",
+          "closest_deg": "0.048390707107490036"
+        },
+        {
+          "obs_collection": "CX204",
+          "product_rows": "6",
+          "earliest": "55601.291944",
+          "latest": "55601.582222",
+          "closest_deg": "0.0434798405126342"
+        },
+        {
+          "obs_collection": "CX302",
+          "product_rows": "15",
+          "earliest": "56938.525278",
+          "latest": "56938.871458",
+          "closest_deg": "0.05265776833726804"
+        }
+      ]
+    },
+    "c3171_candidate_files": {
+      "query": "SELECT DISTINCT TOP 300 obs_id,t_min,t_max FROM ivoa.obscore WHERE instrument_name='ATCA' AND s_ra BETWEEN 53.12366983298658 AND 53.253669832986574 AND s_dec BETWEEN -27.86753940276755 AND -27.757539402767552 AND DISTANCE(POINT('ICRS',s_ra,s_dec),POINT('ICRS',53.18866983298658,-27.812539402767552))<=0.055 AND obs_collection='C3171' ORDER BY t_min",
+      "archive": {
+        "path": "data/raw/metadata/module_b_001_atca_c3171_blocks.txt",
+        "url": "https://atoavo.atnf.csiro.au/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+DISTINCT+TOP+300+obs_id%2Ct_min%2Ct_max+FROM+ivoa.obscore+WHERE+instrument_name%3D%27ATCA%27+AND+s_ra+BETWEEN+53.12366983298658+AND+53.253669832986574+AND+s_dec+BETWEEN+-27.86753940276755+AND+-27.757539402767552+AND+DISTANCE%28POINT%28%27ICRS%27%2Cs_ra%2Cs_dec%29%2CPOINT%28%27ICRS%27%2C53.18866983298658%2C-27.812539402767552%29%29%3C%3D0.055+AND+obs_collection%3D%27C3171%27+ORDER+BY+t_min",
+        "sha256": "85122155cd3ff9f0b43253e5869e4830a972a6c12a2ab0068c163a8210a1c384"
+      },
+      "rows": [
+        {
+          "obs_id": "2017-11-23_0644.C3171",
+          "t_min": "58080.31",
+          "t_max": "58080.366505"
+        },
+        {
+          "obs_id": "2017-11-23_1011.C3171",
+          "t_min": "58080.434769",
+          "t_max": "58080.469514"
+        },
+        {
+          "obs_id": "2017-11-23_1338.C3171",
+          "t_min": "58080.574931",
+          "t_max": "58080.679468"
+        },
+        {
+          "obs_id": "2017-11-23_1705.C3171",
+          "t_min": "58080.714861",
+          "t_max": "58080.782245"
+        },
+        {
+          "obs_id": "2017-11-24_0712.C3171",
+          "t_min": "58081.309421",
+          "t_max": "58081.41662"
+        },
+        {
+          "obs_id": "2017-11-24_1041.C3171",
+          "t_min": "58081.452014",
+          "t_max": "58081.520324"
+        },
+        {
+          "obs_id": "2017-11-24_1408.C3171",
+          "t_min": "58081.590671",
+          "t_max": "58081.72912"
+        },
+        {
+          "obs_id": "2017-11-24_1736.C3171",
+          "t_min": "58081.74669",
+          "t_max": "58081.786065"
+        },
+        {
+          "obs_id": "2017-11-25_0703.C3171",
+          "t_min": "58082.303519",
+          "t_max": "58082.342662"
+        },
+        {
+          "obs_id": "2017-11-25_1031.C3171",
+          "t_min": "58082.445648",
+          "t_max": "58082.550185"
+        },
+        {
+          "obs_id": "2017-11-25_1358.C3171",
+          "t_min": "58082.586505",
+          "t_max": "58082.655046"
+        },
+        {
+          "obs_id": "2017-11-25_1726.C3171",
+          "t_min": "58082.740787",
+          "t_max": "58082.75794"
+        },
+        {
+          "obs_id": "2017-11-26_0707.C3171",
+          "t_min": "58083.308495",
+          "t_max": "58083.395208"
+        },
+        {
+          "obs_id": "2017-11-26_1035.C3171",
+          "t_min": "58083.446111",
+          "t_max": "58083.498565"
+        },
+        {
+          "obs_id": "2017-11-26_1402.C3171",
+          "t_min": "58083.586968",
+          "t_max": "58083.70794"
+        },
+        {
+          "obs_id": "2017-11-26_1730.C3171",
+          "t_min": "58083.743333",
+          "t_max": "58083.764884"
+        },
+        {
+          "obs_id": "2017-12-13_0649.C3171",
+          "t_min": "58100.310926",
+          "t_max": "58100.36662"
+        },
+        {
+          "obs_id": "2017-12-13_1018.C3171",
+          "t_min": "58100.435347",
+          "t_max": "58100.470556"
+        },
+        {
+          "obs_id": "2017-12-13_1345.C3171",
+          "t_min": "58100.576667",
+          "t_max": "58100.679699"
+        },
+        {
+          "obs_id": "2017-12-16_0555.C3171",
+          "t_min": "58103.256181",
+          "t_max": "58103.365231"
+        },
+        {
+          "obs_id": "2017-12-16_0924.C3171",
+          "t_min": "58103.393912",
+          "t_max": "58103.516852"
+        },
+        {
+          "obs_id": "2017-12-16_1251.C3171",
+          "t_min": "58103.536042",
+          "t_max": "58103.62125"
+        },
+        {
+          "obs_id": "2017-12-16_1619.C3171",
+          "t_min": "58103.689514",
+          "t_max": "58103.724028"
+        },
+        {
+          "obs_id": "2017-12-17_0606.C3171",
+          "t_min": "58104.262199",
+          "t_max": "58104.535949"
+        },
+        {
+          "obs_id": "2017-12-17_1337.C3171",
+          "t_min": "58104.568796",
+          "t_max": "58104.630509"
+        },
+        {
+          "obs_id": "2017-12-17_1712.C3171",
+          "t_min": "58104.723426",
+          "t_max": "58104.723218"
+        },
+        {
+          "obs_id": "2017-12-18_0538.C3171",
+          "t_min": "58105.250046",
+          "t_max": "58105.286181"
+        },
+        {
+          "obs_id": "2017-12-18_0916.C3171",
+          "t_min": "58105.402361",
+          "t_max": "58105.507257"
+        },
+        {
+          "obs_id": "2017-12-18_1244.C3171",
+          "t_min": "58105.543681",
+          "t_max": "58105.611759"
+        },
+        {
+          "obs_id": "2017-12-18_1611.C3171",
+          "t_min": "58105.680023",
+          "t_max": "58105.714537"
+        },
+        {
+          "obs_id": "2018-01-08_0439.C3171",
+          "t_min": "58126.202014",
+          "t_max": "58126.264537"
+        },
+        {
+          "obs_id": "2018-01-08_0815.C3171",
+          "t_min": "58126.350509",
+          "t_max": "58126.473796"
+        },
+        {
+          "obs_id": "2018-01-08_1149.C3171",
+          "t_min": "58126.498889",
+          "t_max": "58126.568356"
+        },
+        {
+          "obs_id": "2018-01-08_1523.C3171",
+          "t_min": "58126.645648",
+          "t_max": "58126.661065"
+        },
+        {
+          "obs_id": "2018-01-10_0411.C3171",
+          "t_min": "58128.182106",
+          "t_max": "58128.291736"
+        },
+        {
+          "obs_id": "2018-01-10_0746.C3171",
+          "t_min": "58128.323773",
+          "t_max": "58128.386412"
+        },
+        {
+          "obs_id": "2018-01-10_1120.C3171",
+          "t_min": "58128.477245",
+          "t_max": "58128.64787"
+        },
+        {
+          "obs_id": "2018-05-31_2039.C3171",
+          "t_min": "58269.869375",
+          "t_max": "58269.918125"
+        },
+        {
+          "obs_id": "2018-06-01_0018.C3171",
+          "t_min": "58270.019028",
+          "t_max": "58270.117546"
+        },
+        {
+          "obs_id": "2018-06-01_0352.C3171",
+          "t_min": "58270.164398",
+          "t_max": "58270.211296"
+        },
+        {
+          "obs_id": "2018-06-01_2037.C3171",
+          "t_min": "58270.866944",
+          "t_max": "58270.936759"
+        },
+        {
+          "obs_id": "2018-06-02_0005.C3171",
+          "t_min": "58271.006065",
+          "t_max": "58271.136875"
+        },
+        {
+          "obs_id": "2018-06-02_0334.C3171",
+          "t_min": "58271.15213",
+          "t_max": "58271.230162"
+        },
+        {
+          "obs_id": "2018-06-02_2053.C3171",
+          "t_min": "58271.879213",
+          "t_max": "58271.904352"
+        },
+        {
+          "obs_id": "2018-06-02_2156.C3171",
+          "t_min": "58271.924352",
+          "t_max": "58271.995093"
+        },
+        {
+          "obs_id": "2018-06-03_0124.C3171",
+          "t_min": "58272.06544",
+          "t_max": "58272.100648"
+        },
+        {
+          "obs_id": "2018-06-03_0451.C3171",
+          "t_min": "58272.204329",
+          "t_max": "58272.20412"
+        },
+        {
+          "obs_id": "2018-06-03_2035.C3171",
+          "t_min": "58272.865324",
+          "t_max": "58272.90169"
+        },
+        {
+          "obs_id": "2018-06-04_0003.C3171",
+          "t_min": "58273.006065",
+          "t_max": "58273.111875"
+        },
+        {
+          "obs_id": "2018-06-04_0330.C3171",
+          "t_min": "58273.147153",
+          "t_max": "58273.215231"
+        },
+        {
+          "obs_id": "2018-06-05_2026.C3171",
+          "t_min": "58274.85919",
+          "t_max": "58274.984213"
+        },
+        {
+          "obs_id": "2018-06-05_2354.C3171",
+          "t_min": "58275.002245",
+          "t_max": "58275.090116"
+        },
+        {
+          "obs_id": "2018-06-06_0321.C3171",
+          "t_min": "58275.14125",
+          "t_max": "58275.193588"
+        },
+        {
+          "obs_id": "2018-06-07_0027.C3171",
+          "t_min": "58276.026667",
+          "t_max": "58276.099838"
+        },
+        {
+          "obs_id": "2018-06-07_0355.C3171",
+          "t_min": "58276.168565",
+          "t_max": "58276.203079"
+        },
+        {
+          "obs_id": "2018-06-07_2032.C3171",
+          "t_min": "58276.864167",
+          "t_max": "58276.969398"
+        },
+        {
+          "obs_id": "2018-06-08_0000.C3171",
+          "t_min": "58277.005255",
+          "t_max": "58277.075417"
+        },
+        {
+          "obs_id": "2018-06-08_0328.C3171",
+          "t_min": "58277.144722",
+          "t_max": "58277.178889"
+        },
+        {
+          "obs_id": "2018-06-08_2038.C3171",
+          "t_min": "58277.86706",
+          "t_max": "58277.954468"
+        },
+        {
+          "obs_id": "2018-06-09_0005.C3171",
+          "t_min": "58278.006296",
+          "t_max": "58278.006088"
+        },
+        {
+          "obs_id": "2018-06-09_0100.C3171",
+          "t_min": "58278.042523",
+          "t_max": "58278.09787"
+        },
+        {
+          "obs_id": "2018-06-11_1808.C3171",
+          "t_min": "58280.764167",
+          "t_max": "58280.836759"
+        },
+        {
+          "obs_id": "2018-06-11_2136.C3171",
+          "t_min": "58280.905023",
+          "t_max": "58280.939884"
+        },
+        {
+          "obs_id": "2018-06-11_2327.C3171",
+          "t_min": "58280.977477",
+          "t_max": "58281.083056"
+        },
+        {
+          "obs_id": "2018-06-12_0255.C3171",
+          "t_min": "58281.134074",
+          "t_max": "58281.186412"
+        },
+        {
+          "obs_id": "2018-06-23_2034.C3171",
+          "t_min": "58292.865093",
+          "t_max": "58292.935718"
+        },
+        {
+          "obs_id": "2018-06-24_0002.C3171",
+          "t_min": "58293.006296",
+          "t_max": "58293.144977"
+        },
+        {
+          "obs_id": "2018-06-29_2033.C3171",
+          "t_min": "58298.864282",
+          "t_max": "58298.972766"
+        },
+        {
+          "obs_id": "2018-06-30_0007.C3171",
+          "t_min": "58299.006065",
+          "t_max": "58299.069745"
+        },
+        {
+          "obs_id": "2018-06-30_2039.C3171",
+          "t_min": "58299.869259",
+          "t_max": "58300.003889"
+        },
+        {
+          "obs_id": "2018-07-01_0013.C3171",
+          "t_min": "58300.01162",
+          "t_max": "58300.098449"
+        },
+        {
+          "obs_id": "2018-07-01_0347.C3171",
+          "t_min": "58300.159074",
+          "t_max": "58300.191505"
+        },
+        {
+          "obs_id": "2018-07-01_2042.C3171",
+          "t_min": "58300.87088",
+          "t_max": "58300.954931"
+        },
+        {
+          "obs_id": "2018-07-02_0016.C3171",
+          "t_min": "58301.011736",
+          "t_max": "58301.145208"
+        },
+        {
+          "obs_id": "2023-01-04_0436.C3171",
+          "t_min": "59948.200625",
+          "t_max": "59948.248796"
+        },
+        {
+          "obs_id": "2023-01-04_0812.C3171",
+          "t_min": "59948.345185",
+          "t_max": "59948.451354"
+        },
+        {
+          "obs_id": "2023-01-04_1145.C3171",
+          "t_min": "59948.492755",
+          "t_max": "59948.623796"
+        },
+        {
+          "obs_id": "2023-01-04_1520.C3171",
+          "t_min": "59948.645301",
+          "t_max": "59948.667315"
+        },
+        {
+          "obs_id": "2023-01-05_0639.C3171",
+          "t_min": "59949.28581",
+          "t_max": "59949.339537"
+        },
+        {
+          "obs_id": "2023-01-05_1047.C3171",
+          "t_min": "59949.450741",
+          "t_max": "59949.504699"
+        },
+        {
+          "obs_id": "2023-01-05_1416.C3171",
+          "t_min": "59949.608264",
+          "t_max": "59949.608056"
+        },
+        {
+          "obs_id": "2023-01-06_0314.C3171",
+          "t_min": "59950.201782",
+          "t_max": "59950.260023"
+        },
+        {
+          "obs_id": "2023-01-06_0642.C3171",
+          "t_min": "59950.288704",
+          "t_max": "59950.409676"
+        },
+        {
+          "obs_id": "2023-01-06_1010.C3171",
+          "t_min": "59950.42794",
+          "t_max": "59950.515694"
+        },
+        {
+          "obs_id": "2023-01-06_1337.C3171",
+          "t_min": "59950.56787",
+          "t_max": "59950.618819"
+        },
+        {
+          "obs_id": "2023-01-08_0657.C3171",
+          "t_min": "59952.297269",
+          "t_max": "59952.351343"
+        },
+        {
+          "obs_id": "2023-01-08_1025.C3171",
+          "t_min": "59952.439282",
+          "t_max": "59952.561412"
+        },
+        {
+          "obs_id": "2023-01-08_1352.C3171",
+          "t_min": "59952.578981",
+          "t_max": "59952.66419"
+        }
+      ]
+    },
+    "historical_summary": [
+      {
+        "project": "C1035",
+        "raw_product_rows": 48,
+        "min_separation_arcsec": 72.40975630674028,
+        "first_last_file_utc": [
+          "2003-01-23T03:52:34.032",
+          "2003-01-25T08:06:45.965"
+        ]
+      },
+      {
+        "project": "C1223",
+        "raw_product_rows": 70,
+        "min_separation_arcsec": 70.52947433188771,
+        "first_last_file_utc": [
+          "2003-09-03T14:26:33.965",
+          "2005-08-10T17:31:43.968"
+        ]
+      },
+      {
+        "project": "C1455",
+        "raw_product_rows": 24,
+        "min_separation_arcsec": 130.5014472889428,
+        "first_last_file_utc": [
+          "2005-10-15T12:21:04.032",
+          "2006-05-22T07:13:53.962"
+        ]
+      },
+      {
+        "project": "C2028",
+        "raw_product_rows": 188,
+        "min_separation_arcsec": 70.74034253181834,
+        "first_last_file_utc": [
+          "2009-06-07T19:52:43.997",
+          "2014-08-16T00:28:06.010"
+        ]
+      },
+      {
+        "project": "C2036",
+        "raw_product_rows": 56,
+        "min_separation_arcsec": 46.537386908780164,
+        "first_last_file_utc": [
+          "2009-07-13T18:55:04.973",
+          "2009-07-14T00:24:54.979"
+        ]
+      },
+      {
+        "project": "C2317",
+        "raw_product_rows": 162,
+        "min_separation_arcsec": 41.965518933164034,
+        "first_last_file_utc": [
+          "2010-09-01T17:39:04.003",
+          "2010-09-05T22:26:25.987"
+        ]
+      },
+      {
+        "project": "C2670",
+        "raw_product_rows": 64,
+        "min_separation_arcsec": 70.74034253181834,
+        "first_last_file_utc": [
+          "2012-05-30T20:08:14.006",
+          "2012-08-18T22:54:05.990"
+        ]
+      },
+      {
+        "project": "C3171",
+        "raw_product_rows": 844,
+        "min_separation_arcsec": 20.08460236919169,
+        "first_last_file_utc": [
+          "2017-11-23T07:26:24.000",
+          "2023-01-08T15:56:26.016"
+        ]
+      },
+      {
+        "project": "C3181",
+        "raw_product_rows": 29,
+        "min_separation_arcsec": 128.88820789471515,
+        "first_last_file_utc": [
+          "2019-10-06T13:48:43.978",
+          "2019-10-28T20:10:43.997"
+        ]
+      },
+      {
+        "project": "CX175",
+        "raw_product_rows": 6,
+        "min_separation_arcsec": 174.20654558696413,
+        "first_last_file_utc": [
+          "2009-04-19T02:17:14.006",
+          "2009-04-19T09:36:03.974"
+        ]
+      },
+      {
+        "project": "CX204",
+        "raw_product_rows": 6,
+        "min_separation_arcsec": 156.52742584548312,
+        "first_last_file_utc": [
+          "2011-02-09T07:00:23.962",
+          "2011-02-09T13:58:23.981"
+        ]
+      },
+      {
+        "project": "CX302",
+        "raw_product_rows": 15,
+        "min_separation_arcsec": 189.56796601416494,
+        "first_last_file_utc": [
+          "2014-10-08T12:36:24.019",
+          "2014-10-08T20:54:53.971"
+        ]
+      }
+    ]
+  },
+  "catalogue_context": {
+    "catalogues": {
+      "ATLAS_1p4": {
+        "archive": {
+          "path": "data/raw/metadata/module_b_001_atca_ATLAS_1p4.txt",
+          "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F453%2F4020%2Fatlasdr3&-c=53.18866983298658+-27.812539402767552&-c.rs=300&-out.max=100&-out.add=_r%2C_RAJ2000%2C_DEJ2000&-sort=_r&-oc.form=d",
+          "sha256": "842bdd964280e3d68a82ddb67e153e9da8c1c5b2e1caac9fd5ba18bf78c45bb9"
+        },
+        "search_radius_arcsec": 300,
+        "components": [
+          {
+            "source_name": "J033248.5-274933C",
+            "position_icrs_deg": [
+              53.202375,
+              -27.8259722
+            ],
+            "separation_arcsec": 65.13543903749081,
+            "peak_ujy": 115.0,
+            "local_rms_ujy_at_component": 18.0
+          },
+          {
+            "source_name": "J033244.9-274724C",
+            "position_icrs_deg": [
+              53.1872917,
+              -27.79025
+            ],
+            "separation_arcsec": 80.36177116048921,
+            "peak_ujy": 130.0,
+            "local_rms_ujy_at_component": 19.0
+          },
+          {
+            "source_name": "J033237.7-275000C",
+            "position_icrs_deg": [
+              53.1572917,
+              -27.8333889
+            ],
+            "separation_arcsec": 124.95677686234919,
+            "peak_ujy": 182.0,
+            "local_rms_ujy_at_component": 19.0
+          },
+          {
+            "source_name": "J033244.1-275142C",
+            "position_icrs_deg": [
+              53.1839583,
+              -27.8617778
+            ],
+            "separation_arcsec": 177.89165576442818,
+            "peak_ujy": 514.0,
+            "local_rms_ujy_at_component": 19.0
+          },
+          {
+            "source_name": "J033252.3-274541C",
+            "position_icrs_deg": [
+              53.2182083,
+              -27.7616111
+            ],
+            "separation_arcsec": 206.06934668351386,
+            "peak_ujy": 108.0,
+            "local_rms_ujy_at_component": 19.0
+          },
+          {
+            "source_name": "J033237.7-275213C",
+            "position_icrs_deg": [
+              53.157125,
+              -27.8704167
+            ],
+            "separation_arcsec": 231.29314077264914,
+            "peak_ujy": 135.0,
+            "local_rms_ujy_at_component": 19.0
+          },
+          {
+            "source_name": "J033228.7-274620C",
+            "position_icrs_deg": [
+              53.1199583,
+              -27.7723333
+            ],
+            "separation_arcsec": 262.36478301626516,
+            "peak_ujy": 274.0,
+            "local_rms_ujy_at_component": 22.0
+          },
+          {
+            "source_name": "J033239.4-275301C",
+            "position_icrs_deg": [
+              53.1644583,
+              -27.8838333
+            ],
+            "separation_arcsec": 267.97891187922284,
+            "peak_ujy": 167.0,
+            "local_rms_ujy_at_component": 18.0
+          },
+          {
+            "source_name": "J033251.9-274430C",
+            "position_icrs_deg": [
+              53.2165417,
+              -27.7416667
+            ],
+            "separation_arcsec": 270.1454291464792,
+            "peak_ujy": 169.0,
+            "local_rms_ujy_at_component": 19.0
+          },
+          {
+            "source_name": "J033233.4-275228C",
+            "position_icrs_deg": [
+              53.1393333,
+              -27.8745556
+            ],
+            "separation_arcsec": 272.9626039866701,
+            "peak_ujy": 133.0,
+            "local_rms_ujy_at_component": 19.0
+          },
+          {
+            "source_name": "J033306.2-274840C",
+            "position_icrs_deg": [
+              53.2759167,
+              -27.8112778
+            ],
+            "separation_arcsec": 277.84357254987555,
+            "peak_ujy": 158.0,
+            "local_rms_ujy_at_component": 20.0
+          },
+          {
+            "source_name": "J033246.0-275323C",
+            "position_icrs_deg": [
+              53.192,
+              -27.8897778
+            ],
+            "separation_arcsec": 278.2601965231856,
+            "peak_ujy": 189.0,
+            "local_rms_ujy_at_component": 18.0
+          },
+          {
+            "source_name": "J033302.9-275146C",
+            "position_icrs_deg": [
+              53.2624583,
+              -27.8629722
+            ],
+            "separation_arcsec": 296.88373453967836,
+            "peak_ujy": 109.0,
+            "local_rms_ujy_at_component": 20.0
+          }
+        ]
+      },
+      "ATLAS_5p5": {
+        "archive": {
+          "path": "data/raw/metadata/module_b_001_atca_ATLAS_5p5.txt",
+          "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F454%2F952%2Ftable2&-c=53.18866983298658+-27.812539402767552&-c.rs=300&-out.max=100&-out.add=_r%2C_RAJ2000%2C_DEJ2000&-sort=_r&-oc.form=d",
+          "sha256": "c3100c011574a37b6559f191647f14454cbc0a9e03895798dfa5e52241a88b10"
+        },
+        "search_radius_arcsec": 300,
+        "components": [
+          {
+            "source_name": "J0033248.54-274934.0",
+            "position_icrs_deg": [
+              53.20225,
+              -27.8261111
+            ],
+            "separation_arcsec": 65.2430819439129,
+            "peak_ujy": 44.0,
+            "local_rms_ujy_at_component": 8.4
+          },
+          {
+            "source_name": "J0033237.73-275000.9",
+            "position_icrs_deg": [
+              53.1572083,
+              -27.8335833
+            ],
+            "separation_arcsec": 125.59000769627704,
+            "peak_ujy": 56.0,
+            "local_rms_ujy_at_component": 8.6
+          },
+          {
+            "source_name": "J0033244.26-275141.0",
+            "position_icrs_deg": [
+              53.1844167,
+              -27.8613889
+            ],
+            "separation_arcsec": 176.3786264093862,
+            "peak_ujy": 126.0,
+            "local_rms_ujy_at_component": 8.1
+          },
+          {
+            "source_name": "J0033244.05-275144.0",
+            "position_icrs_deg": [
+              53.1835417,
+              -27.8622222
+            ],
+            "separation_arcsec": 179.60153321676503,
+            "peak_ujy": 88.0,
+            "local_rms_ujy_at_component": 8.1
+          },
+          {
+            "source_name": "J0033231.54-275029.0",
+            "position_icrs_deg": [
+              53.1314167,
+              -27.8413889
+            ],
+            "separation_arcsec": 209.7888803057832,
+            "peak_ujy": 103.0,
+            "local_rms_ujy_at_component": 9.2
+          },
+          {
+            "source_name": "J0033228.73-274620.6",
+            "position_icrs_deg": [
+              53.1197083,
+              -27.7723889
+            ],
+            "separation_arcsec": 262.91906619338783,
+            "peak_ujy": 166.0,
+            "local_rms_ujy_at_component": 8.8
+          },
+          {
+            "source_name": "J0033251.82-274436.7",
+            "position_icrs_deg": [
+              53.2159167,
+              -27.7435278
+            ],
+            "separation_arcsec": 263.163330971416,
+            "peak_ujy": 70.0,
+            "local_rms_ujy_at_component": 9.0
+          },
+          {
+            "source_name": "J0033239.47-275301.5",
+            "position_icrs_deg": [
+              53.1644583,
+              -27.88375
+            ],
+            "separation_arcsec": 267.69172285518067,
+            "peak_ujy": 52.0,
+            "local_rms_ujy_at_component": 8.5
+          },
+          {
+            "source_name": "J0033252.06-274425.6",
+            "position_icrs_deg": [
+              53.2169167,
+              -27.7404444
+            ],
+            "separation_arcsec": 274.69419077188144,
+            "peak_ujy": 203.0,
+            "local_rms_ujy_at_component": 8.8
+          },
+          {
+            "source_name": "J0033301.83-274540.4",
+            "position_icrs_deg": [
+              53.257625,
+              -27.7612222
+            ],
+            "separation_arcsec": 286.9838457793349,
+            "peak_ujy": 49.0,
+            "local_rms_ujy_at_component": 8.8
+          }
+        ]
+      }
+    },
+    "nearest_components_separation_arcsec": 0.6390750696394502,
+    "askap_nearest_source": {
+      "source": {
+        "id": 100812,
+        "position_icrs_deg": [
+          53.20240049401451,
+          -27.826289680917686
+        ],
+        "separation_arcsec": 66.0420821753173,
+        "total_measurements": 9,
+        "sourcefinder_detections": 3
+      },
+      "result_sha256": "06d030c1bb0c6e31a017049425bb8d2b1984fab29dcbbb8185382bafd153115c",
+      "nearest_atlas_component_offsets_arcsec": {
+        "ATLAS_1p4": 1.1458097028539982,
+        "ATLAS_5p5": 0.8017955140597285
+      }
+    },
+    "target_forced_flux_ujy": null,
+    "target_local_rms_ujy": null
+  },
+  "scope": "ATOA rows and nominal pointing centers describe potential observing coverage. File start and end times do not specify exposure at the target. Imaging and primary-beam response are unmeasured. Catalogue fluxes and noise describe the reported positions. The archive date controls identify limitations of the 2026 search."
+}

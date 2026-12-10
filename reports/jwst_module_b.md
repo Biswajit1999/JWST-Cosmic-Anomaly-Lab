@@ -1114,17 +1114,64 @@ to the observed registered stacks. They describe sensitivity to an
 average source signal over the exposures and leave brief flares and
 losses during sky subtraction untested.
 
-The measurements yield no significant excess at the JWST position.
-A 0.5 µJy injection was recovered in none of the 604 J-band controls
-for either profile, leaving a repeat at the scale of the December 2002
-ISAAC residual unconstrained. A separate pointing-center query found
-74 nominal Ks candidates from 9 November 1998 and 58 nominal J
-candidates from 10 November 1998. Their calibrated detector coverage
-and sensitivity remain unverified.
+The August 1998 and February 2001 measurements yield no significant
+excess at the JWST position. A 0.5 µJy injection was recovered in none
+of the 604 February 2001 J-band controls for either profile, leaving a
+repeat at the scale of the December 2002 ISAAC residual unconstrained.
 [ESO product inventory and checksums](../results/jwst_cross_detector/module_b_001_sofi_products.json) ·
 [Per-frame astrometry, signed photometry and injection trials](../results/jwst_cross_detector/module_b_001_sofi_history.json).
 
 ![Observed NTT/SOFI near-infrared images, contributing exposure counts and simulated detection sensitivity at the transient position. The magenta circle marks the target aperture, and the cyan cross marks nearby JADES 103483.](../figures/jwst_cross_detector/module_b_001_sofi_history.png)
+
+**Additional NTT/SOFI observations in November 1998.** We retrieved
+193 Ks frames from 9 November and 160 J frames from 10 November in
+ESO programme 60.A-9005(B). All science frames were available for
+estimating the dithered sky. The transient lies near the detector
+edge, where a registration template centred on the transient had
+too little overlap with the sky-subtracted images. We moved the
+registration grid 62 arcsec west and 65 arcsec north, toward the
+original SOFI pointings. The larger VLT/ISAAC reference cutouts
+cover this grid while preserving controls around the transient.
+
+| UTC date | Band | Frames covering ≥95% of the aperture | Nominal exposure (s) | Signed aperture flux (µJy) | Five times control scatter (µJy) | First tested flux with ≥90% recovery, Gaussian / Moffat (µJy) |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 1998-11-09 | Ks | 50 | 3,000 | +0.49 ± 0.56 | 2.81 | 7.5 / 15 |
+| 1998-11-10 | J | 31 | 1,860 | +0.32 ± 0.27 | 1.35 | 5 / 7.5 |
+
+The aperture radius is 0.6 arcsec and the errors reflect the scatter
+among 124 Ks and 104 J controls at comparable depth. A wider dither
+cut for the sky gives +0.52 ± 0.55 µJy in Ks and +0.31 ± 0.30 µJy
+in J using the same exposures. Neither date yields a significant
+excess. The standard reduction recovers 0.5 µJy in one of 104 J
+controls for each assumed point-source profile, so these data
+leave a recurrence at the amplitude of the December 2002 ISAAC
+J-band residual unresolved. The tests apply to signals in
+the registered coadd, with brief flares and losses from sky
+subtraction unmeasured. The bias from differences in passbands,
+uncorrected flat-field structure and PSF aperture losses is outside
+the quoted errors.
+[ESO exposure metadata and checksums](../results/jwst_cross_detector/module_b_001_sofi_november_products.json) ·
+[Registered frames, photometry and recovery trials](../results/jwst_cross_detector/module_b_001_sofi_november.json).
+
+![Observed November 1998 SOFI images, exposure coverage and simulated point-source recovery near JADES 103607.](../figures/jwst_cross_detector/module_b_001_sofi_november.png)
+
+**NTT/SUSI red optical imaging on 22 October 1998.** The EIS-DEEP
+AXAF2 sequence contains 22 raw WB #825 images. Their headers supply
+detector pixel coordinates, so we fitted each chip against Gaia DR3
+stars propagated to the observing epoch. The Gaia solutions place
+the transient coordinate on the second chip in 15 exposures,
+6.2–17.4 arcsec inside the active edge. Each solution uses 5–7 Gaia
+stars and has an internal RMS of 0.036–0.067 arcsec. The 15 frames
+represent 3,750 s of nominal exposure with start times between
+03:26 and 08:35 UTC. The second chip remains astrometrically
+unresolved in the other seven frames. This establishes optical
+image coverage. Bias, flat-field and flux calibration would be
+required to qualify a target flux or sensitivity limit.
+[EIS-DEEP optical observations](https://eso.org/sci/activities/projects/eis/surveys/strategy_EIS-deep.html) ·
+[ESO SUSI2 filter and detector documentation](https://www.ls.eso.org/sci/facilities/lasilla/instruments/susi/docs/susi_2002onlinemanual.html) ·
+[Per-exposure Gaia matches, edge distances and checksums](../results/jwst_cross_detector/module_b_001_susi_red_1998.json).
+
+![Observed NTT/SUSI pixels at the JWST position and Gaia-registered distances to the second chip's edge in the 1998 red optical sequence.](../figures/jwst_cross_detector/module_b_001_susi_red_1998.png)
 
 **VLT GOODS/ISAAC and HUGS HAWK-I near-infrared images.** We measured
 15 of 21 public science cutouts whose ESO archive footprints include the
@@ -1878,6 +1925,40 @@ site. This work uses CASDA data and CADC cutouts.
 
 ![Observed ASKAP RACS-low Stokes I cutouts with fixed-position fluxes and control scatter. The cross marks the JWST position and the circle shows the restoring beam.](../figures/jwst_cross_detector/module_b_001_askap.png)
 
+**ATCA radio archive and ATLAS source catalogues.** The legacy ATOA
+metadata list 12 programmes with a nominal pointing centre within
+3.3 arcmin of the JWST coordinate. The earliest is C1035 on
+23 January 2003. The closest is 20.08 arcsec away in C3171, which
+has 88 distinct raw files returned by this cone search between
+23 November 2017 and 8 January 2023. C3171 was designed to image
+the extended Chandra Deep Field South at 8.5 GHz. File date ranges
+describe the raw sessions. Calibrated target exposure and sensitivity
+still need to be measured.
+[ATOA archive](https://atoa.atnf.csiro.au/) ·
+[Huynh et al. on the 8.5 GHz programme](https://arxiv.org/html/1911.12967).
+
+The ATLAS 1.4 and 5.5 GHz catalogues have no listed component within
+65 arcsec of the transient. Their nearest components lie 65.14 and
+65.24 arcsec from the JWST coordinate, and 0.64 arcsec from each
+other. Their respective peak intensities are 115 and 44 µJy/beam
+and their catalogue local RMS values are 18 and 8.4 µJy/beam. The
+positional agreement is consistent with one separate field source.
+The nearest ASKAP monitoring catalogue source (100812) falls
+1.15 and 0.80 arcsec from these respective ATCA components.
+The RMS values describe that source's vicinity. The catalogue
+search gives no sensitivity limit at the transient position.
+[ATLAS 1.4 GHz DR3](https://arxiv.org/abs/1508.03150) ·
+[ATLAS 5.5 GHz DR2](https://academic.oup.com/mnras/article/454/1/952/1140803).
+
+Both public ATCA metadata tables returned zero products across the
+sky for the October–November 2026 window. Their most recent listed
+ATCA starts were 15 August 2025 in ATOA and 15 April 2026 in CASDA
+at query time. CSIRO directs searches for newer ATCA data to CASDA.
+The archive date gap leaves October–November ATCA observing coverage
+unresolved.
+[CSIRO archive migration update](https://www.csiro.au/en/Newsletters/ATNF/2026-Dec) ·
+[Queries, checksums and catalogue positions](../results/jwst_cross_detector/module_b_001_atca.json).
+
 **Blanco/DECam.** The NOIRLab query screened 374 individual
 calibrated-detector footprints from 1 October through 26 November
 2026. The four corners in each public metadata record were ordered
@@ -2069,6 +2150,10 @@ VLT VIMOS optical imaging,
 VLT MUSE spectra, historical JWST MIRI imaging, dated VLA images and ALMA datasets
 extend the earlier baseline. The 1990s NVSS mosaic provides an
 earlier radio measurement with an undetermined local observation date.
+The ATCA C3171 dates indicate potential coverage from raw file
+metadata and have no associated target fluxes.
+The NTT SUSI date has verified red optical detector coverage with
+photometry pending.
 The October–November 2026 records include ASKAP restored-image footprints, unreleased DECam footprints,
 nearby Rubin alerts and forced measurements and off-target HST footprints distinct from the
 two measured JWST visits, the overlapping MAXI scans and the 11

@@ -15,6 +15,7 @@ from astropy.io.fits.verify import VerifyWarning
 from astropy.time import Time
 from astropy.wcs import WCS
 from download_jades_103607_sofi import TAG as INVENTORY
+from download_jades_103607_sofi_november import TAG as NOVEMBER_INVENTORY
 from download_jwst_cross_detector import OUT
 from matplotlib.figure import Figure
 from matplotlib.patches import Circle
@@ -40,6 +41,7 @@ from cosmic_anomaly_lab.provenance import text_digest, utcnow, write_json
 from cosmic_anomaly_lab.visual_evidence import save_figure
 
 TAG = "module_b_001_sofi_history"
+NOVEMBER_TAG = "module_b_001_sofi_november"
 GRID_SHAPE = (800, 800)
 SCALE_ARCSEC = 0.29
 CROSSTALK = 1.4e-5
@@ -145,7 +147,7 @@ def reduce_sequence(frames, ref, image, positions, settings):
     return dict(record, result=result), (registered, hits)
 
 
-def plot(panels, positions):
+def plot(panels, positions, output_tag):
     fig = Figure(figsize=(9.4, 3 * len(panels)), layout="constrained")
     axes = fig.subplots(len(panels), 3, squeeze=False, width_ratios=(1, 1, 1.4))
     target, neighbor, _ = positions
@@ -197,15 +199,19 @@ def plot(panels, positions):
             ax[2].set_title("Insufficient coverage for recovery test")
             ax[2].set_axis_off()
     fig.suptitle("Observed NTT/SOFI images at the JADES 103607 transient position", fontsize=13)
-    save_figure(fig, FIGURES / TAG)
+    save_figure(fig, FIGURES / output_tag)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--gzip", default=shutil.which("gzip"),
                         help="path to gzip for legacy Unix-compressed FITS")
+    parser.add_argument("--november-1998", action="store_true",
+                        help="measure both November 1998 ECDFS dither sequences")
     args = parser.parse_args()
-    path = OUT / f"{INVENTORY}.json"
+    tag = NOVEMBER_TAG if args.november_1998 else TAG
+    inventory_tag = NOVEMBER_INVENTORY if args.november_1998 else INVENTORY
+    path = OUT / f"{inventory_tag}.json"
     inventory = json.loads(path.read_text(encoding="utf-8"))
     context = json.loads(NEIGHBOR_CONTEXT.read_text(encoding="utf-8"))
     target = SkyCoord(*inventory["position_icrs_deg"], unit="deg")
@@ -215,17 +221,28 @@ def main():
     keep = (np.hypot(dx, dy) <= 42) & (np.hypot(dx, dy) >= 6)
     offsets = np.column_stack((dx[keep], dy[keep]))
     controls = target.spherical_offsets_by(*(offsets.T * u.arcsec))
-    ref = reference_grid(target)
+    center = SkyCoord(*inventory.get("reference_center_icrs_deg", inventory["position_icrs_deg"]),
+                      unit="deg")
+    ref = reference_grid(center)
     positions = tuple(np.asarray(ref.world_to_pixel(p)).T for p in (target, neighbor, controls))
-    grouped = defaultdict(list)
-    with warnings.catch_warnings():
-        warnings.filterwarnings("ignore", category=VerifyWarning)
-        for r in inventory["raw"]:
-            band, frame = observed_frame(r, args.gzip)
-            grouped[frame["utc"][:10], band].append(frame)
+    rows_by_date_filter = defaultdict(list)
+    filter_names = {"H": "H", "J": "J", "KS": "Ks"}
+    for row in inventory["raw"]:
+        metadata = row["metadata"]
+        date = metadata["dp_id"][5:15]
+        band = filter_names[metadata["filter_path"].split(",")[0]]
+        rows_by_date_filter[date, band].append(row)
     output, panels = [], []
-    for (date, band), frames in sorted(grouped.items()):
-        print(f"{date} {band}: {len(frames)} raw exposures", flush=True)
+    for (date, band), rows in sorted(rows_by_date_filter.items()):
+        print(f"{date} {band}: {len(rows)} raw exposures", flush=True)
+        frames = []
+        with warnings.catch_warnings():
+            warnings.filterwarnings("ignore", category=VerifyWarning)
+            for row in rows:
+                frame_band, frame = observed_frame(row, args.gzip)
+                if (frame["utc"][:10], frame_band) != (date, band):
+                    raise ValueError(f"FITS date or filter disagrees with ESO listing: {frame['id']}")
+                frames.append(frame)
         reference = reference_image(ref, inventory["reference"][band], band)
         reductions = {}
         for method, settings in SKY_VARIANTS.items():
@@ -234,13 +251,15 @@ def main():
             if method == "standard":
                 panels.append((band, record, panel))
         output.append(dict(utc_date=date, band=band, reductions=reductions))
-    plot(panels, positions)
+        del frames
+    plot(panels, positions, tag)
     write_json(
-        OUT / f"{TAG}.json",
+        OUT / f"{tag}.json",
         dict(
             executed_utc=utcnow(), script_sha256=text_digest(__file__),
             inventory_sha256=text_digest(path), neighbor_context_sha256=text_digest(NEIGHBOR_CONTEXT),
             position_icrs_deg=inventory["position_icrs_deg"],
+            reference_center_icrs_deg=[center.ra.deg, center.dec.deg],
             neighbor_icrs_deg=context["neighbor_icrs_deg"],
             control_offsets_arcsec=offsets.tolist(), grid_scale_arcsec=SCALE_ARCSEC,
             row_crosstalk_coefficient=CROSSTALK, sky_variants=SKY_VARIANTS,
