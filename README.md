@@ -61,6 +61,7 @@ NIRCam module. The fitted positions of the rise and fade agree within
 9–21 mas in three filters. The 10 December Transient Name Server
 snapshot has no entry within 5 arcsec. Its physical cause remains open.
 [Analysis and archive receipts](reports/jwst_module_b.md) ·
+[Technical review brief with public JWST visit IDs](reports/jades103607_review_brief.md) ·
 [November photometry](results/jwst_cross_detector/module_b_001_november_photometry.json) ·
 [Native detector images across three visits](figures/jwst_cross_detector/module_b_001_native_november_fade.png) ·
 [Position of the extra light](figures/jwst_cross_detector/module_b_001_excess_position.png) ·
