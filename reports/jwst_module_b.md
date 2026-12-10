@@ -344,9 +344,8 @@ measurements are described below.
 The 3D-HST geometry places the transient coordinate 16.19 arcsec
 inside GOODS-S pointing 08 and 5.96 arcsec outside pointing 27.
 Both resolved optical components, HLF 90752 and 90713, fall in
-pointing 08. These are direct-image polygons. The wavelength
-coverage and contamination of each dispersed trace require a
-separate detector-level extraction.
+pointing 08. The native measurements below check the dispersed
+trace separately from these direct-image polygons.
 
 The CLEAR GOODS-S spectroscopic catalogue and published CLEAR 1D
 file list contain no entry for 3D-HST source 21067. Among 2,577
@@ -371,6 +370,42 @@ transient position.
 [Cross-matches and product checksums](../results/jwst_cross_detector/module_b_001_legacy_spectra.json).
 
 ![Published MUSE HUDF exposure map and 3D-HST WFC3 field footprints around the JWST position.](../figures/jwst_cross_detector/module_b_001_legacy_spectra.png)
+
+##### Native HST G141 spectra from 2011
+
+The archived 3D-HST input lists identify four G141 exposures
+and four paired F140W images for each pointing. All four grism
+exposures from **13 October 2011** (pointing 08, 4,711.74 s)
+cover the candidate in first order from **1.100 to 1.685 µm**
+on a 25 Å grid at or above 30% of the peak response. Science,
+uncertainty and data-quality pixels qualify 229–233 of the 235
+wavelength samples using the grism WCS, and 229–235 using the
+paired direct-image WCS. For **4 April 2011** (pointing 27),
+both header mappings place all three first-order traces outside
+the detector in all four exposures.
+
+In the October data, HLF 90752 is about **0.55 detector rows**
+from the candidate's trace. The extraction blends their light.
+The predicted trace of HLF 90713 is about six rows away.
+We fit a pixel-integrated point-source profile with a local
+continuum and background, mask flagged detector pixels, and
+estimate one-scatter errors from 20 offset control fits. Each
+tested line rate combines all four exposures. At trial
+**z = 2.244**, the [O II] blend gives **+0.290 ± 0.189 e⁻/s**
+with the grism WCS and **+0.295 ± 0.200 e⁻/s** with the direct
+WCS. The largest positive feature across the tested lines is
+[Ne III] at the same trial redshift, **+0.497 ± 0.257 e⁻/s**
+using the direct WCS and **+0.016 ± 0.242 e⁻/s** using the grism
+WCS. No tested line exceeds twice the control scatter under
+either mapping. The fits are at fixed trial redshifts and omit
+wavelength-dependent flat-fielding and global modelling of
+overlapping spectra. The residuals carry instrumental count
+rates, and the host redshift remains unresolved.
+[STScI G141 calibration](https://www.stsci.edu/hst/instrumentation/wfc3/documentation/grism-resources/wfc3-g141-calibrations) ·
+[Exposure membership and byte-range checksums](../results/jwst_cross_detector/module_b_001_hst_g141_products.json) ·
+[Detector coverage and signed line fits](../results/jwst_cross_detector/module_b_001_hst_g141_trace.json).
+
+![Observed Hubble grism detector cutouts and fixed-wavelength measurements with empirical error bars.](../figures/jwst_cross_detector/module_b_001_hst_g141_trace.png)
 
 ##### MUSE-Wide optical spectra
 
@@ -2091,7 +2126,10 @@ sensitivity is **59.72 µJy**, or **r′ ≈ 19.46 AB**. The
 The image constrains a bright optical counterpart on
 11 November. A counterpart anywhere near the observed
 near-infrared flux would require much deeper optical data.
+A public level-91 footprint query on 10 December UTC with
+an upper date bound of 12 December returned only this frame.
 [Public frame 99547796](https://archive-api.lco.global/frames/99547796/) ·
+[December archive query receipt](../results/jwst_cross_detector/module_b_001_lco_20261211_coverage.json) ·
 [Observed pixels and uncertainties](../figures/jwst_cross_detector/module_b_001_lco_r_history.png).
 
 **ESO.** The 2026 date and position search returned 130 raw

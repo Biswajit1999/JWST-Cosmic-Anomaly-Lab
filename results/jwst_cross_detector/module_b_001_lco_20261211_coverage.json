@@ -1,0 +1,33 @@
+{
+  "executed_utc": "2026-12-10T18:46:52.786889+00:00",
+  "script_sha256": "221a4e0b6cfae6713ce39da779007a06fa832a55128d16e91c6739d838e4b8b0",
+  "baseline_sha256": "bb78bbad31f6b864edbeb1a161a2ed70d4f4de4202d1dc1029e63aafe9fa1b23",
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "utc_start_end": [
+    "2026-10-01",
+    "2026-12-12"
+  ],
+  "product": {
+    "path": "data/raw/metadata/module_b_001_lco_20261211_coverage.json",
+    "url": "https://archive-api.lco.global/frames/?covers=POINT%2853.188669832987+-27.812539402768%29&limit=100&reduction_level=91&configuration_type=EXPOSE&start=2026-10-01&end=2026-12-12",
+    "sha256": "6203108e64cdb4f5094f339283e34f32d36020958c3eaf68f96ee480468365d7"
+  },
+  "rows": [
+    {
+      "id": 99547796,
+      "observation_date": "2026-11-11T22:16:50.631000Z",
+      "public_date": "2026-11-11T22:16:50.631000Z",
+      "site_id": "cpt",
+      "telescope_id": "1m0a",
+      "exposure_time": 9.998,
+      "primary_optical_element": "rp",
+      "reduction_level": 91
+    }
+  ],
+  "archive_reported_count": 1,
+  "newly_listed_ids": [],
+  "scope": "The query selects public BANZAI level-91 EXPOSE records from the archive as it existed at query time. Existing photometry is unchanged. The date window does not guarantee immediate public release."
+}
