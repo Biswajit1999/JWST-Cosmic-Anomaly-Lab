@@ -140,13 +140,18 @@ def tns_catalogue(cache, snapshot_name=None):
             receipt = dict(url=url, path=path.relative_to(ROOT).as_posix(), sha256=digest(path))
     finally:
         cache.session.headers["User-Agent"] = original
-    with ZipFile(verified_path(receipt)) as archive, archive.open("tns_public_objects.csv") as stream:
+    snapshot, table = read_tns_catalogue(verified_path(receipt))
+    return {**receipt, "snapshot_label_utc": snapshot, "catalogue_rows": len(table)}, table
+
+
+def read_tns_catalogue(path_or_stream):
+    with ZipFile(path_or_stream) as archive, archive.open("tns_public_objects.csv") as stream:
         snapshot = stream.readline().decode("ascii").strip()
         cols = ["objid", "name_prefix", "name", "ra", "declination", "type", "discoverydate", "time_received"]
         table = pd.read_csv(stream, usecols=cols, encoding="utf-8", encoding_errors="replace")
     if len(table) < 150_000 or not np.isfinite(table.ra+table.declination).all():
         raise ValueError("The TNS catalogue is incomplete or has invalid coordinates")
-    return {**receipt, "snapshot_label_utc": snapshot, "catalogue_rows": len(table)}, table
+    return snapshot, table
 
 
 def tns_match(tns, sky):

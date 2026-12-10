@@ -15,8 +15,8 @@ and in two reductions. The November visit used a different NIRCam module, and th
 appears on the individual calibrated detector frames in all four
 reobserved filters. The positive October residual and the component
 that subsequently faded agree in position to 9–21 milliarcseconds
-in three filters. No earlier report of the October 2026 transient
-was found in the public records checked through 26 November.
+in three filters. The public Transient Name Server snapshot
+from 10 December has no entry within 5 arcsec of this position.
 JADES 103607 was already catalogued. The event's physical cause and
 secure host association remain open.
 Archival observations at the position reach back to 1991. They
@@ -1164,14 +1164,51 @@ the transient coordinate on the second chip in 15 exposures,
 stars and has an internal RMS of 0.036–0.067 arcsec. The 15 frames
 represent 3,750 s of nominal exposure with start times between
 03:26 and 08:35 UTC. The second chip remains astrometrically
-unresolved in the other seven frames. This establishes optical
-image coverage. Bias, flat-field and flux calibration would be
-required to qualify a target flux or sensitivity limit.
+unresolved in the other seven frames.
 [EIS-DEEP optical observations](https://eso.org/sci/activities/projects/eis/surveys/strategy_EIS-deep.html) ·
 [ESO SUSI2 filter and detector documentation](https://www.ls.eso.org/sci/facilities/lasilla/instruments/susi/docs/susi_2002onlinemanual.html) ·
 [Per-exposure Gaia matches, edge distances and checksums](../results/jwst_cross_detector/module_b_001_susi_red_1998.json).
 
 ![Observed NTT/SUSI pixels at the JWST position and Gaia-registered distances to the second chip's edge in the 1998 red optical sequence.](../figures/jwst_cross_detector/module_b_001_susi_red_1998.png)
+
+We removed the row overscan, combined five bias frames on each side
+of the observing night, and applied five WB #825 twilight flats.
+The 15 exposures were registered to a common 0.20-arcsec grid and
+median-combined. Eight distinct Pan-STARRS1 DR2 sources set
+the exposure zero points and a common colour term. The flux scale
+is evaluated at stellar `r − i = 0.30`. ESO documents vignetting in
+the lowest 250 binned rows. All target measurements use that
+part of the chip. Three withheld reference stars in those rows
+had residuals of −0.092, −0.008 and +0.141 mag. The reference
+scatter is 0.165 mag, corresponding to about 16% in flux as
+an estimate of scale uncertainty separate from the aperture errors.
+[Pan-STARRS1 DR2 catalogue](https://catalogs.mast.stsci.edu/docs/panstarrs.html) ·
+[Detector calibration and catalogue receipts](../results/jwst_cross_detector/module_b_001_susi_red_1998_calibration.json).
+
+| UTC interval, exposure starts | Frames | Signed 0.6-arcsec aperture flux (nJy) | First tested flux with ≥90% recovery, Gaussian / Moffat (nJy) |
+| --- | ---: | ---: | ---: |
+| 03:26–08:35 | 15 | +75 ± 31 | 300 / 450 |
+| 03:26–04:12 | 9 | +80 ± 38 | 350 / 500 |
+| 08:01–08:35 | 6 | +54 ± 44 | 450 / 750 |
+
+The later-minus-earlier flux is −19 ± 57 nJy, based on 246
+common control apertures. A larger background mesh gives
++73 ± 31 nJy for the full night. The weak positive signal in
+the full stack shows no significant change across the two time
+groups. Hubble Legacy Fields resolves components 90752 and 90713
+at 0.202 and 0.488 arcsec from the transient coordinate. They have
+F606W total fluxes of 66.8 ± 4.2 and 27.3 ± 4.5 nJy, respectively.
+Their separation is below the SUSI2 seeing of about 0.91 arcsec,
+so persistent optical light can contribute to the ground-based
+aperture. The HST catalogue combines dates and uses different
+passbands and apertures. It cannot calibrate a 1998 difference.
+The 1998 limits apply to red-optical, point-like signals averaged
+over the sampled exposures. The reduction has no dedicated fringe
+or dark correction, and the within-night comparison omits PSF matching.
+[HST HLF GOODS-S v2.1 catalogue](https://archive.stsci.edu/prepds/hlf/) ·
+[Signed optical measurements and recovery trials](../results/jwst_cross_detector/module_b_001_susi_red_1998_flux.json).
+
+![Calibrated NTT/SUSI2 optical image, exposure counts and measured recovery of synthetic point sources near the JWST transient.](../figures/jwst_cross_detector/module_b_001_susi_red_1998_flux.png)
 
 **VLT GOODS/ISAAC and HUGS HAWK-I near-infrared images.** We measured
 15 of 21 public science cutouts whose ESO archive footprints include the
@@ -2152,8 +2189,7 @@ extend the earlier baseline. The 1990s NVSS mosaic provides an
 earlier radio measurement with an undetermined local observation date.
 The ATCA C3171 dates indicate potential coverage from raw file
 metadata and have no associated target fluxes.
-The NTT SUSI date has verified red optical detector coverage with
-photometry pending.
+The NTT SUSI date records measured red optical images.
 The October–November 2026 records include ASKAP restored-image footprints, unreleased DECam footprints,
 nearby Rubin alerts and forced measurements and off-target HST footprints distinct from the
 two measured JWST visits, the overlapping MAXI scans and the 11
@@ -2198,6 +2234,13 @@ three saved plans.
 [DAWN NIRSpec release](https://dawn-cph.github.io/dja/spectroscopy/nirspec/) ·
 [Prior public spectra and catalogue annotations](../results/jwst_cross_detector/module_b_prior_prism.json).
 
+The public TNS report for **AT 2025aned**, filed 4 December 2026,
+is 26.5 milliarcseconds from this fading source. The report independently
+recovers the event in public NIRCam mosaics, including programmes
+also used here. It is 153.72 arcsec from the JADES 103607 transient.
+[AT 2025aned discovery report](https://www.wis-tns.org/object/2025aned) ·
+[December registry match](../results/jwst_cross_detector/module_b_001_tns_20261210.json).
+
 ![Two prior observed GO 8060 NIRSpec PRISM spectra of the fading source](../figures/jwst_cross_detector/module_b_002_prior_prism.png)
 
 The 17–18 October 2025 GO 7336 archive search adds seven F277W GRISMR
@@ -2219,3 +2262,13 @@ observing plans independently establish prior recognition of both
 fading events, including source 2510038 at the original position.
 [TNS public archive announcement](https://www.wis-tns.org/astronotes/astronote/2026-315) ·
 [Catalogue match receipts](../results/jwst_cross_detector/module_b_vetting.json).
+
+The recheck of **215,306** public objects at 00:00 UTC on
+10 December 2026 returned zero entries within 5 arcsec of
+JADES 103607. The nearest entry remains AT 2022aewg at
+33.75 arcsec. Two public reports within nine arcmin were received
+after 26 November, including the independently recovered fading
+event AT 2025aned. The query checks registry positions and
+reporting dates. Confirmation of the October 2026 event by
+another observatory remains open.
+[December registry snapshot, positions and checksums](../results/jwst_cross_detector/module_b_001_tns_20261210.json).

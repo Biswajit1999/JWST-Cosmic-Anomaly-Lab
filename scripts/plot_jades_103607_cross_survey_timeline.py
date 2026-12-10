@@ -48,7 +48,7 @@ KEYS = (
     "vimos_history",
     "sofi_history",
     "sofi_november",
-    "susi_red_1998",
+    "susi_red_1998_flux",
     "askap",
     "atca",
 )
@@ -103,9 +103,9 @@ def collect(data, hashes):
             for row in data[key]["sequences"]
             if row["reductions"]["standard"]["result"]["status"] == "measured"
         ),
-        "NTT SUSI optical geometry": day_list(
-            row["metadata"]["dp_id"][5:15] for row in data["susi_red_1998"]["frames"]
-            if any(chip["status"] == "inside active silicon" for chip in row["chips"])
+        "NTT SUSI red optical measured": day_list(
+            group["all"]["utc_date"] for group in data["susi_red_1998_flux"]["results_by_sky_block_width"].values()
+            if group["all"]["status"] == "measured"
         ),
         "VLT ISAAC J and Ks measured": day_list(
             night["utc_date"]
@@ -241,7 +241,7 @@ def write_timeline(history, recent):
         ]
         if name == "MeerKAT MIGHTEE coadd":
             axes[0].plot(times, [y] * 2, "o--", color="#226e7f", ms=3, lw=1.15)
-        elif name in ("ATCA C3171 file metadata", "NTT SUSI optical geometry"):
+        elif name == "ATCA C3171 file metadata":
             axes[0].scatter(times, [y] * len(times), marker="o", s=12,
                             facecolors="none", edgecolors="#90522e")
         else:
@@ -312,7 +312,7 @@ def main():
             "The NTT SOFI markers are dates with usable registered near-infrared apertures. "
             "ASKAP markers use released Stokes I product footprints with unmeasured sensitivity. "
             "ATCA circles are raw file start days from nearby nominal pointings, without a target measurement. "
-            "The NTT SUSI circle is an optical night with verified CCD coverage and unmeasured flux. "
+            "The NTT SUSI mark is a night with calibrated WB #825 aperture photometry. "
             "The VLA row uses the dated FITS headers; the 1990s NVSS mosaic has no local observing date. "
             "The 2026 lower panel includes "
             "MAXI scan days as well as public metadata for unreleased DECam images, nearby "

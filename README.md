@@ -58,9 +58,8 @@ to **1.3 ± 4.0 nJy** above the October 2025 baseline. The October signal
 appears in individual detector exposures and in two data reductions.
 The November fade also appears on the original pixels of a different
 NIRCam module. The fitted positions of the rise and fade agree within
-9–21 mas in three filters. We found no earlier report of the event
-in the public records checked through 26 November. Its physical cause
-remains open.
+9–21 mas in three filters. The 10 December Transient Name Server
+snapshot has no entry within 5 arcsec. Its physical cause remains open.
 [Analysis and archive receipts](reports/jwst_module_b.md) ·
 [November photometry](results/jwst_cross_detector/module_b_001_november_photometry.json) ·
 [Native detector images across three visits](figures/jwst_cross_detector/module_b_001_native_november_fade.png) ·
@@ -82,6 +81,7 @@ remains open.
 [Observed NTT/SOFI near-infrared images from 1998 and 2001](figures/jwst_cross_detector/module_b_001_sofi_history.png) ·
 [Observed November 1998 SOFI J and Ks images with recovery tests](figures/jwst_cross_detector/module_b_001_sofi_november.png) ·
 [Observed NTT/SUSI red optical image from October 1998](figures/jwst_cross_detector/module_b_001_susi_red_1998.png) ·
+[Calibrated 1998 optical image and point-source recovery](figures/jwst_cross_detector/module_b_001_susi_red_1998_flux.png) ·
 [Historical VLT/ISAAC and HAWK-I infrared images with flux uncertainties](figures/jwst_cross_detector/module_b_001_vlt_nir_history.png) ·
 [Nightly VLT/ISAAC J-band images and detector coverage in 2002](figures/jwst_cross_detector/module_b_001_isaac_j_epochs.png) ·
 [Same-night VLT/ISAAC Ks image, timing and sensitivity](figures/jwst_cross_detector/module_b_001_isaac_ks_same_night.png) ·
