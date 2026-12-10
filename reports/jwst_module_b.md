@@ -1821,6 +1821,42 @@ intervals and a local response calculation.
 
 ![Observed soft and hard Chandra count images and 2004 Spitzer IRAC cutout](../figures/jwst_cross_detector/module_b_001_chandra_spitzer_history.png)
 
+**Persistent Chandra energy-flux bounds.** We used the released
+effective-area exposure maps and measured the aperture throughput
+of nearby catalogued X-ray sources at comparable off-axis angles.
+The reference counts are the catalogue's aperture-corrected net
+counts. We also repeated the source apertures after shifting their
+centres by up to 0.35″ to bracket the reported TENIS-to-Gaia offset.
+The flux bounds use the lowest measured reference fraction after
+adding the catalogue's upper count error to each reference denominator.
+They retain every counted photon in the target aperture and assume
+the release-map photon index of 1.4. The 95% Poisson level is
+conditional on this spectrum, centroid range, and empirical aperture
+calibration. These bounds apply to persistent emission averaged over
+the archived 1999–2016 exposure. The full band shares the photons
+in the soft and hard bands.
+
+| Band (keV) | Counts at the nominal 1.5″ aperture | Masked-annulus background estimate (counts) | Empirical aperture fraction floor | Largest conditional 95% flux bound over tested offsets (erg cm⁻² s⁻¹) |
+| --- | ---: | ---: | ---: | ---: |
+| 0.5–2 | 13 | 8.85 | 0.762 | 3.17 × 10⁻¹⁷ |
+| 2–7 | 30 | 23.34 | 0.704 | 1.83 × 10⁻¹⁶ |
+| 0.5–7 | 43 | 32.18 | 0.733 | 1.43 × 10⁻¹⁶ |
+
+The nearest main-catalogue source, AGN 818, is 13.05″ away. Masking
+catalogued sources from the background annulus lowers its full-band
+surface density by 13%. The resulting full-band excess has a local
+binomial tail of 0.040 before accounting for the bands, radii and
+offsets examined. Ten apertures at the same separation from the AGN
+contain 25–37 full-band counts. This is a marginal excess whose
+interpretation depends on how the local background is estimated.
+The release background has the same counts as the science image in
+the nominal target aperture, so it supplies no independent estimate
+there. The flux bound keeps the possible excess and any AGN wings.
+[CDF-S images, background products, and exposure maps](https://personal.science.psu.edu/wnb3/cdfs/cdfs-chandra.html) ·
+[Aperture reference measurements and tested position variants](../results/jwst_cross_detector/module_b_001_chandra_persistent.json).
+
+![Observed Chandra soft and hard counts around JADES 103607 and conditional flux bounds by aperture radius](../figures/jwst_cross_detector/module_b_001_chandra_persistent.png)
+
 **Separate Chandra observing groups.** The Chandra Data Archive
 also provides independent 0.5–6 keV images for the 2000, 2007 and
 2010 observing groups. The aperture has coverage in every group.

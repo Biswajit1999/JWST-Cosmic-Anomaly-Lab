@@ -34,6 +34,7 @@ commands:
   - python scripts/measure_jades_103607_hst_history.py --band F125W
   - python scripts/measure_jades_103607_hst_recovery.py
   - python scripts/check_jades_103607_chandra_spitzer_history.py
+  - python scripts/measure_jades_103607_chandra_persistent.py
   - python scripts/measure_jades_103607_acs_history.py
   - python scripts/audit_jades_103607_hst_scene.py
   - python scripts/check_jades_103607_legacy_spectra.py
@@ -160,6 +161,7 @@ limitations:
   - The original and extended unWISE stacks share exposures. The native apertures blend neighbours and the coadd measurements do not constrain short repeats or individual WISE visits.
   - SPHEREx Level 2 products constrain earlier near-infrared activity. The fitted amplitudes blend the transient position with nearby galaxies and the historical snapshots sample different narrow passbands.
   - Chandra event counts use fixed windows and a local background. Count bounds omit effective area and point-spread corrections.
+  - Persistent Chandra flux bounds use the spectrum-weighted release exposure maps and local empirical aperture corrections. The count confidence level is conditional on the adopted spectrum and aperture fractions. The catalogue-masked annulus and background release contribute diagnostics, while the conservative bound retains all aperture counts.
   - Spitzer matching uses a local linear image model and fixed artificial point sources to test sensitivity.
   - RapidXMM limits use wide apertures at nearby sky cells and can include unrelated emission.
   - VISTA pawprint polygons do not qualify local coverage in every image. The H-band pilot samples three blocks and omits per-pixel confidence weighting.
@@ -216,6 +218,9 @@ outputs:
   - results/jwst_cross_detector/module_b_001_hst_f125w_history.json
   - results/jwst_cross_detector/module_b_001_hst_injection_recovery.json
   - results/jwst_cross_detector/module_b_001_chandra_spitzer_history.json
+  - results/jwst_cross_detector/module_b_001_chandra_persistent.json
+  - figures/jwst_cross_detector/module_b_001_chandra_persistent.png
+  - figures/jwst_cross_detector/module_b_001_chandra_persistent.pdf
   - results/jwst_cross_detector/module_b_001_hst_acs_goods_epochs.json
   - results/jwst_cross_detector/module_b_001_hst_optical_scene.json
   - results/jwst_cross_detector/module_b_001_legacy_spectra.json
