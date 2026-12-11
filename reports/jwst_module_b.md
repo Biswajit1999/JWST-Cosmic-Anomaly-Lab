@@ -1274,6 +1274,31 @@ JWST excess unresolved.
 
 ![VISTA H-band and Spitzer 4.5-micron differences on 11 February 2011 and observed cutouts from the deepest Spitzer visit](../figures/jwst_cross_detector/module_b_001_vista_spitzer_20110211.png)
 
+**Spitzer detector frames on 20 February 2011.** We reconstructed
+the 4.5-micron image for AOR `40855552` from individual
+artifact-corrected IRAC frames after the pipeline mosaics stalled
+during download. The metadata returned 75 detector frames.
+Thirty-one had a matching mask and placed the target at least 45″
+from a footprint edge. Ten pairs failed to transfer and five had
+less than half the target neighbourhood usable after masking.
+The 16 frames in the stack began between 05:47 and 08:12 UTC.
+Thirteen contributed at the target pixel.
+
+The fitted difference from the 2004 GOODS reference is
+**−0.22 ± 0.27 µJy**. The two disjoint frame groups give
+**−0.13 ± 0.42 µJy** and **−0.28 ± 0.42 µJy**, with
+uncertainties from local point-source fits. All three differences
+are within their local scatter. The tests used an unweighted
+median stack with a minimum of five valid samples per pixel.
+Artificial 25 nJy and 1 µJy sources in the full stack put
+0% and 73% of local controls above the three-scatter threshold.
+The shallow reconstruction constrains brighter changes at the
+sampled times and leaves JWST-scale variability unresolved.
+[IRAC manual on artifact-corrected frames and masks](https://irsa.ipac.caltech.edu/data/SPITZER/docs/irac/iracinstrumenthandbook/29/) ·
+[Frame selection, signed measurements and recovery tests](../results/jwst_cross_detector/module_b_001_spitzer_cbcd_40855552_ch2.json).
+
+![Observed Spitzer detector-frame stacks and 4.5-micron differences for 20 February 2011](../figures/jwst_cross_detector/module_b_001_spitzer_cbcd_40855552_ch2.png)
+
 **VISTA VIDEO, November 2010 to August 2018.** ESO publishes
 568 individual pawprint images from 227 observing blocks with
 footprints covering the position in Z, Y, J, H and Ks. In H alone,

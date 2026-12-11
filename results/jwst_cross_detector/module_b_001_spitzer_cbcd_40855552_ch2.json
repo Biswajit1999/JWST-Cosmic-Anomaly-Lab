@@ -1,0 +1,3678 @@
+{
+  "executed_utc": "2026-12-11T14:06:00.618737+00:00",
+  "script_sha256": "2516e8963f324fe5dceefc16ff50c78cce79d776a8d137108c1d4f27e2b8f386",
+  "aor": "40855552",
+  "channel": "2",
+  "utc_day": "2011-02-20",
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "position_source_sha256": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
+  "metadata_queries": [
+    {
+      "window": [
+        "2011-02-15",
+        "2011-02-22"
+      ],
+      "rows": 10000,
+      "statuses": [
+        "OVERFLOW"
+      ],
+      "response": {
+        "path": "data/raw/metadata/module_b_001_spitzer_aors_2011-02-15_2011-02-22.xml",
+        "url": "https://irsa.ipac.caltech.edu/SIA?POS=CIRCLE+53.1886698330+-27.8125394028+0.00028&COLLECTION=spitzer_sha&INSTRUMENT=IRAC&CALIB=2&BAND=3.1e-6+5.0e-6&FORMAT=image%2Ffits&TIME=55607.00000000+55614.00000000&RESPONSEFORMAT=VOTABLE&MAXREC=10000",
+        "sha256": "4b961a8222efb716e20a2aae6f49b4496d7ae9b4c6ee9ff19cc7a3b56a06df8c"
+      }
+    },
+    {
+      "window": [
+        "2011-02-15",
+        "2011-02-18"
+      ],
+      "rows": 3940,
+      "statuses": [
+        "OK"
+      ],
+      "response": {
+        "path": "data/raw/metadata/module_b_001_spitzer_aors_2011-02-15_2011-02-18.xml",
+        "url": "https://irsa.ipac.caltech.edu/SIA?POS=CIRCLE+53.1886698330+-27.8125394028+0.00028&COLLECTION=spitzer_sha&INSTRUMENT=IRAC&CALIB=2&BAND=3.1e-6+5.0e-6&FORMAT=image%2Ffits&TIME=55607.00000000+55610.00000000&RESPONSEFORMAT=VOTABLE&MAXREC=10000",
+        "sha256": "1cc784fc9d8a3acb35fdc025d54e6b9a61bca9aa778d31f31856a2783e2787f4"
+      },
+      "matching_image_products": 28
+    },
+    {
+      "window": [
+        "2011-02-18",
+        "2011-02-22"
+      ],
+      "rows": 6286,
+      "statuses": [
+        "OK"
+      ],
+      "response": {
+        "path": "data/raw/metadata/module_b_001_spitzer_aors_2011-02-18_2011-02-22.xml",
+        "url": "https://irsa.ipac.caltech.edu/SIA?POS=CIRCLE+53.1886698330+-27.8125394028+0.00028&COLLECTION=spitzer_sha&INSTRUMENT=IRAC&CALIB=2&BAND=3.1e-6+5.0e-6&FORMAT=image%2Ffits&TIME=55610.00000000+55614.00000000&RESPONSEFORMAT=VOTABLE&MAXREC=10000",
+        "sha256": "15c3f7f7a4895b276e4cb8bd3f1c8ba1edd86e91c801d6669680b78cdbfb50e6"
+      },
+      "matching_image_products": 44
+    }
+  ],
+  "reference": [
+    {
+      "url": "https://irsa.ipac.caltech.edu/data/SPITZER/GOODS/images/DR2/South/s_irac_2_s2_v0.30_sci.fits",
+      "path": "data/raw/cross_detector/mast_stripes/s_irac_2_s2_v0.30_sci.fits/1454880-3fa26f7400080-0-23039.bytes",
+      "sha256": "8508fae9ea19b9f021ff267ebb293638d2c7946db47b6b8541b46a8c8f98b73a",
+      "first_byte": 0,
+      "last_byte": 23039
+    },
+    {
+      "url": "https://irsa.ipac.caltech.edu/data/SPITZER/GOODS/images/DR2/South/s_irac_2_s2_v0.30_sci.fits",
+      "path": "data/raw/cross_detector/mast_stripes/s_irac_2_s2_v0.30_sci.fits/1454880-3fa26f7400080-9791520-10732799.bytes",
+      "sha256": "92860a854f26d3f4a259df48eedb4380f747c6622aa7b95aa90409543f21d2e4",
+      "first_byte": 9791520,
+      "last_byte": 10732799
+    },
+    {
+      "url": "https://irsa.ipac.caltech.edu/data/SPITZER/GOODS/images/DR2/South/s_irac_2_s2_v0.30_exp.fits",
+      "path": "data/raw/cross_detector/mast_stripes/s_irac_2_s2_v0.30_exp.fits/1454880-3fa26f730be40-0-23039.bytes",
+      "sha256": "2f64a15f1f3ef420ab8e6f3eaa473341d2628f6ada6a6a250b8725a54482e649",
+      "first_byte": 0,
+      "last_byte": 23039
+    },
+    {
+      "url": "https://irsa.ipac.caltech.edu/data/SPITZER/GOODS/images/DR2/South/s_irac_2_s2_v0.30_exp.fits",
+      "path": "data/raw/cross_detector/mast_stripes/s_irac_2_s2_v0.30_exp.fits/1454880-3fa26f730be40-9791520-10732799.bytes",
+      "sha256": "c405e0c525ec64ef8aa42b961590f34f52e8aaaa919b5139bd7ae3e07ec5bdc8",
+      "first_byte": 9791520,
+      "last_byte": 10732799
+    }
+  ],
+  "archive_frames": [
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0000_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0000_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.234531,
+        55612.234538
+      ],
+      "inside": true,
+      "edge_arcsec": 38.0969407494048
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0001_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0001_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.234557,
+        55612.234696
+      ],
+      "inside": true,
+      "edge_arcsec": 38.06375198863425
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0002_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0002_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.234709,
+        55612.235867
+      ],
+      "inside": true,
+      "edge_arcsec": 38.06383858520605
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0003_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0003_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.236001,
+        55612.237158
+      ],
+      "inside": true,
+      "edge_arcsec": 113.34815919006734
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0004_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0004_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.237311,
+        55612.238468
+      ],
+      "inside": true,
+      "edge_arcsec": 10.410670338940854
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0005_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0005_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.238593,
+        55612.239751
+      ],
+      "inside": true,
+      "edge_arcsec": 21.187779664899683
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0006_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0006_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.239862,
+        55612.241019
+      ],
+      "inside": true,
+      "edge_arcsec": 56.48601831137797,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0006_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0006_0000_2_bimsk.fits",
+          "sha256": "a6c29a901a0b3d763fee3786f87fc816d1addfe107b8f8d07ef08ffdedb8df07"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0006_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0006_0000_2_cbcd.fits",
+          "sha256": "fa5b55a83120fc31ccd98517a43787281a50193ebb02226299ba157bf1870d16"
+        }
+      },
+      "exposure_id": 133613526,
+      "utc_start": "2011-02-20T05:45:24.077",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.16778523489932887
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0007_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0007_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.24114,
+        55612.242297
+      ],
+      "inside": true,
+      "edge_arcsec": 98.2648760325711,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0007_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0007_0000_2_bimsk.fits",
+          "sha256": "04c6f07d1e79b51f4b6162305e4b0a1d184b2d33979e7a2155176264e651b72c"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0007_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0007_0000_2_cbcd.fits",
+          "sha256": "75aad773e31f84a0a8a9aa11493aa337eb8d92e0366831edb54483f8bc2594ec"
+        }
+      },
+      "exposure_id": 133613528,
+      "utc_start": "2011-02-20T05:47:14.479",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.7718120805369127
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0008_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0008_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.242413,
+        55612.24357
+      ],
+      "inside": true,
+      "edge_arcsec": 37.9297392635514
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0009_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0009_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.243672,
+        55612.24483
+      ],
+      "inside": true,
+      "edge_arcsec": 76.13381967953288,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0009_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0009_0000_2_bimsk.fits",
+          "sha256": "c021872c0d9eb8bf7d937276a7a08fd7e24a8232a4950338adefc5739e3ac6b5"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0009_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0009_0000_2_cbcd.fits",
+          "sha256": "e5541d79bb206deeacb1abf16371128f6789be166fb01bc96bae7b70f575403a"
+        }
+      },
+      "exposure_id": 133613532,
+      "utc_start": "2011-02-20T05:50:53.278",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.10738255033557047
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0010_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0010_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.244931,
+        55612.246089
+      ],
+      "inside": true,
+      "edge_arcsec": 41.41831780974405
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0012_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0012_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.247464,
+        55612.248621
+      ],
+      "inside": true,
+      "edge_arcsec": 28.169028496833395
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0013_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0013_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.248714,
+        55612.249871
+      ],
+      "inside": true,
+      "edge_arcsec": 28.89798921448034
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0014_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0014_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.249978,
+        55612.251135
+      ],
+      "inside": true,
+      "edge_arcsec": 11.290350850506298
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0015_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0015_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.251246,
+        55612.252404
+      ],
+      "inside": true,
+      "edge_arcsec": 40.315469100632185
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0016_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0016_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.252538,
+        55612.253695
+      ],
+      "inside": true,
+      "edge_arcsec": 32.73078631926685
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0017_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0017_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.253816,
+        55612.254973
+      ],
+      "inside": true,
+      "edge_arcsec": 59.17195967646335,
+      "files": {
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0017_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0017_0000_2_cbcd.fits",
+          "sha256": "8c17c5b274f765846578211965edfd786c4aee1f063b8cd5c9af78d3e7704f7d"
+        },
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0017_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0017_0000_2_bimsk.fits",
+          "sha256": "b39068a024dcc0fe00545e38f6e5d15a89c4a5805102011dd03e8d8f2c770ea1"
+        }
+      },
+      "exposure_id": 133613548,
+      "utc_start": "2011-02-20T06:05:29.659",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 1.0
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0018_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0018_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.255093,
+        55612.256251
+      ],
+      "inside": true,
+      "edge_arcsec": 73.54052157990371,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0018_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0018_0000_2_bimsk.fits",
+          "sha256": "733a7f985ea6dcaf0b3951c9282135f193cc1045f00c4dc8423bc9c5ad21e2c4"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0018_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0018_0000_2_cbcd.fits",
+          "sha256": "9b3bb97fcfa9514aaa14dbce08af41a859744c98039981ac6da928abb57237a6"
+        }
+      },
+      "exposure_id": 133613550,
+      "utc_start": "2011-02-20T06:07:20.061",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 1.0
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0019_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0019_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.256366,
+        55612.257524
+      ],
+      "inside": true,
+      "edge_arcsec": 59.201796149965254,
+      "files": {
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0019_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0019_0000_2_cbcd.fits",
+          "sha256": "c3d4028059e6e49a9153b541f3d411b40296823c57e8b19cf9b0f10cb9766262"
+        },
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0019_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0019_0000_2_bimsk.fits",
+          "sha256": "85fbe5a7952ba641a146419b892856d425163cbdb2e8ae375ce9f6caa689286b"
+        }
+      },
+      "exposure_id": 133613552,
+      "utc_start": "2011-02-20T06:09:10.057",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 1.0
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0020_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0020_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.257635,
+        55612.258792
+      ],
+      "inside": true,
+      "edge_arcsec": 13.300611586222113
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0022_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0022_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.260158,
+        55612.261315
+      ],
+      "inside": true,
+      "edge_arcsec": 27.970353352523816
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0023_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0023_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.261436,
+        55612.262593
+      ],
+      "inside": true,
+      "edge_arcsec": 46.05539103460819
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0024_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0024_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.262714,
+        55612.263871
+      ],
+      "inside": true,
+      "edge_arcsec": 82.87081676571619,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0024_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0024_0000_2_bimsk.fits",
+          "sha256": "6f6d855729fcd03ac677a8c99e1773b7af29e9cb3997fc0066db62642515f3c5"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0024_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0024_0000_2_cbcd.fits",
+          "sha256": "864328fba4fa4a8d7c41acd001a013220020b475ba73156aad3b47fb133e6e92"
+        }
+      },
+      "exposure_id": 133613562,
+      "utc_start": "2011-02-20T06:18:18.455",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.5369127516778524
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0025_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0025_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.263996,
+        55612.265153
+      ],
+      "inside": true,
+      "edge_arcsec": 21.698804522790873
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0027_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0027_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.266575,
+        55612.267732
+      ],
+      "inside": true,
+      "edge_arcsec": 8.686641198840125
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0029_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0029_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.269204,
+        55612.270362
+      ],
+      "inside": true,
+      "edge_arcsec": 97.82901500631591
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0030_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0030_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.270519,
+        55612.271676
+      ],
+      "inside": true,
+      "edge_arcsec": 37.09282436348647
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0031_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0031_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.271815,
+        55612.272973
+      ],
+      "inside": true,
+      "edge_arcsec": 54.655737544112334,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0031_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0031_0000_2_bimsk.fits",
+          "sha256": "fd65014fdf167f6037e2b9bb3b7bf478e637a761faa16debb9109db208deb2e9"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0031_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0031_0000_2_cbcd.fits",
+          "sha256": "ff8d7dd79cae7c050935d84cb09fe98bb59fc261cf81cd5b50daf1a9c0ed78ee"
+        }
+      },
+      "exposure_id": 133613576,
+      "utc_start": "2011-02-20T06:31:24.851",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.7315436241610739
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0032_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0032_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.273079,
+        55612.274237
+      ],
+      "inside": true,
+      "edge_arcsec": 27.60574739389086
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0033_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0033_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.274343,
+        55612.275501
+      ],
+      "inside": true,
+      "edge_arcsec": 46.60176942278908
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0034_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0034_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.275612,
+        55612.276769
+      ],
+      "inside": true,
+      "edge_arcsec": 1.119665202348251
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0035_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0035_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.276894,
+        55612.278051
+      ],
+      "inside": true,
+      "edge_arcsec": 67.11838043695464,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0035_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0035_0000_2_bimsk.fits",
+          "sha256": "2e72b33d77446533b62a9b18a2190ec243aa2b240b08608313221ef018b5dd22"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0035_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0035_0000_2_cbcd.fits",
+          "sha256": "9872bffabb963b0a14821c23f22eba58a63af91313760b6bc40e97cdf72f61b2"
+        }
+      },
+      "exposure_id": 133613584,
+      "utc_start": "2011-02-20T06:38:43.642",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 1.0
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0036_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0036_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.278176,
+        55612.279334
+      ],
+      "inside": true,
+      "edge_arcsec": 65.26006150519703,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0036_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0036_0000_2_bimsk.fits",
+          "sha256": "e3ee4569e828105f2e404cd7b8415f1c2867b58a83a450606b8ff268ce35d2e6"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0036_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0036_0000_2_cbcd.fits",
+          "sha256": "43dce1760730d96ba4f563118fa4acfc741ed355f4fdbac222a75c98abcedcb4"
+        }
+      },
+      "exposure_id": 133613586,
+      "utc_start": "2011-02-20T06:40:34.441",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 1.0
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0038_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0038_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.280732,
+        55612.281889
+      ],
+      "inside": true,
+      "edge_arcsec": 7.3386945074492935
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0039_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0039_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.281996,
+        55612.283153
+      ],
+      "inside": true,
+      "edge_arcsec": 37.09355580073034
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0040_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0040_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.283241,
+        55612.284398
+      ],
+      "inside": true,
+      "edge_arcsec": 36.57124677212014
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0042_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0042_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.285848,
+        55612.287005
+      ],
+      "inside": true,
+      "edge_arcsec": 60.4917574526099,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0042_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0042_0000_2_bimsk.fits",
+          "sha256": "3ec8690424923ae3686010814422e28eefe44873a893e05834d0f9cd99092106"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0042_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0042_0000_2_cbcd.fits",
+          "sha256": "f32bdfab9163d46e2d076ab4ac4c0311c9f2fb491bc71bca30e0db265a0fa288"
+        }
+      },
+      "exposure_id": 133613598,
+      "utc_start": "2011-02-20T06:51:37.233",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.28187919463087246
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0043_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0043_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.287107,
+        55612.288264
+      ],
+      "inside": true,
+      "edge_arcsec": 38.9375760898826
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0046_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0046_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.290899,
+        55612.292056
+      ],
+      "inside": true,
+      "edge_arcsec": 30.0926250796316
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0047_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0047_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.292172,
+        55612.293329
+      ],
+      "inside": true,
+      "edge_arcsec": 83.96280231657151
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0048_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0048_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.293435,
+        55612.294593
+      ],
+      "inside": true,
+      "edge_arcsec": 56.40813126158797,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0048_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0048_0000_2_bimsk.fits",
+          "sha256": "6fe0b34031384646c91706169104bd4c41d3eb644b38bcc9e521709887be300a"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0048_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0048_0000_2_cbcd.fits",
+          "sha256": "177bf4384fd38b47dc6d926083fdacb584144ae15355782b53642b138eaf576f"
+        }
+      },
+      "exposure_id": 133613610,
+      "utc_start": "2011-02-20T07:02:32.819",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.3422818791946309
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0049_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0049_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.294695,
+        55612.295852
+      ],
+      "inside": true,
+      "edge_arcsec": 85.0490723437361,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0049_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0049_0000_2_bimsk.fits",
+          "sha256": "3fee3716a58f404cfb9cc2997bbd6908080d8de8ef90c83ca11afd9c207ee1d2"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0049_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0049_0000_2_cbcd.fits",
+          "sha256": "91e1d886049cb5973da1400031a3c285769ccb47630f372b742ec5d649b465b8"
+        }
+      },
+      "exposure_id": 133613612,
+      "utc_start": "2011-02-20T07:04:21.622",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.47651006711409394
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0050_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0050_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.295968,
+        55612.297125
+      ],
+      "inside": true,
+      "edge_arcsec": 12.46382537271268
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0052_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0052_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.298491,
+        55612.299648
+      ],
+      "inside": true,
+      "edge_arcsec": 8.698404718242234
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0053_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0053_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.299769,
+        55612.300926
+      ],
+      "inside": true,
+      "edge_arcsec": 64.81896503221549
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0054_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0054_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.301037,
+        55612.302195
+      ],
+      "inside": true,
+      "edge_arcsec": 44.820513082224046
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0056_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0056_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.303598,
+        55612.304755
+      ],
+      "inside": true,
+      "edge_arcsec": 46.58060816839184,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0056_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0056_0000_2_bimsk.fits",
+          "sha256": "c64ec13eb7740d6b47c75fbc7a0e6c45b8ed79bc9b8361673b2694e182efce79"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0056_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0056_0000_2_cbcd.fits",
+          "sha256": "b96fc594aef051fabd78866c16bd0b859c9ed33667d249558e84bc0f42be6d9d"
+        }
+      },
+      "exposure_id": 133613626,
+      "utc_start": "2011-02-20T07:17:10.824",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 1.0
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0057_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0057_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.304861,
+        55612.306019
+      ],
+      "inside": true,
+      "edge_arcsec": 91.39360269112154
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0058_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0058_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.306135,
+        55612.307292
+      ],
+      "inside": true,
+      "edge_arcsec": 24.926651922749127
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0060_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0060_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.308709,
+        55612.309866
+      ],
+      "inside": true,
+      "edge_arcsec": 63.491583943968635,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0060_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0060_0000_2_bimsk.fits",
+          "sha256": "db89dec3276e3a4dccbfb069c8ffda35964d2f9963a73a273324edab8b528ea5"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0060_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0060_0000_2_cbcd.fits",
+          "sha256": "296f9bfec2054573db4377dc2e2df15c56180bd491e32d27a8bf66bd6a7583fd"
+        }
+      },
+      "exposure_id": 133613634,
+      "utc_start": "2011-02-20T07:24:32.414",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.7583892617449665
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0061_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0061_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.309986,
+        55612.311144
+      ],
+      "inside": false,
+      "edge_arcsec": -0.20131868008797582
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0062_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0062_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.311269,
+        55612.312426
+      ],
+      "inside": true,
+      "edge_arcsec": 55.51331092030256,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0062_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0062_0000_2_bimsk.fits",
+          "sha256": "db5051a54908a007443b3020e3ee9605baa973f1a0381ce58334ecd41b2ce3a9"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0062_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0062_0000_2_cbcd.fits",
+          "sha256": "d0ab05ec76c028c62a37546ca0274346afeb3a010c47ab44b694cd6f3a05b7ef"
+        }
+      },
+      "exposure_id": 133613638,
+      "utc_start": "2011-02-20T07:28:13.607",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 1.0
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0063_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0063_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.312528,
+        55612.313685
+      ],
+      "inside": true,
+      "edge_arcsec": 41.739446675015216
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0064_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0064_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.313792,
+        55612.314949
+      ],
+      "inside": true,
+      "edge_arcsec": 37.23724721769214
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0066_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0066_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.316421,
+        55612.317579
+      ],
+      "inside": true,
+      "edge_arcsec": 67.44385436116193
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0067_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0067_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.317676,
+        55612.318833
+      ],
+      "inside": true,
+      "edge_arcsec": 42.21007438197211
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0069_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0069_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.32019,
+        55612.321347
+      ],
+      "inside": false,
+      "edge_arcsec": -0.46367576973405
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0070_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0070_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.321495,
+        55612.322653
+      ],
+      "inside": true,
+      "edge_arcsec": 55.24621634440717,
+      "files": {
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0070_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0070_0000_2_cbcd.fits",
+          "sha256": "f7ac4448e578592c61a15b217fbbda423246e5959a92fc965e89cadb052684e7"
+        },
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0070_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0070_0000_2_bimsk.fits",
+          "sha256": "c5f0996d7861ab42134e3ec6a3dfab4ffe3889aa804c95432061ae1272847de9"
+        }
+      },
+      "exposure_id": 133613654,
+      "utc_start": "2011-02-20T07:42:57.203",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.9530201342281879
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0071_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0071_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.322782,
+        55612.32394
+      ],
+      "inside": true,
+      "edge_arcsec": 25.104307965123308
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0073_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0073_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.325356,
+        55612.326514
+      ],
+      "inside": true,
+      "edge_arcsec": 44.01782987269948
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0074_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0074_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.326625,
+        55612.327782
+      ],
+      "inside": true,
+      "edge_arcsec": 49.85218620543202,
+      "files": {
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0074_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0074_0000_2_cbcd.fits",
+          "sha256": "a9631104e9184d55421435d3e9ad003be39a7f1b6d1653333aad3fc238ed05e7"
+        },
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0074_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0074_0000_2_bimsk.fits",
+          "sha256": "2f20d8930a6cb7285970c5e3fbd2773b4b256fb65fbd0404b69107585b6ba54c"
+        }
+      },
+      "exposure_id": 133613662,
+      "utc_start": "2011-02-20T07:50:20.391",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.6375838926174496
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0075_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0075_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.32788,
+        55612.329037
+      ],
+      "inside": true,
+      "edge_arcsec": 70.22276527712805,
+      "files": {
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0075_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0075_0000_2_cbcd.fits",
+          "sha256": "f68b55287ee1a33cd725c0b994dfffb9365170e9b2249dff3b4e51d7260c9830"
+        },
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0075_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0075_0000_2_bimsk.fits",
+          "sha256": "eec4bb92433e4af6be6b7751e0b4a96b733c42124f4f0e3a85fd2f801f375c58"
+        }
+      },
+      "exposure_id": 133613664,
+      "utc_start": "2011-02-20T07:52:08.789",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.5973154362416108
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0076_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0076_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.329125,
+        55612.330282
+      ],
+      "inside": true,
+      "edge_arcsec": 59.60737295468002,
+      "files": {
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0076_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0076_0000_2_cbcd.fits",
+          "sha256": "16f6f19619fcf2c63f6efa07e0f2b9d0ea198fe1fdd1f7858cea08859d379d9d"
+        },
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0076_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0076_0000_2_bimsk.fits",
+          "sha256": "d835860f7ae08c0b5a17705b6189651dcd742df7e9825834e728a01efa43ce18"
+        }
+      },
+      "exposure_id": 133613666,
+      "utc_start": "2011-02-20T07:53:56.391",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.5033557046979866
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0077_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0077_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.330384,
+        55612.331542
+      ],
+      "inside": true,
+      "edge_arcsec": 73.93136844118659
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0078_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0078_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.331657,
+        55612.332815
+      ],
+      "inside": true,
+      "edge_arcsec": 13.424122629952786
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0079_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0079_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.33293,
+        55612.334088
+      ],
+      "inside": true,
+      "edge_arcsec": 35.82633673654725
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0080_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0080_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.334199,
+        55612.335356
+      ],
+      "inside": true,
+      "edge_arcsec": 6.071679404749315
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0081_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0081_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.335468,
+        55612.336625
+      ],
+      "inside": true,
+      "edge_arcsec": 43.59978877438308
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0082_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0082_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.336745,
+        55612.337903
+      ],
+      "inside": true,
+      "edge_arcsec": 80.26844944904029
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0085_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0085_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.340625,
+        55612.341782
+      ],
+      "inside": true,
+      "edge_arcsec": 13.019121786215088
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0086_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0086_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.341893,
+        55612.343051
+      ],
+      "inside": true,
+      "edge_arcsec": 60.35539222082014,
+      "files": {
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0086_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0086_0000_2_cbcd.fits",
+          "sha256": "b349f9d08bee6a8be6cfb10a2d404b6c98aaf1bf59a9c868aa9ca705441ffdf8"
+        },
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0086_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0086_0000_2_bimsk.fits",
+          "sha256": "5c79e9dddb3f1639057e4f9fcb70684c59bc41a1f4917dbcb0460f8256645c3a"
+        }
+      },
+      "exposure_id": 133613686,
+      "utc_start": "2011-02-20T08:12:19.572",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 1.0
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0087_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0087_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.343185,
+        55612.344342
+      ],
+      "inside": true,
+      "edge_arcsec": 40.22533340189383
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0088_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0088_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.34443,
+        55612.345588
+      ],
+      "inside": true,
+      "edge_arcsec": 38.35945251207649
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0089_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0089_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.345671,
+        55612.346828
+      ],
+      "inside": true,
+      "edge_arcsec": 36.52901223437623
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0090_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0090_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.346944,
+        55612.348102
+      ],
+      "inside": true,
+      "edge_arcsec": 4.2877228884925795
+    }
+  ],
+  "frame_attempts": [
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0003_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0003_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.236001,
+        55612.237158
+      ],
+      "inside": true,
+      "edge_arcsec": 113.34815919006734,
+      "status": "transfer failed",
+      "archive_error": "('Connection broken: IncompleteRead(163681 bytes read, 132959 more expected)', IncompleteRead(163681 bytes read, 132959 more expected))"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0006_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0006_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.239862,
+        55612.241019
+      ],
+      "inside": true,
+      "edge_arcsec": 56.48601831137797,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0006_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0006_0000_2_bimsk.fits",
+          "sha256": "a6c29a901a0b3d763fee3786f87fc816d1addfe107b8f8d07ef08ffdedb8df07"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0006_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0006_0000_2_cbcd.fits",
+          "sha256": "fa5b55a83120fc31ccd98517a43787281a50193ebb02226299ba157bf1870d16"
+        }
+      },
+      "exposure_id": 133613526,
+      "utc_start": "2011-02-20T05:45:24.077",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.16778523489932887,
+      "status": "insufficient valid target neighbourhood pixels"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0007_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0007_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.24114,
+        55612.242297
+      ],
+      "inside": true,
+      "edge_arcsec": 98.2648760325711,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0007_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0007_0000_2_bimsk.fits",
+          "sha256": "04c6f07d1e79b51f4b6162305e4b0a1d184b2d33979e7a2155176264e651b72c"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0007_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0007_0000_2_cbcd.fits",
+          "sha256": "75aad773e31f84a0a8a9aa11493aa337eb8d92e0366831edb54483f8bc2594ec"
+        }
+      },
+      "exposure_id": 133613528,
+      "utc_start": "2011-02-20T05:47:14.479",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.7718120805369127,
+      "status": "used"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0009_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0009_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.243672,
+        55612.24483
+      ],
+      "inside": true,
+      "edge_arcsec": 76.13381967953288,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0009_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0009_0000_2_bimsk.fits",
+          "sha256": "c021872c0d9eb8bf7d937276a7a08fd7e24a8232a4950338adefc5739e3ac6b5"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0009_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0009_0000_2_cbcd.fits",
+          "sha256": "e5541d79bb206deeacb1abf16371128f6789be166fb01bc96bae7b70f575403a"
+        }
+      },
+      "exposure_id": 133613532,
+      "utc_start": "2011-02-20T05:50:53.278",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.10738255033557047,
+      "status": "insufficient valid target neighbourhood pixels"
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0017_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0017_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.253816,
+        55612.254973
+      ],
+      "inside": true,
+      "edge_arcsec": 59.17195967646335,
+      "files": {
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0017_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0017_0000_2_cbcd.fits",
+          "sha256": "8c17c5b274f765846578211965edfd786c4aee1f063b8cd5c9af78d3e7704f7d"
+        },
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0017_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0017_0000_2_bimsk.fits",
+          "sha256": "b39068a024dcc0fe00545e38f6e5d15a89c4a5805102011dd03e8d8f2c770ea1"
+        }
+      },
+      "exposure_id": 133613548,
+      "utc_start": "2011-02-20T06:05:29.659",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 1.0,
+      "status": "used"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0018_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0018_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.255093,
+        55612.256251
+      ],
+      "inside": true,
+      "edge_arcsec": 73.54052157990371,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0018_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0018_0000_2_bimsk.fits",
+          "sha256": "733a7f985ea6dcaf0b3951c9282135f193cc1045f00c4dc8423bc9c5ad21e2c4"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0018_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0018_0000_2_cbcd.fits",
+          "sha256": "9b3bb97fcfa9514aaa14dbce08af41a859744c98039981ac6da928abb57237a6"
+        }
+      },
+      "exposure_id": 133613550,
+      "utc_start": "2011-02-20T06:07:20.061",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 1.0,
+      "status": "used"
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0019_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0019_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.256366,
+        55612.257524
+      ],
+      "inside": true,
+      "edge_arcsec": 59.201796149965254,
+      "files": {
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0019_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0019_0000_2_cbcd.fits",
+          "sha256": "c3d4028059e6e49a9153b541f3d411b40296823c57e8b19cf9b0f10cb9766262"
+        },
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0019_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0019_0000_2_bimsk.fits",
+          "sha256": "85fbe5a7952ba641a146419b892856d425163cbdb2e8ae375ce9f6caa689286b"
+        }
+      },
+      "exposure_id": 133613552,
+      "utc_start": "2011-02-20T06:09:10.057",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 1.0,
+      "status": "used"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0023_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0023_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.261436,
+        55612.262593
+      ],
+      "inside": true,
+      "edge_arcsec": 46.05539103460819,
+      "status": "transfer failed",
+      "archive_error": "HTTPSConnectionPool(host='irsa.ipac.caltech.edu', port=443): Read timed out."
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0024_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0024_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.262714,
+        55612.263871
+      ],
+      "inside": true,
+      "edge_arcsec": 82.87081676571619,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0024_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0024_0000_2_bimsk.fits",
+          "sha256": "6f6d855729fcd03ac677a8c99e1773b7af29e9cb3997fc0066db62642515f3c5"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0024_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0024_0000_2_cbcd.fits",
+          "sha256": "864328fba4fa4a8d7c41acd001a013220020b475ba73156aad3b47fb133e6e92"
+        }
+      },
+      "exposure_id": 133613562,
+      "utc_start": "2011-02-20T06:18:18.455",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.5369127516778524,
+      "status": "used"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0029_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0029_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.269204,
+        55612.270362
+      ],
+      "inside": true,
+      "edge_arcsec": 97.82901500631591,
+      "status": "transfer failed",
+      "archive_error": "('Connection broken: IncompleteRead(16225 bytes read, 280415 more expected)', IncompleteRead(16225 bytes read, 280415 more expected))"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0031_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0031_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.271815,
+        55612.272973
+      ],
+      "inside": true,
+      "edge_arcsec": 54.655737544112334,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0031_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0031_0000_2_bimsk.fits",
+          "sha256": "fd65014fdf167f6037e2b9bb3b7bf478e637a761faa16debb9109db208deb2e9"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0031_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0031_0000_2_cbcd.fits",
+          "sha256": "ff8d7dd79cae7c050935d84cb09fe98bb59fc261cf81cd5b50daf1a9c0ed78ee"
+        }
+      },
+      "exposure_id": 133613576,
+      "utc_start": "2011-02-20T06:31:24.851",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.7315436241610739,
+      "status": "used"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0033_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0033_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.274343,
+        55612.275501
+      ],
+      "inside": true,
+      "edge_arcsec": 46.60176942278908,
+      "status": "transfer failed",
+      "archive_error": "('Connection broken: IncompleteRead(16225 bytes read, 280415 more expected)', IncompleteRead(16225 bytes read, 280415 more expected))"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0035_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0035_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.276894,
+        55612.278051
+      ],
+      "inside": true,
+      "edge_arcsec": 67.11838043695464,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0035_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0035_0000_2_bimsk.fits",
+          "sha256": "2e72b33d77446533b62a9b18a2190ec243aa2b240b08608313221ef018b5dd22"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0035_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0035_0000_2_cbcd.fits",
+          "sha256": "9872bffabb963b0a14821c23f22eba58a63af91313760b6bc40e97cdf72f61b2"
+        }
+      },
+      "exposure_id": 133613584,
+      "utc_start": "2011-02-20T06:38:43.642",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 1.0,
+      "status": "used"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0036_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0036_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.278176,
+        55612.279334
+      ],
+      "inside": true,
+      "edge_arcsec": 65.26006150519703,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0036_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0036_0000_2_bimsk.fits",
+          "sha256": "e3ee4569e828105f2e404cd7b8415f1c2867b58a83a450606b8ff268ce35d2e6"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0036_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0036_0000_2_cbcd.fits",
+          "sha256": "43dce1760730d96ba4f563118fa4acfc741ed355f4fdbac222a75c98abcedcb4"
+        }
+      },
+      "exposure_id": 133613586,
+      "utc_start": "2011-02-20T06:40:34.441",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 1.0,
+      "status": "used"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0042_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0042_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.285848,
+        55612.287005
+      ],
+      "inside": true,
+      "edge_arcsec": 60.4917574526099,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0042_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0042_0000_2_bimsk.fits",
+          "sha256": "3ec8690424923ae3686010814422e28eefe44873a893e05834d0f9cd99092106"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0042_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0042_0000_2_cbcd.fits",
+          "sha256": "f32bdfab9163d46e2d076ab4ac4c0311c9f2fb491bc71bca30e0db265a0fa288"
+        }
+      },
+      "exposure_id": 133613598,
+      "utc_start": "2011-02-20T06:51:37.233",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.28187919463087246,
+      "status": "insufficient valid target neighbourhood pixels"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0047_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0047_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.292172,
+        55612.293329
+      ],
+      "inside": true,
+      "edge_arcsec": 83.96280231657151,
+      "status": "transfer failed",
+      "archive_error": "('Connection broken: IncompleteRead(65377 bytes read, 75743 more expected)', IncompleteRead(65377 bytes read, 75743 more expected))"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0048_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0048_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.293435,
+        55612.294593
+      ],
+      "inside": true,
+      "edge_arcsec": 56.40813126158797,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0048_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0048_0000_2_bimsk.fits",
+          "sha256": "6fe0b34031384646c91706169104bd4c41d3eb644b38bcc9e521709887be300a"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0048_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0048_0000_2_cbcd.fits",
+          "sha256": "177bf4384fd38b47dc6d926083fdacb584144ae15355782b53642b138eaf576f"
+        }
+      },
+      "exposure_id": 133613610,
+      "utc_start": "2011-02-20T07:02:32.819",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.3422818791946309,
+      "status": "insufficient valid target neighbourhood pixels"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0049_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0049_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.294695,
+        55612.295852
+      ],
+      "inside": true,
+      "edge_arcsec": 85.0490723437361,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0049_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0049_0000_2_bimsk.fits",
+          "sha256": "3fee3716a58f404cfb9cc2997bbd6908080d8de8ef90c83ca11afd9c207ee1d2"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0049_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0049_0000_2_cbcd.fits",
+          "sha256": "91e1d886049cb5973da1400031a3c285769ccb47630f372b742ec5d649b465b8"
+        }
+      },
+      "exposure_id": 133613612,
+      "utc_start": "2011-02-20T07:04:21.622",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.47651006711409394,
+      "status": "insufficient valid target neighbourhood pixels"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0053_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0053_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.299769,
+        55612.300926
+      ],
+      "inside": true,
+      "edge_arcsec": 64.81896503221549,
+      "status": "transfer failed",
+      "archive_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0056_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0056_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.303598,
+        55612.304755
+      ],
+      "inside": true,
+      "edge_arcsec": 46.58060816839184,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0056_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0056_0000_2_bimsk.fits",
+          "sha256": "c64ec13eb7740d6b47c75fbc7a0e6c45b8ed79bc9b8361673b2694e182efce79"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0056_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0056_0000_2_cbcd.fits",
+          "sha256": "b96fc594aef051fabd78866c16bd0b859c9ed33667d249558e84bc0f42be6d9d"
+        }
+      },
+      "exposure_id": 133613626,
+      "utc_start": "2011-02-20T07:17:10.824",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 1.0,
+      "status": "used"
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0057_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0057_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.304861,
+        55612.306019
+      ],
+      "inside": true,
+      "edge_arcsec": 91.39360269112154,
+      "status": "transfer failed",
+      "archive_error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0060_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0060_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.308709,
+        55612.309866
+      ],
+      "inside": true,
+      "edge_arcsec": 63.491583943968635,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0060_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0060_0000_2_bimsk.fits",
+          "sha256": "db89dec3276e3a4dccbfb069c8ffda35964d2f9963a73a273324edab8b528ea5"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0060_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0060_0000_2_cbcd.fits",
+          "sha256": "296f9bfec2054573db4377dc2e2df15c56180bd491e32d27a8bf66bd6a7583fd"
+        }
+      },
+      "exposure_id": 133613634,
+      "utc_start": "2011-02-20T07:24:32.414",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.7583892617449665,
+      "status": "used"
+    },
+    {
+      "products": {
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0062_0000_2_bimsk.fits",
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0062_0000_2_cbcd.fits"
+      },
+      "mjd": [
+        55612.311269,
+        55612.312426
+      ],
+      "inside": true,
+      "edge_arcsec": 55.51331092030256,
+      "files": {
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0062_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0062_0000_2_bimsk.fits",
+          "sha256": "db5051a54908a007443b3020e3ee9605baa973f1a0381ce58334ecd41b2ce3a9"
+        },
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0062_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0062_0000_2_cbcd.fits",
+          "sha256": "d0ab05ec76c028c62a37546ca0274346afeb3a010c47ab44b694cd6f3a05b7ef"
+        }
+      },
+      "exposure_id": 133613638,
+      "utc_start": "2011-02-20T07:28:13.607",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 1.0,
+      "status": "used"
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0066_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0066_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.316421,
+        55612.317579
+      ],
+      "inside": true,
+      "edge_arcsec": 67.44385436116193,
+      "status": "transfer failed",
+      "archive_error": "('Connection broken: IncompleteRead(229217 bytes read, 67423 more expected)', IncompleteRead(229217 bytes read, 67423 more expected))"
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0070_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0070_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.321495,
+        55612.322653
+      ],
+      "inside": true,
+      "edge_arcsec": 55.24621634440717,
+      "files": {
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0070_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0070_0000_2_cbcd.fits",
+          "sha256": "f7ac4448e578592c61a15b217fbbda423246e5959a92fc965e89cadb052684e7"
+        },
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0070_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0070_0000_2_bimsk.fits",
+          "sha256": "c5f0996d7861ab42134e3ec6a3dfab4ffe3889aa804c95432061ae1272847de9"
+        }
+      },
+      "exposure_id": 133613654,
+      "utc_start": "2011-02-20T07:42:57.203",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.9530201342281879,
+      "status": "used"
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0074_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0074_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.326625,
+        55612.327782
+      ],
+      "inside": true,
+      "edge_arcsec": 49.85218620543202,
+      "files": {
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0074_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0074_0000_2_cbcd.fits",
+          "sha256": "a9631104e9184d55421435d3e9ad003be39a7f1b6d1653333aad3fc238ed05e7"
+        },
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0074_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0074_0000_2_bimsk.fits",
+          "sha256": "2f20d8930a6cb7285970c5e3fbd2773b4b256fb65fbd0404b69107585b6ba54c"
+        }
+      },
+      "exposure_id": 133613662,
+      "utc_start": "2011-02-20T07:50:20.391",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.6375838926174496,
+      "status": "used"
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0075_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0075_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.32788,
+        55612.329037
+      ],
+      "inside": true,
+      "edge_arcsec": 70.22276527712805,
+      "files": {
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0075_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0075_0000_2_cbcd.fits",
+          "sha256": "f68b55287ee1a33cd725c0b994dfffb9365170e9b2249dff3b4e51d7260c9830"
+        },
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0075_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0075_0000_2_bimsk.fits",
+          "sha256": "eec4bb92433e4af6be6b7751e0b4a96b733c42124f4f0e3a85fd2f801f375c58"
+        }
+      },
+      "exposure_id": 133613664,
+      "utc_start": "2011-02-20T07:52:08.789",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.5973154362416108,
+      "status": "used"
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0076_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0076_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.329125,
+        55612.330282
+      ],
+      "inside": true,
+      "edge_arcsec": 59.60737295468002,
+      "files": {
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0076_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0076_0000_2_cbcd.fits",
+          "sha256": "16f6f19619fcf2c63f6efa07e0f2b9d0ea198fe1fdd1f7858cea08859d379d9d"
+        },
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0076_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0076_0000_2_bimsk.fits",
+          "sha256": "d835860f7ae08c0b5a17705b6189651dcd742df7e9825834e728a01efa43ce18"
+        }
+      },
+      "exposure_id": 133613666,
+      "utc_start": "2011-02-20T07:53:56.391",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 0.5033557046979866,
+      "status": "used"
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0077_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0077_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.330384,
+        55612.331542
+      ],
+      "inside": true,
+      "edge_arcsec": 73.93136844118659,
+      "status": "transfer failed",
+      "archive_error": "HTTPSConnectionPool(host='irsa.ipac.caltech.edu', port=443): Read timed out."
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0082_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0082_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.336745,
+        55612.337903
+      ],
+      "inside": true,
+      "edge_arcsec": 80.26844944904029,
+      "status": "transfer failed",
+      "archive_error": "('Connection broken: IncompleteRead(147297 bytes read, 149343 more expected)', IncompleteRead(147297 bytes read, 149343 more expected))"
+    },
+    {
+      "products": {
+        "cbcd": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0086_0000_2_cbcd.fits",
+        "bimsk": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0086_0000_2_bimsk.fits"
+      },
+      "mjd": [
+        55612.341893,
+        55612.343051
+      ],
+      "inside": true,
+      "edge_arcsec": 60.35539222082014,
+      "files": {
+        "cbcd": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0086_0000_2_cbcd.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0086_0000_2_cbcd.fits",
+          "sha256": "b349f9d08bee6a8be6cfb10a2d404b6c98aaf1bf59a9c868aa9ca705441ffdf8"
+        },
+        "bimsk": {
+          "path": "data/raw/cross_detector/spitzer_cbcd/SPITZER_I2_40855552_0086_0000_2_bimsk.fits",
+          "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SHA/archive/proc/IRAC027100/r40855552/ch2/bcd/SPITZER_I2_40855552_0086_0000_2_bimsk.fits",
+          "sha256": "5c79e9dddb3f1639057e4f9fcb70684c59bc41a1f4917dbcb0460f8256645c3a"
+        }
+      },
+      "exposure_id": 133613686,
+      "utc_start": "2011-02-20T08:12:19.572",
+      "integration_s": 96.8,
+      "local_valid_grid_fraction": 1.0,
+      "status": "used"
+    }
+  ],
+  "minimum_edge_margin_arcsec": 45,
+  "minimum_contributors_per_stack_pixel": 5,
+  "measurements": {
+    "All frames": {
+      "frame_count": 16,
+      "center_sample_count": 13,
+      "nominal": {
+        "fwhm_arcsec": 1.93,
+        "point_amplitude_njy": -217.12549360848467,
+        "control_median_njy": 7.945018838750025,
+        "control_scatter_njy": 268.9625670928076,
+        "control_count": 108,
+        "control_fluxes_njy": [
+          -523.6721757251554,
+          -59.97598983689044,
+          173.30810853845796,
+          -228.33234269175472,
+          468.34700832945873,
+          190.33657940002152,
+          93.38642304240128,
+          -107.03256149764991,
+          368.3163481838599,
+          -610.2450680241286,
+          85.01161522923812,
+          -64.7427201346516,
+          190.9254430429514,
+          391.0865774395893,
+          186.8431242610709,
+          -27.702710034439413,
+          -260.67568032644783,
+          -27.060958035932074,
+          205.70160960391266,
+          137.04286313184434,
+          9.852828655125904,
+          491.34267247738643,
+          165.38290264327665,
+          -74.3444729327034,
+          -252.80880363354862,
+          -254.4491214378281,
+          -422.04482105782955,
+          -295.1774173226279,
+          -223.1137352171967,
+          -343.036324116046,
+          128.39156784051372,
+          225.60068594322314,
+          452.23499582427144,
+          -15.269460910998923,
+          232.69525012134284,
+          350.11080484391096,
+          -53.94069728567339,
+          -183.3933029555222,
+          56.1575794591899,
+          -20.902401689572404,
+          -166.8765322738234,
+          -135.9716789794191,
+          -269.1930156522121,
+          561.7230980070859,
+          58.17182307898455,
+          17.9089238906929,
+          -479.15790015188395,
+          66.60151274959465,
+          -172.48895289838347,
+          -475.8843846599087,
+          138.96516513240724,
+          6.037209022374146,
+          -83.20513863382553,
+          -259.3300199774064,
+          17.967915991813605,
+          -439.3690708291723,
+          -101.09132897801842,
+          144.93284046923392,
+          -170.3384782263411,
+          -192.32166237380252,
+          175.77285359902834,
+          180.88315792028408,
+          40.930149125300254,
+          216.94872578279455,
+          -306.0503540446193,
+          -145.45129808171217,
+          -295.3372202835897,
+          387.67922583970716,
+          121.63585959873788,
+          -385.85139931302444,
+          -351.31712683208536,
+          37.91421300587523,
+          -527.6526541201908,
+          -357.05574112696183,
+          -679.6629918384215,
+          461.52174069062283,
+          51.89238870134692,
+          396.57800126266466,
+          18.009009357903814,
+          156.9702371027082,
+          597.2884602339915,
+          -505.97641223982765,
+          -105.81820015523344,
+          -100.08480389839502,
+          364.134706794643,
+          96.93879485102633,
+          129.81635462925465,
+          172.30801062636948,
+          -429.78274891832945,
+          93.77955134198744,
+          -98.52803935361959,
+          398.35720295664265,
+          501.0191706574505,
+          -225.31613034734985,
+          208.55385794647628,
+          -73.81043003147023,
+          -154.52419947660306,
+          -90.31450429012266,
+          -1077.43787839716,
+          246.0597440525528,
+          98.98211889981246,
+          43.79640402923925,
+          551.6504919968313,
+          -577.8492267152458,
+          -405.6204079142279,
+          408.7078565629723,
+          187.83355582159436,
+          -111.3999523973434
+        ],
+        "synthetic_injection": [
+          {
+            "input_same_band_flux_njy": 25,
+            "recovered_increment_njy": 24.999999999999943,
+            "control_fraction_above_three_scatter": 0.0
+          },
+          {
+            "input_same_band_flux_njy": 250,
+            "recovered_increment_njy": 250.0,
+            "control_fraction_above_three_scatter": 0.009259259259259259
+          },
+          {
+            "input_same_band_flux_njy": 500,
+            "recovered_increment_njy": 500.0000000000001,
+            "control_fraction_above_three_scatter": 0.14814814814814814
+          },
+          {
+            "input_same_band_flux_njy": 1000,
+            "recovered_increment_njy": 1000.0,
+            "control_fraction_above_three_scatter": 0.7314814814814815
+          }
+        ]
+      },
+      "protected_radius_arcsec": 7.2,
+      "fit": {
+        "training_pixels": 5920,
+        "clipped_background_scatter_njy_per_pixel": 23.963675742510937,
+        "retained_pixels": 5916,
+        "coefficients": [
+          -3.475005559502186,
+          -0.07802438733502491,
+          0.0497937366997692,
+          0.9597029932197967,
+          0.194961212516095,
+          0.48320150034304166,
+          0.07940698495688372,
+          0.204860079514009,
+          0.37430531035538683
+        ]
+      },
+      "template_checks": [
+        {
+          "fwhm_arcsec": 1.55,
+          "point_amplitude_njy": -187.5790115943717,
+          "control_median_njy": 6.642822944281221,
+          "control_scatter_njy": 196.73495533184746,
+          "control_count": 108,
+          "control_fluxes_njy": [
+            -384.83271016789075,
+            -32.21321711844427,
+            135.5725682502206,
+            -156.27142991436662,
+            382.0797097776743,
+            145.75828275327814,
+            96.39089177511492,
+            -84.42517202591719,
+            283.4966825628191,
+            -438.70414944028227,
+            26.449605865041768,
+            -50.20629132128146,
+            132.213409837511,
+            298.4315090387608,
+            127.7678038511931,
+            -49.1297761872351,
+            -178.43463845349626,
+            17.790044936044726,
+            131.46127421838264,
+            136.32210979578727,
+            11.214251822044057,
+            352.3621352964408,
+            84.72194644330027,
+            -46.22771504616188,
+            -211.75676464330505,
+            -188.21233762456833,
+            -245.48491148055965,
+            -205.86111640219153,
+            -145.36641557776252,
+            -196.92866553702294,
+            114.50109428161502,
+            146.84637442854907,
+            340.31917597947574,
+            1.8226266312463442,
+            132.96057602745094,
+            238.01750788442664,
+            -34.409512052518224,
+            -143.0135294218938,
+            24.11105275479008,
+            -32.2359377205889,
+            -146.22437910498067,
+            -86.24742377104334,
+            -171.07222115026218,
+            431.213127610056,
+            29.264557394858468,
+            46.998941637901076,
+            -396.5457763936715,
+            64.60456902313086,
+            -115.09497936740321,
+            -318.8242853880273,
+            115.69936405404289,
+            23.670581853914282,
+            2.0713940665183843,
+            -218.87787707766654,
+            13.438389752223346,
+            -304.937513645445,
+            -59.57520503399941,
+            76.29436943366133,
+            -111.61949962317296,
+            -159.75488733007035,
+            138.01847718120973,
+            109.08657227354367,
+            -2.4055651098948876,
+            176.33079186841286,
+            -213.02333290577394,
+            -117.1102793695452,
+            -183.7064955139355,
+            256.2171519756003,
+            69.5277566630829,
+            -275.85595927751655,
+            -263.6649053870365,
+            -8.701977283362043,
+            -339.1167128998718,
+            -301.94740647079436,
+            -491.9533564477956,
+            298.4885605696757,
+            71.68071901385987,
+            288.5295183005023,
+            19.26217650071471,
+            95.99409707011124,
+            422.4802181462431,
+            -340.1103653022739,
+            -103.56957845311926,
+            -67.30060744984104,
+            238.32040650556985,
+            46.91322836766929,
+            130.09426429251968,
+            99.44006263253968,
+            -336.1591048453487,
+            36.1043224180928,
+            -81.9523992633453,
+            271.5508319120724,
+            395.0156167472168,
+            -146.9199052295456,
+            157.81080492212604,
+            -49.26374662334499,
+            -127.37334169353389,
+            -25.44457210665582,
+            -757.7594726610741,
+            162.55674110803014,
+            34.72250905310739,
+            30.049906687961776,
+            379.5111686041027,
+            -409.1650568482811,
+            -271.48542948340304,
+            332.67799006921797,
+            168.45134070645082,
+            -100.1714382046045
+          ]
+        },
+        {
+          "fwhm_arcsec": 1.93,
+          "point_amplitude_njy": -217.12549360848467,
+          "control_median_njy": 7.945018838750025,
+          "control_scatter_njy": 268.9625670928076,
+          "control_count": 108,
+          "control_fluxes_njy": [
+            -523.6721757251554,
+            -59.97598983689044,
+            173.30810853845796,
+            -228.33234269175472,
+            468.34700832945873,
+            190.33657940002152,
+            93.38642304240128,
+            -107.03256149764991,
+            368.3163481838599,
+            -610.2450680241286,
+            85.01161522923812,
+            -64.7427201346516,
+            190.9254430429514,
+            391.0865774395893,
+            186.8431242610709,
+            -27.702710034439413,
+            -260.67568032644783,
+            -27.060958035932074,
+            205.70160960391266,
+            137.04286313184434,
+            9.852828655125904,
+            491.34267247738643,
+            165.38290264327665,
+            -74.3444729327034,
+            -252.80880363354862,
+            -254.4491214378281,
+            -422.04482105782955,
+            -295.1774173226279,
+            -223.1137352171967,
+            -343.036324116046,
+            128.39156784051372,
+            225.60068594322314,
+            452.23499582427144,
+            -15.269460910998923,
+            232.69525012134284,
+            350.11080484391096,
+            -53.94069728567339,
+            -183.3933029555222,
+            56.1575794591899,
+            -20.902401689572404,
+            -166.8765322738234,
+            -135.9716789794191,
+            -269.1930156522121,
+            561.7230980070859,
+            58.17182307898455,
+            17.9089238906929,
+            -479.15790015188395,
+            66.60151274959465,
+            -172.48895289838347,
+            -475.8843846599087,
+            138.96516513240724,
+            6.037209022374146,
+            -83.20513863382553,
+            -259.3300199774064,
+            17.967915991813605,
+            -439.3690708291723,
+            -101.09132897801842,
+            144.93284046923392,
+            -170.3384782263411,
+            -192.32166237380252,
+            175.77285359902834,
+            180.88315792028408,
+            40.930149125300254,
+            216.94872578279455,
+            -306.0503540446193,
+            -145.45129808171217,
+            -295.3372202835897,
+            387.67922583970716,
+            121.63585959873788,
+            -385.85139931302444,
+            -351.31712683208536,
+            37.91421300587523,
+            -527.6526541201908,
+            -357.05574112696183,
+            -679.6629918384215,
+            461.52174069062283,
+            51.89238870134692,
+            396.57800126266466,
+            18.009009357903814,
+            156.9702371027082,
+            597.2884602339915,
+            -505.97641223982765,
+            -105.81820015523344,
+            -100.08480389839502,
+            364.134706794643,
+            96.93879485102633,
+            129.81635462925465,
+            172.30801062636948,
+            -429.78274891832945,
+            93.77955134198744,
+            -98.52803935361959,
+            398.35720295664265,
+            501.0191706574505,
+            -225.31613034734985,
+            208.55385794647628,
+            -73.81043003147023,
+            -154.52419947660306,
+            -90.31450429012266,
+            -1077.43787839716,
+            246.0597440525528,
+            98.98211889981246,
+            43.79640402923925,
+            551.6504919968313,
+            -577.8492267152458,
+            -405.6204079142279,
+            408.7078565629723,
+            187.83355582159436,
+            -111.3999523973434
+          ],
+          "synthetic_injection": [
+            {
+              "input_same_band_flux_njy": 25,
+              "recovered_increment_njy": 24.999999999999943,
+              "control_fraction_above_three_scatter": 0.0
+            },
+            {
+              "input_same_band_flux_njy": 250,
+              "recovered_increment_njy": 250.0,
+              "control_fraction_above_three_scatter": 0.009259259259259259
+            },
+            {
+              "input_same_band_flux_njy": 500,
+              "recovered_increment_njy": 500.0000000000001,
+              "control_fraction_above_three_scatter": 0.14814814814814814
+            },
+            {
+              "input_same_band_flux_njy": 1000,
+              "recovered_increment_njy": 1000.0,
+              "control_fraction_above_three_scatter": 0.7314814814814815
+            }
+          ]
+        },
+        {
+          "fwhm_arcsec": 2.35,
+          "point_amplitude_njy": -249.6876560251609,
+          "control_median_njy": 4.145493282951454,
+          "control_scatter_njy": 385.74664901343374,
+          "control_count": 108,
+          "control_fluxes_njy": [
+            -705.8877586543001,
+            -99.60744517505589,
+            218.51550678402205,
+            -325.3742017646867,
+            587.680469160936,
+            252.20383290827198,
+            83.00207214577566,
+            -131.43405813116695,
+            475.85860632971725,
+            -842.3174442929413,
+            172.07294345698298,
+            -79.89159936672986,
+            269.4191759633182,
+            491.485177218375,
+            262.76427840101667,
+            16.088171797404623,
+            -374.3058489820477,
+            -105.61222470029425,
+            307.6725774106529,
+            116.46277645788076,
+            2.4955631803622507,
+            689.5916958646574,
+            305.3574898719975,
+            -115.91965050405643,
+            -296.86938741940423,
+            -339.5369673416429,
+            -669.6296694230956,
+            -418.16406408630615,
+            -322.64339356486863,
+            -546.5678378335097,
+            149.88729394627128,
+            346.1074559143008,
+            604.030213629036,
+            -45.17560181653838,
+            389.00867007764356,
+            487.237617019048,
+            -76.26179457829902,
+            -236.77012380949915,
+            105.06481403457578,
+            6.8240832170804175,
+            -184.2873413414171,
+            -206.10568555399962,
+            -397.3847720992417,
+            740.6871227747475,
+            98.45130777380804,
+            -27.536205703588774,
+            -578.6127815880789,
+            58.637554815673795,
+            -260.4249620035117,
+            -698.4072995241366,
+            165.1829034107528,
+            -7.559179223809321,
+            -191.80520716484028,
+            -305.36199617302907,
+            22.67928350963907,
+            -612.5576833038785,
+            -151.62907467942128,
+            244.9032238219295,
+            -245.61081327121667,
+            -231.76388407839352,
+            239.92234712424622,
+            292.21913985436083,
+            112.47137176618814,
+            259.28654806455717,
+            -424.1676942017166,
+            -182.15750587101405,
+            -445.67282173647203,
+            561.0671110457369,
+            190.47308508930738,
+            -530.6934143177172,
+            -471.33262343716206,
+            97.59935387254147,
+            -784.6357820055651,
+            -416.20669780257623,
+            -890.6351497852585,
+            688.6872990559251,
+            19.131811140079066,
+            537.2746049899944,
+            5.795423385540658,
+            248.10898697127482,
+            838.5998963699407,
+            -730.9509989303244,
+            -100.79945703880946,
+            -128.69495077266208,
+            531.578104306596,
+            166.630366914913,
+            122.3127568732867,
+            265.8918086821313,
+            -543.4561183473388,
+            166.80788265311585,
+            -113.9632411716595,
+            574.9640911008538,
+            624.4646208622545,
+            -330.1987270406926,
+            267.5450922197286,
+            -98.89092367960006,
+            -172.53224565334457,
+            -199.28933260123344,
+            -1474.1151322037203,
+            354.973824344219,
+            181.415396550246,
+            57.520146219874576,
+            785.993660126606,
+            -793.744768984744,
+            -579.6845427512076,
+            510.11828562451126,
+            194.2030636054681,
+            -113.4867550802026
+          ]
+        }
+      ]
+    },
+    "Odd frames": {
+      "frame_count": 8,
+      "center_sample_count": 5,
+      "nominal": {
+        "fwhm_arcsec": 1.93,
+        "point_amplitude_njy": -133.23237050657804,
+        "control_median_njy": -3.9662520340558505,
+        "control_scatter_njy": 418.1642369816345,
+        "control_count": 108,
+        "control_fluxes_njy": [
+          478.39490261209534,
+          153.21479278682355,
+          640.6510940488098,
+          -130.0105707356428,
+          340.38531454819434,
+          182.96961122782682,
+          63.80736810517267,
+          37.104932756482434,
+          165.84968582437097,
+          -550.0285322019486,
+          560.7869286139425,
+          -202.12995832182713,
+          64.01599453956892,
+          69.94346901820073,
+          -224.0062555265547,
+          -244.9738561089212,
+          79.03829914228388,
+          -56.221645436525876,
+          424.3407426487912,
+          120.05388612142148,
+          -460.8216539559804,
+          503.68563973564113,
+          392.04862228282286,
+          -111.15577377147697,
+          -328.4683842942101,
+          -366.7599440758758,
+          -448.53983534271174,
+          -93.89764334905848,
+          -692.8009063008021,
+          -470.9074431244285,
+          738.7917634909294,
+          -51.73044596329351,
+          590.3669188701691,
+          159.0293972512525,
+          197.9839534150116,
+          525.5779696794561,
+          -429.39211244064865,
+          355.5646678825924,
+          -225.49309361806976,
+          141.431524549365,
+          287.7235229899843,
+          400.6915494156114,
+          -265.58328017264,
+          523.0580349019855,
+          -357.38749926396235,
+          -438.3872969363522,
+          -174.38642336894435,
+          527.303633870095,
+          -248.46932507545264,
+          -319.6073382219448,
+          226.3847535671378,
+          -277.5949182744915,
+          415.6819631264413,
+          12.413099603288543,
+          -369.43114109741515,
+          -152.35798423309413,
+          -442.83725502744255,
+          108.1747039357181,
+          -665.647686314004,
+          -838.7296358518716,
+          153.38440055670918,
+          361.35283016770074,
+          173.8771203824141,
+          550.6562200329023,
+          -156.83986774130804,
+          332.2014235647355,
+          -129.41591730511877,
+          36.409620625350755,
+          -10.55091657308833,
+          -430.45459491631925,
+          221.30225709138182,
+          -209.67683476809302,
+          -540.6583900714191,
+          -675.8330994111517,
+          85.48010101765533,
+          613.1401971370868,
+          312.3104448273773,
+          57.23337177814013,
+          -52.02009401242326,
+          -159.5238007279142,
+          494.86513323824215,
+          -397.4538936166039,
+          -223.31113688957103,
+          197.35067106032162,
+          -200.20262960997647,
+          -40.89172079717055,
+          642.7263313424032,
+          180.05230012737138,
+          -775.045091815828,
+          112.14724060376724,
+          288.9232671481369,
+          680.659267823849,
+          509.65082894567036,
+          -372.1935958183751,
+          -194.44095775358582,
+          -45.91139319441666,
+          -294.43341336900744,
+          -86.73806562567592,
+          -1021.7162954382014,
+          -2.7140995370231065,
+          -498.23920486548565,
+          -5.218404531088595,
+          385.82604773369553,
+          -536.5643851597257,
+          -797.0347396517595,
+          735.6859041804826,
+          212.32520567774472,
+          -244.98475741987215
+        ],
+        "synthetic_injection": [
+          {
+            "input_same_band_flux_njy": 25,
+            "recovered_increment_njy": 25.0,
+            "control_fraction_above_three_scatter": 0.0
+          },
+          {
+            "input_same_band_flux_njy": 250,
+            "recovered_increment_njy": 249.99999999999997,
+            "control_fraction_above_three_scatter": 0.0
+          },
+          {
+            "input_same_band_flux_njy": 500,
+            "recovered_increment_njy": 500.0,
+            "control_fraction_above_three_scatter": 0.0
+          },
+          {
+            "input_same_band_flux_njy": 1000,
+            "recovered_increment_njy": 1000.0,
+            "control_fraction_above_three_scatter": 0.25925925925925924
+          }
+        ]
+      },
+      "protected_radius_arcsec": 7.2,
+      "fit": {
+        "training_pixels": 5735,
+        "clipped_background_scatter_njy_per_pixel": 32.50133575239703,
+        "retained_pixels": 5731,
+        "coefficients": [
+          -4.455641485140616,
+          -0.13901903945106575,
+          -0.02834040173081299,
+          1.0211120589698266,
+          0.20099001492800145,
+          0.35982310834642256,
+          0.036288532206325774,
+          0.03336392453859627,
+          0.2893609923920453
+        ]
+      },
+      "template_checks": [
+        {
+          "fwhm_arcsec": 1.55,
+          "point_amplitude_njy": -110.16761320597277,
+          "control_median_njy": 3.2783682871310758,
+          "control_scatter_njy": 301.21534661468917,
+          "control_count": 108,
+          "control_fluxes_njy": [
+            296.0690183376059,
+            157.57542949770863,
+            472.36535397828925,
+            -106.74276854441993,
+            312.82456189143005,
+            172.14351722473518,
+            40.07273867234488,
+            -29.399935530148454,
+            154.67721695544944,
+            -428.9117459048614,
+            359.03064004950033,
+            -148.30088636675043,
+            66.4670661711059,
+            86.24795666693227,
+            -159.1714501868,
+            -198.50715906462568,
+            57.461452035281035,
+            41.81111836497283,
+            293.1708644026475,
+            119.51845598548985,
+            -307.99886411702374,
+            350.36472495419656,
+            252.2106170083486,
+            -26.29014553640671,
+            -257.14792704608493,
+            -258.9206464859346,
+            -279.971158028465,
+            -40.213284948531694,
+            -448.15143277648343,
+            -290.4063577954533,
+            563.2795985925044,
+            -50.522136843700814,
+            462.500379517302,
+            117.4029413996855,
+            102.28097403281548,
+            292.08782414616405,
+            -259.94307318889224,
+            217.6372724344394,
+            -206.2195087706218,
+            67.05330434946079,
+            184.17085607753862,
+            258.2182696859398,
+            -131.50905913765843,
+            401.7907660165865,
+            -252.9744390680491,
+            -297.30926413073837,
+            -138.70518275419667,
+            395.0791398983747,
+            -147.9335522398509,
+            -198.92130601117478,
+            151.23395445396454,
+            -200.85589322285819,
+            345.7013190026714,
+            26.93706147895515,
+            -279.48620309050824,
+            -148.03724574949823,
+            -309.602845350743,
+            48.26022486315801,
+            -486.2664710826815,
+            -611.9523817082736,
+            145.77634014478096,
+            217.87782937375334,
+            59.02764440387986,
+            390.5679501004813,
+            -105.18255281143801,
+            224.29655756725433,
+            -58.08350518865433,
+            24.172879567646472,
+            -25.56398429180848,
+            -313.8977955227127,
+            125.67262864145738,
+            -238.76395210176491,
+            -359.0456445370792,
+            -496.45767969907035,
+            -0.6424223719720388,
+            399.2645146706394,
+            224.87838468276993,
+            47.45300750789175,
+            0.9456208797223487,
+            -147.6382469018647,
+            373.5476642758284,
+            -255.24475810693355,
+            -154.59100920532464,
+            136.59884965676528,
+            -101.63452004045979,
+            -17.624990963126972,
+            509.9485165941009,
+            101.0321838279415,
+            -591.1245442283396,
+            63.32910214969785,
+            159.85775239785633,
+            441.3759984959862,
+            430.0718243593771,
+            -236.23196292633097,
+            -107.99601724905403,
+            -61.44237026016285,
+            -221.37675568599997,
+            -38.20842770850519,
+            -715.1987750415407,
+            30.889773652145806,
+            -356.915141642202,
+            5.611115694539803,
+            246.42769716756843,
+            -372.4810015289567,
+            -516.6885397518575,
+            523.367288285781,
+            196.13329122761223,
+            -190.50204922613264
+          ]
+        },
+        {
+          "fwhm_arcsec": 1.93,
+          "point_amplitude_njy": -133.23237050657804,
+          "control_median_njy": -3.9662520340558505,
+          "control_scatter_njy": 418.1642369816345,
+          "control_count": 108,
+          "control_fluxes_njy": [
+            478.39490261209534,
+            153.21479278682355,
+            640.6510940488098,
+            -130.0105707356428,
+            340.38531454819434,
+            182.96961122782682,
+            63.80736810517267,
+            37.104932756482434,
+            165.84968582437097,
+            -550.0285322019486,
+            560.7869286139425,
+            -202.12995832182713,
+            64.01599453956892,
+            69.94346901820073,
+            -224.0062555265547,
+            -244.9738561089212,
+            79.03829914228388,
+            -56.221645436525876,
+            424.3407426487912,
+            120.05388612142148,
+            -460.8216539559804,
+            503.68563973564113,
+            392.04862228282286,
+            -111.15577377147697,
+            -328.4683842942101,
+            -366.7599440758758,
+            -448.53983534271174,
+            -93.89764334905848,
+            -692.8009063008021,
+            -470.9074431244285,
+            738.7917634909294,
+            -51.73044596329351,
+            590.3669188701691,
+            159.0293972512525,
+            197.9839534150116,
+            525.5779696794561,
+            -429.39211244064865,
+            355.5646678825924,
+            -225.49309361806976,
+            141.431524549365,
+            287.7235229899843,
+            400.6915494156114,
+            -265.58328017264,
+            523.0580349019855,
+            -357.38749926396235,
+            -438.3872969363522,
+            -174.38642336894435,
+            527.303633870095,
+            -248.46932507545264,
+            -319.6073382219448,
+            226.3847535671378,
+            -277.5949182744915,
+            415.6819631264413,
+            12.413099603288543,
+            -369.43114109741515,
+            -152.35798423309413,
+            -442.83725502744255,
+            108.1747039357181,
+            -665.647686314004,
+            -838.7296358518716,
+            153.38440055670918,
+            361.35283016770074,
+            173.8771203824141,
+            550.6562200329023,
+            -156.83986774130804,
+            332.2014235647355,
+            -129.41591730511877,
+            36.409620625350755,
+            -10.55091657308833,
+            -430.45459491631925,
+            221.30225709138182,
+            -209.67683476809302,
+            -540.6583900714191,
+            -675.8330994111517,
+            85.48010101765533,
+            613.1401971370868,
+            312.3104448273773,
+            57.23337177814013,
+            -52.02009401242326,
+            -159.5238007279142,
+            494.86513323824215,
+            -397.4538936166039,
+            -223.31113688957103,
+            197.35067106032162,
+            -200.20262960997647,
+            -40.89172079717055,
+            642.7263313424032,
+            180.05230012737138,
+            -775.045091815828,
+            112.14724060376724,
+            288.9232671481369,
+            680.659267823849,
+            509.65082894567036,
+            -372.1935958183751,
+            -194.44095775358582,
+            -45.91139319441666,
+            -294.43341336900744,
+            -86.73806562567592,
+            -1021.7162954382014,
+            -2.7140995370231065,
+            -498.23920486548565,
+            -5.218404531088595,
+            385.82604773369553,
+            -536.5643851597257,
+            -797.0347396517595,
+            735.6859041804826,
+            212.32520567774472,
+            -244.98475741987215
+          ],
+          "synthetic_injection": [
+            {
+              "input_same_band_flux_njy": 25,
+              "recovered_increment_njy": 25.0,
+              "control_fraction_above_three_scatter": 0.0
+            },
+            {
+              "input_same_band_flux_njy": 250,
+              "recovered_increment_njy": 249.99999999999997,
+              "control_fraction_above_three_scatter": 0.0
+            },
+            {
+              "input_same_band_flux_njy": 500,
+              "recovered_increment_njy": 500.0,
+              "control_fraction_above_three_scatter": 0.0
+            },
+            {
+              "input_same_band_flux_njy": 1000,
+              "recovered_increment_njy": 1000.0,
+              "control_fraction_above_three_scatter": 0.25925925925925924
+            }
+          ]
+        },
+        {
+          "fwhm_arcsec": 2.35,
+          "point_amplitude_njy": -176.988188210296,
+          "control_median_njy": -0.6301438987549757,
+          "control_scatter_njy": 571.545240925859,
+          "control_count": 108,
+          "control_fluxes_njy": [
+            720.0218912523404,
+            136.55894052277773,
+            867.8880967712523,
+            -164.15401564929977,
+            365.4570815339028,
+            194.680198820504,
+            93.62703177087793,
+            118.1673602487595,
+            169.49018517993156,
+            -723.8109797441068,
+            835.9631489866335,
+            -273.83125026781573,
+            50.84908103950154,
+            29.280468238195954,
+            -312.6932857340447,
+            -293.9992953833341,
+            87.63730757236368,
+            -207.12777724505912,
+            616.825896857503,
+            105.84719255330015,
+            -656.8018911334154,
+            721.2242786071059,
+            601.8525068820703,
+            -229.94584865714918,
+            -400.9775592645799,
+            -505.6582623217276,
+            -694.81774231014,
+            -171.3026074197074,
+            -1046.85530442323,
+            -710.4897949802574,
+            959.2148862143592,
+            -44.38696022050396,
+            755.9154193148136,
+            212.5668036752828,
+            344.57293019988776,
+            853.3151293281638,
+            -671.5973835704232,
+            529.825593226573,
+            -249.6373854274448,
+            264.7167792879146,
+            441.9293341645692,
+            608.3322584442284,
+            -452.7488466719138,
+            686.1170151547402,
+            -490.1216738330411,
+            -619.1165575167136,
+            -230.68512304283993,
+            683.9206243372678,
+            -400.38992569838126,
+            -505.9868098765627,
+            323.22079837171907,
+            -368.53853868759774,
+            504.8744474582162,
+            7.94214691662566,
+            -480.42080900717986,
+            -147.57328813062622,
+            -624.7021644498202,
+            195.81124051605414,
+            -895.3980378208871,
+            -1138.7189279120814,
+            163.24372179928488,
+            541.3594812673274,
+            344.3117219265634,
+            757.3258089670084,
+            -227.74608386453596,
+            463.7714815859807,
+            -213.65532766345393,
+            53.53763095878958,
+            17.3009912457276,
+            -589.2918358072446,
+            335.4410077284704,
+            -180.9161251673956,
+            -785.6387270009825,
+            -926.1648527184979,
+            221.33520435317206,
+            922.0136330437402,
+            418.90254829779576,
+            71.23170669598434,
+            -139.61089632370877,
+            -157.6566481842923,
+            658.947224675398,
+            -593.057379552384,
+            -316.07016534472086,
+            301.28206009123716,
+            -340.5105008437493,
+            -83.23220779088489,
+            807.799147371872,
+            276.619767808379,
+            -1023.2008913812224,
+            171.50968315468768,
+            467.68689453782844,
+            1019.5818577336065,
+            607.4640549379205,
+            -552.9099383620893,
+            -320.45811918343236,
+            -9.202434714135611,
+            -371.87432935376114,
+            -164.6014715837145,
+            -1390.9582864543652,
+            -61.8159592765178,
+            -700.1373392240683,
+            -9.26278158263248,
+            588.7243460361651,
+            -745.9401072302194,
+            -1159.4633113380894,
+            1029.177212666583,
+            215.77594144248795,
+            -309.3500590807588
+          ]
+        }
+      ]
+    },
+    "Even frames": {
+      "frame_count": 8,
+      "center_sample_count": 8,
+      "nominal": {
+        "fwhm_arcsec": 1.93,
+        "point_amplitude_njy": -275.4264652096522,
+        "control_median_njy": 11.859148553004871,
+        "control_scatter_njy": 417.4734757004718,
+        "control_count": 105,
+        "control_fluxes_njy": [
+          -1246.8587721619697,
+          -230.03957335445784,
+          -280.69456651199766,
+          -243.66603143171253,
+          811.6191166065489,
+          138.6577342902358,
+          128.09720836480346,
+          82.30139989574342,
+          603.0549309516043,
+          -605.5283163374739,
+          -264.6438169951485,
+          29.190973393183576,
+          347.1100647014829,
+          752.1921550254187,
+          525.5264693403262,
+          11.859148553004871,
+          -599.9805612209224,
+          -248.49657320559515,
+          99.33074261050636,
+          -28.005749092143333,
+          374.71854507237964,
+          702.7857726573662,
+          37.002068625537426,
+          -235.2597184345579,
+          -227.49709538934766,
+          -63.703715961352515,
+          -153.17434227938247,
+          -432.17635709836736,
+          -91.922882598642,
+          -192.01978397163768,
+          -296.32821328632997,
+          516.6265814569615,
+          362.4302003838684,
+          -60.408830843968275,
+          443.6708787449634,
+          183.33697408066732,
+          290.31554426499184,
+          -497.23538129697727,
+          254.9448885045083,
+          -260.57405160139416,
+          -470.33455204839845,
+          -447.9262783645354,
+          -231.83554462949223,
+          609.6689195281707,
+          292.5421919201029,
+          377.646430629062,
+          -250.2975340661436,
+          -79.79874621310148,
+          -665.8931350454163,
+          131.70080905780674,
+          266.1810560358743,
+          -532.6418571810656,
+          -110.21172640479874,
+          445.7354279157537,
+          -750.578696870637,
+          259.9865552208762,
+          194.8229846998582,
+          512.1917482533025,
+          670.6312080164411,
+          148.56661689999007,
+          48.742851195785825,
+          -357.3741980714492,
+          -317.91653910889005,
+          -497.224864784254,
+          -363.9502587505112,
+          835.9753063882673,
+          127.23444255971204,
+          -343.11610776669346,
+          -743.7110437302118,
+          344.77680337542984,
+          -486.7005228336667,
+          -35.63078350438301,
+          -1074.1985430408793,
+          237.41368944348412,
+          -210.41516017880016,
+          821.9783054675237,
+          160.98888731369257,
+          402.7278402490826,
+          663.8189960506986,
+          -493.8098254412425,
+          -38.49944381599988,
+          -455.1694860084462,
+          685.6785775595971,
+          101.24395044261428,
+          -508.9887141108109,
+          235.4701859364188,
+          -151.5837392525412,
+          86.46012646685384,
+          -433.285547669705,
+          -208.23522163080872,
+          424.4040038934118,
+          72.11853145124353,
+          724.5935970730317,
+          -91.41948654270945,
+          -220.53827496085427,
+          -105.83740768340782,
+          -870.9013080287252,
+          893.7179617553928,
+          547.273928610675,
+          716.6435913745514,
+          -611.0455431087045,
+          -24.297108119635556,
+          212.28306691891427,
+          293.44115023955,
+          44.74174665332425
+        ],
+        "synthetic_injection": [
+          {
+            "input_same_band_flux_njy": 25,
+            "recovered_increment_njy": 24.99999999999983,
+            "control_fraction_above_three_scatter": 0.0
+          },
+          {
+            "input_same_band_flux_njy": 250,
+            "recovered_increment_njy": 249.99999999999994,
+            "control_fraction_above_three_scatter": 0.0
+          },
+          {
+            "input_same_band_flux_njy": 500,
+            "recovered_increment_njy": 500.0,
+            "control_fraction_above_three_scatter": 0.0380952380952381
+          },
+          {
+            "input_same_band_flux_njy": 1000,
+            "recovered_increment_njy": 999.9999999999999,
+            "control_fraction_above_three_scatter": 0.2857142857142857
+          }
+        ]
+      },
+      "protected_radius_arcsec": 7.2,
+      "fit": {
+        "training_pixels": 5709,
+        "clipped_background_scatter_njy_per_pixel": 34.12242048977538,
+        "retained_pixels": 5706,
+        "coefficients": [
+          -1.6553960561183618,
+          -0.06975686521905108,
+          0.12753357941232998,
+          0.8927124027700335,
+          0.22981219350741386,
+          0.5377596888013554,
+          0.10267478782129526,
+          0.18474476826818995,
+          0.43527447786848156
+        ]
+      },
+      "template_checks": [
+        {
+          "fwhm_arcsec": 1.55,
+          "point_amplitude_njy": -206.24233005919123,
+          "control_median_njy": -14.238633601645782,
+          "control_scatter_njy": 316.3722234021863,
+          "control_count": 105,
+          "control_fluxes_njy": [
+            -851.4502799723924,
+            -191.5723782957205,
+            -218.53467518225776,
+            -172.92185070046028,
+            602.6513547441949,
+            83.20140616866536,
+            134.2048379406295,
+            59.00463585144447,
+            417.1319227595679,
+            -429.3773344601871,
+            -184.6382562386925,
+            19.943608806221356,
+            209.61605967453247,
+            567.3936568450769,
+            357.4589515006507,
+            -14.238633601645782,
+            -392.49434812008195,
+            -232.4959206696405,
+            47.79722509482411,
+            -0.7722166796159997,
+            257.3755648093649,
+            491.73017423600294,
+            -17.091609459672338,
+            -170.17516430262506,
+            -189.7865627318868,
+            -44.90273204683998,
+            -69.65173858697732,
+            -317.454426536922,
+            -117.51833992320437,
+            -101.9477794463888,
+            -192.21023647220923,
+            342.25271688202537,
+            273.31476718791396,
+            -29.144359229370256,
+            303.9022714462638,
+            181.94504474985476,
+            167.46246226033674,
+            -360.8672706100252,
+            149.3646961995647,
+            -187.44000205817338,
+            -343.47792903171785,
+            -289.97154083677424,
+            -207.255428350092,
+            460.07797384739035,
+            199.15150763819392,
+            331.26471676331323,
+            -185.48199534388007,
+            -50.07291741212867,
+            -469.55205726541396,
+            168.74886656349724,
+            234.26315047005548,
+            -314.91936721610625,
+            -177.64260560795606,
+            355.6169770506366,
+            -487.33045481429815,
+            191.6681255329733,
+            126.4145822107847,
+            398.76723084677553,
+            478.89237715000155,
+            112.4446940021544,
+            19.821573459975017,
+            -224.6088445105266,
+            -242.86012977189955,
+            -363.49115943464074,
+            -226.38845166928058,
+            579.6166978419355,
+            85.26532373266274,
+            -223.8417437299221,
+            -526.1659512369716,
+            236.36079690113183,
+            -295.0799844840245,
+            -108.71937964367467,
+            -762.1863095094332,
+            164.90955876926233,
+            -101.60876293783679,
+            608.8247910761912,
+            92.7213834123941,
+            289.7054153774144,
+            449.9458952884859,
+            -389.89056698646607,
+            -89.44221104155189,
+            -349.94511832383466,
+            419.4607868382961,
+            36.14415407651633,
+            -327.6754366571894,
+            153.35966256732738,
+            -141.85539521175025,
+            -6.275229373821702,
+            -291.54774618855583,
+            -247.80344771160145,
+            330.64294935674445,
+            44.02372372091888,
+            542.3128454968255,
+            -40.79114653277156,
+            -172.86365510438128,
+            -26.07028003804156,
+            -650.1978268348871,
+            621.4263160712723,
+            333.9504477584901,
+            483.7835045277479,
+            -456.2488290686191,
+            -52.12008133706282,
+            206.43516804297545,
+            201.45156870318124,
+            42.28543108334611
+          ]
+        },
+        {
+          "fwhm_arcsec": 1.93,
+          "point_amplitude_njy": -275.4264652096522,
+          "control_median_njy": 11.859148553004871,
+          "control_scatter_njy": 417.4734757004718,
+          "control_count": 105,
+          "control_fluxes_njy": [
+            -1246.8587721619697,
+            -230.03957335445784,
+            -280.69456651199766,
+            -243.66603143171253,
+            811.6191166065489,
+            138.6577342902358,
+            128.09720836480346,
+            82.30139989574342,
+            603.0549309516043,
+            -605.5283163374739,
+            -264.6438169951485,
+            29.190973393183576,
+            347.1100647014829,
+            752.1921550254187,
+            525.5264693403262,
+            11.859148553004871,
+            -599.9805612209224,
+            -248.49657320559515,
+            99.33074261050636,
+            -28.005749092143333,
+            374.71854507237964,
+            702.7857726573662,
+            37.002068625537426,
+            -235.2597184345579,
+            -227.49709538934766,
+            -63.703715961352515,
+            -153.17434227938247,
+            -432.17635709836736,
+            -91.922882598642,
+            -192.01978397163768,
+            -296.32821328632997,
+            516.6265814569615,
+            362.4302003838684,
+            -60.408830843968275,
+            443.6708787449634,
+            183.33697408066732,
+            290.31554426499184,
+            -497.23538129697727,
+            254.9448885045083,
+            -260.57405160139416,
+            -470.33455204839845,
+            -447.9262783645354,
+            -231.83554462949223,
+            609.6689195281707,
+            292.5421919201029,
+            377.646430629062,
+            -250.2975340661436,
+            -79.79874621310148,
+            -665.8931350454163,
+            131.70080905780674,
+            266.1810560358743,
+            -532.6418571810656,
+            -110.21172640479874,
+            445.7354279157537,
+            -750.578696870637,
+            259.9865552208762,
+            194.8229846998582,
+            512.1917482533025,
+            670.6312080164411,
+            148.56661689999007,
+            48.742851195785825,
+            -357.3741980714492,
+            -317.91653910889005,
+            -497.224864784254,
+            -363.9502587505112,
+            835.9753063882673,
+            127.23444255971204,
+            -343.11610776669346,
+            -743.7110437302118,
+            344.77680337542984,
+            -486.7005228336667,
+            -35.63078350438301,
+            -1074.1985430408793,
+            237.41368944348412,
+            -210.41516017880016,
+            821.9783054675237,
+            160.98888731369257,
+            402.7278402490826,
+            663.8189960506986,
+            -493.8098254412425,
+            -38.49944381599988,
+            -455.1694860084462,
+            685.6785775595971,
+            101.24395044261428,
+            -508.9887141108109,
+            235.4701859364188,
+            -151.5837392525412,
+            86.46012646685384,
+            -433.285547669705,
+            -208.23522163080872,
+            424.4040038934118,
+            72.11853145124353,
+            724.5935970730317,
+            -91.41948654270945,
+            -220.53827496085427,
+            -105.83740768340782,
+            -870.9013080287252,
+            893.7179617553928,
+            547.273928610675,
+            716.6435913745514,
+            -611.0455431087045,
+            -24.297108119635556,
+            212.28306691891427,
+            293.44115023955,
+            44.74174665332425
+          ],
+          "synthetic_injection": [
+            {
+              "input_same_band_flux_njy": 25,
+              "recovered_increment_njy": 24.99999999999983,
+              "control_fraction_above_three_scatter": 0.0
+            },
+            {
+              "input_same_band_flux_njy": 250,
+              "recovered_increment_njy": 249.99999999999994,
+              "control_fraction_above_three_scatter": 0.0
+            },
+            {
+              "input_same_band_flux_njy": 500,
+              "recovered_increment_njy": 500.0,
+              "control_fraction_above_three_scatter": 0.0380952380952381
+            },
+            {
+              "input_same_band_flux_njy": 1000,
+              "recovered_increment_njy": 999.9999999999999,
+              "control_fraction_above_three_scatter": 0.2857142857142857
+            }
+          ]
+        },
+        {
+          "fwhm_arcsec": 2.35,
+          "point_amplitude_njy": -362.283682823995,
+          "control_median_njy": 55.906095917189255,
+          "control_scatter_njy": 614.6223597120868,
+          "control_count": 105,
+          "control_fluxes_njy": [
+            -1774.5785822080513,
+            -280.37520109610625,
+            -368.5955456473252,
+            -342.58550426171314,
+            1098.4586482343248,
+            215.44340816709047,
+            102.19094483389063,
+            113.95098409310474,
+            847.9827601608531,
+            -843.9285014001327,
+            -362.17648940749393,
+            46.929192704257076,
+            532.7118215984495,
+            982.4064547747729,
+            751.0402673713357,
+            55.906095917189255,
+            -892.3651090722639,
+            -269.21747103927305,
+            167.28522275107494,
+            -87.11551739659316,
+            520.1467243145491,
+            990.1195162803843,
+            136.66844938593871,
+            -340.5248632104645,
+            -273.32851518607464,
+            -89.70166792141337,
+            -268.31922208487606,
+            -574.1416119273122,
+            -20.25818489178574,
+            -326.688349894172,
+            -445.47194545836334,
+            762.1075450174167,
+            487.6022473911332,
+            -117.58957852756805,
+            641.8410354676499,
+            164.85314109879766,
+            470.46319811069174,
+            -680.2463355274473,
+            406.557602276902,
+            -346.5878040864194,
+            -637.6054079267052,
+            -666.4665948117672,
+            -229.32243120815275,
+            808.4467034554809,
+            413.2834258302349,
+            422.26513105120443,
+            -331.83433531171534,
+            -127.4183040454571,
+            -930.1300770801042,
+            55.96439888181213,
+            301.2164113667743,
+            -820.0735130453439,
+            -7.033625020836804,
+            544.7954975464796,
+            -1118.7799821512963,
+            352.19079093413285,
+            300.8630112149917,
+            654.0213320870539,
+            930.7451188653843,
+            226.0811217546064,
+            119.45689891579467,
+            -542.7176947750496,
+            -407.4113896703746,
+            -685.2359566787004,
+            -557.784425656265,
+            1163.6788576286294,
+            166.72521588180322,
+            -507.94260261206955,
+            -1025.7338522648158,
+            495.2278023893959,
+            -754.568273417706,
+            96.43722895266244,
+            -1426.9967781989228,
+            337.91687549404907,
+            -354.9319411632188,
+            1092.6558622664954,
+            250.91159189701457,
+            547.3566037176757,
+            963.7938355836051,
+            -635.9563214007044,
+            49.08339574501353,
+            -574.4024421518869,
+            1064.7101461664565,
+            187.92608264606685,
+            -740.9329539422972,
+            350.0835017435277,
+            -157.1144468928498,
+            223.82666206687227,
+            -618.976118411026,
+            -182.59504742342025,
+            526.4015825350731,
+            108.37114329337057,
+            959.1692523300532,
+            -152.0136131850005,
+            -275.74472527672464,
+            -241.4656833439918,
+            -1116.9955065848926,
+            1260.7561503178545,
+            843.9184448909049,
+            1036.1556620884858,
+            -817.6917609368343,
+            14.046186132927172,
+            218.8563948959236,
+            412.51879554417314,
+            59.76250255335191
+          ]
+        }
+      ]
+    }
+  },
+  "scope": "Single visit. The detector images use the zero-valued imask pixels and the sky grid from the released WCS. We require at least 75 percent unmasked interpolation weight per resampled pixel and fit only stacks with complete aperture and annulus coverage. Odd and even subsets use disjoint usable frames within the same visit and share the same 2004 reference. Local scatter includes unresolved structure. The reconstruction omits a drizzle kernel and pipeline rejection weights."
+}
