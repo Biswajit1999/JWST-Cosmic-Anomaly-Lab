@@ -1398,10 +1398,7 @@ share pixels. The measurements omit PSF matching and aperture corrections.
 
 Both exposures cover the aperture. The positive core is about 0.074″
 from the JWST position on the header WCS and is visible only in the
-second exposure. The split leaves an exposure-specific artifact
-plausible and provides no secure historical detection. It supplies no
-evidence linking the VISTA residual ten days earlier to the 2026 JWST
-event. Two 28 February F850LP images overlap the cutout but contribute
+second exposure. Two 28 February F850LP images overlap the cutout but contribute
 zero valid pixels to the target aperture and sky annulus, so they give
 no usable flux constraint at the target.
 [HST programme 11563](https://www.stsci.edu/hst-program-info/program/?program=11563) ·
@@ -1409,6 +1406,28 @@ no usable flux constraint at the target.
 [Optical visit images and photometry](../figures/jwst_cross_detector/module_b_001_jan2011_hst_optical.png).
 
 ![Observed Hubble F850LP differences in each 6 February 2011 exposure and their stack. The positive core is visible only in the second exposure.](../figures/jwst_cross_detector/module_b_001_jan2011_hst_optical_splits.png)
+
+**Native detector flags on 6 February 2011.** We projected the fitted
+residual position onto each calibrated ACS exposure using the
+released distortion tables. The brightest pixel in the second
+exposure is 0.029″ from that position and contains 2,660 electrons
+above local sky. It carries DQ flag 4096, which STScI uses for
+cosmic rays and detector artifacts. Ten pixels within 0.24″ of the
+fitted core carry that flag. The first exposure has none in the
+same sky aperture. The second exposure's sky-subtracted aperture
+rate falls from **6.81 to 0.23 electrons per second** when we
+exclude only pixels carrying flag 4096. It falls to 0.19 electrons
+per second when we retain the 67 of 78 pixels with no flags.
+The flag 4096 cut alone removes 97% of the signal.
+The flagged cluster and the exposure
+split support an instrumental origin for the 6 February residual.
+The rates are detector diagnostics with no aperture or pixel-area
+correction. The two archival dates provide no established evidence
+of a prior outburst associated with the 2026 JWST event.
+[STScI ACS data-quality flags](https://www.stsci.edu/hst/instrumentation/acs/data-analysis/dq-flag-definitions) ·
+[Native pixel measurements and byte ranges](../results/jwst_cross_detector/module_b_001_hst_20110206_native.json).
+
+![Native Hubble F850LP images and pixel flags. The cluster at the residual position carries flag 4096 in the second exposure.](../figures/jwst_cross_detector/module_b_001_hst_20110206_native.png)
 
 **VST/OmegaCAM optical imaging from 2012 to 2017.** The exact-position
 ESO query returned 11 images and 16 catalogue products. We measured

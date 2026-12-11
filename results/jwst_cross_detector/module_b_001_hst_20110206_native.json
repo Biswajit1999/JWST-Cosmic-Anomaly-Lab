@@ -1,0 +1,329 @@
+{
+  "executed_utc": "2026-12-11T14:29:36.536988+00:00",
+  "script_sha256": "e253babdd3b454459e381ce303cc3a5e26d4a1e7845da74601d7e6c3d1ed391e",
+  "drizzled_result_sha256": "b5d8bacf477ff4cea860c508395d28b1da03ec125b4d3ab3d692e1320583fb6a",
+  "jwst_position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "fitted_residual_icrs_deg": [
+    53.188653706797425,
+    -27.812524554908208
+  ],
+  "exposures": [
+    {
+      "id": "jb5x5bqlq",
+      "filename": "hst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits",
+      "chip": 1,
+      "utc_start": "2011-02-06T14:07:08.616",
+      "exposure_s": 912.807983,
+      "stamp_origin_xy": [
+        1010,
+        300
+      ],
+      "residual_xy": [
+        1028.2735340926215,
+        317.96727567646604
+      ],
+      "jwst_xy": [
+        1026.9462370359531,
+        318.85028485729435
+      ],
+      "background_electrons_per_pixel": 20.877840042114258,
+      "dq_at_nearest_pixel": 0,
+      "peak_within_0p16_arcsec": {
+        "detector_xy": [
+          1030,
+          319
+        ],
+        "offset_arcsec": 0.1019630088159535,
+        "electrons_above_sky": 24.594533920288086,
+        "pipeline_error_electrons": 8.455015182495117,
+        "dq": 0,
+        "has_cosmic_ray_bit": false
+      },
+      "aperture_pixels": 74,
+      "clean_aperture_pixels": 72,
+      "dq_pixels_by_value": {
+        "0": 72,
+        "64": 2
+      },
+      "cosmic_ray_flagged_aperture_pixels": 0,
+      "signed_aperture_electrons_per_s": 0.055102886163198084,
+      "cr_masked_aperture_electrons_per_s": 0.055102886163198084,
+      "clean_aperture_electrons_per_s": 0.05261716436384641,
+      "archive_ranges": [
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits/6a3ef97d-a0a5c80-0-23039.bytes",
+          "sha256": "0e3d8f5efd36e497ce479c9f4e1021736304f649dfbff378678ff2a5866a282a",
+          "first_byte": 0,
+          "last_byte": 23039
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits/6a3ef97d-a0a5c80-23040-46079.bytes",
+          "sha256": "aea087eacf3ded97286db1883028602f4b4ae5260c2ee050082a7a05a85b452a",
+          "first_byte": 23040,
+          "last_byte": 46079
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits/6a3ef97d-a0a5c80-28800-51839.bytes",
+          "sha256": "4fb0fac850a391da1b3c5ec0cf265c4e8716dd98de1290c1903f50de43f5d87e",
+          "first_byte": 28800,
+          "last_byte": 51839
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits/6a3ef97d-a0a5c80-33606720-33629759.bytes",
+          "sha256": "23516871e7fdc041673b87b5a1e2c6fdb511e90042b7c53583873442d3714b3b",
+          "first_byte": 33606720,
+          "last_byte": 33629759
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits/6a3ef97d-a0a5c80-67167360-67190399.bytes",
+          "sha256": "9d0b4bc23fc191642c2475741693a173bd769865de4607589670b8cacc81c361",
+          "first_byte": 67167360,
+          "last_byte": 67190399
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits/6a3ef97d-a0a5c80-83952000-83975039.bytes",
+          "sha256": "88bfc518a86143120d28e352fef645817458a30b06e0c55b6d7075eda7d5db35",
+          "first_byte": 83952000,
+          "last_byte": 83975039
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits/6a3ef97d-a0a5c80-117527040-117550079.bytes",
+          "sha256": "cb6449c81f84013c75668f96b3ec865e2ff6abc495da4a879174b5f778561cfe",
+          "first_byte": 117527040,
+          "last_byte": 117550079
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits/6a3ef97d-a0a5c80-151087680-151110719.bytes",
+          "sha256": "ce510d57635f32b5720709913e64fa71052c6f2270fbd0e6362e202fd669bb2b",
+          "first_byte": 151087680,
+          "last_byte": 151110719
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits/6a3ef97d-a0a5c80-167872320-168118079.bytes",
+          "sha256": "f5cd6bb2f74c27fee1d48fd33cb28b88d2b39deecb36154929b6da1b0ceb91c5",
+          "first_byte": 167872320,
+          "last_byte": 168118079
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits/6a3ef97d-a0a5c80-168118080-168363839.bytes",
+          "sha256": "d494419460a2f9dd8d4a1bf9d9c231525605d29d395bd7dd56092bb8a822f1c7",
+          "first_byte": 168118080,
+          "last_byte": 168363839
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits/6a3ef97d-a0a5c80-168363840-168451199.bytes",
+          "sha256": "0a568011bc91b008da3286657692aac115dbb897ea6937ddc38dff5da972d499",
+          "first_byte": 168363840,
+          "last_byte": 168451199
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits/6a3ef97d-a0a5c80-88887360-89493567.bytes",
+          "sha256": "2cad92c08a35a20d6796b9bb5e93e70c73441fdcb391d198378fea73fd0f9852",
+          "first_byte": 88887360,
+          "last_byte": 89493567
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits/6a3ef97d-a0a5c80-153551040-153854143.bytes",
+          "sha256": "a696e7f3b930f5e043de19c8af77535fe95a7fdb06d3afdc1924c6105867f270",
+          "first_byte": 153551040,
+          "last_byte": 153854143
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bql_flc.fits/6a3ef97d-a0a5c80-122763416-122763419.bytes",
+          "sha256": "e61c85bab91ba90f5586b862c0ba6deb989f63f8fd8e704f74839dac0997f5b3",
+          "first_byte": 122763416,
+          "last_byte": 122763419
+        }
+      ]
+    },
+    {
+      "id": "jb5x5bqnq",
+      "filename": "hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+      "chip": 1,
+      "utc_start": "2011-02-06T14:30:11.625",
+      "exposure_s": 1331.0,
+      "stamp_origin_xy": [
+        1014,
+        290
+      ],
+      "residual_xy": [
+        1031.622205843499,
+        308.49308710424367
+      ],
+      "jwst_xy": [
+        1030.2945614890568,
+        309.37574286125937
+      ],
+      "background_electrons_per_pixel": 27.550125122070312,
+      "dq_at_nearest_pixel": 4096,
+      "peak_within_0p16_arcsec": {
+        "detector_xy": [
+          1032,
+          308
+        ],
+        "offset_arcsec": 0.028900661420812775,
+        "electrons_above_sky": 2660.0946502685547,
+        "pipeline_error_electrons": 52.338626861572266,
+        "dq": 4096,
+        "has_cosmic_ray_bit": true
+      },
+      "aperture_pixels": 78,
+      "clean_aperture_pixels": 67,
+      "dq_pixels_by_value": {
+        "0": 67,
+        "16": 1,
+        "4096": 10
+      },
+      "cosmic_ray_flagged_aperture_pixels": 10,
+      "signed_aperture_electrons_per_s": 6.806405092879939,
+      "cr_masked_aperture_electrons_per_s": 0.2283037835543179,
+      "clean_aperture_electrons_per_s": 0.19482281331636242,
+      "archive_ranges": [
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-0-23039.bytes",
+          "sha256": "3b7ffa61ab1acfb42e88643d13bbe739b76a0b6b06ba94dd6df2aa8f6d64cce8",
+          "first_byte": 0,
+          "last_byte": 23039
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-23040-46079.bytes",
+          "sha256": "8888af5394111898571c054b2524b87d3a2bb0ca1d69d4064438a2adf413168a",
+          "first_byte": 23040,
+          "last_byte": 46079
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-28800-51839.bytes",
+          "sha256": "b3e372be3cafb3f5c595cc528cf7562ed6b3cf603c65dbe28b88851f720b2bf6",
+          "first_byte": 28800,
+          "last_byte": 51839
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-33606720-33629759.bytes",
+          "sha256": "d723db425ee2559bedbcac8460ca08062f44aed3bdcdcf96fc974170cf453710",
+          "first_byte": 33606720,
+          "last_byte": 33629759
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-67167360-67190399.bytes",
+          "sha256": "944ee99f277106d458ca78a21800f93e0381ebfed9fae7df458d16c3a999597f",
+          "first_byte": 67167360,
+          "last_byte": 67190399
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-83952000-83975039.bytes",
+          "sha256": "a1bb98795cb2eb4f51f4929085a30b95a5853e8bbba563c9a434d465e9743523",
+          "first_byte": 83952000,
+          "last_byte": 83975039
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-117527040-117550079.bytes",
+          "sha256": "ff651fb52890a291356c4fd58f1d2601dc2af27996017ce4bde88f0dc39abaf1",
+          "first_byte": 117527040,
+          "last_byte": 117550079
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-151087680-151110719.bytes",
+          "sha256": "d42980a97b07dd20b892bdb062b2444df20cca590d43cab287b959b3da861402",
+          "first_byte": 151087680,
+          "last_byte": 151110719
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-167872320-168118079.bytes",
+          "sha256": "d6b65b12b832bd25d43b0d04fa5efc38d50e648fbe461715417628de622d9592",
+          "first_byte": 167872320,
+          "last_byte": 168118079
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-168118080-168363839.bytes",
+          "sha256": "eddfc78e2de157c8df213ae41172a001052bc5b11ca84bd0c609882e0d335480",
+          "first_byte": 168118080,
+          "last_byte": 168363839
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-168363840-168451199.bytes",
+          "sha256": "af62de9bcb6b487f8e6c5a578e13c708f1ed9c31fe7588c112117e0327f2ccc7",
+          "first_byte": 168363840,
+          "last_byte": 168451199
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-88723520-89329727.bytes",
+          "sha256": "103d9ab385010abe93bb1b8cbf7b59efd5e66068f666477c62963d49a956c656",
+          "first_byte": 88723520,
+          "last_byte": 89329727
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-153469120-153534655.bytes",
+          "sha256": "38b02bf642805bf17a6df73cc71fe5f241353bbe0dad012dd87c94c4adb38e39",
+          "first_byte": 153469120,
+          "last_byte": 153534655
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-153534656-153600191.bytes",
+          "sha256": "108ded33718390f488ccdb821f8a2a0927700efc3ee77ad26df118b8a01183d2",
+          "first_byte": 153534656,
+          "last_byte": 153600191
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-153600192-153665727.bytes",
+          "sha256": "50780c45e770c95280301b0b1e5ef8b73c4cb6f04dbe4fc19695e0867ae988fd",
+          "first_byte": 153600192,
+          "last_byte": 153665727
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-153665728-153731263.bytes",
+          "sha256": "55b4f2a6cb1d431c32972fec27ff5ce922cccab449b8f94b40d7074d5ca59425",
+          "first_byte": 153665728,
+          "last_byte": 153731263
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-153731264-153772223.bytes",
+          "sha256": "32497f3b39eec4d170882d9bc8cacee8221e0656a7c2d42be48c13b500df5b64",
+          "first_byte": 153731264,
+          "last_byte": 153772223
+        },
+        {
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits",
+          "path": "data/raw/cross_detector/hst_jan2011_stripes/hst_11563_5b_acs_wfc_f850lp_jb5x5bqn_flc.fits/6a3d892a-a0a5c80-122583200-122583203.bytes",
+          "sha256": "ba90d278d1f6827899486d31f892165707983bc1b5333752f51b8fc73659286d",
+          "first_byte": 122583200,
+          "last_byte": 122583203
+        }
+      ]
+    }
+  ],
+  "scope": "Native calibrated FLC data used by the archive mosaics. Coordinates use the released SIP and detector-distortion tables. Electron rates omit pixel area, aperture and PSF corrections. Pipeline pixel errors are diagnostic values. Quality flags are defined by STScI."
+}

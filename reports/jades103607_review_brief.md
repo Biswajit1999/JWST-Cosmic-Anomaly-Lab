@@ -15,3 +15,9 @@ These measurements use a 0.24″ radius and local aperture scatter. The direct O
 ![Observed F200W images from the 2025 baseline and the 2026 bright and faded visits, with registered differences](../figures/jwst_cross_detector/module_b_001_preprint_f200w.png)
 
 An independent remeasurement of the F200W change from these visits would be particularly helpful. Could differences in PSF, astrometric registration, or detector calibration account for the residual? I would also welcome pointers to any prior report or separate observation covering the bright epoch. The 10 December 2026 TNS snapshot returned no entry within 5″, and separate-observatory confirmation of the October event remains open. Historical imaging constrains older activity at the sampled dates and sensitivities. [Native detector images](../figures/jwst_cross_detector/module_b_001_native_november_fade.png) · [Registry check](../results/jwst_cross_detector/module_b_001_tns_20261210.json) · [Historical cross-survey comparison](jwst_module_b.md#historical-cross-survey-comparison).
+
+A 6 February 2011 Hubble optical residual appears in one exposure.
+Masking the native pixels carrying the archive's cosmic-ray or
+detector-artifact flag removes 97% of its signal. Public Spitzer
+measurements later that month are consistent with their historical
+reference within local uncertainties. [Hubble detector flags](../figures/jwst_cross_detector/module_b_001_hst_20110206_native.png) · [Historical infrared measurements](jwst_module_b.md#historical-cross-survey-comparison).
