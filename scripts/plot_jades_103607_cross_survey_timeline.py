@@ -24,6 +24,7 @@ KEYS = (
     "vista_spitzer_20110211",
     "spitzer_cbcd_40855552_ch2",
     "spitzer_cbcd_40861696_ch2",
+    "spitzer_2016",
     "video_h_history",
     "chandra_full_history",
     "rapidxmm",
@@ -137,6 +138,7 @@ def collect(data, hashes):
             for row in [*data["spitzer_aors_2006"]["visits"], *data["vista_spitzer_20110211"]["spitzer"]]
             if row["status"] == "measured"
         ] + cbcd_days),
+        "Spitzer IRAC 2016 stack inputs": data["spitzer_2016"]["channels"]["1"].get("used_dates_utc", []),
         "WISE L1b metadata": day_list(
             visit["first_last_utc"][0] for visit in data["wise_history"]["coverage"]["groups"]
         ),
@@ -311,6 +313,7 @@ def main():
             contemporaneous_records=recent,
             scope="Observation-start days or published Spitzer mosaic months. The individual Spitzer "
             "and January–February 2011 ACS marks require usable aperture measurements. "
+            "The March 2016 Spitzer marks show contributing days for one stacked measurement. "
             "MeerKAT endpoints enclose "
             "the contributing observations in a single published coadd. Marks do not imply "
             "continuous exposure, equal depth or common flux limits. The DES dates are from usable "

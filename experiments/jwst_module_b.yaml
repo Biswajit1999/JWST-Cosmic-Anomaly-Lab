@@ -1,7 +1,7 @@
 experiment: goods-s-nircam-module-b-epoch-search
 status: executed
 date: 2026-11-23
-last_execution: 2026-12-10
+last_execution: 2026-12-11
 prior_snapshot: 2c83389
 commands:
   - python scripts/search_jwst_module_b.py
@@ -52,6 +52,7 @@ commands:
   - python scripts/check_jades_103607_vista_spitzer_feb11.py
   - python scripts/measure_jades_103607_spitzer_cbcd.py 40855552 2 2011-02-20
   - python scripts/measure_jades_103607_spitzer_cbcd.py 40861696 2 2011-02-13
+  - python scripts/measure_jades_103607_spitzer_2016.py
   - python scripts/measure_jades_103607_chandra_events.py --year 1999
   - python scripts/measure_jades_103607_chandra_events.py --year 2000
   - python scripts/measure_jades_103607_chandra_events.py --year 2007
@@ -173,6 +174,7 @@ limitations:
   - Chandra event counts use fixed windows and a local background. Count bounds omit effective area and point-spread corrections.
   - Persistent Chandra flux bounds use the spectrum-weighted release exposure maps and local empirical aperture corrections. The count confidence level is conditional on the adopted spectrum and aperture fractions. The catalogue-masked annulus and background release contribute diagnostics, while the conservative bound retains all aperture counts.
   - Spitzer matching uses a local linear image model and fixed artificial point sources to test sensitivity.
+  - The March 2016 Spitzer 3.6-micron stack combines exposures across multiple visits and requires five usable frames per pixel. Its recovery test applies to the stack. The 4.5-micron metadata did not yield enough interior frames for this analysis.
   - The individual Spitzer visits use the pipeline coverage maps and share the August 2004 reference within each channel. Visit time bounds cover full observation requests. Empirical control scatter includes unresolved structure and reference noise.
   - The 11 February 2011 comparison joins the VISTA and Spitzer measurements by UTC calendar date and retains the differing observation times and passbands.
   - The detector-frame Spitzer reconstructions reject flagged pixels and require five contributors per fitted stack pixel. They retain failed transfers in the frame ledger and omit pipeline outlier weights and drizzle resampling.
@@ -262,6 +264,9 @@ outputs:
   - results/jwst_cross_detector/module_b_001_spitzer_cbcd_40861696_ch2.json
   - figures/jwst_cross_detector/module_b_001_spitzer_cbcd_40861696_ch2.png
   - figures/jwst_cross_detector/module_b_001_spitzer_cbcd_40861696_ch2.pdf
+  - results/jwst_cross_detector/module_b_001_spitzer_2016.json
+  - figures/jwst_cross_detector/module_b_001_spitzer_2016_ch1.png
+  - figures/jwst_cross_detector/module_b_001_spitzer_2016_ch1.pdf
   - results/jwst_cross_detector/module_b_001_chandra_1999_events.json
   - results/jwst_cross_detector/module_b_001_chandra_2000_events.json
   - results/jwst_cross_detector/module_b_001_chandra_2007_events.json

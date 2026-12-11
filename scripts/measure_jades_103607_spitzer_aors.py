@@ -59,7 +59,7 @@ PROTECTED = 7.2
 IMAGE_TIMEOUT = (12, 25)
 
 
-def query(cache, sky, window):
+def query(cache, sky, window, *, min_fov_deg=None):
     limits = Time(window, scale="utc").mjd
     params = dict(
         POS=f"CIRCLE {sky.ra.deg:.10f} {sky.dec.deg:.10f} 0.00028",
@@ -67,9 +67,13 @@ def query(cache, sky, window):
         BAND="3.1e-6 5.0e-6", FORMAT="image/fits",
         TIME=f"{limits[0]:.8f} {limits[1]:.8f}", RESPONSEFORMAT="VOTABLE", MAXREC=MAXREC,
     )
+    suffix = ""
+    if min_fov_deg is not None:
+        params["FOV"] = f"{min_fov_deg:g} +Inf"
+        suffix = f"_fov{min_fov_deg:g}"
     url = SHA + "?" + urlencode(params)
     path = cache.fetch(
-        url, f"metadata/{TAG}_{window[0]}_{window[1]}.xml",
+        url, f"metadata/{TAG}_{window[0]}_{window[1]}{suffix}.xml",
         survey="Spitzer Heritage Archive", version="IRSA SIA2 position and time query",
         kind="archive_metadata",
     )
@@ -82,8 +86,8 @@ def query(cache, sky, window):
         if last - first <= 1:
             raise ValueError(f"IRSA response overflows in a single UTC day {window}")
         split = Time((first + last) // 2, format="mjd", scale="utc").isot[:10]
-        lower, lo_report = query(cache, sky, (window[0], split))
-        upper, hi_report = query(cache, sky, (split, window[1]))
+        lower, lo_report = query(cache, sky, (window[0], split), min_fov_deg=min_fov_deg)
+        upper, hi_report = query(cache, sky, (split, window[1]), min_fov_deg=min_fov_deg)
         return lower + upper, [entry, *lo_report, *hi_report]
     if statuses != {"OK"}:
         raise ValueError(f"Failed Spitzer query for {window}: {statuses}")

@@ -51,18 +51,27 @@ PRODUCT = re.compile(
 def inventory(cache, sky, aor, channel, day):
     window = next(window for window in WINDOWS if window[0] <= day < window[1])
     _, queries = query(cache, sky, window)
+    return collect_frames(sky, queries, (aor, channel), day), queries
+
+
+def collect_frames(sky, queries, visit=None, day=None):
     found = {}
     for item in queries:
-        if item["statuses"] != ["OK"] or not item["window"][0] <= day < item["window"][1]:
+        if item["statuses"] != ["OK"] or (day and not item["window"][0] <= day < item["window"][1]):
             continue
         path = ROOT / item["response"]["path"]
         rows = parse(path).get_first_table().to_table(use_names_over_ids=True)
         for row in rows:
             url = str(row["access_url"])
             match = PRODUCT.fullmatch(url)
-            if not match or (match["aor"], match["channel"]) != (aor, channel):
+            if not match:
                 continue
-            frame = found.setdefault(match["stem"], {"products": {}})
+            identity = (match["aor"], match["channel"])
+            if visit and identity != visit:
+                continue
+            frame = found.setdefault(match["stem"], dict(
+                products={}, aor=identity[0], channel=identity[1], programme=str(row["proposal_id"]),
+            ))
             frame["products"][match["kind"]] = url
             if match["kind"] == "cbcd":
                 region = str(row["s_region"]).replace("POLYGON ICRS ", "POLYGON ")
@@ -70,7 +79,7 @@ def inventory(cache, sky, aor, channel, day):
                 frame.update(mjd=[float(row["t_min"]), float(row["t_max"])],
                              inside=inside, edge_arcsec=margin)
     native = [f for f in found.values() if "mjd" in f]
-    return sorted(native, key=lambda f: f["mjd"][0]), queries
+    return sorted(native, key=lambda f: f["mjd"][0])
 
 
 def cache_name(url):
@@ -150,7 +159,7 @@ def split_results(baseline, observed):
     return output, panels
 
 
-def plot(stem, day, aor, channel, results, panels):
+def plot(stem, day, visit_label, channel, results, panels):
     fig = Figure(figsize=(8.9, 2.5 * len(results)), layout="constrained")
     crop = np.s_[N - 15:N + 16, N - 15:N + 16]
     edge = 15.5 * SCALE
@@ -165,8 +174,25 @@ def plot(stem, day, aor, channel, results, panels):
             axis.set(title=(label, "Minus August 2004", "After matching")[i], xticks=[], yticks=[])
         row[-1].set_xlabel(f"{m['point_amplitude_njy']:+.0f} ± {m['control_scatter_njy']:.0f} nJy")
     band = {"1": "3.6", "2": "4.5"}[channel]
-    fig.suptitle(f"Spitzer/IRAC {band} µm detector frames · {day} · AOR {aor}")
+    fig.suptitle(f"Spitzer/IRAC {band} µm detector frames · {day} · {visit_label}")
     save_figure(fig, FIGURES / stem)
+
+
+def read_frames(cache, frames, grid):
+    measured, images = [], []
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for batch in batched(frames, 6):
+            downloads = pool.map(lambda frame: request_frame(cache, frame), batch)
+            for frame, (responses, error) in zip(batch, downloads, strict=True):
+                if error:
+                    result = dict(frame, status="transfer failed", archive_error=error)
+                else:
+                    result, pixels = frame_image(cache, frame, responses, grid, frame["aor"], frame["channel"])
+                    if result["status"] == "used":
+                        images.append(pixels)
+                measured.append(result)
+                print(result["mjd"][0], result["status"], flush=True)
+    return measured, images
 
 
 def main():
@@ -188,23 +214,11 @@ def main():
     usable = [frame for frame in candidates if frame["inside"] and frame["edge_arcsec"] >= MIN_EDGE_ARCSEC
               and set(frame["products"]) == {"cbcd", "bimsk"}]
     baseline, reference_files = reference(cache, channel, grid)
-    measured, images = [], []
     print(f"{len(usable)} of {len(candidates)} native frames meet footprint and file-pair checks", flush=True)
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        for batch in batched(usable, 6):
-            downloads = pool.map(lambda frame: request_frame(cache, frame), batch)
-            for frame, (responses, error) in zip(batch, downloads, strict=True):
-                if error:
-                    result = dict(frame, status="transfer failed", archive_error=error)
-                else:
-                    result, pixels = frame_image(cache, frame, responses, grid, aor, channel)
-                    if result["status"] == "used":
-                        images.append(pixels)
-                measured.append(result)
-                print(result["mjd"][0], result["status"], flush=True)
+    measured, images = read_frames(cache, usable, grid)
     results, panels = split_results(baseline, images)
     if results:
-        plot(stem, day, aor, channel, results, panels)
+        plot(stem, day, f"AOR {aor}", channel, results, panels)
     write_json(OUT / f"{stem}.json", dict(
         executed_utc=utcnow(), script_sha256=text_digest(__file__), aor=aor, channel=channel, utc_day=day,
         position_icrs_deg=position, position_source_sha256=text_digest(SOURCE), metadata_queries=queries,

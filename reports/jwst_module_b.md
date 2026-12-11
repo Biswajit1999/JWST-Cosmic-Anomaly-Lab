@@ -2,7 +2,7 @@
 
 **Biswajit Jana** · Independent research
 
-Updated 11 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
+Updated 12 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
 and independent archives
 
 ## A rise and fade at JADES 103607
@@ -1311,6 +1311,47 @@ variability unresolved.
 [Frame selection, signed measurements and recovery tests](../results/jwst_cross_detector/module_b_001_spitzer_cbcd_40855552_ch2.json).
 
 ![Observed Spitzer detector-frame stacks and 4.5-micron differences for 20 February 2011](../figures/jwst_cross_detector/module_b_001_spitzer_cbcd_40855552_ch2.png)
+
+**Late-mission Spitzer coverage and the March 2016 campaign.** The
+IRSA query from 1 January 2016 to 1 February 2020 returned 56
+candidate 3.6- and 4.5-micron science mosaics with fields of view of
+at least 0.09°. All are from GREATS, programme 11134. The last candidate
+mosaic begins at 06:56:58 UTC on 31 March 2016. The mosaic search is
+limited to the specified field sizes and geometric footprints.
+[GREATS programme and release](https://doi.org/10.3847/1538-4365/ac2498).
+
+The detector-level search from 20 March to 1 April lists 30 corrected
+3.6-micron frames and 11 corrected 4.5-micron frames. We require a
+matched image mask and a footprint margin of at least 5″ to screen for
+coverage of the 4.2″ sky annulus. This retains 20 and 4 frames,
+respectively. The 4.5-micron band falls short of the ten frames needed
+for the split-stack test. For each usable exposure we require at least
+75% unmasked interpolation weight per resampled pixel. Each median
+stack pixel requires five valid samples. The point-source fit uses a
+1.93″ FWHM template and empirical uncertainty from nearby apertures
+after matching to the August 2004 Spitzer image.
+
+The 3.6-micron stack uses 15 exposures from 13 observing requests
+between 24 and 31 March. Four transfers failed and one frame had
+insufficient unmasked pixels near the target.
+
+| Stack | Usable frames | Local control positions | Difference from August 2004 (µJy) |
+| --- | ---: | ---: | ---: |
+| All frames | 15 | 100 | +0.160 ± 0.278 |
+| Odd frames | 8 | 69 | +0.072 ± 0.284 |
+| Even frames | 7 | 52 | +0.233 ± 0.403 |
+
+All three measurements are consistent with the 2004 baseline within
+the local scatter. The odd and even subsets use disjoint March frames
+and share the 2004 reference. In the full stack, an injected 1 µJy
+point source exceeded three times the control scatter at 73 of 100
+control positions. An injected 25 nJy source exceeded that threshold
+at none. The test measures sensitivity to added 3.6-micron light in
+the campaign stack. Brief changes confined to individual visits and
+changes on the scale of the JWST event remain unresolved.
+[Archive receipts, signed fits and recovery tests](../results/jwst_cross_detector/module_b_001_spitzer_2016.json).
+
+![Observed March 2016 Spitzer 3.6-micron stacks and signed differences from August 2004](../figures/jwst_cross_detector/module_b_001_spitzer_2016_ch1.png)
 
 **VISTA VIDEO, November 2010 to August 2018.** ESO publishes
 568 individual pawprint images from 227 observing blocks with
@@ -2630,7 +2671,8 @@ The ATCA C3171 dates indicate potential coverage from raw file
 metadata and have no associated target fluxes.
 The NTT SUSI date records measured red optical images.
 The individual Spitzer dates come from usable 2006 and February 2011
-visit-channel pairs. The Hubble ACS row includes the 2011 visits with
+visit-channel pairs. The March 2016 dates show the input exposures for
+one 3.6-micron stack. The Hubble ACS row includes the 2011 visits with
 usable optical target apertures.
 The October–November 2026 records include ASKAP restored-image footprints, unreleased DECam footprints,
 nearby Rubin alerts and forced measurements and off-target HST footprints distinct from the
