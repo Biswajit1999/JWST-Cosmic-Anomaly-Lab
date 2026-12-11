@@ -34,6 +34,7 @@ snapshot has no entry within 5 arcsec. Its physical cause remains open.
 [Observed 2011 Hubble grism pixels and line fits](figures/jwst_cross_detector/module_b_001_hst_g141_trace.png) ·
 [Nearby galaxy traces and line sensitivity](figures/jwst_cross_detector/module_b_001_hst_g141_blends.png) ·
 [Historical cross-survey comparison](reports/jwst_module_b.md#historical-cross-survey-comparison) ·
+[Spitzer images and dated 4.5-micron measurements from 2006](figures/jwst_cross_detector/module_b_001_spitzer_aors_2006.png) ·
 [Observed VISTA H-band images and nightly differences](figures/jwst_cross_detector/module_b_001_video_h_history.png) ·
 [Hubble exposure split around the 2011 VISTA residual](figures/jwst_cross_detector/module_b_001_jan2011_hst_optical_splits.png) ·
 [Observed VST-ATLAS and KiDS images and optical photometry](figures/jwst_cross_detector/module_b_001_omegacam_history.png) ·

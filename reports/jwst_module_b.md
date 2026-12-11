@@ -1209,6 +1209,45 @@ the same images. They estimate sensitivity in the Spitzer band.
 
 ![Observed Spitzer 4.5-micron matched differences show residual light near the target and its neighbour](../figures/jwst_cross_detector/module_b_001_spitzer_neighbor.png)
 
+**Individual Spitzer visits around the 2006 and 2011 residuals.**
+An IRSA Spitzer Heritage Archive search paired the pipeline science
+mosaics with their coverage maps for each observation request and
+channel. We required positive coverage throughout the 1.8″ aperture
+and its 2.4–4.2″ sky annulus. We matched the corresponding August 2004
+GOODS image to each usable visit with a local linear model and fit a
+1.93″ FWHM Gaussian at the JWST position. We estimated uncertainty
+from the scaled median absolute deviation of nearby point-source fits.
+Comparisons within each channel share the GOODS reference.
+[IRSA image query specification](https://irsa.ipac.caltech.edu/ibe/sia.html) ·
+[Spitzer Heritage Archive products](https://irsa.ipac.caltech.edu/onlinehelp/heritage/heritage/results.html).
+
+Three of the 12 candidate visit-channel pairs had usable coverage in
+February 2006. All three were at 4.5 microns.
+
+| AOR | UTC date and start time | Difference from August 2004 (µJy) | Local controls |
+| --- | --- | ---: | ---: |
+| `15561728` | 10 February, 04:25 | +1.51 ± 1.44 | 73 |
+| `15562752` | 10 February, 17:58 | +0.10 ± 0.24 | 108 |
+| `15564032` | 11 February, 17:11 | +0.11 ± 0.28 | 108 |
+
+The shallow first visit has the largest fitted difference, at 1.05
+times its local scatter. The two deeper visits show differences below
+half their respective scatter. In artificial-source tests, a 1 µJy
+point source would put 87% and 69% of the control measurements above
+the three-scatter threshold in those deeper visits. A 25 nJy injection
+would put about 1% of their controls above that threshold. These visits
+leave the earlier combined-image residual unconfirmed, and the
+sensitivity leaves variability of the scale seen by JWST unresolved.
+[Visit measurements, archive receipts and recovery tests](../results/jwst_cross_detector/module_b_001_spitzer_aors_2006.json).
+
+![Observed 2006 Spitzer cutouts and individual 4.5-micron visit differences with uncertainties](../figures/jwst_cross_detector/module_b_001_spitzer_aors_2006.png)
+
+The 2011 IRAC queries returned zero products from 13 through
+30 January. The earliest observation-request mosaics returned after
+that interval start on 11 February. This leaves both the
+27 January VISTA excess and the 6 February Hubble residual without
+a contemporaneous 3.6- or 4.5-micron test in this archive search.
+
 **VISTA VIDEO, November 2010 to August 2018.** ESO publishes
 568 individual pawprint images from 227 observing blocks with
 footprints covering the position in Z, Y, J, H and Ks. In H alone,
