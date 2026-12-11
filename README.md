@@ -68,7 +68,7 @@ JWST Cosmic Anomaly Lab research report. The repository records the
 brightening on 23 November and the subsequent fade analysis on 25 November.
 [23 November analysis](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/ed23af0174380eaf165751bf9905668adc7e0e25/reports/jwst_module_b.md) ·
 [25 November analysis](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/15783221cf405f49a54638490ee1f72a712dc9cc/reports/jwst_module_b.md) ·
-[Versioned report through 11 December](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/c0284bbb6712663e137f871540e3c9729d4b17b5/reports/jwst_module_b.md).
+[Versioned report through 11 December](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/aedb4548635ef06e9cedb4ce0451dbd55ce68246/reports/jwst_module_b.md).
 
 <img src="figures/jwst_cross_detector/module_b_001_november_photometry.png" width="810" alt="Observed JWST images of the October brightening and November fade near JADES 103607, with signed aperture photometry.">
 
