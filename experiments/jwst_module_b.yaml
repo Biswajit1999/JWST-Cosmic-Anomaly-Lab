@@ -49,6 +49,7 @@ commands:
   - python scripts/check_jades_103607_lco_december.py
   - python scripts/measure_jades_103607_spitzer_neighbor.py
   - python scripts/measure_jades_103607_spitzer_aors.py --epoch 2006
+  - python scripts/check_jades_103607_vista_spitzer_feb11.py
   - python scripts/measure_jades_103607_chandra_events.py --year 1999
   - python scripts/measure_jades_103607_chandra_events.py --year 2000
   - python scripts/measure_jades_103607_chandra_events.py --year 2007
@@ -170,6 +171,7 @@ limitations:
   - Persistent Chandra flux bounds use the spectrum-weighted release exposure maps and local empirical aperture corrections. The count confidence level is conditional on the adopted spectrum and aperture fractions. The catalogue-masked annulus and background release contribute diagnostics, while the conservative bound retains all aperture counts.
   - Spitzer matching uses a local linear image model and fixed artificial point sources to test sensitivity.
   - The individual Spitzer visits use the pipeline coverage maps and share the August 2004 reference within each channel. Visit time bounds cover full observation requests. Empirical control scatter includes unresolved structure and reference noise.
+  - The 11 February 2011 comparison joins the VISTA and Spitzer measurements by UTC calendar date and retains the differing observation times and passbands.
   - RapidXMM limits use wide apertures at nearby sky cells and can include unrelated emission.
   - VISTA pawprint polygons do not qualify local coverage in every image. The H-band pilot samples three blocks and omits per-pixel confidence weighting.
   - The VISTA H-band nightly and seasonal comparisons require positive release confidence, disjoint raw inputs, and local control apertures. Gaussian smoothing approximates PSF matching on the header WCS. The injection tests use final coadds and the offset control sites can share pixels.
@@ -246,6 +248,9 @@ outputs:
   - results/jwst_cross_detector/module_b_001_spitzer_aors_2006.json
   - figures/jwst_cross_detector/module_b_001_spitzer_aors_2006.png
   - figures/jwst_cross_detector/module_b_001_spitzer_aors_2006.pdf
+  - results/jwst_cross_detector/module_b_001_vista_spitzer_20110211.json
+  - figures/jwst_cross_detector/module_b_001_vista_spitzer_20110211.png
+  - figures/jwst_cross_detector/module_b_001_vista_spitzer_20110211.pdf
   - results/jwst_cross_detector/module_b_001_chandra_1999_events.json
   - results/jwst_cross_detector/module_b_001_chandra_2000_events.json
   - results/jwst_cross_detector/module_b_001_chandra_2007_events.json

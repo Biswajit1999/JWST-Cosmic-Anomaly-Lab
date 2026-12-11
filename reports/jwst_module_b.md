@@ -1248,6 +1248,32 @@ that interval start on 11 February. This leaves both the
 27 January VISTA excess and the 6 February Hubble residual without
 a contemporaneous 3.6- or 4.5-micron test in this archive search.
 
+**VISTA and Spitzer on 11 February 2011.** Three VISTA H-band
+pawprints began between 02:01 and 02:20 UTC. Their combined
+difference from other nights is **+0.14 ± 1.40 µJy**.
+Four Spitzer visits with valid 4.5-micron apertures began later
+the same UTC date. The 3.6-micron coverage maps for those visits
+gave incomplete coverage at the position.
+
+| Spitzer AOR | Request start and end (UTC) | Difference from August 2004 (µJy) |
+| --- | --- | ---: |
+| `40859136` | 10:35–13:21 | +0.068 ± 0.135 |
+| `40861440` | 13:22–16:07 | −0.033 ± 0.148 |
+| `40862720` | 16:08–18:54 | −0.064 ± 0.138 |
+| `40850944` | 18:55–21:41 | +0.028 ± 0.110 |
+
+All four differences are within about half their local scatter.
+The measurements use distinct passbands and observation times. They
+constrain later activity roughly fifteen days after the VISTA excess
+and five days after the Hubble residual. Nearby emission is blended
+at Spitzer resolution. The deepest visit had a local scatter of
+110 nJy and leaves variability at the scale of the October 2026
+JWST excess unresolved.
+[Visit timing, fluxes and archive receipts](../results/jwst_cross_detector/module_b_001_vista_spitzer_20110211.json) ·
+[IRAC Ultradeep Field programme](https://irsa.ipac.caltech.edu/data/SPITZER/IUDF/overview.html).
+
+![VISTA H-band and Spitzer 4.5-micron differences on 11 February 2011 and observed cutouts from the deepest Spitzer visit](../figures/jwst_cross_detector/module_b_001_vista_spitzer_20110211.png)
+
 **VISTA VIDEO, November 2010 to August 2018.** ESO publishes
 568 individual pawprint images from 227 observing blocks with
 footprints covering the position in Z, Y, J, H and Ks. In H alone,
@@ -2546,6 +2572,9 @@ earlier radio measurement with an undetermined local observation date.
 The ATCA C3171 dates indicate potential coverage from raw file
 metadata and have no associated target fluxes.
 The NTT SUSI date records measured red optical images.
+The individual Spitzer dates come from usable 2006 and February 2011
+visit-channel pairs. The Hubble ACS row includes the 2011 visits with
+usable optical target apertures.
 The October–November 2026 records include ASKAP restored-image footprints, unreleased DECam footprints,
 nearby Rubin alerts and forced measurements and off-target HST footprints distinct from the
 two measured JWST visits, the overlapping MAXI scans and the 11

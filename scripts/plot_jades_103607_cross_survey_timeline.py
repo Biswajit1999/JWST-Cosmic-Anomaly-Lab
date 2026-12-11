@@ -18,7 +18,10 @@ TAG = PREFIX + "cross_survey_timeline"
 KEYS = (
     "hst_acs_f850lp_registered",
     "hst_f160w_history",
+    "jan2011_hst_optical",
     "spitzer_epochs",
+    "spitzer_aors_2006",
+    "vista_spitzer_20110211",
     "video_h_history",
     "chandra_full_history",
     "rapidxmm",
@@ -95,10 +98,13 @@ def collect(data, hashes):
         "XMM-Newton EPIC": day_list(
             r["start_date"] for r in data["rapidxmm"]["observations"] if r["band6_flags"] == 0
         ),
-        "HST ACS F850LP": day_list(
+        "HST ACS optical measured": day_list([
             r["first_input_date"] for r in data["hst_acs_f850lp_registered"]["epochs"]
             if r["status"] == "covered"
-        ),
+        ] + [
+            row["header_start_date"] for exposures in data["jan2011_hst_optical"]["nightly"].values()
+            for row in exposures if row["status"] == "measured"
+        ]),
         "NTT SOFI near-infrared measured": day_list(
             row["utc_date"] for key in ("sofi_history", "sofi_november")
             for row in data[key]["sequences"]
@@ -119,7 +125,12 @@ def collect(data, hashes):
             row["first_last_utc"][0] for row in data["vimos_history"]["calibrated"]
             if row["collection"] == "VIMOS" and row["status"] == "measured"
         ),
-        "Spitzer IRAC": list(irac_windows),
+        "Spitzer IRAC survey mosaics": list(irac_windows),
+        "Spitzer IRAC individual visits": day_list(
+            mjd_utc(row["mjd"][0])
+            for row in [*data["spitzer_aors_2006"]["visits"], *data["vista_spitzer_20110211"]["spitzer"]]
+            if row["status"] == "measured"
+        ),
         "WISE L1b metadata": day_list(
             visit["first_last_utc"][0] for visit in data["wise_history"]["coverage"]["groups"]
         ),
@@ -292,7 +303,9 @@ def main():
             input_result_sha256=hashes,
             historical_records=history,
             contemporaneous_records=recent,
-            scope="Observation-start days or published Spitzer months. MeerKAT endpoints enclose "
+            scope="Observation-start days or published Spitzer mosaic months. The individual Spitzer "
+            "and January–February 2011 ACS marks require usable aperture measurements. "
+            "MeerKAT endpoints enclose "
             "the contributing observations in a single published coadd. Marks do not imply "
             "continuous exposure, equal depth or common flux limits. The DES dates are from usable "
             "FITS exposure headers on measured nights. ZTF dates are public footprint metadata. "
