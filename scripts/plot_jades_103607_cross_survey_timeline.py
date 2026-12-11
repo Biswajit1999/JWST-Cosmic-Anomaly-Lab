@@ -16,6 +16,7 @@ from cosmic_anomaly_lab.visual_evidence import save_figure
 PREFIX = "module_b_001_"
 TAG = PREFIX + "cross_survey_timeline"
 KEYS = (
+    "dss",
     "hst_acs_f850lp_registered",
     "hst_f160w_history",
     "jan2011_hst_optical",
@@ -96,6 +97,9 @@ def collect(data, hashes):
     radio = data["meerkat"]["contributing_date_range_utc"]
     xray = data["xray_surveys"]
     history = {
+        "Palomar and UK Schmidt DSS plates": day_list(
+            row["observation_date"] for row in data["dss"]["requests"] if row["status"] == "measured"
+        ),
         "ROSAT PSPC": day_list(
             row["nominal_scc_dates_within_300_arcsec"][0]
             for row in xray["rosat"]["observations"]
@@ -265,10 +269,10 @@ def write_timeline(history, recent):
             axes[0].scatter(times, [y] * len(times), marker="|", s=100, color="#226e7f")
     axes[0].set_yticks(range(len(history)), list(history), fontsize=9)
     axes[0].set(
-        xlim=(datetime(1990, 1, 1), datetime(2026, 10, 1)),
+        xlim=(datetime(1954, 1, 1), datetime(2026, 10, 1)),
         title="Earlier observations and archive records",
     )
-    axes[0].xaxis.set_major_locator(YearLocator(4))
+    axes[0].xaxis.set_major_locator(YearLocator(8))
     axes[0].xaxis.set_major_formatter(DateFormatter("%Y"))
     axes[0].invert_yaxis()
     style = (
@@ -311,7 +315,8 @@ def main():
             input_result_sha256=hashes,
             historical_records=history,
             contemporaneous_records=recent,
-            scope="Observation-start days or published Spitzer mosaic months. The individual Spitzer "
+            scope="Observation dates or published Spitzer mosaic months. The two Palomar plates "
+            "share one calendar date. The individual Spitzer "
             "and January–February 2011 ACS marks require usable aperture measurements. "
             "The March 2016 Spitzer marks show contributing days for one stacked measurement. "
             "MeerKAT endpoints enclose "

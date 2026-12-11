@@ -48,6 +48,7 @@ transient candidate in JWST GOODS-S*. JWST Cosmic Anomaly Lab.
 [Observed 2011 Hubble grism pixels and line fits](figures/jwst_cross_detector/module_b_001_hst_g141_trace.png) ·
 [Nearby galaxy traces and line sensitivity](figures/jwst_cross_detector/module_b_001_hst_g141_blends.png) ·
 [Historical cross-survey comparison](reports/jwst_module_b.md#historical-cross-survey-comparison) ·
+[Observed Palomar and UK Schmidt plates from 1955–1999](figures/jwst_cross_detector/module_b_001_dss.png) ·
 [Spitzer images and dated 4.5-micron measurements from 2006](figures/jwst_cross_detector/module_b_001_spitzer_aors_2006.png) ·
 [VISTA and Spitzer measurements and images from 11 February 2011](figures/jwst_cross_detector/module_b_001_vista_spitzer_20110211.png) ·
 [Spitzer detector images reconstructed for 13 February 2011](figures/jwst_cross_detector/module_b_001_spitzer_cbcd_40861696_ch2.png) ·

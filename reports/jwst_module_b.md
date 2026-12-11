@@ -23,7 +23,8 @@ Archival Hubble imaging resolves a pre-existing optical core
 within 0.04–0.05 arcsec of the JWST F200W excess after local
 registration. Five registered Hubble epochs from 2002–2003 show
 no significant optical variation at the position.
-Archival observations at the position reach back to 1991. They
+Measured archival observations at the position now reach back to
+two Palomar photographic plates from December 1955. They
 test for earlier activity at survey-specific depths. The J-band aperture
 change from 27 October to 26 December 2002 is 1.6 times the local
 control scatter. The October
@@ -879,6 +880,51 @@ from years or decades before the JWST event. This requires three checks.
 - Use contemporaneous observations for independent confirmation of the
   2026 event. Use older surveys to test recurrence and persistent
   emission, and require additional evidence to identify the source class.
+
+**Palomar and UK Schmidt photographic plates, 1955–1999.**
+Five distinct exposures have usable pixels at the target in the
+Digitized Sky Survey (DSS). The Palomar O and E exposures share the
+calendar date shown in their headers. The archive returns the same
+1981 plate under both the DSS1 and southern blue selections. We count
+that exposure once. We retain the raw FITS date strings and use only
+the recorded calendar dates because the 1955 time strings are not
+valid ISO times.
+
+We align the 15′ FITS cutouts to nearby Pan-STARRS1 point sources.
+Median astrometric residuals after a local translation are
+0.43–0.78″. We measure the sum in a 4.5″ radius after subtracting
+the median of an 8–12″ annulus and compare the result with 92 nearby
+control apertures. No target measurement reaches the five-scatter
+threshold. For a local sensitivity check, we apply the same threshold
+at the catalogue positions of isolated Pan-STARRS1 stars with
+(0.03 le g-r le 1.15) and (-0.15 le r-i le 0.65).
+
+| Date | Plate | Exposure (min) | Target signal / local scatter | Example recovery in the nearest Pan-STARRS1 band |
+| --- | --- | ---: | ---: | --- |
+| 1955-12-16 | Palomar POSS-I O, OQ30 | 7 | +1.71 | 5/5 at g = 18.5–19.5 |
+| 1955-12-16 | Palomar POSS-I E, ES30 | 40 | +0.78 | 6/6 at r = 17.0–18.5 |
+| 1981-09-08 | UK Schmidt SERC-J, J7181 | 70 | +0.38 | 6/6 at g = 19.5–20.5 |
+| 1997-01-02 | UK Schmidt AAO-SES, OR17388 | 60 | −0.83 | 4/4 at r = 19.0–20.0 |
+| 1999-12-13 | UK Schmidt SERC-I, I18686 | 90 | +0.54 | 9/9 at i = 17.0–19.0 |
+
+The denominators are the number of selected stars in each magnitude
+interval. These small samples calibrate the visibility of bright
+point sources with comparable colours during the individual exposures.
+The photographic scans are nonlinear and the modern filters differ
+from the plate emulsions. A faint or strongly reddened repeat like
+the JWST event and activity between the exposure dates remain
+unconstrained by these plates.
+[MAST Digitized Sky Survey data use](https://archive.stsci.edu/dss/acknowledging.html) ·
+[FITS receipts, aperture measurements and per-star recovery](../results/jwst_cross_detector/module_b_001_dss.json).
+
+![Observed Palomar and UK Schmidt DSS images with target apertures and local stellar recovery curves](../figures/jwst_cross_detector/module_b_001_dss.png)
+
+The Space Telescope Science Institute produced the scans with support
+from NASA grant NAG W-2166. The National Geographic Society and
+Caltech produced the Palomar survey. The UK Schmidt plates were
+taken by the Royal Observatory Edinburgh and Anglo-Australian
+Observatory. The individual Palomar headers credit STScI/AURA and
+the UK Schmidt headers credit AAO/ROE.
 
 **ROSAT PSPC, 1991 and 1997.** Photon events in the RASS field
 RS932209N00 and three February 1997 pointings have exposure across
@@ -2659,6 +2705,7 @@ fainter transients and events in the gaps remain unconstrained.
 
 The timeline summarizes the dates behind the historical comparison
 and the search for independent evidence during the 2026 event.
+The DSS row marks five measured photographic exposures on four calendar dates.
 The DES z-band measurements, Swift XRT visits, Swift UVOT snapshot,
 Euclid H-band visits, ZTF public image dates, TESS cadence days,
 Las Cumbres r′ measurements, WISE visit metadata, SPHEREx Level 2
