@@ -8,7 +8,7 @@ uncertainties and reproducible archive queries.
 
 [Research record and report index](docs/research_record.md) · [Citation](CITATION.cff).
 
-## Infrared rise and fade near JADES 103607 · 26 November 2026
+## JADES 103607 infrared transient candidate in JWST GOODS-S
 
 The **JADES 103607 transient candidate** in GOODS-S is a compact infrared
 brightening measured by Biswajit Jana using public James Webb Space Telescope
@@ -22,8 +22,22 @@ The November fade also appears on the original pixels of a different
 NIRCam module. The fitted positions of the rise and fade agree within
 9–21 mas in three filters. The 10 December Transient Name Server
 snapshot has no entry within 5 arcsec. Its physical cause remains open.
-[Analysis and archive receipts](reports/jwst_module_b.md) ·
+
+**Cite the analysis.** Jana, Biswajit (2026). *JADES 103607 infrared
+transient candidate in JWST GOODS-S*. JWST Cosmic Anomaly Lab.
+[12 December research release](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/releases/tag/jades-103607-2026-12-12) ·
+[Citation metadata](CITATION.cff).
+
+[Full research report](reports/jwst_module_b.md) ·
 [Technical review brief with public JWST visit IDs](reports/jades103607_review_brief.md) ·
+[Cross-survey observing timeline and uncertainties](reports/jwst_module_b.md#historical-cross-survey-comparison).
+
+<img src="figures/jwst_cross_detector/module_b_001_november_photometry.png" width="810" alt="Observed JWST GOODS-S images and signed photometry showing the October 2026 brightening and November fade near JADES 103607.">
+
+<details>
+<summary>Observed images, archive records, and measurement tables</summary>
+
+[Analysis and archive receipts](reports/jwst_module_b.md) ·
 [November photometry](results/jwst_cross_detector/module_b_001_november_photometry.json) ·
 [Native detector images across three visits](figures/jwst_cross_detector/module_b_001_native_november_fade.png) ·
 [Position of the extra light](figures/jwst_cross_detector/module_b_001_excess_position.png) ·
@@ -67,15 +81,13 @@ snapshot has no entry within 5 arcsec. Its physical cause remains open.
 [Historical VLT/MUSE spectra and line images](figures/jwst_cross_detector/module_b_001_muse_eso.png) ·
 [Rubin difference-image measurements near the JWST position](figures/jwst_cross_detector/module_b_001_rubin_ppdb.png).
 
-**Cite this analysis.** Jana, Biswajit (2026). *JADES 103607 infrared
-transient candidate in JWST GOODS-S*.
-JWST Cosmic Anomaly Lab research report. The repository records the
-brightening on 23 November and the subsequent fade analysis on 25 November.
-[23 November analysis](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/ed23af0174380eaf165751bf9905668adc7e0e25/reports/jwst_module_b.md) ·
-[25 November analysis](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/15783221cf405f49a54638490ee1f72a712dc9cc/reports/jwst_module_b.md) ·
-[Versioned report through 11 December](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/aedb4548635ef06e9cedb4ce0451dbd55ce68246/reports/jwst_module_b.md).
+</details>
 
-<img src="figures/jwst_cross_detector/module_b_001_november_photometry.png" width="810" alt="Observed JWST images of the October brightening and November fade near JADES 103607, with signed aperture photometry.">
+The public record includes the initial analysis on 23 November 2026 and
+the measured fade on 25 November. Please cite the version you use and
+credit the original observing and data reduction teams.
+[23 November brightening analysis](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/ed23af0174380eaf165751bf9905668adc7e0e25/reports/jwst_module_b.md) ·
+[25 November fade analysis](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/15783221cf405f49a54638490ee1f72a712dc9cc/reports/jwst_module_b.md).
 
 The separate source-catalogue search of 40 public NIRCam products recovered
 both the JADES 103607 fade and the known transient 2510042. The search
