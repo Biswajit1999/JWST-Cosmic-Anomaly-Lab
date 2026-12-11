@@ -35,6 +35,7 @@ snapshot has no entry within 5 arcsec. Its physical cause remains open.
 [Nearby galaxy traces and line sensitivity](figures/jwst_cross_detector/module_b_001_hst_g141_blends.png) ·
 [Historical cross-survey comparison](reports/jwst_module_b.md#historical-cross-survey-comparison) ·
 [Observed VISTA H-band images and nightly differences](figures/jwst_cross_detector/module_b_001_video_h_history.png) ·
+[Hubble exposure split around the 2011 VISTA residual](figures/jwst_cross_detector/module_b_001_jan2011_hst_optical_splits.png) ·
 [Observed VST-ATLAS and KiDS images and optical photometry](figures/jwst_cross_detector/module_b_001_omegacam_history.png) ·
 [Observed TESS field images and optical light curves](figures/jwst_cross_detector/module_b_001_tess_history.png) ·
 [Observed Las Cumbres optical images and measurements](figures/jwst_cross_detector/module_b_001_lco_r_history.png) ·
@@ -61,8 +62,8 @@ snapshot has no entry within 5 arcsec. Its physical cause remains open.
 [Historical VLT/MUSE spectra and line images](figures/jwst_cross_detector/module_b_001_muse_eso.png) ·
 [Rubin difference-image measurements near the JWST position](figures/jwst_cross_detector/module_b_001_rubin_ppdb.png).
 
-**Cite this analysis.** Jana, Biswajit (2026). *JWST GOODS-S transient
-search in NIRCam Module B*, including the analysis of JADES 103607.
+**Cite this analysis.** Jana, Biswajit (2026). *JADES 103607 infrared
+transient candidate in JWST GOODS-S*.
 JWST Cosmic Anomaly Lab research report. The repository records the
 brightening on 23 November and the subsequent fade analysis on 25 November.
 [23 November analysis](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/ed23af0174380eaf165751bf9905668adc7e0e25/reports/jwst_module_b.md) ·

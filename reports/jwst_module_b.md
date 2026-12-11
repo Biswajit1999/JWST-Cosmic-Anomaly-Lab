@@ -1259,6 +1259,54 @@ no extra term for the absolute calibration uncertainty.
 
 ![Observed VISTA H-band cutouts and nightly aperture differences with empirical uncertainties](../figures/jwst_cross_detector/module_b_001_video_h_history.png)
 
+**Hubble coverage around the January 2011 VISTA residual.** Five
+MAST queries from 13 January through 10 March screen 570 calibrated
+product rows near the position, including alternate reductions of
+the same exposure. Thirty-six native exposure footprints contain
+the target. The week of 24–30 January, including the 27 January
+VISTA residual, has zero returned rows in the search box. The nearest
+covering Hubble observations are ACS exposures on 23 January and
+6 February. The nearest covering WFC3/IR exposures are on 18 January
+and 6 March.
+
+The January CANDELS epoch gives F125W and F160W differences of
+**+18.5 ± 16.5 nJy** and **+13.5 ± 15.3 nJy** relative to the other Hubble
+epochs. The registered VISTA H-band differences on those nearby
+Hubble dates are **+0.62 ± 0.60 µJy** on 18 January and
+**+0.05 ± 0.41 µJy** on 23 January. These observations constrain
+earlier variability on the sampled dates. The Hubble timing leaves
+the 27 January excess untested.
+[Hubble exposure times and footprints](../results/jwst_cross_detector/module_b_001_jan2011_hst_coverage.json) ·
+[CANDELS release](https://archive.stsci.edu/hlsp/candels/goods-s-images).
+
+**Exposure split of the February 2011 optical residual.** We measured the
+public single-exposure ACS/WFC products from programme 11563 in a 0.24″
+radius aperture. We used positive release weights and the header WCS.
+Each difference below uses the same 23 January F850LP reference.
+Uncertainties are the scaled median absolute deviation of 60 nearby
+apertures. Their counts describe the local image and the apertures can
+share pixels. The measurements omit PSF matching and aperture corrections.
+
+| 6 February 2011 UTC | ACS exposure or stack | F850LP difference (µJy) | Controls at least as positive |
+| --- | --- | ---: | ---: |
+| 14:07:08 | `jb5x5bqlq` | +0.17 ± 0.39 | 18/60 |
+| 14:30:11 | `jb5x5bqnq` | +2.94 ± 0.49 | 1/60 |
+| Both exposures | Exposure-time weighted stack | +1.77 ± 0.45 | 2/60 |
+
+Both exposures cover the aperture. The positive core is about 0.074″
+from the JWST position on the header WCS and is visible only in the
+second exposure. The split leaves an exposure-specific artifact
+plausible and provides no secure historical detection. It supplies no
+evidence linking the VISTA residual ten days earlier to the 2026 JWST
+event. Two 28 February F850LP images overlap the cutout but contribute
+zero valid pixels to the target aperture and sky annulus, so they give
+no usable flux constraint at the target.
+[HST programme 11563](https://www.stsci.edu/hst-program-info/program/?program=11563) ·
+[Aperture measurements, FITS ranges and exposure metadata](../results/jwst_cross_detector/module_b_001_jan2011_hst_optical.json) ·
+[Optical visit images and photometry](../figures/jwst_cross_detector/module_b_001_jan2011_hst_optical.png).
+
+![Observed Hubble F850LP differences in each 6 February 2011 exposure and their stack. The positive core is visible only in the second exposure.](../figures/jwst_cross_detector/module_b_001_jan2011_hst_optical_splits.png)
+
 **VST/OmegaCAM optical imaging from 2012 to 2017.** The exact-position
 ESO query returned 11 images and 16 catalogue products. We measured
 all six VST-ATLAS images and five KiDS DR5 coadds in a 1″ radius aperture,
