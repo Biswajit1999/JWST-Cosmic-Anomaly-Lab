@@ -56,6 +56,7 @@ PRODUCT = re.compile(
 N = len(GRID) // 2
 WIDTH = 1.93
 PROTECTED = 7.2
+IMAGE_TIMEOUT = (12, 25)
 
 
 def query(cache, sky, window):
@@ -110,15 +111,26 @@ def group_products(products):
 def image(cache, row, grid, coverage=False, response=None):
     url = row["url"]
     name = PurePosixPath(urlsplit(url).path).name
-    for attempt in range(3):
+    cache_name = f"cross_detector/{name}"
+    for attempt in range(2):
         try:
-            path = cache.fetch(
-                url, f"cross_detector/{name}", survey="Spitzer Heritage Archive",
-                version="IRAC AOR Post-BCD", kind="observed_epoch_fits", response=response,
-            )
+            if response is None and not (cache.raw / cache_name).is_file():
+                response = requests.get(
+                    url, stream=True, timeout=IMAGE_TIMEOUT,
+                    headers={"User-Agent": cache.session.headers["User-Agent"]},
+                )
+            try:
+                path = cache.fetch(
+                    url, cache_name, survey="Spitzer Heritage Archive",
+                    version="IRAC AOR Post-BCD", kind="observed_epoch_fits", response=response,
+                )
+            finally:
+                if response is not None:
+                    response.close()
             break
-        except (requests.exceptions.ChunkedEncodingError, requests.exceptions.ConnectionError):
-            if attempt == 2:
+        except (requests.exceptions.ChunkedEncodingError, requests.exceptions.ConnectionError,
+                requests.exceptions.Timeout):
+            if attempt == 1:
                 raise
             response = None
     with fits.open(path, memmap=True) as hdul:
@@ -156,7 +168,7 @@ def prepare_coverage(cache, group):
         return None
     try:
         response = requests.get(
-            url, timeout=(12, 60),
+            url, timeout=IMAGE_TIMEOUT,
             headers={"User-Agent": cache.session.headers["User-Agent"]},
         )
         if response.ok:
@@ -164,7 +176,7 @@ def prepare_coverage(cache, group):
         response.close()
     except requests.RequestException:
         pass
-    # The regular cache connection retries eligible archive errors.
+    # A failed prefetch can be retried by image() without holding other completed transfers open.
     return None
 
 
@@ -175,14 +187,20 @@ def measure(cache, group, grid, baseline, coverage_response=None):
     if any(len(urls) != 1 for urls in row["products"].values()):
         return dict(row, status="missing or ambiguous paired products"), None
     products = {p["kind"]: p for p in group}
-    coverage, cov_grid, row["coverage"] = image(
-        cache, products["mcov"], grid, coverage=True, response=coverage_response
-    )
+    try:
+        coverage, cov_grid, row["coverage"] = image(
+            cache, products["mcov"], grid, coverage=True, response=coverage_response
+        )
+    except requests.RequestException as exc:
+        return dict(row, status="coverage download failed", archive_error=str(exc)), None
     value = coverage[N, N]
     row["coverage_count_at_position"] = float(value) if np.isfinite(value) else None
     if not np.isfinite(irac_aperture(coverage, coverage, N, N)):
         return dict(row, status="incomplete aperture or annulus coverage"), None
-    science, sci_grid, row["science"] = image(cache, products["maic"], grid)
+    try:
+        science, sci_grid, row["science"] = image(cache, products["maic"], grid)
+    except requests.RequestException as exc:
+        return dict(row, status="science download failed", archive_error=str(exc)), None
     if not np.allclose(cov_grid, sci_grid, rtol=0, atol=0.002):
         raise ValueError(f"Inconsistent science and coverage astrometry for AOR {row['aor']}")
     use = np.isfinite(science) & (coverage > 0)
@@ -286,7 +304,8 @@ def main():
         scope="IRSA single AOR mosaics at the target near the 2006 SIMPLE and 2011 VISTA dates. "
               "Differences within each channel share an August 2004 reference. "
               "Scatter and injection sensitivity come from local controls and one Gaussian source model. "
-              "AOR times bound the visit and do not provide an exact local integration time.",
+              "AOR times bound the visit and do not provide an exact local integration time. "
+              "Failed transfers record unmeasured products.",
     ))
 
 
