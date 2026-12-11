@@ -23,6 +23,7 @@ KEYS = (
     "spitzer_aors_2006",
     "vista_spitzer_20110211",
     "spitzer_cbcd_40855552_ch2",
+    "spitzer_cbcd_40861696_ch2",
     "video_h_history",
     "chandra_full_history",
     "rapidxmm",
@@ -87,8 +88,10 @@ def collect(data, hashes):
     # The short Spitzer bands were observed in these independent epoch windows.
     # Exact input exposures are reported in the linked mosaic measurement.
     irac_windows = ("2004-08", "2005-08", "2006-02", "2011-09", "2012-03")
-    cbcd = data["spitzer_cbcd_40855552_ch2"]
-    cbcd_days = [cbcd["utc_day"]] if cbcd["measurements"] else []
+    cbcd_days = [
+        data[key]["utc_day"] for key in ("spitzer_cbcd_40861696_ch2", "spitzer_cbcd_40855552_ch2")
+        if data[key]["measurements"]
+    ]
     radio = data["meerkat"]["contributing_date_range_utc"]
     xray = data["xray_surveys"]
     history = {

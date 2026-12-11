@@ -51,6 +51,7 @@ commands:
   - python scripts/measure_jades_103607_spitzer_aors.py --epoch 2006
   - python scripts/check_jades_103607_vista_spitzer_feb11.py
   - python scripts/measure_jades_103607_spitzer_cbcd.py 40855552 2 2011-02-20
+  - python scripts/measure_jades_103607_spitzer_cbcd.py 40861696 2 2011-02-13
   - python scripts/measure_jades_103607_chandra_events.py --year 1999
   - python scripts/measure_jades_103607_chandra_events.py --year 2000
   - python scripts/measure_jades_103607_chandra_events.py --year 2007
@@ -256,6 +257,9 @@ outputs:
   - results/jwst_cross_detector/module_b_001_spitzer_cbcd_40855552_ch2.json
   - figures/jwst_cross_detector/module_b_001_spitzer_cbcd_40855552_ch2.png
   - figures/jwst_cross_detector/module_b_001_spitzer_cbcd_40855552_ch2.pdf
+  - results/jwst_cross_detector/module_b_001_spitzer_cbcd_40861696_ch2.json
+  - figures/jwst_cross_detector/module_b_001_spitzer_cbcd_40861696_ch2.png
+  - figures/jwst_cross_detector/module_b_001_spitzer_cbcd_40861696_ch2.pdf
   - results/jwst_cross_detector/module_b_001_chandra_1999_events.json
   - results/jwst_cross_detector/module_b_001_chandra_2000_events.json
   - results/jwst_cross_detector/module_b_001_chandra_2007_events.json

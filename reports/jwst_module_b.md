@@ -1274,10 +1274,22 @@ JWST excess unresolved.
 
 ![VISTA H-band and Spitzer 4.5-micron differences on 11 February 2011 and observed cutouts from the deepest Spitzer visit](../figures/jwst_cross_detector/module_b_001_vista_spitzer_20110211.png)
 
-**Spitzer detector frames on 20 February 2011.** We reconstructed
-the 4.5-micron image for AOR `40855552` from individual
-artifact-corrected IRAC frames after the pipeline mosaics stalled
-during download. The metadata returned 75 detector frames.
+**Spitzer detector frames on 13 and 20 February 2011.** We reconstructed
+the 4.5-micron images from individual artifact-corrected IRAC frames
+after the pipeline mosaic downloads stalled. For 13 February
+(AOR `40861696`), 42 of 73 archive frames qualified for download.
+Twenty-two pairs failed to transfer and five had insufficient usable
+pixels. Fifteen frames began between 12:31 and 14:56 UTC and passed
+the pixel checks. The full stack gave **+0.24 ± 0.22 µJy** relative
+to the August 2004 reference. The disjoint frame groups gave
+**−0.20 ± 0.43 µJy** and **+0.22 ± 0.38 µJy**. An artificial
+1 µJy source in the full stack moved 87% of local control measurements
+above three times their local scatter. For a 25 nJy source the
+fraction was 5%. [13 February signed measurements and image receipts](../results/jwst_cross_detector/module_b_001_spitzer_cbcd_40861696_ch2.json).
+
+![Observed Spitzer detector-frame stacks and 4.5-micron differences for 13 February 2011](../figures/jwst_cross_detector/module_b_001_spitzer_cbcd_40861696_ch2.png)
+
+For 20 February (AOR `40855552`), the metadata returned 75 detector frames.
 Thirty-one had a matching mask and placed the target at least 45″
 from a footprint edge. Ten pairs failed to transfer and five had
 less than half the target neighbourhood usable after masking.
@@ -1292,8 +1304,9 @@ are within their local scatter. The tests used an unweighted
 median stack with a minimum of five valid samples per pixel.
 Artificial 25 nJy and 1 µJy sources in the full stack put
 0% and 73% of local controls above the three-scatter threshold.
-The shallow reconstruction constrains brighter changes at the
-sampled times and leaves JWST-scale variability unresolved.
+The two dates sample variability in the weeks after the VISTA excess.
+Their reconstructions constrain brighter changes and leave JWST-scale
+variability unresolved.
 [IRAC manual on artifact-corrected frames and masks](https://irsa.ipac.caltech.edu/data/SPITZER/docs/irac/iracinstrumenthandbook/29/) ·
 [Frame selection, signed measurements and recovery tests](../results/jwst_cross_detector/module_b_001_spitzer_cbcd_40855552_ch2.json).
 
