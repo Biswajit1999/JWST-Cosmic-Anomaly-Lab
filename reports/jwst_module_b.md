@@ -24,8 +24,8 @@ within 0.04–0.05 arcsec of the JWST F200W excess after local
 registration. Five registered Hubble epochs from 2002–2003 show
 no significant optical variation at the position.
 Measured archival observations at the position now reach back to
-two Palomar photographic plates from December 1955. They
-test for earlier activity at survey-specific depths. The J-band aperture
+a Harvard photographic plate from October 1902. The early plates test
+for bright optical activity during individual exposures. The J-band aperture
 change from 27 October to 26 December 2002 is 1.6 times the local
 control scatter. The October
 near-infrared excess is still awaiting confirmation by a separate
@@ -880,6 +880,80 @@ from years or decades before the JWST event. This requires three checks.
 - Use contemporaneous observations for independent confirmation of the
   2026 event. Use older surveys to test recurrence and persistent
   emission, and require additional evidence to identify the source class.
+
+**Harvard photographic plate inventory.** The DASCH Data Release 7
+exposure query at the JWST coordinates returns 6,611 rows from 6,558
+plates. Of these, 4,839 rows have imaging, a plate solution and an
+exposure date. They span October 1889 to September 1989 with a gap
+in the 1960s. The query
+includes coverage inferred from observing logbooks and can return
+multiple exposures for one plate. The archive reports a local APASS
+B limiting magnitude for 1,321 dated imaging rows. Those limits
+provide depth estimates for selection, and actual target measurements
+require checking the extracted pixels.
+[DASCH DR7 exposure metadata](https://dasch.cfa.harvard.edu/dr7/exposurelist-columns/) ·
+[Archive inventory and cutout receipts](../results/jwst_cross_detector/module_b_001_dasch_products.json).
+
+**Harvard plate image measurements.** We retrieved the earliest three
+eligible exposures, one eligible exposure per decade ranked by the
+archive's APASS B depth, and the exposure with the deepest ATLAS
+estimate. We screened for a dated plate solution, at least five minutes
+of exposure and a physical edge margin of 1.5 cm. We used the released
+20′ DASCH cutouts, which the archive interpolates onto a common sky
+projection. For each image we propagated Gaia DR3 positions to its
+observation date and required at least five matched stellar peaks
+to verify the local registration and image contrast.
+
+We measure the signed scan contrast in a 7.2″ aperture against a
+12–18″ local sky annulus. The uncertainty is the robust scatter of
+nearby control apertures. We measure isolated Gaia stars with
+(0.2 le G_{m BP}-G_{m RP}le 1.4) the same way. The fraction
+reaching the five-scatter threshold is an empirical sensitivity
+check for point sources with comparable colours. The response of the
+plate is nonlinear, and the Gaia passband differs from the plate
+emulsion. The measurements apply to the selected exposures and leave
+fainter or short-lived activity between them unresolved.
+[Gaia DR3 catalogue definitions](https://gea.esac.esa.int/archive/documentation/GDR3/Gaia_archive/chap_datamodel/sec_dm_main_tables/ssec_dm_gaia_source.html) ·
+[DASCH astrometric limitations](https://dasch.cfa.harvard.edu/dr7/ki/incorrect-astrometry/).
+
+All 13 cutouts were retrieved. Nine passed the position and aperture
+checks. The three 1889 plates and the 1895 plate had too few stellar
+matches to verify target placement. The measured plates have 6–28
+stellar matches, median position residuals of 0.42–1.86″, and 97–98
+control apertures per measurement.
+
+| Date | Harvard plate | Target contrast / local scatter | Recovered at Gaia BP 14–15 | Recovered at Gaia BP 16–17 |
+| --- | --- | ---: | ---: | ---: |
+| 1902-10-21 | b30945 | −0.07 | 2/3 | 0/6 |
+| 1916-12-05 | b49323 | +1.71 | 1/3 | 0/6 |
+| 1929-12-07 | a14400 | +2.32 | 3/3 | 3/6 |
+| 1935-09-06 | b60176 | −0.47 | 3/3 | 2/6 |
+| 1935-09-21 | mf21104 | +0.93 | 3/3 | 6/6 |
+| 1944-09-24 | b69917 | +0.99 | 3/3 | 1/6 |
+| 1951-01-30 | b75708 | +1.32 | 3/3 | 0/6 |
+| 1972-11-09 | dsb00429 | +1.03 | 2/3 | 0/6 |
+| 1981-10-19 | dsb00812 | +0.66 | 2/3 | 0/6 |
+
+No measured exposure reaches the five-scatter threshold. The largest
+signed target contrast was +2.32 times the local scatter in 1929,
+or +2.46 with an 18–24″ background annulus. On the 21 September 1935
+plate, all six colour-selected comparison stars at Gaia BP 16–17
+were recovered. Its target stamp contains a dark streak nearby,
+and the target measurement is +0.93 with the main annulus and +0.82
+with the larger annulus. The star counts show the finite recovery
+sample at each date. These data constrain bright optical activity
+during the selected exposures. They leave a repeat at the faint scale
+of the JWST event untested.
+[Signed aperture contrasts, alternate annuli and individual stellar trials](../results/jwst_cross_detector/module_b_001_dasch.json).
+
+![Observed Harvard photographic plate cutouts from 1902 to 1981 and signed aperture measurements with local scatter](../figures/jwst_cross_detector/module_b_001_dasch.png)
+
+The Digital Access to a Sky Century @ Harvard project supplied these
+plate scans. NSF grants AST-0407380, AST-0909073 and AST-1313370
+supported DASCH. The Smithsonian American Women’s History Initiative
+Pool supported Data Release 7.
+[Grindlay et al. (2012)](https://doi.org/10.1017/S1743921312000166) ·
+[DASCH acknowledgment guidance](https://dasch.cfa.harvard.edu/citing/).
 
 **Palomar and UK Schmidt photographic plates, 1955–1999.**
 Five distinct exposures have usable pixels at the target in the
@@ -2703,8 +2777,9 @@ fainter transients and events in the gaps remain unconstrained.
 
 ![TESS difference images during the highest-scoring hour of each sector. The circle marks the transient position. Crosses mark the positions used for control measurements.](../figures/jwst_cross_detector/module_b_001_tess_history_peaks.png)
 
-The timeline summarizes the dates behind the historical comparison
+The timeline summarizes the historical comparison from 1955 onward
 and the search for independent evidence during the 2026 event.
+The Harvard figure above shows the earlier measured plates.
 The DSS row marks five measured photographic exposures on four calendar dates.
 The DES z-band measurements, Swift XRT visits, Swift UVOT snapshot,
 Euclid H-band visits, ZTF public image dates, TESS cadence days,

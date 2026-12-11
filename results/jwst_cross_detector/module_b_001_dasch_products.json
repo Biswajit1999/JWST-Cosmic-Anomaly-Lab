@@ -1,0 +1,373 @@
+{
+  "executed_utc": "2026-12-11T19:19:22.272600+00:00",
+  "script_sha256": "b2c25311c580126bf4eef11474d12602fa1c0cfcc4bb51ea6a363ec0b6e8dbcd",
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "position_source_sha256": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
+  "exposure_catalogue": {
+    "path": "data/raw/metadata/module_b_001_dasch_products_exposures.json",
+    "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/queryexps",
+    "sha256": "b5b46f69f89c703afe6bab76f0e29902d7cea94b919f780a5ab0b9ce670f324e"
+  },
+  "gaia_catalogue": {
+    "path": "data/raw/metadata/module_b_001_dasch_products_gaia.csv",
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+8000+source_id%2Cra%2Cdec%2Cref_epoch%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cphot_bp_mean_flux_over_error%2Cruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C53.18866983298658%2C-27.812539402767552%2C0.28%29%29+AND+phot_g_mean_mag%3C21+ORDER+BY+source_id",
+    "sha256": "ae903e96c8417f01460f32b57f407c60f4793df419e57b0db0a1a294e46fcb82"
+  },
+  "coverage": {
+    "returned_exposures": 6611,
+    "distinct_plates": 6558,
+    "with_imaging": 4839,
+    "with_dates_and_imaging": 4839,
+    "dated_imaging_by_decade": {
+      "1880s": 3,
+      "1890s": 104,
+      "1900s": 680,
+      "1910s": 797,
+      "1920s": 508,
+      "1930s": 663,
+      "1940s": 1615,
+      "1950s": 357,
+      "1970s": 36,
+      "1980s": 76
+    },
+    "dated_imaging_range": [
+      "1889-10-08T06:34:28.4Z",
+      "1989-09-01T17:13:00.0Z"
+    ],
+    "calibration_limits_apass_b": 1321,
+    "eligible_exposures": 4200,
+    "minimum_edge_cm": 1.5,
+    "minimum_exposure_minutes": 5
+  },
+  "cutout_attempts": [
+    {
+      "plate_id": "b04356",
+      "solution": 0,
+      "mosaic_date": "2019-07-30T23:34:07",
+      "exposure_utc": "1889-10-08T06:34:28.4Z",
+      "edge_distance_cm": 7.6,
+      "exposure_minutes": 10.0,
+      "local_limit_apass_b": 13.72,
+      "local_limit_atlas": 13.497,
+      "selection": "one of the three earliest eligible exposures",
+      "cutout": {
+        "request": {
+          "plate_id": "b04356",
+          "solution_number": 0,
+          "center_ra_deg": 53.18866983298658,
+          "center_dec_deg": -27.812539402767552
+        },
+        "receipt": {
+          "path": "data/raw/dasch/module_b_001_dasch_products_b04356_0.json",
+          "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+          "sha256": "9760044da44370782e3e6e1e60e59363c05be6d99ad48e2e491b804e1ec921d9"
+        }
+      },
+      "status": "retrieved"
+    },
+    {
+      "plate_id": "b04489",
+      "solution": 0,
+      "mosaic_date": "2019-06-28T22:55:17",
+      "exposure_utc": "1889-10-21T07:47:01.3Z",
+      "edge_distance_cm": 3.6,
+      "exposure_minutes": 40.0,
+      "local_limit_apass_b": null,
+      "local_limit_atlas": null,
+      "selection": "one of the three earliest eligible exposures",
+      "cutout": {
+        "request": {
+          "plate_id": "b04489",
+          "solution_number": 0,
+          "center_ra_deg": 53.18866983298658,
+          "center_dec_deg": -27.812539402767552
+        },
+        "receipt": {
+          "path": "data/raw/dasch/module_b_001_dasch_products_b04489_0.json",
+          "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+          "sha256": "2f21c48723295f3892ff6aa91e3577ce725bc8f64f7f737a62fcfd565f16363c"
+        }
+      },
+      "status": "retrieved"
+    },
+    {
+      "plate_id": "b04595",
+      "solution": 0,
+      "mosaic_date": "2019-07-12T18:50:30",
+      "exposure_utc": "1889-11-07T05:51:18.9Z",
+      "edge_distance_cm": 4.1,
+      "exposure_minutes": 10.0,
+      "local_limit_apass_b": 13.541,
+      "local_limit_atlas": 13.23,
+      "selection": "one of the three earliest eligible exposures",
+      "cutout": {
+        "request": {
+          "plate_id": "b04595",
+          "solution_number": 0,
+          "center_ra_deg": 53.18866983298658,
+          "center_dec_deg": -27.812539402767552
+        },
+        "receipt": {
+          "path": "data/raw/dasch/module_b_001_dasch_products_b04595_0.json",
+          "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+          "sha256": "eb7d5190ab3bbd3a51e52f4e785b1cc9cb1e4d2574fa6edd5499bf3ab667040b"
+        }
+      },
+      "status": "retrieved"
+    },
+    {
+      "plate_id": "b14997",
+      "solution": 0,
+      "mosaic_date": "2019-07-01T14:23:29",
+      "exposure_utc": "1895-10-30T03:52:19.8Z",
+      "edge_distance_cm": 8.3,
+      "exposure_minutes": 10.0,
+      "local_limit_apass_b": 15.693,
+      "local_limit_atlas": 15.153,
+      "selection": "deepest APASS-B metadata in decade",
+      "cutout": {
+        "request": {
+          "plate_id": "b14997",
+          "solution_number": 0,
+          "center_ra_deg": 53.18866983298658,
+          "center_dec_deg": -27.812539402767552
+        },
+        "receipt": {
+          "path": "data/raw/dasch/module_b_001_dasch_products_b14997_0.json",
+          "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+          "sha256": "ddb5537f86dc6a0e4115c4092311cd15baa5cda4d5ee7716afcfd16ad5e96cbc"
+        }
+      },
+      "status": "retrieved"
+    },
+    {
+      "plate_id": "b30945",
+      "solution": 0,
+      "mosaic_date": "2019-06-22T14:06:20",
+      "exposure_utc": "1902-10-21T05:59:12.4Z",
+      "edge_distance_cm": 9.5,
+      "exposure_minutes": 10.0,
+      "local_limit_apass_b": 15.881,
+      "local_limit_atlas": 15.606,
+      "selection": "deepest APASS-B metadata in decade",
+      "cutout": {
+        "request": {
+          "plate_id": "b30945",
+          "solution_number": 0,
+          "center_ra_deg": 53.18866983298658,
+          "center_dec_deg": -27.812539402767552
+        },
+        "receipt": {
+          "path": "data/raw/dasch/module_b_001_dasch_products_b30945_0.json",
+          "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+          "sha256": "e06c6c2a9f2fe90f5b78d94a99ef42ee1da9b9d715f1a80d4386a15f6a04dbec"
+        }
+      },
+      "status": "retrieved"
+    },
+    {
+      "plate_id": "b49323",
+      "solution": 0,
+      "mosaic_date": "2019-06-22T05:35:39",
+      "exposure_utc": "1916-12-05T03:29:47.3Z",
+      "edge_distance_cm": 8.3,
+      "exposure_minutes": 10.0,
+      "local_limit_apass_b": 15.308,
+      "local_limit_atlas": 15.163,
+      "selection": "deepest APASS-B metadata in decade",
+      "cutout": {
+        "request": {
+          "plate_id": "b49323",
+          "solution_number": 0,
+          "center_ra_deg": 53.18866983298658,
+          "center_dec_deg": -27.812539402767552
+        },
+        "receipt": {
+          "path": "data/raw/dasch/module_b_001_dasch_products_b49323_0.json",
+          "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+          "sha256": "5960434c9c91f7aa76014202ae83a04a8edeb8a900109f693ec8f02b03b9de2d"
+        }
+      },
+      "status": "retrieved"
+    },
+    {
+      "plate_id": "a14400",
+      "solution": 0,
+      "mosaic_date": "2023-11-21T19:54:57",
+      "exposure_utc": "1929-12-07T22:06:14.4Z",
+      "edge_distance_cm": 14.2,
+      "exposure_minutes": 45.0,
+      "local_limit_apass_b": 16.747,
+      "local_limit_atlas": 17.049,
+      "selection": "deepest APASS-B metadata in decade",
+      "cutout": {
+        "request": {
+          "plate_id": "a14400",
+          "solution_number": 0,
+          "center_ra_deg": 53.18866983298658,
+          "center_dec_deg": -27.812539402767552
+        },
+        "receipt": {
+          "path": "data/raw/dasch/module_b_001_dasch_products_a14400_0.json",
+          "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+          "sha256": "c3487f9ef44b25d17b09a55cf918a2394649a3c7f0e0db1d160ddc3c02eecb5d"
+        }
+      },
+      "status": "retrieved"
+    },
+    {
+      "plate_id": "b60176",
+      "solution": 0,
+      "mosaic_date": "2019-06-22T05:59:17",
+      "exposure_utc": "1935-09-06T01:39:58.5Z",
+      "edge_distance_cm": 7.3,
+      "exposure_minutes": 45.0,
+      "local_limit_apass_b": 17.361,
+      "local_limit_atlas": 17.209,
+      "selection": "deepest APASS-B metadata in decade",
+      "cutout": {
+        "request": {
+          "plate_id": "b60176",
+          "solution_number": 0,
+          "center_ra_deg": 53.18866983298658,
+          "center_dec_deg": -27.812539402767552
+        },
+        "receipt": {
+          "path": "data/raw/dasch/module_b_001_dasch_products_b60176_0.json",
+          "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+          "sha256": "8ac921651110cec9263c5fd9e7b9833a20b3d434ce16a424c2e1dad3ef00378e"
+        }
+      },
+      "status": "retrieved"
+    },
+    {
+      "plate_id": "mf21104",
+      "solution": 0,
+      "mosaic_date": "2019-05-20T06:37:28",
+      "exposure_utc": "1935-09-21T00:14:34.2Z",
+      "edge_distance_cm": 5.2,
+      "exposure_minutes": 90.0,
+      "local_limit_apass_b": 17.055,
+      "local_limit_atlas": 18.079,
+      "selection": "deepest ATLAS metadata overall",
+      "cutout": {
+        "request": {
+          "plate_id": "mf21104",
+          "solution_number": 0,
+          "center_ra_deg": 53.18866983298658,
+          "center_dec_deg": -27.812539402767552
+        },
+        "receipt": {
+          "path": "data/raw/dasch/module_b_001_dasch_products_mf21104_0.json",
+          "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+          "sha256": "9bcd4acf665ab7e0d552e226a697439298dc041da845b5e6babb321eb13075d2"
+        }
+      },
+      "status": "retrieved"
+    },
+    {
+      "plate_id": "b69917",
+      "solution": 0,
+      "mosaic_date": "2019-06-22T09:08:37",
+      "exposure_utc": "1944-09-24T22:55:19.0Z",
+      "edge_distance_cm": 6.7,
+      "exposure_minutes": 45.0,
+      "local_limit_apass_b": 17.37,
+      "local_limit_atlas": 17.037,
+      "selection": "deepest APASS-B metadata in decade",
+      "cutout": {
+        "request": {
+          "plate_id": "b69917",
+          "solution_number": 0,
+          "center_ra_deg": 53.18866983298658,
+          "center_dec_deg": -27.812539402767552
+        },
+        "receipt": {
+          "path": "data/raw/dasch/module_b_001_dasch_products_b69917_0.json",
+          "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+          "sha256": "ba1b3910ed5c84244d2fdb8dbf4a95f1322eb1ace26994cbceedfe86843bf0d7"
+        }
+      },
+      "status": "retrieved"
+    },
+    {
+      "plate_id": "b75708",
+      "solution": 0,
+      "mosaic_date": "2019-06-22T11:37:53",
+      "exposure_utc": "1951-01-30T19:27:59.9Z",
+      "edge_distance_cm": 5.9,
+      "exposure_minutes": 45.0,
+      "local_limit_apass_b": 17.36,
+      "local_limit_atlas": 16.878,
+      "selection": "deepest APASS-B metadata in decade",
+      "cutout": {
+        "request": {
+          "plate_id": "b75708",
+          "solution_number": 0,
+          "center_ra_deg": 53.18866983298658,
+          "center_dec_deg": -27.812539402767552
+        },
+        "receipt": {
+          "path": "data/raw/dasch/module_b_001_dasch_products_b75708_0.json",
+          "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+          "sha256": "28f48355cf24fa64d9486653dccff1603ef60c3dc39f600be0526f09eaae8e57"
+        }
+      },
+      "status": "retrieved"
+    },
+    {
+      "plate_id": "dsb00429",
+      "solution": 0,
+      "mosaic_date": "2019-02-13T18:50:04",
+      "exposure_utc": "1972-11-09T22:59:00.0Z",
+      "edge_distance_cm": 5.8,
+      "exposure_minutes": 120.0,
+      "local_limit_apass_b": 15.677,
+      "local_limit_atlas": 15.574,
+      "selection": "deepest APASS-B metadata in decade",
+      "cutout": {
+        "request": {
+          "plate_id": "dsb00429",
+          "solution_number": 0,
+          "center_ra_deg": 53.18866983298658,
+          "center_dec_deg": -27.812539402767552
+        },
+        "receipt": {
+          "path": "data/raw/dasch/module_b_001_dasch_products_dsb00429_0.json",
+          "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+          "sha256": "0175016c8ce29fc1514e165bec480935869983212894fbe53d682dab61246864"
+        }
+      },
+      "status": "retrieved"
+    },
+    {
+      "plate_id": "dsb00812",
+      "solution": 0,
+      "mosaic_date": "2019-02-02T20:02:48",
+      "exposure_utc": "1981-10-19T12:25:00.0Z",
+      "edge_distance_cm": 5.8,
+      "exposure_minutes": 30.0,
+      "local_limit_apass_b": 15.535,
+      "local_limit_atlas": 15.077,
+      "selection": "deepest APASS-B metadata in decade",
+      "cutout": {
+        "request": {
+          "plate_id": "dsb00812",
+          "solution_number": 0,
+          "center_ra_deg": 53.18866983298658,
+          "center_dec_deg": -27.812539402767552
+        },
+        "receipt": {
+          "path": "data/raw/dasch/module_b_001_dasch_products_dsb00812_0.json",
+          "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+          "sha256": "a7b03c15264b570c99907cf58f180cae9a6403670c4ee446c4b8ec80f83e74d0"
+        }
+      },
+      "status": "retrieved"
+    }
+  ],
+  "scope": "The three earliest eligible exposures, one candidate per decade ranked by the published local APASS-B limit where available, and the deepest ATLAS candidate overall. A date, plate solution, at least five minutes exposure and a minimum physical edge margin of 1.5 cm are required. Multiple solutions of the same plate are not counted twice in the cutout sample. The inventory and archive limiting magnitudes do not establish a target measurement."
+}

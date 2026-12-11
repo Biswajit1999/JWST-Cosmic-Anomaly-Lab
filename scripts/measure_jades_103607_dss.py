@@ -116,9 +116,9 @@ def registration(image, xy, bright, search_radius):
     return shift, scatter, len(shifts)
 
 
-def recovery(mags, signal, use):
+def recovery(mags, signal, use, mag_edges=MAG_EDGES):
     bins = []
-    for lo, hi in zip(MAG_EDGES[:-1], MAG_EDGES[1:], strict=True):
+    for lo, hi in zip(mag_edges[:-1], mag_edges[1:], strict=True):
         group = use & (mags >= lo) & (mags < hi)
         n = int(group.sum())
         if n:

@@ -164782,5 +164782,312 @@
     "version": "poss1_red",
     "kind": "observed_dss_fits",
     "previous_sha256": null
+  },
+  {
+    "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/queryexps",
+    "final_url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/queryexps",
+    "path": "data/raw/metadata/module_b_001_dasch_products_exposures.json",
+    "bytes": 1173874,
+    "sha256": "b5b46f69f89c703afe6bab76f0e29902d7cea94b919f780a5ab0b9ce670f324e",
+    "published_checksum": null,
+    "accessed_utc": "2026-12-11T19:12:17.700879+00:00",
+    "etag": null,
+    "last_modified": null,
+    "survey": "Harvard DASCH",
+    "version": "DR7 queryexps",
+    "kind": "archive_exposures",
+    "previous_sha256": null,
+    "request_json": {
+      "ra_deg": 53.18866983298658,
+      "dec_deg": -27.812539402767552
+    }
+  },
+  {
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+8000+source_id%2Cra%2Cdec%2Cref_epoch%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cphot_bp_mean_flux_over_error%2Cruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C53.18866983298658%2C-27.812539402767552%2C0.28%29%29+AND+phot_g_mean_mag%3C21+ORDER+BY+source_id",
+    "final_url": "https://gea.esac.esa.int/tap-server/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+8000+source_id%2Cra%2Cdec%2Cref_epoch%2Cpmra%2Cpmdec%2Cphot_g_mean_mag%2Cphot_bp_mean_mag%2Cphot_rp_mean_mag%2Cphot_bp_mean_flux_over_error%2Cruwe+FROM+gaiadr3.gaia_source+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C53.18866983298658%2C-27.812539402767552%2C0.28%29%29+AND+phot_g_mean_mag%3C21+ORDER+BY+source_id",
+    "path": "data/raw/metadata/module_b_001_dasch_products_gaia.csv",
+    "bytes": 102990,
+    "sha256": "ae903e96c8417f01460f32b57f407c60f4793df419e57b0db0a1a294e46fcb82",
+    "published_checksum": null,
+    "accessed_utc": "2026-12-11T19:12:30.943979+00:00",
+    "etag": null,
+    "last_modified": null,
+    "survey": "ESA Gaia",
+    "version": "DR3",
+    "kind": "astrometric_and_photometric_reference",
+    "previous_sha256": null
+  },
+  {
+    "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "final_url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "path": "data/raw/dasch/module_b_001_dasch_products_b04356_0.json",
+    "bytes": 1412234,
+    "sha256": "9760044da44370782e3e6e1e60e59363c05be6d99ad48e2e491b804e1ec921d9",
+    "published_checksum": null,
+    "accessed_utc": "2026-12-11T19:13:00.266269+00:00",
+    "etag": null,
+    "last_modified": null,
+    "survey": "Harvard DASCH",
+    "version": "DR7 cutout",
+    "kind": "observed_fits_b64_gzip",
+    "previous_sha256": null,
+    "request_json": {
+      "plate_id": "b04356",
+      "solution_number": 0,
+      "center_ra_deg": 53.18866983298658,
+      "center_dec_deg": -27.812539402767552
+    }
+  },
+  {
+    "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "final_url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "path": "data/raw/dasch/module_b_001_dasch_products_b14997_0.json",
+    "bytes": 1300818,
+    "sha256": "ddb5537f86dc6a0e4115c4092311cd15baa5cda4d5ee7716afcfd16ad5e96cbc",
+    "published_checksum": null,
+    "accessed_utc": "2026-12-11T19:17:16.538461+00:00",
+    "etag": null,
+    "last_modified": null,
+    "survey": "Harvard DASCH",
+    "version": "DR7 cutout",
+    "kind": "observed_fits_b64_gzip",
+    "previous_sha256": null,
+    "request_json": {
+      "plate_id": "b14997",
+      "solution_number": 0,
+      "center_ra_deg": 53.18866983298658,
+      "center_dec_deg": -27.812539402767552
+    }
+  },
+  {
+    "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "final_url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "path": "data/raw/dasch/module_b_001_dasch_products_b30945_0.json",
+    "bytes": 1211306,
+    "sha256": "e06c6c2a9f2fe90f5b78d94a99ef42ee1da9b9d715f1a80d4386a15f6a04dbec",
+    "published_checksum": null,
+    "accessed_utc": "2026-12-11T19:17:27.098624+00:00",
+    "etag": null,
+    "last_modified": null,
+    "survey": "Harvard DASCH",
+    "version": "DR7 cutout",
+    "kind": "observed_fits_b64_gzip",
+    "previous_sha256": null,
+    "request_json": {
+      "plate_id": "b30945",
+      "solution_number": 0,
+      "center_ra_deg": 53.18866983298658,
+      "center_dec_deg": -27.812539402767552
+    }
+  },
+  {
+    "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "final_url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "path": "data/raw/dasch/module_b_001_dasch_products_b49323_0.json",
+    "bytes": 1182894,
+    "sha256": "5960434c9c91f7aa76014202ae83a04a8edeb8a900109f693ec8f02b03b9de2d",
+    "published_checksum": null,
+    "accessed_utc": "2026-12-11T19:17:34.768515+00:00",
+    "etag": null,
+    "last_modified": null,
+    "survey": "Harvard DASCH",
+    "version": "DR7 cutout",
+    "kind": "observed_fits_b64_gzip",
+    "previous_sha256": null,
+    "request_json": {
+      "plate_id": "b49323",
+      "solution_number": 0,
+      "center_ra_deg": 53.18866983298658,
+      "center_dec_deg": -27.812539402767552
+    }
+  },
+  {
+    "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "final_url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "path": "data/raw/dasch/module_b_001_dasch_products_a14400_0.json",
+    "bytes": 1418942,
+    "sha256": "c3487f9ef44b25d17b09a55cf918a2394649a3c7f0e0db1d160ddc3c02eecb5d",
+    "published_checksum": null,
+    "accessed_utc": "2026-12-11T19:17:47.710904+00:00",
+    "etag": null,
+    "last_modified": null,
+    "survey": "Harvard DASCH",
+    "version": "DR7 cutout",
+    "kind": "observed_fits_b64_gzip",
+    "previous_sha256": null,
+    "request_json": {
+      "plate_id": "a14400",
+      "solution_number": 0,
+      "center_ra_deg": 53.18866983298658,
+      "center_dec_deg": -27.812539402767552
+    }
+  },
+  {
+    "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "final_url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "path": "data/raw/dasch/module_b_001_dasch_products_b60176_0.json",
+    "bytes": 1371094,
+    "sha256": "8ac921651110cec9263c5fd9e7b9833a20b3d434ce16a424c2e1dad3ef00378e",
+    "published_checksum": null,
+    "accessed_utc": "2026-12-11T19:17:55.349157+00:00",
+    "etag": null,
+    "last_modified": null,
+    "survey": "Harvard DASCH",
+    "version": "DR7 cutout",
+    "kind": "observed_fits_b64_gzip",
+    "previous_sha256": null,
+    "request_json": {
+      "plate_id": "b60176",
+      "solution_number": 0,
+      "center_ra_deg": 53.18866983298658,
+      "center_dec_deg": -27.812539402767552
+    }
+  },
+  {
+    "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "final_url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "path": "data/raw/dasch/module_b_001_dasch_products_b69917_0.json",
+    "bytes": 1379042,
+    "sha256": "ba1b3910ed5c84244d2fdb8dbf4a95f1322eb1ace26994cbceedfe86843bf0d7",
+    "published_checksum": null,
+    "accessed_utc": "2026-12-11T19:18:04.111878+00:00",
+    "etag": null,
+    "last_modified": null,
+    "survey": "Harvard DASCH",
+    "version": "DR7 cutout",
+    "kind": "observed_fits_b64_gzip",
+    "previous_sha256": null,
+    "request_json": {
+      "plate_id": "b69917",
+      "solution_number": 0,
+      "center_ra_deg": 53.18866983298658,
+      "center_dec_deg": -27.812539402767552
+    }
+  },
+  {
+    "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "final_url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "path": "data/raw/dasch/module_b_001_dasch_products_b75708_0.json",
+    "bytes": 1454926,
+    "sha256": "28f48355cf24fa64d9486653dccff1603ef60c3dc39f600be0526f09eaae8e57",
+    "published_checksum": null,
+    "accessed_utc": "2026-12-11T19:18:13.986084+00:00",
+    "etag": null,
+    "last_modified": null,
+    "survey": "Harvard DASCH",
+    "version": "DR7 cutout",
+    "kind": "observed_fits_b64_gzip",
+    "previous_sha256": null,
+    "request_json": {
+      "plate_id": "b75708",
+      "solution_number": 0,
+      "center_ra_deg": 53.18866983298658,
+      "center_dec_deg": -27.812539402767552
+    }
+  },
+  {
+    "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "final_url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "path": "data/raw/dasch/module_b_001_dasch_products_dsb00429_0.json",
+    "bytes": 1307306,
+    "sha256": "0175016c8ce29fc1514e165bec480935869983212894fbe53d682dab61246864",
+    "published_checksum": null,
+    "accessed_utc": "2026-12-11T19:18:21.978562+00:00",
+    "etag": null,
+    "last_modified": null,
+    "survey": "Harvard DASCH",
+    "version": "DR7 cutout",
+    "kind": "observed_fits_b64_gzip",
+    "previous_sha256": null,
+    "request_json": {
+      "plate_id": "dsb00429",
+      "solution_number": 0,
+      "center_ra_deg": 53.18866983298658,
+      "center_dec_deg": -27.812539402767552
+    }
+  },
+  {
+    "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "final_url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "path": "data/raw/dasch/module_b_001_dasch_products_dsb00812_0.json",
+    "bytes": 1359122,
+    "sha256": "a7b03c15264b570c99907cf58f180cae9a6403670c4ee446c4b8ec80f83e74d0",
+    "published_checksum": null,
+    "accessed_utc": "2026-12-11T19:18:29.781774+00:00",
+    "etag": null,
+    "last_modified": null,
+    "survey": "Harvard DASCH",
+    "version": "DR7 cutout",
+    "kind": "observed_fits_b64_gzip",
+    "previous_sha256": null,
+    "request_json": {
+      "plate_id": "dsb00812",
+      "solution_number": 0,
+      "center_ra_deg": 53.18866983298658,
+      "center_dec_deg": -27.812539402767552
+    }
+  },
+  {
+    "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "final_url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "path": "data/raw/dasch/module_b_001_dasch_products_b04489_0.json",
+    "bytes": 1393074,
+    "sha256": "2f21c48723295f3892ff6aa91e3577ce725bc8f64f7f737a62fcfd565f16363c",
+    "published_checksum": null,
+    "accessed_utc": "2026-12-11T19:19:03.651815+00:00",
+    "etag": null,
+    "last_modified": null,
+    "survey": "Harvard DASCH",
+    "version": "DR7 cutout",
+    "kind": "observed_fits_b64_gzip",
+    "previous_sha256": null,
+    "request_json": {
+      "plate_id": "b04489",
+      "solution_number": 0,
+      "center_ra_deg": 53.18866983298658,
+      "center_dec_deg": -27.812539402767552
+    }
+  },
+  {
+    "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "final_url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "path": "data/raw/dasch/module_b_001_dasch_products_b04595_0.json",
+    "bytes": 1407106,
+    "sha256": "eb7d5190ab3bbd3a51e52f4e785b1cc9cb1e4d2574fa6edd5499bf3ab667040b",
+    "published_checksum": null,
+    "accessed_utc": "2026-12-11T19:19:12.580746+00:00",
+    "etag": null,
+    "last_modified": null,
+    "survey": "Harvard DASCH",
+    "version": "DR7 cutout",
+    "kind": "observed_fits_b64_gzip",
+    "previous_sha256": null,
+    "request_json": {
+      "plate_id": "b04595",
+      "solution_number": 0,
+      "center_ra_deg": 53.18866983298658,
+      "center_dec_deg": -27.812539402767552
+    }
+  },
+  {
+    "url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "final_url": "https://api.starglass.cfa.harvard.edu/public/dasch/dr7/cutout",
+    "path": "data/raw/dasch/module_b_001_dasch_products_mf21104_0.json",
+    "bytes": 1404922,
+    "sha256": "9bcd4acf665ab7e0d552e226a697439298dc041da845b5e6babb321eb13075d2",
+    "published_checksum": null,
+    "accessed_utc": "2026-12-11T19:19:21.942114+00:00",
+    "etag": null,
+    "last_modified": null,
+    "survey": "Harvard DASCH",
+    "version": "DR7 cutout",
+    "kind": "observed_fits_b64_gzip",
+    "previous_sha256": null,
+    "request_json": {
+      "plate_id": "mf21104",
+      "solution_number": 0,
+      "center_ra_deg": 53.18866983298658,
+      "center_dec_deg": -27.812539402767552
+    }
   }
 ]
