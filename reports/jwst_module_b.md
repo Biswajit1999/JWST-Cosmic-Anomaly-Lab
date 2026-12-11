@@ -2,7 +2,7 @@
 
 **Biswajit Jana** · Independent research
 
-Updated 10 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
+Updated 11 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
 and independent archives
 
 ## A rise and fade at JADES 103607
@@ -1226,6 +1226,39 @@ apertures without PSF matching or confidence-map weighting.
 
 ![Three observed VISTA H-band cutouts centered on the transient position](../figures/jwst_cross_detector/module_b_001_vista_video_coverage.png)
 
+The full H-band comparison uses the released science and confidence
+cutouts. We require positive confidence on both native and
+WCS-matched pixels, then use the header Vega zeropoints and the VIDEO
+H-band conversion to AB. We reject overlapping raw progenitors and
+match to an approximate 1.35″ Gaussian PSF, with a second reduction
+at 1.60″. Each night is compared with a reference built from all other
+measured nights. Uncertainties come from fixed local control apertures.
+We use a 1″ radius and retain signed differences.
+
+Of 103 pawprints with public science and confidence pixels, 97 pass
+the target aperture and local control checks. All 43 nights between
+December 2010 and September 2014 yield a measurement. The largest
+absolute nightly residual is **+3.41 ± 1.39 µJy** on 27 January
+2011 at 1.35″ and **+2.62 ± 1.07 µJy** at 1.60″. The two pawprints
+give individual residuals of +3.63 ± 1.59 and +3.16 ± 2.09 µJy
+against the same reference. Across the 43-night search, 35 of 68
+complete control positions reach a residual at least as large in
+units of local scatter. This gives no significant evidence of an
+earlier flare. The four observing-season differences stay within
+1.7 times the local scatter at 1.35″ and 2.1 times at 1.60″.
+
+In the deepest nightly difference, the first tested fluxes with
+at least 90% recovery are 3.0 µJy for Gaussian and 4.5 µJy for
+Moffat point sources. They are far above the tens-of-nJy JWST
+excess in the nearby F150W and F200W bands. The trials inject
+sources into final images without additional shot noise. The
+photometry uses header astrometry and the local scatter, with
+no extra term for the absolute calibration uncertainty.
+[Source and confidence image receipts](../results/jwst_cross_detector/module_b_001_video_h_products.json) ·
+[Nightly and seasonal measurements and point-source recovery](../results/jwst_cross_detector/module_b_001_video_h_history.json).
+
+![Observed VISTA H-band cutouts and nightly aperture differences with empirical uncertainties](../figures/jwst_cross_detector/module_b_001_video_h_history.png)
+
 **VST/OmegaCAM optical imaging from 2012 to 2017.** The exact-position
 ESO query returned 11 images and 16 catalogue products. We measured
 all six VST-ATLAS images and five KiDS DR5 coadds in a 1″ radius aperture,
@@ -2074,15 +2107,16 @@ metadata and give no flux limit at the target.
 [CADC Gemini collection](https://www4.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/gemini/) ·
 [TAP queries and receipts](../results/jwst_cross_detector/module_b_001_gemini_cadc_coverage.json).
 
-**SPHEREx.** The public archive contained no spectral plane
-covering the transient from 1 October through 29 November
-2026 as of the 2 December query. The latest covering exposure
-ended on 4 September. We verified FITS headers of public Quick
+**SPHEREx.** The refreshed public archive query on 11 December
+2026 returned two covering spectral planes from 1 September to
+10 December, both from the 4 September visit. The search yielded
+no coverage of the October–November event. We verified FITS headers of public Quick
 Release 3 images observed on 8 and 22 October at other
 coordinates. Those products establish that some October imaging
 was already public. SPHEREx contributes a historical infrared
 baseline at the target.
-[Target footprint query and cutout receipts](../results/jwst_cross_detector/module_b_001_spherex_products.json).
+[Target footprint query and cutout receipts](../results/jwst_cross_detector/module_b_001_spherex_products.json) ·
+[11 December target query](../results/jwst_cross_detector/module_b_001_optical_nir_20261211.json).
 
 **MAXI/GSC.** We retrieved public per-scan light curves and count
 images from two 48-hour extractions bracketing the JWST visits.
@@ -2219,7 +2253,7 @@ unresolved.
 [CSIRO archive migration update](https://www.csiro.au/en/Newsletters/ATNF/2026-Dec) ·
 [Queries, checksums and catalogue positions](../results/jwst_cross_detector/module_b_001_atca.json).
 
-**Blanco/DECam.** The NOIRLab query screened 374 individual
+**Blanco/DECam.** The 26 November NOIRLab query screened 374 individual
 calibrated-detector footprints from 1 October through 26 November
 2026. The four corners in each public metadata record were ordered
 around the detector perimeter before testing whether the footprint
@@ -2236,8 +2270,17 @@ The archive lists future release dates from 23 March to 17 May
 at the transient position and the presence of an optical excess
 remain unmeasured. The dated detector footprints establish
 independent observing opportunities during the interval.
+
+The 11 December refresh screened 552 chip records from 1 October
+through 10 December. It recovered all 74 earlier exposures and
+found 34 additional geometric hits on 26, 27 and 30 November and
+6 December. All **108 exposures across 13 UTC dates** have scheduled
+release dates from 23 March through 28 May 2028. The refresh still
+shows no exposure covering the 9–10 October JWST bright visit.
+These metadata establish the coverage and public release schedule.
 [NOIRLab Astro Data Archive](https://astroarchive.noirlab.edu/) ·
-[Detector corners, filters, depth metadata and release dates](../results/jwst_cross_detector/module_b_001_decam_2026_coverage.json).
+[Original 26 November inventory](../results/jwst_cross_detector/module_b_001_decam_2026_coverage.json) ·
+[11 December detector footprints and release dates](../results/jwst_cross_detector/module_b_001_optical_nir_20261211.json).
 
 **Las Cumbres Observatory.** A public r′ exposure from the
 1-m telescope at Sutherland covers the source on **11 November
@@ -2408,7 +2451,7 @@ and the search for independent evidence during the 2026 event.
 The DES z-band measurements, Swift XRT visits, Swift UVOT snapshot,
 Euclid H-band visits, ZTF public image dates, TESS cadence days,
 Las Cumbres r′ measurements, WISE visit metadata, SPHEREx Level 2
-measurements, NTT SOFI near-infrared imaging, VLT ISAAC nightly images,
+measurements, nightly VISTA VIDEO H images, NTT SOFI near-infrared imaging, VLT ISAAC nightly images,
 VLT VIMOS optical imaging,
 VLT MUSE spectra, historical JWST MIRI imaging, dated VLA images and ALMA datasets
 extend the earlier baseline. The 1990s NVSS mosaic provides an

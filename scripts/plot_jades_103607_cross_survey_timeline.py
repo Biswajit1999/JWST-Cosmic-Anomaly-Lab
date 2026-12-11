@@ -19,14 +19,14 @@ KEYS = (
     "hst_acs_f850lp_registered",
     "hst_f160w_history",
     "spitzer_epochs",
-    "vista_video_coverage",
+    "video_h_history",
     "chandra_full_history",
     "rapidxmm",
     "meerkat",
     "euclid_dr1_h_history",
     "native_november_fade",
     "hst_20261210_coverage",
-    "decam_2026_coverage",
+    "optical_nir_20261211",
     "rubin_2026_alerts",
     "des_z_history",
     "ztf_coverage",
@@ -138,9 +138,9 @@ def collect(data, hashes):
         "VLT MUSE spectra": day_list(
             r["date_utc"] for r in data["muse_eso"]["cube_measurements"] if r["status"] == "measured"
         ),
-        "VISTA VIDEO H-band pilot": day_list(
-            r["start_utc"]
-            for r in data["vista_video_coverage"]["h_band_pilot"]
+        "VISTA VIDEO H band measured": day_list(
+            r["date_utc"]
+            for r in data["video_h_history"]["nightly"]
             if r["status"] == "measured"
         ),
         "Swift XRT measured": day_list(
@@ -216,9 +216,7 @@ def collect(data, hashes):
             r["archive_utc_range"][0]
             for r in data["askap"]["event_archive"]["calibrated_restored_stokes_i_products"]
         ),
-        "DECam covers target · unreleased": data["decam_2026_coverage"][
-            "containing_observation_dates_utc"
-        ],
+        "DECam covers target · unreleased": sorted(data["optical_nir_20261211"]["decam"]["nights"]),
         "Rubin alerts near target": day_list(
             r[label]
             for r in data["rubin_2026_alerts"]["surrounding_field"]["objects"]
@@ -268,7 +266,7 @@ def write_timeline(history, recent):
         )
     axes[1].set_yticks(range(len(recent)), list(recent), fontsize=9)
     axes[1].set(
-        xlim=(datetime(2026, 9, 30), datetime(2026, 12, 4)),
+        xlim=(datetime(2026, 9, 30), datetime(2026, 12, 11)),
         title="2026 event and follow-up coverage",
         xlabel="UTC observation date",
     )

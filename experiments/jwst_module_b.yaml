@@ -57,10 +57,13 @@ commands:
   - python scripts/measure_jades_103607_chandra_events.py --year 2016
   - python scripts/check_jades_103607_rapidxmm.py
   - python scripts/check_jades_103607_vista_video.py
+  - python scripts/download_jades_103607_video_h.py
+  - python scripts/measure_jades_103607_video_h.py
   - python scripts/download_jades_103607_omegacam.py
   - python scripts/measure_jades_103607_omegacam.py
   - python scripts/summarize_jades_103607_chandra_events.py
   - python scripts/check_jades_103607_decam_2026.py
+  - python scripts/check_jades_103607_optical_nir_refresh.py
   - python scripts/check_jades_103607_rubin_alerts.py
   - python scripts/measure_jades_103607_meerkat.py
   - python scripts/measure_jades_103607_euclid_history.py
@@ -165,6 +168,7 @@ limitations:
   - Spitzer matching uses a local linear image model and fixed artificial point sources to test sensitivity.
   - RapidXMM limits use wide apertures at nearby sky cells and can include unrelated emission.
   - VISTA pawprint polygons do not qualify local coverage in every image. The H-band pilot samples three blocks and omits per-pixel confidence weighting.
+  - The VISTA H-band nightly and seasonal comparisons require positive release confidence, disjoint raw inputs, and local control apertures. Gaussian smoothing approximates PSF matching on the header WCS. The injection tests use final coadds and the offset control sites can share pixels.
   - The OmegaCAM comparison uses masked science pixels and empirical local aperture scatter. Gaussian smoothing approximates PSF matching. The ATLAS i pair uses header astrometry and flux scales, while KiDS uses local calibration sources. Artificial sources are inserted in final resampled images without added shot noise.
   - The GOODS/ISAAC and HUGS comparisons use calibrated coadded science pixels without ancillary weight maps. Product dates bracket all contributing observations and cannot identify the exact local exposure dates in the broad mosaics. Statistical errors come from local spatial controls.
   - The ISAAC nightly reduction estimates sky patterns from dithered science frames without a separate flat or dark. Registration and photometric scaling use the Phase 3 mosaics based on the same raw inputs. Alternating splits share some sky estimates.
@@ -243,12 +247,17 @@ outputs:
   - results/jwst_cross_detector/module_b_001_chandra_2016_events.json
   - results/jwst_cross_detector/module_b_001_rapidxmm.json
   - results/jwst_cross_detector/module_b_001_vista_video_coverage.json
+  - results/jwst_cross_detector/module_b_001_video_h_products.json
+  - results/jwst_cross_detector/module_b_001_video_h_history.json
+  - figures/jwst_cross_detector/module_b_001_video_h_history.png
+  - figures/jwst_cross_detector/module_b_001_video_h_history.pdf
   - results/jwst_cross_detector/module_b_001_omegacam_products.json
   - results/jwst_cross_detector/module_b_001_omegacam_history.json
   - figures/jwst_cross_detector/module_b_001_omegacam_history.png
   - figures/jwst_cross_detector/module_b_001_omegacam_history.pdf
   - results/jwst_cross_detector/module_b_001_chandra_full_history.json
   - results/jwst_cross_detector/module_b_001_decam_2026_coverage.json
+  - results/jwst_cross_detector/module_b_001_optical_nir_20261211.json
   - results/jwst_cross_detector/module_b_001_rubin_2026_alerts.json
   - results/jwst_cross_detector/module_b_001_meerkat.json
   - results/jwst_cross_detector/module_b_001_euclid_dr1_h_history.json
