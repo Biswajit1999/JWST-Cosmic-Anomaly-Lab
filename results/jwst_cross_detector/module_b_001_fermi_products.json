@@ -1,0 +1,113 @@
+{
+  "executed_utc": "2026-12-11T19:29:44.796362+00:00",
+  "script_sha256": "115fac162383445752567e645aac93e4842fc075fd48dfaf20b56a7a85066ba1",
+  "position_source_sha256": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "selections": {
+    "oct": {
+      "bounds_utc": [
+        "2026-10-08",
+        "2026-10-12"
+      ],
+      "query_parameters": {
+        "shapefield": "8",
+        "coordsystem": "J2000",
+        "coordfield": "53.1886698330,-27.8125394028",
+        "destination": "query",
+        "timefield": "2026-10-08 00:00:00,2026-10-12 00:00:00",
+        "timetype": "Gregorian",
+        "energyfield": "1000,100000",
+        "photonOrExtendedOrNone": "Photon",
+        "spacecraft": "on"
+      },
+      "submitted": {
+        "path": "data/raw/metadata/module_b_001_fermi_oct_submission.html",
+        "url": "https://fermi.gsfc.nasa.gov/cgi-bin/ssc/LAT/LATDataQuery.cgi",
+        "sha256": "c949ee1b855c1de12b9d25798d2a1c8dc9d8fab2fb5d0d4cce7e5502a32dbfa6"
+      },
+      "result_page": {
+        "path": "data/raw/metadata/module_b_001_fermi_oct_L261211142652F357373F30_result.html",
+        "url": "https://fermi.gsfc.nasa.gov/cgi-bin/ssc/LAT/QueryResults.cgi?id=L261211142652F357373F30",
+        "sha256": "c1d607879a071b9ee4be1bc8d7190eeca5faa999408cf5ba67ace3a8453f3aa6"
+      },
+      "products": {
+        "EVENTS": {
+          "record": {
+            "path": "data/raw/fermi/L261211142652F357373F30_PH00.fits",
+            "url": "https://fermi.gsfc.nasa.gov/FTP/fermi/data/lat/queries/L261211142652F357373F30_PH00.fits",
+            "sha256": "4f4179ee3483bf12a457989bafb8d57bcfb3e9f7ce081e000fe9eb5326da3757"
+          },
+          "rows": 24
+        },
+        "SC_DATA": {
+          "record": {
+            "path": "data/raw/fermi/L261211142652F357373F30_SC00.fits",
+            "url": "https://fermi.gsfc.nasa.gov/FTP/fermi/data/lat/queries/L261211142652F357373F30_SC00.fits",
+            "sha256": "7db6f27d1221715b0dcdcf405fa0ddb802d70d6c8529d9c3e194afdc8f97e711"
+          },
+          "rows": 9830
+        }
+      }
+    },
+    "nov": {
+      "bounds_utc": [
+        "2026-11-23",
+        "2026-11-27"
+      ],
+      "query_parameters": {
+        "shapefield": "8",
+        "coordsystem": "J2000",
+        "coordfield": "53.1886698330,-27.8125394028",
+        "destination": "query",
+        "timefield": "2026-11-23 00:00:00,2026-11-27 00:00:00",
+        "timetype": "Gregorian",
+        "energyfield": "1000,100000",
+        "photonOrExtendedOrNone": "Photon",
+        "spacecraft": "on"
+      },
+      "submitted": {
+        "path": "data/raw/metadata/module_b_001_fermi_nov_submission.html",
+        "url": "https://fermi.gsfc.nasa.gov/cgi-bin/ssc/LAT/LATDataQuery.cgi",
+        "sha256": "ad17110fb63b87dea9e6baa8f1f5cfec5c0b0a1bb64291efc4b3ad43d3dc18e0"
+      },
+      "result_page": {
+        "path": "data/raw/metadata/module_b_001_fermi_nov_L261211142655F357373F21_result.html",
+        "url": "https://fermi.gsfc.nasa.gov/cgi-bin/ssc/LAT/QueryResults.cgi?id=L261211142655F357373F21",
+        "sha256": "47fbec37bd37d2d5e851cd0dccf11efb5262905bb2e7443ebe97450ea78d3082"
+      },
+      "products": {
+        "EVENTS": {
+          "record": {
+            "path": "data/raw/fermi/L261211142655F357373F21_PH00.fits",
+            "url": "https://fermi.gsfc.nasa.gov/FTP/fermi/data/lat/queries/L261211142655F357373F21_PH00.fits",
+            "sha256": "262b8005b06b5d3ebfb57b08b8c4f9a589e354ccd45f4c867507e6db5b3b9ab4"
+          },
+          "rows": 37
+        },
+        "SC_DATA": {
+          "record": {
+            "path": "data/raw/fermi/L261211142655F357373F21_SC00.fits",
+            "url": "https://fermi.gsfc.nasa.gov/FTP/fermi/data/lat/queries/L261211142655F357373F21_SC00.fits",
+            "sha256": "79ce9eb043aeb259012a34f3fa28fba0db00c0d1879b02a3e376dbd4c7d3cc58"
+          },
+          "rows": 9878
+        }
+      }
+    }
+  },
+  "calibration": {
+    "effective_area": {
+      "path": "data/raw/fermi/aeff_P8R3_SOURCE_V3_FB.fits",
+      "url": "https://raw.githubusercontent.com/fermi-lat/irfs/ca305e8e4b4c4506c4585a3f6605c69da8c7954b/caldb/CALDB/data/glast/lat/bcf/ea/aeff_P8R3_SOURCE_V3_FB.fits",
+      "sha256": "2fee015b371b33feda646cf858f71c4c2d6071d8517c704233775cfab75d2adf"
+    },
+    "psf": {
+      "path": "data/raw/fermi/psf_P8R3_SOURCE_V3_FB.fits",
+      "url": "https://raw.githubusercontent.com/fermi-lat/irfs/ca305e8e4b4c4506c4585a3f6605c69da8c7954b/caldb/CALDB/data/glast/lat/bcf/psf/psf_P8R3_SOURCE_V3_FB.fits",
+      "sha256": "73cd88da29ce9a0f899c4fc756e0970c16597a7edf8c7d8a54f69dbc4ad636e4"
+    }
+  }
+}

@@ -45,6 +45,7 @@ KEYS = (
     "vla_radio_history",
     "xray_surveys",
     "maxi_2026",
+    "fermi",
     "rubin_ppdb",
     "wise_history",
     "spherex_history",
@@ -227,6 +228,11 @@ def collect(data, hashes):
             scan["scan_utc"][0]
             for window in data["maxi_2026"]["windows"].values() for scan in window["scans"]
         ),
+        "Fermi LAT measured": day_list(
+            key for window in data["fermi"]["windows"].values()
+            for key, row in window["summaries"].items()
+            if key.startswith("2026-") and row["livetime_s"] > 0
+        ),
         "TESS optical pixels": day_list(
             day for sector in data["tess_history"]["sectors"] for day in sector["valid_midpoint_dates_utc"]
             if "2026-10-01" <= day < "2026-11-27"
@@ -276,7 +282,8 @@ def write_timeline(history, recent):
     axes[0].xaxis.set_major_formatter(DateFormatter("%Y"))
     axes[0].invert_yaxis()
     style = (
-        ("o", "#17687c"), ("p", "#216382"), ("d", "#ac593d"), ("|", "#317344"), ("s", "#365990"),
+        ("o", "#17687c"), ("p", "#216382"), ("d", "#ac593d"), ("h", "#6c4a31"),
+        ("|", "#317344"), ("s", "#365990"),
         ("P", "#46667d"), ("D", "#9f522c"), ("^", "#6d597c"), ("v", "#735784"), ("x", "#585858"),
     )
     for y, ((_, values), (mark, color)) in enumerate(zip(recent.items(), style, strict=True)):
@@ -326,6 +333,7 @@ def main():
             "TESS dates contain usable optical cadences. Las Cumbres dates come from "
             "calibrated r-prime flux measurements. ALMA marks record the start dates of "
             "historical datasets that yielded continuum measurements, some spanning multiple dates. "
+            "Fermi dates have verified LAT livetime after the aperture and data-quality cuts. "
             "ROSAT start days use the nominal spacecraft clock for local events in products with "
             "usable aperture coverage. The eROSITA dates come from local DR1 photons. "
             "WISE markers are group starts from the single-exposure metadata. "

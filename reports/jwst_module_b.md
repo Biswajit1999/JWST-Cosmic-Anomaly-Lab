@@ -2489,6 +2489,51 @@ JAXA and the MAXI team.
 
 ![Observed MAXI count images and per-scan photometry with uncertainties. The shaded intervals mark the individual JWST integrations.](../figures/jwst_cross_detector/module_b_001_maxi_2026.png)
 
+**Fermi LAT.** Public Pass 8 SOURCE photons and spacecraft records
+cover both JWST visits. We select reconstructed 1–100 GeV events
+within 1° of the target, with event zenith angles at most 90°.
+We intersect the photon good-time intervals with nominal LAT science
+configuration and valid spacecraft records. The target must be within
+60° of the instrument axis and 89° of the local zenith so the entire
+1° aperture clears the zenith cut. The October and November selections
+leave 21 and 29 accepted photons in the surrounding 8° field,
+respectively. All are outside the target aperture.
+
+| Window (UTC) | Qualified target livetime (s) | Photons in aperture | 95% upper photon flux (cm⁻² s⁻¹) |
+| --- | ---: | ---: | ---: |
+| 8–11 October | 62,099 | 0 | 1.01 × 10⁻⁸ |
+| 9–10 October | 31,044 | 0 | 2.04 × 10⁻⁸ |
+| October F200W and F150W integrations only | 1,528 | 0 | 4.04 × 10⁻⁷ |
+| 23–26 November | 54,296 | 0 | 1.16 × 10⁻⁸ |
+| 24 November | 13,958 | 0 | 4.51 × 10⁻⁸ |
+| November F200W and F150W integrations only | 2,365 | 0 | 2.66 × 10⁻⁷ |
+
+The exact overlaps use the starts and ends in the individual NIRCam
+FITS headers. The limits assign all accepted counts to the source and
+use the one-sided 95% Poisson bound of 2.996 counts for zero events.
+We integrate the P8R3_SOURCE_V3 front and back effective areas,
+livetime-efficiency factors and aperture containment across each
+interval and assume constant emission with a photon index of 2.
+A photon index of 2.5 increases the limits by about 3.7%.
+The calculation averages the azimuthal response and omits energy
+dispersion and systematic calibration uncertainties. Extending the
+incidence cut to 78° retains a 1.62 GeV photon 0.62° from the target,
+at 12:16:42 UTC on 24 November. Its incidence angle was 77.04°.
+It arrived about six hours before the first November F200W exposure.
+The wider selection gives a 24 November upper bound of
+5.77 × 10⁻⁸ photons cm⁻² s⁻¹ and still yields zero photons during
+the exact NIRCam integrations in both months. This one event supplies
+no positional association with the JWST source.
+
+The resulting limits constrain GeV emission during sampled times.
+Independent confirmation of the infrared event remains open.
+[NASA Fermi LAT data selection](https://fermi.gsfc.nasa.gov/ssc/data/analysis/scitools/lat_data_selection.html) ·
+[LAT response functions](https://fermi.gsfc.nasa.gov/ssc/data/analysis/lat_irfs/irf_overview.html) ·
+[Photon, spacecraft and calibration receipts](../results/jwst_cross_detector/module_b_001_fermi_products.json) ·
+[Event selections and exposure integrals](../results/jwst_cross_detector/module_b_001_fermi.json).
+
+![Observed Fermi LAT photon positions and qualified daily livetime around both JWST visits. The hollow marker shows the additional off-axis event from the wider incidence check.](../figures/jwst_cross_detector/module_b_001_fermi.png)
+
 **Einstein Probe.** The public ESA archive returned 60,027 FXT
 product rows through 14 August 2026. Eleven FXT observation IDs
 have published centers within 3° of the target, including one

@@ -68,6 +68,7 @@ transient candidate in JWST GOODS-S*. JWST Cosmic Anomaly Lab.
 [Observed ROSAT and eROSITA X-ray counts](figures/jwst_cross_detector/module_b_001_xray_surveys.png) ·
 [Observed Chandra counts and historical X-ray flux bounds](figures/jwst_cross_detector/module_b_001_chandra_persistent.png) ·
 [MAXI X-ray scans during the 2026 JWST visits](figures/jwst_cross_detector/module_b_001_maxi_2026.png) ·
+[Fermi gamma-ray photons and exposure during the 2026 visits](figures/jwst_cross_detector/module_b_001_fermi.png) ·
 [Observed WISE infrared images](figures/jwst_cross_detector/module_b_001_wise_history.png) ·
 [Historical SPHEREx measurements and observed detector images](figures/jwst_cross_detector/module_b_001_spherex_history.png) ·
 [Historical and post-fade JWST/MIRI images](figures/jwst_cross_detector/module_b_001_miri_followup.png) ·

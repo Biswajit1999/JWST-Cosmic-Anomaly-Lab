@@ -1,6 +1,6 @@
 {
-  "executed_utc": "2026-12-11T19:04:39.077725+00:00",
-  "script_sha256": "f3163626187f36225455cf60d20f26d46cf946f2d594fd8a67c4060f0b844c18",
+  "executed_utc": "2026-12-11T19:37:44.084852+00:00",
+  "script_sha256": "9836fac0fc70cf86df228050ee1cda59d8b28f44fb42684a72bdcae6d0d91f8c",
   "input_result_sha256": {
     "module_b_001_dss.json": "8456101465df2aa1f8e8955a4f7609dd0ea15f05240e8a88d3697ff826dfe5e3",
     "module_b_001_hst_acs_f850lp_registered.json": "699ca238ef5d29818eb8c4dddd015c782cd212b013fdb98823390115131b34b4",
@@ -31,6 +31,7 @@
     "module_b_001_vla_radio_history.json": "bbe6029f4f02be13ff4c1e1eb31c0983262f7a8e842ea109c86653f2337c8fe5",
     "module_b_001_xray_surveys.json": "9f801c91c28a27f0b3f1d4a2d8fec3450d84fd1cea95bf30afa0aaada830cefa",
     "module_b_001_maxi_2026.json": "f26fa52acae75a132f08950c4c2d6fc52cb28f249b5d60ca8da0b954d1b273ce",
+    "module_b_001_fermi.json": "540d91eef038409c5956035351ba36c7cd200202e77e4be253d34b323fc97488",
     "module_b_001_rubin_ppdb.json": "d089c9feb989598e9f4c374b1b4a7d5946c7b3ef6aa84a6b0365de96464da196",
     "module_b_001_wise_history.json": "aec72ac83123bc367a8ec8e7b0558cffe555119a2409906dd4a08fe88e032a4a",
     "module_b_001_spherex_history.json": "8f488abc678ecb629d6ee1c0c03c30674c8ad4b8623e95fd1294f87723b2ab64",
@@ -1272,6 +1273,16 @@
       "2026-11-24",
       "2026-11-25"
     ],
+    "Fermi LAT measured": [
+      "2026-10-08",
+      "2026-10-09",
+      "2026-10-10",
+      "2026-10-11",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26"
+    ],
     "TESS optical pixels": [
       "2026-10-01",
       "2026-10-02",
@@ -1324,5 +1335,5 @@
       "2026-11-08"
     ]
   },
-  "scope": "Observation dates or published Spitzer mosaic months. The two Palomar plates share one calendar date. The individual Spitzer and January\u2013February 2011 ACS marks require usable aperture measurements. The March 2016 Spitzer marks show contributing days for one stacked measurement. MeerKAT endpoints enclose the contributing observations in a single published coadd. Marks do not imply continuous exposure, equal depth or common flux limits. The DES dates are from usable FITS exposure headers on measured nights. ZTF dates are public footprint metadata. TESS dates contain usable optical cadences. Las Cumbres dates come from calibrated r-prime flux measurements. ALMA marks record the start dates of historical datasets that yielded continuum measurements, some spanning multiple dates. ROSAT start days use the nominal spacecraft clock for local events in products with usable aperture coverage. The eROSITA dates come from local DR1 photons. WISE markers are group starts from the single-exposure metadata. SPHEREx markers are dates of usable spectral-image measurements. The JWST MIRI marks show usable aperture measurements, including the post-fade observation. The VLT MUSE markers are dates of exact-position spectral extractions. The VLT ISAAC markers are dates of usable nightly J or Ks flux measurements. The VLT VIMOS markers are dates with usable calibrated optical apertures. The NTT SOFI markers are dates with usable registered near-infrared apertures. ASKAP markers use released Stokes I product footprints with unmeasured sensitivity. ATCA circles are raw file start days from nearby nominal pointings, without a target measurement. The NTT SUSI mark is a night with calibrated WB #825 aperture photometry. The VLA row uses the dated FITS headers; the 1990s NVSS mosaic has no local observing date. The 2026 lower panel includes MAXI scan days as well as public metadata for unreleased DECam images, nearby Rubin alerts and PPDB photometry at distinct coordinates, and HST products whose footprints miss the position."
+  "scope": "Observation dates or published Spitzer mosaic months. The two Palomar plates share one calendar date. The individual Spitzer and January\u2013February 2011 ACS marks require usable aperture measurements. The March 2016 Spitzer marks show contributing days for one stacked measurement. MeerKAT endpoints enclose the contributing observations in a single published coadd. Marks do not imply continuous exposure, equal depth or common flux limits. The DES dates are from usable FITS exposure headers on measured nights. ZTF dates are public footprint metadata. TESS dates contain usable optical cadences. Las Cumbres dates come from calibrated r-prime flux measurements. ALMA marks record the start dates of historical datasets that yielded continuum measurements, some spanning multiple dates. Fermi dates have verified LAT livetime after the aperture and data-quality cuts. ROSAT start days use the nominal spacecraft clock for local events in products with usable aperture coverage. The eROSITA dates come from local DR1 photons. WISE markers are group starts from the single-exposure metadata. SPHEREx markers are dates of usable spectral-image measurements. The JWST MIRI marks show usable aperture measurements, including the post-fade observation. The VLT MUSE markers are dates of exact-position spectral extractions. The VLT ISAAC markers are dates of usable nightly J or Ks flux measurements. The VLT VIMOS markers are dates with usable calibrated optical apertures. The NTT SOFI markers are dates with usable registered near-infrared apertures. ASKAP markers use released Stokes I product footprints with unmeasured sensitivity. ATCA circles are raw file start days from nearby nominal pointings, without a target measurement. The NTT SUSI mark is a night with calibrated WB #825 aperture photometry. The VLA row uses the dated FITS headers; the 1990s NVSS mosaic has no local observing date. The 2026 lower panel includes MAXI scan days as well as public metadata for unreleased DECam images, nearby Rubin alerts and PPDB photometry at distinct coordinates, and HST products whose footprints miss the position."
 }
