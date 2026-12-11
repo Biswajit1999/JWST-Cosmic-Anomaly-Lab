@@ -23,6 +23,8 @@ Biswajit Jana is responsible for reviewing and approving the work.
 
 ## Where to start
 
+- [JADES 103607 infrared transient analysis and observing record](../reports/jwst_module_b.md)
+- [JADES 103607 technical review brief](../reports/jades103607_review_brief.md)
 - [Infrared transient search](../reports/jwst_november_candidate_search.md)
 - [Early galaxy evolution](../reports/jades_cosmic_evolution.md)
 - [Spectral line recovery](../reports/jades_evolution_line_recovery.md)

@@ -1,60 +1,22 @@
 # JWST Cosmic Anomaly Lab
 
-A provenance-first Python research platform for comparing ordinary, unusual, and
-unclassified JWST sources across independent fields. **This is an executed
-research programme in progress, not a completed physical classification.**
+**Biswajit Jana · Independent researcher**
 
-[Research record and report index](docs/research_record.md).
+Public JWST archive research by Biswajit Jana. The project studies astronomical
+transients, early galaxy evolution and unusual spectra using measured images,
+uncertainties and reproducible archive queries.
 
-## Early galaxy evolution with JWST · 25 November 2026
-
-The new JADES study compares oxygen and hydrogen emission in two GOODS
-fields when the universe was 1.1–2.3 billion years old. Among 509 galaxies
-with both lines detected in the same grating, the median ratio is about
-10% higher in the earliest bin. The uncertainty includes zero change,
-and the fraction of galaxies meeting the double-line cut varies by epoch.
-The report records the selection checks and sets out follow-up studies
-of reionization and early black-hole growth.
-[Research goals and measurements](reports/jades_cosmic_evolution.md) ·
-[Observed NIRCam cutouts and NIRSpec spectra](figures/jades_cosmic_evolution_observed.png).
-
-We followed up with forced measurements in 96 public G235M spectra.
-At the same artificial Hβ luminosity of 10⁴¹ erg s⁻¹, recovery fell
-from 36% in the lowest-redshift bin to 5% in the highest. The follow-up
-also documents and corrects contamination of the oxygen continuum window
-in the original spectrum examples.
-[Line recovery and continuum check](reports/jades_evolution_line_recovery.md).
-
-## Lyman-alpha during reionization · 25 November 2026
-
-We searched 93 public JADES G140M spectra from when the universe was
-0.54–1.04 billion years old. The pilot recovered 18 published emitters
-and found four line responses for follow-up. Tests with artificial lines
-show that the sample's sensitivity varies across redshift bins.
-[Reionization pilot](reports/jades_reionization.md) ·
-[Observed JWST cutouts and spectra](figures/jades_reionization_unmatched.png).
-
-The follow-up recovered a line consistent with Lyα in GOODS-N 58441
-using separate G140M and PRISM exposure sets. The line position agrees
-across the 2D traces, and the measured flux depends on the reduction.
-The F090W excess at 58441 comes from a foreground star's diffraction
-spike in the January 2025 SAPPHIRES imaging. Separate 2023 F090W
-exposures show a compact source at 29–34 nJy. The literature audit
-also recovered a published MMT detection at GOODS-N 38147.
-[Exposure, calibration and identification checks](reports/jades_reionization_58441.md).
-
-The expansion examined all 204 targets in the pilot's eligible JADES roster.
-All 16 additional line hits match published emitters. Four CEERS objects
-with both G140M and PRISM passed the positional and redshift checks.
-The strongest response belongs to the previously published CEERS 1027.
-[Full-sample results and observed CEERS spectra](reports/jades_reionization_full.md).
+[Research record and report index](docs/research_record.md) · [Citation](CITATION.cff).
 
 ## Infrared rise and fade near JADES 103607 · 26 November 2026
 
-A compact infrared source near **JADES 103607** brightened in five
-JWST filters in October 2026 and largely returned to its earlier
-brightness 46 days later. In F200W, the excess fell from **35.9 ± 4.3 nJy**
-to **1.3 ± 4.0 nJy** above the October 2025 baseline. The October signal
+The **JADES 103607 transient candidate** in GOODS-S is a compact infrared
+brightening measured by Biswajit Jana using public James Webb Space Telescope
+(JWST) NIRCam images. The variable component is at **RA 53.18866983°,
+Dec −27.81253940° (ICRS)**. It brightened in five filters on 9–10 October
+2026 and largely returned to its earlier brightness on 24 November. In F200W,
+the excess fell from **35.9 ± 4.3 nJy** to **1.3 ± 4.0 nJy** above the October
+2025 baseline. The October signal
 appears in individual detector exposures and in two data reductions.
 The November fade also appears on the original pixels of a different
 NIRCam module. The fitted positions of the rise and fade agree within
@@ -99,6 +61,14 @@ snapshot has no entry within 5 arcsec. Its physical cause remains open.
 [Historical VLT/MUSE spectra and line images](figures/jwst_cross_detector/module_b_001_muse_eso.png) ·
 [Rubin difference-image measurements near the JWST position](figures/jwst_cross_detector/module_b_001_rubin_ppdb.png).
 
+**Cite this analysis.** Jana, Biswajit (2026). *JWST GOODS-S transient
+search in NIRCam Module B*, including the analysis of JADES 103607.
+JWST Cosmic Anomaly Lab research report. The repository records the
+brightening on 23 November and the subsequent fade analysis on 25 November.
+[23 November analysis](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/ed23af0174380eaf165751bf9905668adc7e0e25/reports/jwst_module_b.md) ·
+[25 November analysis](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/15783221cf405f49a54638490ee1f72a712dc9cc/reports/jwst_module_b.md) ·
+[Versioned report through 11 December](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/c0284bbb6712663e137f871540e3c9729d4b17b5/reports/jwst_module_b.md).
+
 <img src="figures/jwst_cross_detector/module_b_001_november_photometry.png" width="810" alt="Observed JWST images of the October brightening and November fade near JADES 103607, with signed aperture photometry.">
 
 The separate source-catalogue search of 40 public NIRCam products recovered
@@ -110,6 +80,49 @@ native detector check that identified a saturation artefact.
 The [additional Module A search](reports/jwst_module_a_pointing1.md)
 covered 3.850 arcmin², recovered known transient 2510131 and traced a
 three-filter false positive to a diffraction spike.
+
+## Early galaxy evolution with JWST · 25 November 2026
+
+The new JADES study compares oxygen and hydrogen emission in two GOODS
+fields when the universe was 1.1–2.3 billion years old. Among 509 galaxies
+with both lines detected in the same grating, the median ratio is about
+10% higher in the earliest bin. The uncertainty includes zero change,
+and the fraction of galaxies meeting the double-line cut varies by epoch.
+The report records the selection checks and sets out follow-up studies
+of reionization and early black-hole growth.
+[Research goals and measurements](reports/jades_cosmic_evolution.md) ·
+[Observed NIRCam cutouts and NIRSpec spectra](figures/jades_cosmic_evolution_observed.png).
+
+We followed up with forced measurements in 96 public G235M spectra.
+At the same artificial Hβ luminosity of 10⁴¹ erg s⁻¹, recovery fell
+from 36% in the lowest-redshift bin to 5% in the highest. The follow-up
+also documents and corrects contamination of the oxygen continuum window
+in the original spectrum examples.
+[Line recovery and continuum check](reports/jades_evolution_line_recovery.md).
+
+## Lyman-alpha during reionization · 25 November 2026
+
+We searched 93 public JADES G140M spectra from when the universe was
+0.54–1.04 billion years old. The pilot recovered 18 published emitters
+and found four line responses for follow-up. Tests with artificial lines
+show that the sample's sensitivity varies across redshift bins.
+[Reionization pilot](reports/jades_reionization.md) ·
+[Observed JWST cutouts and spectra](figures/jades_reionization_unmatched.png).
+
+The follow-up recovered a line consistent with Lyα in GOODS-N 58441
+using separate G140M and PRISM exposure sets. The line position agrees
+across the 2D traces, and the measured flux depends on the reduction.
+The F090W excess at 58441 comes from a foreground star's diffraction
+spike in the January 2025 SAPPHIRES imaging. Separate 2023 F090W
+exposures show a compact source at 29–34 nJy. The literature audit
+also recovered a published MMT detection at GOODS-N 38147.
+[Exposure, calibration and identification checks](reports/jades_reionization_58441.md).
+
+The expansion examined all 204 targets in the pilot's eligible JADES roster.
+All 16 additional line hits match published emitters. Four CEERS objects
+with both G140M and PRISM passed the positional and redshift checks.
+The strongest response belongs to the previously published CEERS 1027.
+[Full-sample results and observed CEERS spectra](reports/jades_reionization_full.md).
 
 ## Fading transient in JWST GOODS-S · 22 November 2026
 

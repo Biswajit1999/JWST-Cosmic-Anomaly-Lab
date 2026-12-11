@@ -1,4 +1,4 @@
-# JWST GOODS-S transient search in NIRCam Module B
+# JADES 103607 infrared transient candidate in JWST GOODS-S
 
 **Biswajit Jana** · Independent research
 
