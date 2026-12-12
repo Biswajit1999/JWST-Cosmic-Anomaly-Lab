@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite Biswajit Jana for this software and cite the versioned JADES 103607 report when using its analysis. Cite the original survey and reduction papers for the data used."
+message: "Cite Biswajit Jana's versioned report when using the JADES 103607 analysis. For the software, use the repository citation metadata. Cite the original survey and reduction papers for the data used."
 title: "JWST Cosmic Anomaly Lab"
 type: software
 authors:
@@ -10,7 +10,7 @@ date-released: 2026-11-11
 repository-code: "https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab"
 url: "https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab"
 license: MIT
-abstract: "Open software for Biswajit Jana's JWST archive research on astronomical transients, early galaxy evolution, and unusual spectra. Includes reproducible measurements of the October and November 2026 infrared transient candidate near JADES 103607 in GOODS-S."
+abstract: "Open software for Biswajit Jana's JWST archive research. The JADES 103607 study measures an October 2026 near-infrared brightening followed by a November fade in JWST NIRCam images of GOODS-S at ICRS 53.18866983 -27.81253940 degrees. It includes signed photometry, uncertainties, calibrated exposure checks and a comparison with historical survey data. The project also studies early galaxy evolution, published black-hole-star candidates and exoplanet transits."
 keywords:
   - James Webb Space Telescope
   - JWST
@@ -18,16 +18,22 @@ keywords:
   - JADES 103607
   - GOODS-S
   - NIRCam
+  - infrared transient candidate
   - astronomical transients
   - time-domain astronomy
   - galaxy evolution
-references:
-  - type: report
-    title: "JADES 103607 infrared transient candidate in JWST GOODS-S"
-    authors:
-      - family-names: Jana
-        given-names: Biswajit
-    year: 2026
-    date-published: 2026-12-12
-    url: "https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/releases/tag/jades-103607-2026-12-12"
+  - GLIMPSE-17775
+  - GOODS-N 58441
+  - exoplanet transits
+preferred-citation:
+  type: report
+  title: "JADES 103607 infrared transient candidate in JWST GOODS-S"
+  authors:
+    - family-names: Jana
+      given-names: Biswajit
+  institution:
+    name: JWST Cosmic Anomaly Lab
+  year: 2026
+  date-published: 2026-12-12
+  url: "https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/releases/tag/jades-103607-2026-12-12"
 

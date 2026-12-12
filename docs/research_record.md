@@ -4,12 +4,28 @@ Biswajit Jana leads the JWST Cosmic Anomaly Lab. The reports link to
 the numerical methods, input products and figures for each analysis.
 Observation and catalogue credits belong to the teams identified there.
 
-The [target index](../README.md#target-and-catalogue-id-index) lists the
-catalogue names used in the reports. Cite the [12 December 2026 research release](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/releases/tag/jades-103607-2026-12-12)
-when using Biswajit Jana's released analysis of the JADES 103607 transient
-candidate. For later results, use the commit containing the result and its
-archive receipts. [BibTeX for the report](../CITATION.bib) ·
-[Citation metadata for the software](../CITATION.cff).
+## JADES 103607 research releases and attribution
+
+Jana, Biswajit (2026). *JADES 103607 infrared transient candidate in JWST
+GOODS-S*. JWST Cosmic Anomaly Lab, 12 December research release.
+[Public release](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/releases/tag/jades-103607-2026-12-12) ·
+[Report snapshot](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/393cda317df08143917fd286abf357c390f134c3/reports/jwst_module_b.md) ·
+[BibTeX](../CITATION.bib) · [Citation metadata](../CITATION.cff).
+
+The release documents the October–November 2026 NIRCam measurements at
+ICRS `53.18866983 -27.81253940` degrees. Earlier report versions document
+the initial brightening analysis on 23 November and the November fade
+analysis on 25 November.
+[Initial analysis](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/ed23af0174380eaf165751bf9905668adc7e0e25/reports/jwst_module_b.md) ·
+[Fade analysis](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/15783221cf405f49a54638490ee1f72a712dc9cc/reports/jwst_module_b.md).
+
+Cite Jana's release when using these measurements, figures or methods.
+For subsequent measurements, cite the commit containing the result and
+its archive receipts. Credit the relevant observing programmes and
+catalogue and reduction teams for the source data. The galaxy near the
+transient candidate was already catalogued by JADES.
+[Target index](../README.md#target-and-catalogue-id-index) ·
+[AAS professional and ethical standards](https://aas.org/policies/ethics).
 
 ## Data and measurements
 

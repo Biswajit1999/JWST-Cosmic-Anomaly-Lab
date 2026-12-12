@@ -5,6 +5,10 @@
 Updated 12 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
 and independent archives
 
+[Citable research release](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/releases/tag/jades-103607-2026-12-12) ·
+[BibTeX](../CITATION.bib) ·
+[Technical brief for independent review](jades103607_review_brief.md).
+
 ## A rise and fade at JADES 103607
 
 A compact near-infrared excess near JADES 103607 at

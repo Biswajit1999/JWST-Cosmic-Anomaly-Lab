@@ -2,7 +2,17 @@
 
 **Biswajit Jana** · Independent research · December 2026
 
-I’m seeking an independent check of a compact infrared brightening and fade in public JWST NIRCam observations of GOODS-S. The position is **RA 53.18866983°, Dec −27.81253940° (ICRS)**, about 0.05″ from the catalogued galaxy JADES 103607. The peak date, host association, and physical cause remain open. [Full analysis and archive records](jwst_module_b.md).
+I’m seeking an independent check of a compact infrared brightening and
+fade in public JWST NIRCam observations of GOODS-S. The position is
+**RA 53.18866983°, Dec −27.81253940° (ICRS)**, about 0.05″ from the
+catalogued galaxy JADES 103607. The peak date, host association, and
+physical cause remain open.
+[Full analysis and archive records](jwst_module_b.md) ·
+[Versioned research release by Biswajit Jana](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/releases/tag/jades-103607-2026-12-12).
+
+The calibrated exposures are public under
+[JWST GO 8060](https://www.stsci.edu/jwst-program-info/download/jwst/apt/8060/)
+and [JWST GO 12577](https://www.stsci.edu/jwst-program-info/download/jwst/apt/12577/).
 
 | F200W observation (UTC) | Public JWST visit | Signed flux relative to October 2025 (nJy) |
 | --- | --- | ---: |
