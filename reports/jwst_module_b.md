@@ -1473,6 +1473,51 @@ changes on the scale of the JWST event remain unresolved.
 
 ![Observed March 2016 Spitzer 3.6-micron stacks and signed differences from August 2004](../figures/jwst_cross_detector/module_b_001_spitzer_2016_ch1.png)
 
+**CFHT WIRCam, 2007 to 2013.** The CADC footprint query returned
+9,671 calibrated products for 4,844 distinct exposures. The detrended
+and sky-subtracted versions of an exposure share the same observation
+ID. The inventory includes 4,825 sky-subtracted observations in J, H,
+Ks and the narrow H₂ band. The nearest Ks nights on either side of
+the February 2011 Hubble residual were 28 September 2010 and
+4 October 2012. The public footprint query returned zero WIRCam
+products for October–November 2026. The all-sky archive control
+also returned zero time-tagged WIRCam rows in that window, so
+completeness for the 2026 visits remains unknown.
+[CADC Table Access Protocol](https://www.cadc.hia.nrc-cnrc.gc.ca/en/doc/tap/) ·
+[WIRCam survey context](https://doi.org/10.1088/0067-0049/203/2/23) ·
+[Archive queries, nights and download receipts](../results/jwst_cross_detector/module_b_001_wircam_products.json).
+
+We attempted 12 time-spaced observations on each of six selected
+nights and retrieved 35 of the 72 individual cutouts. The cutouts
+from both selected Ks nights and the second individual H night
+timed out or lost their connection. We also measured the publicly
+released WIRWolf H stack from 30 November to 2 December 2007.
+Photometry used one-arcsecond apertures and nearby apertures for
+empirical scatter. Individual WIRCam slices use the Iiwi zeropoints.
+The WIRWolf stack uses its released AB zeropoint.
+[CFHT Iiwi calibration](https://www.cfht.hawaii.edu/Instruments/Imaging/WIRCam/IiwiVersion2Doc.html) ·
+[CADC WIRWolf calibration](https://www1.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/wirwolf/docs/desc.html) ·
+[WIRCam Vega-to-AB offsets](https://www1.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/wirwolf/docs/filt.html).
+
+| Image | Usable individual slices | Signed aperture flux (µJy) | 90% recovery for Gaussian / Moffat (µJy) |
+| --- | ---: | ---: | ---: |
+| WIRWolf H, 30 November–2 December 2007 | Released stack | +1.39 ± 1.48 | 12 / 18 |
+| WIRCam H, 30 November 2007 | 36 | +3.08 ± 2.51 | Above 18 / above 18 |
+| WIRCam J, 18 September 2008 | 24 | +0.62 ± 0.55 | 4.5 / 6.0 |
+| WIRCam J, 15 December 2013 | 13 | +0.27 ± 1.07 | 12 / 18 |
+
+The 2008 J stack passed local astrometric registration using five
+nearby sources. The individual 2007 H and 2013 J stacks kept their
+header astrometry after the local registration check, which prevented
+a qualified same-band difference. Recovery tests add point sources to
+the final images and require a five-scatter signal. The quoted flux
+errors describe local background scatter. These results constrain
+bright near-infrared activity on the sampled dates. The measured
+recovery thresholds are above the tens-of-nJy October 2026 excess.
+[Photometry, per-slice calibration and recovery trials](../results/jwst_cross_detector/module_b_001_wircam_history.json).
+
+![Observed CFHT WIRCam and WIRWolf cutouts with a one-arcsecond aperture centered on the JWST position, and signed nightly photometry with error bars.](../figures/jwst_cross_detector/module_b_001_wircam_history.png)
+
 **VISTA VIDEO, November 2010 to August 2018.** ESO publishes
 568 individual pawprint images from 227 observing blocks with
 footprints covering the position in Z, Y, J, H and Ks. In H alone,

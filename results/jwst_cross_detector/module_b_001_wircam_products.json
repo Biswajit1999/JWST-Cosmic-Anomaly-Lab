@@ -1,0 +1,1001 @@
+{
+  "executed_utc": "2026-12-12T07:49:01.578690+00:00",
+  "script_sha256": "a0b5cdbdd7b24bc080e620008568a4df089c2f0bd17a93b8d6c7eaee033e8ff1",
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "position_sha256": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
+  "coverage_queries": {
+    "history": "SELECT TOP 16000 obs_id,obs_publisher_did,t_min,t_max,em_min,em_max,calib_level FROM ivoa.ObsCore WHERE obs_collection='CFHT' AND instrument_name='WIRCam' AND calib_level=2 AND t_min IS NOT NULL AND INTERSECTS(s_region,POINT('ICRS',53.18866983298658,-27.812539402767552))=1 ORDER BY t_min,obs_id",
+    "recent": "SELECT TOP 300 obs_id,obs_publisher_did,t_min,t_max,em_min,em_max,calib_level FROM ivoa.ObsCore WHERE obs_collection='CFHT' AND instrument_name='WIRCam' AND INTERSECTS(s_region,POINT('ICRS',53.18866983298658,-27.812539402767552))=1 AND t_min<61375.0 AND (t_min>=61314.0 OR t_max>=61314.0)",
+    "stacks": "SELECT TOP 50 obs_id,obs_publisher_did,t_min,t_max,em_min,em_max,calib_level FROM ivoa.ObsCore WHERE obs_collection='CFHTWIRWOLF' AND INTERSECTS(s_region,POINT('ICRS',53.18866983298658,-27.812539402767552))=1",
+    "archive_control": "SELECT TOP 3 obs_id,t_min FROM ivoa.ObsCore WHERE obs_collection='CFHT' AND instrument_name='WIRCam' AND t_min BETWEEN 61314.0 AND 61375.0 ORDER BY t_min DESC"
+  },
+  "coverage_receipts": {
+    "history": {
+      "path": "data/raw/metadata/module_b_001_wircam_products_history.vot",
+      "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+16000+obs_id%2Cobs_publisher_did%2Ct_min%2Ct_max%2Cem_min%2Cem_max%2Ccalib_level+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27CFHT%27+AND+instrument_name%3D%27WIRCam%27+AND+calib_level%3D2+AND+t_min+IS+NOT+NULL+AND+INTERSECTS%28s_region%2CPOINT%28%27ICRS%27%2C53.18866983298658%2C-27.812539402767552%29%29%3D1+ORDER+BY+t_min%2Cobs_id",
+      "sha256": "a7e874e309a213b24686690b0d6357ff58b065ba75f8db7868a6a616cf02a80c"
+    },
+    "recent": {
+      "path": "data/raw/metadata/module_b_001_wircam_products_recent.vot",
+      "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+300+obs_id%2Cobs_publisher_did%2Ct_min%2Ct_max%2Cem_min%2Cem_max%2Ccalib_level+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27CFHT%27+AND+instrument_name%3D%27WIRCam%27+AND+INTERSECTS%28s_region%2CPOINT%28%27ICRS%27%2C53.18866983298658%2C-27.812539402767552%29%29%3D1+AND+t_min%3C61375.0+AND+%28t_min%3E%3D61314.0+OR+t_max%3E%3D61314.0%29",
+      "sha256": "085902f272feecd6354d8d09b15caa07912705d6d5ee99df8e5260b533d1f3f1"
+    },
+    "stacks": {
+      "path": "data/raw/metadata/module_b_001_wircam_products_stacks.vot",
+      "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+50+obs_id%2Cobs_publisher_did%2Ct_min%2Ct_max%2Cem_min%2Cem_max%2Ccalib_level+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27CFHTWIRWOLF%27+AND+INTERSECTS%28s_region%2CPOINT%28%27ICRS%27%2C53.18866983298658%2C-27.812539402767552%29%29%3D1",
+      "sha256": "008651299f80435457bda8f2b15136786552ad9f4ec7c6dbc741a94ff5dd6a93"
+    },
+    "archive_control": {
+      "path": "data/raw/metadata/module_b_001_wircam_products_archive_control.vot",
+      "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+3+obs_id%2Ct_min+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27CFHT%27+AND+instrument_name%3D%27WIRCam%27+AND+t_min+BETWEEN+61314.0+AND+61375.0+ORDER+BY+t_min+DESC",
+      "sha256": "3b08c35daa196dd5b4955368bf48797be7f7daf596cfd79d9ce8153a5b6adf35"
+    }
+  },
+  "calibrated_product_rows": 9671,
+  "distinct_exposures": 4844,
+  "band_inventory": {
+    "J": {
+      "detrended_unique": 2072,
+      "sky_subtracted_unique": 2059,
+      "sky_subtracted_utc_nights": {
+        "2007-09-04": 23,
+        "2007-09-20": 63,
+        "2007-09-23": 4,
+        "2007-09-24": 56,
+        "2007-09-25": 42,
+        "2007-10-22": 36,
+        "2007-10-24": 37,
+        "2007-10-25": 36,
+        "2007-10-26": 38,
+        "2007-10-27": 61,
+        "2007-10-28": 34,
+        "2007-10-29": 72,
+        "2007-10-30": 48,
+        "2007-10-31": 53,
+        "2008-09-06": 18,
+        "2008-09-07": 5,
+        "2008-09-08": 16,
+        "2008-09-09": 5,
+        "2008-09-10": 19,
+        "2008-09-11": 45,
+        "2008-09-13": 69,
+        "2008-09-14": 52,
+        "2008-09-15": 63,
+        "2008-09-16": 57,
+        "2008-09-17": 90,
+        "2008-09-18": 108,
+        "2008-09-19": 108,
+        "2008-10-09": 36,
+        "2008-10-10": 9,
+        "2008-11-07": 72,
+        "2008-11-08": 6,
+        "2008-11-09": 63,
+        "2008-11-10": 24,
+        "2008-11-12": 68,
+        "2013-10-14": 10,
+        "2013-10-16": 75,
+        "2013-10-19": 76,
+        "2013-10-21": 33,
+        "2013-10-23": 4,
+        "2013-10-24": 36,
+        "2013-10-28": 83,
+        "2013-12-14": 8,
+        "2013-12-15": 142,
+        "2013-12-18": 1,
+        "2013-12-21": 55
+      }
+    },
+    "H": {
+      "detrended_unique": 95,
+      "sky_subtracted_unique": 95,
+      "sky_subtracted_utc_nights": {
+        "2007-11-30": 42,
+        "2007-12-02": 53
+      }
+    },
+    "Ks": {
+      "detrended_unique": 2333,
+      "sky_subtracted_unique": 2327,
+      "sky_subtracted_utc_nights": {
+        "2009-08-13": 24,
+        "2009-08-14": 36,
+        "2009-08-15": 36,
+        "2009-08-27": 48,
+        "2009-08-28": 60,
+        "2009-10-25": 22,
+        "2009-10-27": 29,
+        "2009-10-28": 40,
+        "2009-10-29": 36,
+        "2009-10-30": 12,
+        "2009-10-31": 25,
+        "2009-11-01": 28,
+        "2009-11-02": 60,
+        "2009-11-03": 84,
+        "2009-11-05": 16,
+        "2009-11-07": 48,
+        "2009-12-22": 32,
+        "2009-12-24": 56,
+        "2010-08-16": 48,
+        "2010-08-17": 51,
+        "2010-08-18": 48,
+        "2010-08-19": 50,
+        "2010-08-21": 27,
+        "2010-08-22": 4,
+        "2010-08-23": 12,
+        "2010-08-24": 38,
+        "2010-08-25": 55,
+        "2010-08-26": 37,
+        "2010-08-27": 14,
+        "2010-08-30": 36,
+        "2010-08-31": 61,
+        "2010-09-16": 76,
+        "2010-09-17": 30,
+        "2010-09-18": 108,
+        "2010-09-19": 92,
+        "2010-09-21": 85,
+        "2010-09-22": 90,
+        "2010-09-23": 63,
+        "2010-09-26": 91,
+        "2010-09-27": 117,
+        "2010-09-28": 39,
+        "2012-10-04": 20,
+        "2012-10-08": 12,
+        "2012-10-09": 48,
+        "2012-10-10": 28,
+        "2012-10-15": 16,
+        "2012-10-27": 12,
+        "2012-10-28": 14,
+        "2012-10-29": 40,
+        "2012-10-30": 2,
+        "2012-10-31": 36,
+        "2012-11-01": 29,
+        "2012-11-02": 50,
+        "2012-11-07": 56
+      }
+    },
+    "H2": {
+      "detrended_unique": 344,
+      "sky_subtracted_unique": 344,
+      "sky_subtracted_utc_nights": {
+        "2011-09-09": 26,
+        "2011-09-10": 24,
+        "2011-09-11": 12,
+        "2011-09-20": 24,
+        "2011-09-21": 16,
+        "2011-09-26": 36,
+        "2011-09-27": 37,
+        "2011-09-30": 38,
+        "2011-10-03": 24,
+        "2011-10-05": 12,
+        "2011-10-07": 12,
+        "2011-10-10": 59,
+        "2011-10-11": 24
+      }
+    }
+  },
+  "event_window_utc": [
+    "2026-10-01",
+    "2026-12-01"
+  ],
+  "event_footprint_rows": [],
+  "contemporary_archive_control_rows": [],
+  "stacked_release_rows": [
+    {
+      "obs_id": "GW001.053.129-27.633",
+      "obs_publisher_did": "ivo://cadc.nrc.ca/CFHTWIRWOLF?GW001.053.129-27.633/GW001.053.129-27.633.H",
+      "t_min": 54434.3068869,
+      "t_max": 54436.4339089,
+      "em_min": 1.4865e-06,
+      "em_max": 1.7755e-06,
+      "calib_level": 3
+    }
+  ],
+  "cutout_radius_deg": 0.011,
+  "selection_max_exposures_per_night": 12,
+  "selected_products": [
+    {
+      "band": "H",
+      "date": null,
+      "product": "GW001.053.129-27.633.H",
+      "artifact": "cadc:CFHTSG/GW001.053.129-27.633.H.fits",
+      "version": "CADC WIRWolf H stack",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/GW001.053.129-27.633.H.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHTSG%2FGW001.053.129-27.633.H.fits&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "9b8df36415ef5a65196588246b0b9dab6637beadd6a209936f3a10fc5ea54d28"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2008-09-18",
+      "product": "1029457p",
+      "artifact": "cadc:CFHT/1029457p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1029457p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1029457p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "7e1e48bfef7a606bfe06e1cc34f34a7eb63534e60d07b8d5cfce14682d29736d"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2008-09-18",
+      "product": "1029468p",
+      "artifact": "cadc:CFHT/1029468p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1029468p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1029468p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "ce75c5b0ee81434cc3c0c622911dd175e850581f69d351a2f490a631b40920e1"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2008-09-18",
+      "product": "1029479p",
+      "artifact": "cadc:CFHT/1029479p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1029479p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1029479p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "acd52e9560a97df04d772675dc5b8d097bfec3d724c874da3cfb13deb15d33fe"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2008-09-18",
+      "product": "1029490p",
+      "artifact": "cadc:CFHT/1029490p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1029490p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1029490p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "d558c726547e2275eaee15492bf9a800bbd71a402da0814b315095f501613c31"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2008-09-18",
+      "product": "1029501p",
+      "artifact": "cadc:CFHT/1029501p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1029501p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1029501p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "b480bd00eb2359634d49a2a30d5cde3b77f84bed3a5a828851293b7b1c5c1313"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2008-09-18",
+      "product": "1029511p",
+      "artifact": "cadc:CFHT/1029511p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1029511p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1029511p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "27e16717750e8b19136f2f9b92351b68772656cfd18f8f4b69c3632698d89e39"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2008-09-18",
+      "product": "1029522p",
+      "artifact": "cadc:CFHT/1029522p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1029522p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1029522p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "75e6333bf6a1836e72c001766b360c3521bd84f337a8947dbf444bd5a1103ab4"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2008-09-18",
+      "product": "1029532p",
+      "artifact": "cadc:CFHT/1029532p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1029532p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1029532p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "8266246cb5be8497e3df53625485d430f0bf925c57e56e30d6ccf102c47723f7"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2008-09-18",
+      "product": "1029542p",
+      "artifact": "cadc:CFHT/1029542p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1029542p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1029542p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "3771e4fb4ce389c8aeb32a7a60ab12bf5f4c983762274ce37a863eb5ecdd66bf"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2008-09-18",
+      "product": "1029552p",
+      "artifact": "cadc:CFHT/1029552p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1029552p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1029552p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "3c3b7c2478a08f1d1ade92ff3b7ac347a3e1b98823a90ad7ca70cfbd00c20644"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2008-09-18",
+      "product": "1029563p",
+      "artifact": "cadc:CFHT/1029563p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1029563p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1029563p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "b36be55335a3581cd990a855a35a999dae87a8ce61bc2535595074ea17ec6133"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2008-09-18",
+      "product": "1029573p",
+      "artifact": "cadc:CFHT/1029573p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1029573p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1029573p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "d562717dbfa83e7208419decda1991d8d30e9dfa259db0a229f6d44ddce2bb54"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2013-12-15",
+      "product": "1675145p",
+      "artifact": "cadc:CFHT/1675145p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1675145p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1675145p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "0a830b9e9d2d220e8a9e3ac9a0020a046450427536f1ae0dcf685ae864e4789f"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2013-12-15",
+      "product": "1675158p",
+      "artifact": "cadc:CFHT/1675158p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1675158p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1675158p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "b333586321b7355a22a2bb61aa37779bee1b6625db84d4b15e34d74e571d68c9"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2013-12-15",
+      "product": "1675172p",
+      "artifact": "cadc:CFHT/1675172p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1675172p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1675172p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "b1f44352db01fd810f1c2e8f587f2973bf5ed2264cdfc67300d84f10a7218ae3"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2013-12-15",
+      "product": "1675186p",
+      "artifact": "cadc:CFHT/1675186p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1675186p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1675186p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "c0b680fdeb76d9e8d0933ebceaa310d649809d684a24dc693458a8e04e67aa45"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2013-12-15",
+      "product": "1675201p",
+      "artifact": "cadc:CFHT/1675201p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1675201p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1675201p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "f4cbf44e9bd57ada76b53d50d9bdd55eaf87ab4479de96a4903347f15059cd5c"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2013-12-15",
+      "product": "1675216p",
+      "artifact": "cadc:CFHT/1675216p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1675216p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1675216p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "ac04c0ceee4b661e2c278a649682a4ec367c05927b26bc8bc137439cef81290f"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2013-12-15",
+      "product": "1675232p",
+      "artifact": "cadc:CFHT/1675232p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1675232p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1675232p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "696b59a0bd7db1579ce6dde69904e115df58d8ae4494adc389acb6ce0ed6aac2"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2013-12-15",
+      "product": "1675248p",
+      "artifact": "cadc:CFHT/1675248p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1675248p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1675248p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "66f1a4731c86b5ff91738dbf2423b7d9f1dcda1d374bb4bbff64a3e72133f78f"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2013-12-15",
+      "product": "1675262p",
+      "artifact": "cadc:CFHT/1675262p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1675262p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1675262p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "c56884a5e5d8f64478c697334ac56fba6bf0a84af890c47d5ed77e4446702b76"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2013-12-15",
+      "product": "1675278p",
+      "artifact": "cadc:CFHT/1675278p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1675278p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1675278p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "b2f5810db3f6d829b703cf489d67735e4fca68de32cbf267ee6bcb50552144c3"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2013-12-15",
+      "product": "1675294p",
+      "artifact": "cadc:CFHT/1675294p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1675294p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1675294p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "714e75dc1ecd483d9d4abdca9397122e80232dbb25dc47fc8d3e33a9a0862e98"
+      }
+    },
+    {
+      "band": "J",
+      "date": "2013-12-15",
+      "product": "1675311p",
+      "artifact": "cadc:CFHT/1675311p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/1675311p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F1675311p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "1a9490d1b60bc72301b7c1e0b083ff57478ea1526bc03c7e3976de9b8645c9ea"
+      }
+    },
+    {
+      "band": "H",
+      "date": "2007-11-30",
+      "product": "958961p",
+      "artifact": "cadc:CFHT/958961p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/958961p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F958961p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "e4b94a80b6f7c1c851e0e8cccefdd0aadd2ed71b3786a7b9e4487d75a729a1f6"
+      }
+    },
+    {
+      "band": "H",
+      "date": "2007-11-30",
+      "product": "958964p",
+      "artifact": "cadc:CFHT/958964p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/958964p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F958964p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "9bb2752289fcc60425a132082f8f5ec8ac688ddf826968c4694848fef045c580"
+      }
+    },
+    {
+      "band": "H",
+      "date": "2007-11-30",
+      "product": "958968p",
+      "artifact": "cadc:CFHT/958968p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/958968p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F958968p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "410f8e791612938979fa43b3d6907ef4f42b33c39c2059076ec62da6ac9bab10"
+      }
+    },
+    {
+      "band": "H",
+      "date": "2007-11-30",
+      "product": "958972p",
+      "artifact": "cadc:CFHT/958972p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/958972p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F958972p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "8177ae79f97df39fa4f348dee234cb939544f0f14bce46c7b089251f23d0bd34"
+      }
+    },
+    {
+      "band": "H",
+      "date": "2007-11-30",
+      "product": "958975p",
+      "artifact": "cadc:CFHT/958975p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/958975p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F958975p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "015f0daf821c37fc3ae26202fb0ae93d6fad7bacbc1c7e299cef0d2dcfa832f9"
+      }
+    },
+    {
+      "band": "H",
+      "date": "2007-11-30",
+      "product": "958979p",
+      "artifact": "cadc:CFHT/958979p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/958979p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F958979p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "513da7983aa128c9f294af0053880bdb3f60f60e661ffb151b15e23c4b4e7608"
+      }
+    },
+    {
+      "band": "H",
+      "date": "2007-11-30",
+      "product": "958984p",
+      "artifact": "cadc:CFHT/958984p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/958984p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F958984p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "2dfd6741acd62e83ddd89bf93058357e2144ed92979606fd5f379f53b58aa979"
+      }
+    },
+    {
+      "band": "H",
+      "date": "2007-11-30",
+      "product": "958988p",
+      "artifact": "cadc:CFHT/958988p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/958988p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F958988p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "19835bc30490190e4f743d43df72463e2b782c4b0875fa7bc15987e170787cc3"
+      }
+    },
+    {
+      "band": "H",
+      "date": "2007-11-30",
+      "product": "958991p",
+      "artifact": "cadc:CFHT/958991p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/958991p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F958991p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "362ad1249ebbf9c2deadeb9b8e226d171c97519106be5cc7c1cf14172c5a581e"
+      }
+    },
+    {
+      "band": "H",
+      "date": "2007-11-30",
+      "product": "958995p",
+      "artifact": "cadc:CFHT/958995p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/958995p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F958995p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "d3dff44c1d6ae096ee9d25e94b214e4a96e6a742230384eac2633a14e6fdce84"
+      }
+    },
+    {
+      "band": "H",
+      "date": "2007-11-30",
+      "product": "958999p",
+      "artifact": "cadc:CFHT/958999p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "retrieved",
+      "receipt": {
+        "path": "data/raw/cross_detector/wircam/958999p.fits",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/caom2ops/sync?ID=cadc%3ACFHT%2F958999p.fits.fz&CIRCLE=53.18866983298658+-27.812539402767552+0.011",
+        "sha256": "79bd9e84969cf3eecc0e36db9452c8ad3f02ae4f42f7d2e4fdaa6617d7cce640"
+      }
+    },
+    {
+      "band": "H",
+      "date": "2007-11-30",
+      "product": "959003p",
+      "artifact": "cadc:CFHT/959003p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "H",
+      "date": "2007-12-02",
+      "product": "959593p",
+      "artifact": "cadc:CFHT/959593p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "H",
+      "date": "2007-12-02",
+      "product": "959597p",
+      "artifact": "cadc:CFHT/959597p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "H",
+      "date": "2007-12-02",
+      "product": "959602p",
+      "artifact": "cadc:CFHT/959602p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "H",
+      "date": "2007-12-02",
+      "product": "959607p",
+      "artifact": "cadc:CFHT/959607p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "H",
+      "date": "2007-12-02",
+      "product": "959611p",
+      "artifact": "cadc:CFHT/959611p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "H",
+      "date": "2007-12-02",
+      "product": "959617p",
+      "artifact": "cadc:CFHT/959617p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "H",
+      "date": "2007-12-02",
+      "product": "959622p",
+      "artifact": "cadc:CFHT/959622p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "H",
+      "date": "2007-12-02",
+      "product": "959627p",
+      "artifact": "cadc:CFHT/959627p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "H",
+      "date": "2007-12-02",
+      "product": "959631p",
+      "artifact": "cadc:CFHT/959631p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "H",
+      "date": "2007-12-02",
+      "product": "959637p",
+      "artifact": "cadc:CFHT/959637p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "H",
+      "date": "2007-12-02",
+      "product": "959650p",
+      "artifact": "cadc:CFHT/959650p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "H",
+      "date": "2007-12-02",
+      "product": "959655p",
+      "artifact": "cadc:CFHT/959655p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ConnectionError",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2010-09-28",
+      "product": "1246148p",
+      "artifact": "cadc:CFHT/1246148p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2010-09-28",
+      "product": "1246152p",
+      "artifact": "cadc:CFHT/1246152p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ConnectTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2010-09-28",
+      "product": "1246155p",
+      "artifact": "cadc:CFHT/1246155p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2010-09-28",
+      "product": "1246159p",
+      "artifact": "cadc:CFHT/1246159p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2010-09-28",
+      "product": "1246163p",
+      "artifact": "cadc:CFHT/1246163p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2010-09-28",
+      "product": "1246167p",
+      "artifact": "cadc:CFHT/1246167p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2010-09-28",
+      "product": "1246170p",
+      "artifact": "cadc:CFHT/1246170p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2010-09-28",
+      "product": "1246174p",
+      "artifact": "cadc:CFHT/1246174p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2010-09-28",
+      "product": "1246178p",
+      "artifact": "cadc:CFHT/1246178p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2010-09-28",
+      "product": "1246182p",
+      "artifact": "cadc:CFHT/1246182p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2010-09-28",
+      "product": "1246185p",
+      "artifact": "cadc:CFHT/1246185p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2010-09-28",
+      "product": "1246189p",
+      "artifact": "cadc:CFHT/1246189p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2012-10-04",
+      "product": "1575205p",
+      "artifact": "cadc:CFHT/1575205p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2012-10-04",
+      "product": "1575206p",
+      "artifact": "cadc:CFHT/1575206p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2012-10-04",
+      "product": "1575208p",
+      "artifact": "cadc:CFHT/1575208p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2012-10-04",
+      "product": "1575210p",
+      "artifact": "cadc:CFHT/1575210p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2012-10-04",
+      "product": "1575211p",
+      "artifact": "cadc:CFHT/1575211p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2012-10-04",
+      "product": "1575213p",
+      "artifact": "cadc:CFHT/1575213p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2012-10-04",
+      "product": "1575215p",
+      "artifact": "cadc:CFHT/1575215p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2012-10-04",
+      "product": "1575218p",
+      "artifact": "cadc:CFHT/1575218p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2012-10-04",
+      "product": "1575353p",
+      "artifact": "cadc:CFHT/1575353p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2012-10-04",
+      "product": "1575355p",
+      "artifact": "cadc:CFHT/1575355p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2012-10-04",
+      "product": "1575357p",
+      "artifact": "cadc:CFHT/1575357p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    },
+    {
+      "band": "Ks",
+      "date": "2012-10-04",
+      "product": "1575359p",
+      "artifact": "cadc:CFHT/1575359p.fits.fz",
+      "version": "CFHT WIRCam Iiwi calibrated sky-subtracted exposure",
+      "status": "ReadTimeout",
+      "receipt": null
+    }
+  ]
+}
