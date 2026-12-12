@@ -2371,6 +2371,49 @@ there. The flux bound keeps the possible excess and any AGN wings.
 
 ![Observed Chandra soft and hard counts around JADES 103607 and conditional flux bounds by aperture radius](../figures/jwst_cross_detector/module_b_001_chandra_persistent.png)
 
+**Chandra source separation at the JWST position.** We fitted the
+original CDF-S pixels with separate compact components at the JWST
+position and JADES 103483, 1.56″ away. The Poisson fit includes a
+background that can vary across the target region. The baseline
+point-spread function is the mean of four nearby bright reference
+sources after local background subtraction and normalization within
+4.5″. Each reference was tested separately, along with two additional
+sources, common astrometric offsets and different background regions.
+Nine control pairs at the same separation from the catalogued AGN
+818 sample the background around that source.
+[CDF-S survey and catalogue](https://doi.org/10.3847/1538-4365/228/1/2) ·
+[Released Chandra mosaics](https://zenodo.org/records/8021940).
+
+| Band (keV) | Fitted counts at the JWST position | Fitted counts at JADES 103483 | Largest conditional profile caps across variants, JWST / JADES 103483 (counts) |
+| --- | ---: | ---: | ---: |
+| 0.5–2 | 2.9 | 0.0 | 12.4 / 7.0 |
+| 2–7 | 0.0 | 0.5 | 13.0 / 17.7 |
+| 0.5–7 | 3.5 | 0.0 | 17.9 / 13.6 |
+
+Adding a component at either position improves the Poisson deviance
+by at most 1.4 across the tested fits. The caps correspond to a
+2.706 increase in the profiled deviance and depend on the empirical
+PSFs and local background. The soft and hard bands contribute the
+same photons used in the full band. This comparison supplies no
+convincing spatially concentrated X-ray excess at either position
+over the historical Chandra coverage. The preceding aperture bounds
+retain their separate conservative treatment of background and PSF
+throughput.
+
+We also injected Poisson-sampled compact sources into the nine
+observed full-band control scenes. The analysis had to prefer the
+injected position and improve the conditional Poisson deviance by at
+least 9. At 32 expected source counts it recovered the correct
+position in 127 of 144 trials for the JWST position and 125 of 144
+for the neighbouring galaxy. The first tested level above 90% was
+48 expected counts for both positions. The profiles used for these
+injections match the fitted profiles, and repeats share the same
+observed backgrounds. The recovery fractions describe this test
+of persistent emission in the historical stack.
+[Source fits, PSF variants, matched background regions and recovery tests](../results/jwst_cross_detector/module_b_001_chandra_source_blend.json).
+
+![Observed Chandra counts, fitted-background residuals, two fixed source positions and conditional count caps by energy band.](../figures/jwst_cross_detector/module_b_001_chandra_source_blend.png)
+
 **Separate Chandra observing groups.** The Chandra Data Archive
 also provides independent 0.5–6 keV images for the 2000, 2007 and
 2010 observing groups. The aperture has coverage in every group.

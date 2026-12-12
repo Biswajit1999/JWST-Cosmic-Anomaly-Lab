@@ -1,0 +1,3096 @@
+{
+  "executed_utc": "2026-12-12T13:08:06.008162+00:00",
+  "script_sha256": "7dd15f7ed7c8cd364ef171b950674724145e8123c732d2b7a08554ae2be137fc",
+  "inputs": {
+    "module_b_001_chandra_persistent.json": "5139ce8a9c88edd190ae387accedcb678c72511872ba7fc7a16f283bd6447075",
+    "module_b_001_muse_cube.json": "24aa43839e570e53a3cc4017c64ec661d903a15f95377e25723a7f3301c3ede9"
+  },
+  "archive": {
+    "path": "data/raw/cross_detector/luo2017-cdfs-data-products03.tar.gz",
+    "url": "https://zenodo.org/records/8021940/files/luo2017-cdfs-data-products03.tar.gz?download=1",
+    "sha256": "b9dfec4162a952d1ab0730e6163f9c74a23bf4aac85cdc703abcee356268d478"
+  },
+  "target_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "neighbor_icrs_deg": [
+    53.1883107,
+    -27.8128336
+  ],
+  "agn_catalogue": {
+    "id": 818,
+    "separation_arcsec": 13.052897438950856,
+    "ra_deg": 53.185805,
+    "dec_deg": -27.809946,
+    "catalog_type": "AGN",
+    "catalog_redshift": 2.5929999351501465,
+    "catalog_supplement_nearest_arcsec": 78.68446420669312
+  },
+  "template_radius_arcsec": 4.5,
+  "results": [
+    {
+      "band": "0p5to2",
+      "energy_kev": [
+        0.5,
+        2.0
+      ],
+      "science_member": "CDFS-7Ms-0p5to2-asca-im-bin1-01.fits.gz",
+      "pixel_arcsec": 0.492000000000012,
+      "psf_references": [
+        {
+          "id": 818,
+          "raw_counts": 482,
+          "sky_per_pixel": 0.2876712328767123
+        },
+        {
+          "id": 813,
+          "raw_counts": 325,
+          "sky_per_pixel": 0.307032590051458
+        },
+        {
+          "id": 792,
+          "raw_counts": 203,
+          "sky_per_pixel": 0.3
+        },
+        {
+          "id": 796,
+          "raw_counts": 2788,
+          "sky_per_pixel": 0.2900355871886121
+        },
+        {
+          "id": 814,
+          "raw_counts": 609,
+          "sky_per_pixel": 0.30177514792899407
+        },
+        {
+          "id": 788,
+          "raw_counts": 820,
+          "sky_per_pixel": 0.31368821292775667
+        }
+      ],
+      "primary": {
+        "total_image_counts": 125,
+        "fit_pixels": 325,
+        "fitted_background_counts": 122.06257553140998,
+        "point_source_counts_in_template": [
+          2.9374201039567933,
+          0.0
+        ],
+        "two_source_deviance_improvement": 0.6648626804521882,
+        "conditional_deviance_improvement": [
+          0.664862680612373,
+          5.684341886080802e-14
+        ],
+        "conditional_profile_caps_counts": [
+          10.883563312834806,
+          5.472739787437966
+        ],
+        "template_cosine": 0.22671160493756157,
+        "profile_encircled_in_fit": [
+          1.0000000000000004,
+          0.9831463767541251
+        ]
+      },
+      "variants": [
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 125,
+          "fit_pixels": 325,
+          "fitted_background_counts": 122.06257553140998,
+          "point_source_counts_in_template": [
+            2.9374201039567933,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.6648626804521882,
+          "conditional_deviance_improvement": [
+            0.664862680612373,
+            5.684341886080802e-14
+          ],
+          "conditional_profile_caps_counts": [
+            10.883563312834806,
+            5.472739787437966
+          ],
+          "template_cosine": 0.22671160493756157,
+          "profile_encircled_in_fit": [
+            1.0000000000000004,
+            0.9831463767541251
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            -0.154,
+            0.29
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 125,
+          "fit_pixels": 325,
+          "fitted_background_counts": 120.74497653437773,
+          "point_source_counts_in_template": [
+            4.255027701641354,
+            0.0
+          ],
+          "two_source_deviance_improvement": 1.3958540293648412,
+          "conditional_deviance_improvement": [
+            1.3958540294674435,
+            6.0254023992456496e-12
+          ],
+          "conditional_profile_caps_counts": [
+            12.419965280036713,
+            5.819041580129235
+          ],
+          "template_cosine": 0.23369137603919607,
+          "profile_encircled_in_fit": [
+            0.9999999999999999,
+            0.9835296170094375
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.25,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 125,
+          "fit_pixels": 325,
+          "fitted_background_counts": 123.61700629834891,
+          "point_source_counts_in_template": [
+            1.3830215740673637,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.14749387320728147,
+          "conditional_deviance_improvement": [
+            0.1474938732104647,
+            1.3289991329656914e-10
+          ],
+          "conditional_profile_caps_counts": [
+            9.081915872197776,
+            6.775345754298305
+          ],
+          "template_cosine": 0.2241004476552662,
+          "profile_encircled_in_fit": [
+            1.0000000000000002,
+            0.9883783815360901
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            -0.25,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 125,
+          "fit_pixels": 325,
+          "fitted_background_counts": 120.81580819474414,
+          "point_source_counts_in_template": [
+            4.184191994793712,
+            0.0
+          ],
+          "two_source_deviance_improvement": 1.3317367541809517,
+          "conditional_deviance_improvement": [
+            1.3317367546409287,
+            1.1368683772161603e-11
+          ],
+          "conditional_profile_caps_counts": [
+            12.374641225195269,
+            4.882609348379209
+          ],
+          "template_cosine": 0.22422027896440458,
+          "profile_encircled_in_fit": [
+            1.0000000000000002,
+            0.9790093333661416
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.25
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 125,
+          "fit_pixels": 325,
+          "fitted_background_counts": 121.84982955687599,
+          "point_source_counts_in_template": [
+            3.1501700533349566,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.7680382825539596,
+          "conditional_deviance_improvement": [
+            0.768038282554528,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            11.126094704694552,
+            6.24102700033794
+          ],
+          "template_cosine": 0.23594526745481442,
+          "profile_encircled_in_fit": [
+            1.0000000000000002,
+            0.9853978489178591
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            -0.25
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 125,
+          "fit_pixels": 325,
+          "fitted_background_counts": 122.21244884402552,
+          "point_source_counts_in_template": [
+            2.7875509139205796,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.5225692495962448,
+          "conditional_deviance_improvement": [
+            0.5225692495963585,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            11.002026904179884,
+            4.991290377726246
+          ],
+          "template_cosine": 0.2352089270722607,
+          "profile_encircled_in_fit": [
+            1.0,
+            0.9801239637339345
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 6.5,
+          "background_spatial_plane": true,
+          "total_image_counts": 191,
+          "fit_pixels": 548,
+          "fitted_background_counts": 187.02518252597113,
+          "point_source_counts_in_template": [
+            3.974817858573122,
+            0.0
+          ],
+          "two_source_deviance_improvement": 1.2527525290129233,
+          "conditional_deviance_improvement": [
+            1.2349447146959847,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            12.060339500108816,
+            6.859280774863576
+          ],
+          "template_cosine": 0.22666956080694095,
+          "profile_encircled_in_fit": [
+            1.0000000000000004,
+            1.0000000000000002
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": false,
+          "total_image_counts": 125,
+          "fit_pixels": 325,
+          "fitted_background_counts": 122.20464118062517,
+          "point_source_counts_in_template": [
+            2.7953580317579494,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.6035696834472901,
+          "conditional_deviance_improvement": [
+            0.6035696834471764,
+            6.252776074688882e-13
+          ],
+          "conditional_profile_caps_counts": [
+            10.687561697205409,
+            6.3222751713848835
+          ],
+          "template_cosine": 0.22671160493756157,
+          "profile_encircled_in_fit": [
+            1.0000000000000004,
+            0.9831463767541251
+          ]
+        },
+        {
+          "reference_ids": [
+            818
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 125,
+          "fit_pixels": 325,
+          "fitted_background_counts": 121.90859052832612,
+          "point_source_counts_in_template": [
+            3.091408082453527,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.7340035555876057,
+          "conditional_deviance_improvement": [
+            0.7340035556622979,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            10.936798444446115,
+            5.346462714359965
+          ],
+          "template_cosine": 0.23010601584047022,
+          "profile_encircled_in_fit": [
+            0.9999999999999999,
+            0.9928764331607776
+          ]
+        },
+        {
+          "reference_ids": [
+            813
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 125,
+          "fit_pixels": 325,
+          "fitted_background_counts": 122.6670634876439,
+          "point_source_counts_in_template": [
+            2.3329365315610313,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.4380586073568793,
+          "conditional_deviance_improvement": [
+            0.4380586074501025,
+            5.115907697472721e-13
+          ],
+          "conditional_profile_caps_counts": [
+            9.922846508580266,
+            5.358985704447948
+          ],
+          "template_cosine": 0.24162895239850646,
+          "profile_encircled_in_fit": [
+            0.9999999999999998,
+            0.9860201625231675
+          ]
+        },
+        {
+          "reference_ids": [
+            792
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 125,
+          "fit_pixels": 325,
+          "fitted_background_counts": 121.57999381823264,
+          "point_source_counts_in_template": [
+            3.4200035123960095,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.8174554530272076,
+          "conditional_deviance_improvement": [
+            0.8174554530289129,
+            3.979039320256561e-13
+          ],
+          "conditional_profile_caps_counts": [
+            12.134350258410572,
+            6.9660553458863745
+          ],
+          "template_cosine": 0.19179019610750417,
+          "profile_encircled_in_fit": [
+            1.0,
+            0.9557262990389036
+          ]
+        },
+        {
+          "reference_ids": [
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 125,
+          "fit_pixels": 325,
+          "fitted_background_counts": 122.32273365636527,
+          "point_source_counts_in_template": [
+            2.677265961335439,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.6408865933079824,
+          "conditional_deviance_improvement": [
+            0.6408865933087782,
+            1.1368683772161603e-13
+          ],
+          "conditional_profile_caps_counts": [
+            9.991934015598783,
+            4.593317822784986
+          ],
+          "template_cosine": 0.20740864363909273,
+          "profile_encircled_in_fit": [
+            0.9999999999999998,
+            0.9979626122936496
+          ]
+        },
+        {
+          "reference_ids": [
+            814
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 125,
+          "fit_pixels": 325,
+          "fitted_background_counts": 121.67842424930932,
+          "point_source_counts_in_template": [
+            3.3215740803760303,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.703038546312257,
+          "conditional_deviance_improvement": [
+            0.7030385464035476,
+            5.115907697472721e-13
+          ],
+          "conditional_profile_caps_counts": [
+            11.852494809088878,
+            5.47072029049145
+          ],
+          "template_cosine": 0.313967588822488,
+          "profile_encircled_in_fit": [
+            0.9999999999999992,
+            0.9811604987581035
+          ]
+        },
+        {
+          "reference_ids": [
+            788
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 125,
+          "fit_pixels": 325,
+          "fitted_background_counts": 122.13771439585959,
+          "point_source_counts_in_template": [
+            2.862290146773981,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.6201577052811444,
+          "conditional_deviance_improvement": [
+            0.6201577053330425,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            10.667599459519828,
+            5.177083706714283
+          ],
+          "template_cosine": 0.289390756684078,
+          "profile_encircled_in_fit": [
+            0.9999999999999998,
+            0.9942386997153153
+          ]
+        }
+      ],
+      "agn_matched_radius_controls": [
+        {
+          "azimuth_offset_deg": 30,
+          "icrs_deg": [
+            53.18681994746031,
+            -27.813458916706008
+          ],
+          "total_image_counts": 106,
+          "fit_pixels": 324,
+          "fitted_background_counts": 106.00000159568539,
+          "point_source_counts_in_template": [
+            0.0,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.0,
+          "conditional_deviance_improvement": [
+            0.0,
+            1.6800640878500417e-09
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.22299084823182763,
+          "profile_encircled_in_fit": [
+            0.9999999999999994,
+            0.9839857038408806
+          ]
+        },
+        {
+          "azimuth_offset_deg": 60,
+          "icrs_deg": [
+            53.184698083550835,
+            -27.813437119907594
+          ],
+          "total_image_counts": 88,
+          "fit_pixels": 323,
+          "fitted_background_counts": 88.00000070317901,
+          "point_source_counts_in_template": [
+            0.0,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.0,
+          "conditional_deviance_improvement": [
+            8.924416761146858e-12,
+            1.460875864722766e-11
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.23370592818047772,
+          "profile_encircled_in_fit": [
+            0.9999999999999997,
+            0.9832258616754145
+          ]
+        },
+        {
+          "azimuth_offset_deg": 120,
+          "icrs_deg": [
+            53.18183332171894,
+            -27.810843635192544
+          ],
+          "total_image_counts": 96,
+          "fit_pixels": 323,
+          "fitted_background_counts": 96.00000000068943,
+          "point_source_counts_in_template": [
+            0.0,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.0,
+          "conditional_deviance_improvement": [
+            2.921751729445532e-11,
+            1.5347723092418164e-12
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.22712332802527838,
+          "profile_encircled_in_fit": [
+            1.0000000000000004,
+            0.9859495321766826
+          ]
+        },
+        {
+          "azimuth_offset_deg": 150,
+          "icrs_deg": [
+            53.18185803239392,
+            -27.808966907766756
+          ],
+          "total_image_counts": 90,
+          "fit_pixels": 323,
+          "fitted_background_counts": 86.628212822156,
+          "point_source_counts_in_template": [
+            2.0614424630542953,
+            1.3317386088883305
+          ],
+          "two_source_deviance_improvement": 0.6900087988416317,
+          "conditional_deviance_improvement": [
+            0.3663695400966276,
+            0.17100886953738836
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.21852006328406154,
+          "profile_encircled_in_fit": [
+            0.9999999999999999,
+            0.9839376754501329
+          ]
+        },
+        {
+          "azimuth_offset_deg": 180,
+          "icrs_deg": [
+            53.18294030380598,
+            -27.807352538125006
+          ],
+          "total_image_counts": 85,
+          "fit_pixels": 327,
+          "fitted_background_counts": 84.98153164231218,
+          "point_source_counts_in_template": [
+            0.018468791357933532,
+            0.0
+          ],
+          "two_source_deviance_improvement": 3.236416995378022e-05,
+          "conditional_deviance_improvement": [
+            3.236417057905783e-05,
+            5.445599526865408e-11
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.22690466784344515,
+          "profile_encircled_in_fit": [
+            1.0000000000000002,
+            0.9831247661353123
+          ]
+        },
+        {
+          "azimuth_offset_deg": 240,
+          "icrs_deg": [
+            53.186911845300834,
+            -27.806454871268386
+          ],
+          "total_image_counts": 91,
+          "fit_pixels": 323,
+          "fitted_background_counts": 86.83039587644058,
+          "point_source_counts_in_template": [
+            4.169604323964049,
+            0.0
+          ],
+          "two_source_deviance_improvement": 1.649649573133047,
+          "conditional_deviance_improvement": [
+            1.649649573133047,
+            5.115907697472721e-13
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.23130228526436283,
+          "profile_encircled_in_fit": [
+            0.9999999999999997,
+            0.9849277340568138
+          ]
+        },
+        {
+          "azimuth_offset_deg": 270,
+          "icrs_deg": [
+            53.18873702015169,
+            -27.807412084760422
+          ],
+          "total_image_counts": 98,
+          "fit_pixels": 324,
+          "fitted_background_counts": 97.99992273712112,
+          "point_source_counts_in_template": [
+            0.0,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.0,
+          "conditional_deviance_improvement": [
+            0.0,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.23452236481102662,
+          "profile_encircled_in_fit": [
+            1.0000000000000002,
+            0.9851272396269117
+          ]
+        },
+        {
+          "azimuth_offset_deg": 300,
+          "icrs_deg": [
+            53.189776612636855,
+            -27.809048251200416
+          ],
+          "total_image_counts": 99,
+          "fit_pixels": 323,
+          "fitted_background_counts": 98.99998518704483,
+          "point_source_counts_in_template": [
+            0.0,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.0,
+          "conditional_deviance_improvement": [
+            0.0,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.23884058004617684,
+          "profile_encircled_in_fit": [
+            0.9999999999999999,
+            0.9821413998113182
+          ]
+        },
+        {
+          "azimuth_offset_deg": 330,
+          "icrs_deg": [
+            53.18975203875443,
+            -27.810924980031597
+          ],
+          "total_image_counts": 100,
+          "fit_pixels": 325,
+          "fitted_background_counts": 97.80419187069643,
+          "point_source_counts_in_template": [
+            0.0,
+            2.233160832922251
+          ],
+          "two_source_deviance_improvement": 0.4604835822812561,
+          "conditional_deviance_improvement": [
+            0.0,
+            0.4604835823000144
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.23749315452927516,
+          "profile_encircled_in_fit": [
+            0.9999999999999994,
+            0.9832767599121756
+          ]
+        }
+      ],
+      "recovery": null
+    },
+    {
+      "band": "2to7",
+      "energy_kev": [
+        2.0,
+        7.0
+      ],
+      "science_member": "CDFS-7Ms-2to7-asca-im-bin1-01.fits.gz",
+      "pixel_arcsec": 0.492000000000012,
+      "psf_references": [
+        {
+          "id": 818,
+          "raw_counts": 492,
+          "sky_per_pixel": 0.7722602739726028
+        },
+        {
+          "id": 813,
+          "raw_counts": 345,
+          "sky_per_pixel": 0.7221269296740995
+        },
+        {
+          "id": 792,
+          "raw_counts": 672,
+          "sky_per_pixel": 0.798
+        },
+        {
+          "id": 796,
+          "raw_counts": 1558,
+          "sky_per_pixel": 0.7224199288256228
+        },
+        {
+          "id": 814,
+          "raw_counts": 1085,
+          "sky_per_pixel": 0.727810650887574
+        },
+        {
+          "id": 788,
+          "raw_counts": 641,
+          "sky_per_pixel": 0.7585551330798479
+        }
+      ],
+      "primary": {
+        "total_image_counts": 271,
+        "fit_pixels": 325,
+        "fitted_background_counts": 270.5100192730803,
+        "point_source_counts_in_template": [
+          0.0,
+          0.5035948651864858
+        ],
+        "two_source_deviance_improvement": 0.007966556765495625,
+        "conditional_deviance_improvement": [
+          0.0,
+          0.007966556860310448
+        ],
+        "conditional_profile_caps_counts": [
+          10.131336886164583,
+          11.326134121854748
+        ],
+        "template_cosine": 0.26233271624506493,
+        "profile_encircled_in_fit": [
+          0.9999999999999997,
+          0.9728949226964874
+        ]
+      },
+      "variants": [
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 271,
+          "fit_pixels": 325,
+          "fitted_background_counts": 270.5100192730803,
+          "point_source_counts_in_template": [
+            0.0,
+            0.5035948651864858
+          ],
+          "two_source_deviance_improvement": 0.007966556765495625,
+          "conditional_deviance_improvement": [
+            0.0,
+            0.007966556860310448
+          ],
+          "conditional_profile_caps_counts": [
+            10.131336886164583,
+            11.326134121854748
+          ],
+          "template_cosine": 0.26233271624506493,
+          "profile_encircled_in_fit": [
+            0.9999999999999997,
+            0.9728949226964874
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            -0.154,
+            0.29
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 271,
+          "fit_pixels": 325,
+          "fitted_background_counts": 270.47520964375633,
+          "point_source_counts_in_template": [
+            0.5248766599809723,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.007696838390643279,
+          "conditional_deviance_improvement": [
+            0.0076968383917801475,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            11.883134365634628,
+            8.454283207935253
+          ],
+          "template_cosine": 0.2702426111196242,
+          "profile_encircled_in_fit": [
+            1.0000000000000007,
+            0.972594475122761
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.25,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 271,
+          "fit_pixels": 325,
+          "fitted_background_counts": 268.4646207365896,
+          "point_source_counts_in_template": [
+            0.0,
+            2.5895198370598704
+          ],
+          "two_source_deviance_improvement": 0.21377617299060603,
+          "conditional_deviance_improvement": [
+            0.0,
+            0.21377617299231133
+          ],
+          "conditional_profile_caps_counts": [
+            8.966337070820387,
+            13.555598257569166
+          ],
+          "template_cosine": 0.2610338965518526,
+          "profile_encircled_in_fit": [
+            0.9999999999999999,
+            0.9790924295420278
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            -0.25,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 271,
+          "fit_pixels": 325,
+          "fitted_background_counts": 270.92131088403056,
+          "point_source_counts_in_template": [
+            0.07869027352279652,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.00021519670622183185,
+          "conditional_deviance_improvement": [
+            0.00021519670633551868,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            10.498674942338232,
+            9.070863336334853
+          ],
+          "template_cosine": 0.261136298510147,
+          "profile_encircled_in_fit": [
+            1.0000000000000007,
+            0.9665062311988946
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.25
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 271,
+          "fit_pixels": 325,
+          "fitted_background_counts": 270.6489089723207,
+          "point_source_counts_in_template": [
+            0.3510892148932169,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.0033709834046931064,
+          "conditional_deviance_improvement": [
+            0.0033709834046931064,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            11.771644743815525,
+            10.89441438036065
+          ],
+          "template_cosine": 0.27102908467186687,
+          "profile_encircled_in_fit": [
+            0.9999999999999993,
+            0.9751742550976761
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            -0.25
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 271,
+          "fit_pixels": 325,
+          "fitted_background_counts": 269.23760772957314,
+          "point_source_counts_in_template": [
+            1.7623921046755666,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.09118573671810282,
+          "conditional_deviance_improvement": [
+            0.09045891243056303,
+            6.400568963726982e-11
+          ],
+          "conditional_profile_caps_counts": [
+            13.013293099330049,
+            10.282301136441456
+          ],
+          "template_cosine": 0.27037212425869434,
+          "profile_encircled_in_fit": [
+            1.0000000000000002,
+            0.9663666912261353
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 6.5,
+          "background_spatial_plane": true,
+          "total_image_counts": 442,
+          "fit_pixels": 548,
+          "fitted_background_counts": 439.3760894929641,
+          "point_source_counts_in_template": [
+            0.0,
+            2.6239057488493964
+          ],
+          "two_source_deviance_improvement": 0.22779649385824996,
+          "conditional_deviance_improvement": [
+            0.0,
+            0.22340318830333672
+          ],
+          "conditional_profile_caps_counts": [
+            10.502222772553598,
+            13.555434630260491
+          ],
+          "template_cosine": 0.2622165589765266,
+          "profile_encircled_in_fit": [
+            0.9999999999999997,
+            0.9999999999999999
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": false,
+          "total_image_counts": 271,
+          "fit_pixels": 325,
+          "fitted_background_counts": 269.3049492447537,
+          "point_source_counts_in_template": [
+            0.0,
+            1.742279774604517
+          ],
+          "two_source_deviance_improvement": 0.09798181254518568,
+          "conditional_deviance_improvement": [
+            0.0,
+            0.09798181254518568
+          ],
+          "conditional_profile_caps_counts": [
+            9.778046352096831,
+            12.646841869036558
+          ],
+          "template_cosine": 0.26233271624506493,
+          "profile_encircled_in_fit": [
+            0.9999999999999997,
+            0.9728949226964874
+          ]
+        },
+        {
+          "reference_ids": [
+            818
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 271,
+          "fit_pixels": 325,
+          "fitted_background_counts": 271.0000144936859,
+          "point_source_counts_in_template": [
+            0.0,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.0,
+          "conditional_deviance_improvement": [
+            0.0,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            9.720981962321417,
+            10.618075938904887
+          ],
+          "template_cosine": 0.27104937870309587,
+          "profile_encircled_in_fit": [
+            0.9999999999999998,
+            0.9783383579867331
+          ]
+        },
+        {
+          "reference_ids": [
+            813
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 271,
+          "fit_pixels": 325,
+          "fitted_background_counts": 267.5933228565739,
+          "point_source_counts_in_template": [
+            0.0,
+            3.645447933000775
+          ],
+          "two_source_deviance_improvement": 0.2653944029145805,
+          "conditional_deviance_improvement": [
+            0.0,
+            0.2653944029328841
+          ],
+          "conditional_profile_caps_counts": [
+            9.589949735059182,
+            17.690581779937332
+          ],
+          "template_cosine": 0.25095434120093724,
+          "profile_encircled_in_fit": [
+            0.9999999999999997,
+            0.934501282630708
+          ]
+        },
+        {
+          "reference_ids": [
+            792
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 271,
+          "fit_pixels": 325,
+          "fitted_background_counts": 270.2430830721979,
+          "point_source_counts_in_template": [
+            0.0,
+            0.7680543990610768
+          ],
+          "two_source_deviance_improvement": 0.022189643979231732,
+          "conditional_deviance_improvement": [
+            4.720277502201498e-10,
+            0.022189643979231732
+          ],
+          "conditional_profile_caps_counts": [
+            9.394648334915574,
+            10.683371075089738
+          ],
+          "template_cosine": 0.22820724447110657,
+          "profile_encircled_in_fit": [
+            1.0,
+            0.9854621316602309
+          ]
+        },
+        {
+          "reference_ids": [
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 271,
+          "fit_pixels": 325,
+          "fitted_background_counts": 270.44189026500726,
+          "point_source_counts_in_template": [
+            0.5581084405028391,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.011332903330639965,
+          "conditional_deviance_improvement": [
+            0.011332903330639965,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            10.562553060661894,
+            8.217134345333733
+          ],
+          "template_cosine": 0.264474980702782,
+          "profile_encircled_in_fit": [
+            0.9999999999999996,
+            0.9932779185082792
+          ]
+        },
+        {
+          "reference_ids": [
+            814
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 271,
+          "fit_pixels": 325,
+          "fitted_background_counts": 270.24191610231503,
+          "point_source_counts_in_template": [
+            0.7580844503465279,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.017008826304618196,
+          "conditional_deviance_improvement": [
+            0.017008826304618196,
+            1.1368683772161603e-13
+          ],
+          "conditional_profile_caps_counts": [
+            11.789328587478384,
+            9.170662234359591
+          ],
+          "template_cosine": 0.29163892343574016,
+          "profile_encircled_in_fit": [
+            1.0000000000000002,
+            0.9826891567605414
+          ]
+        },
+        {
+          "reference_ids": [
+            788
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 271,
+          "fit_pixels": 325,
+          "fitted_background_counts": 269.6936005285726,
+          "point_source_counts_in_template": [
+            0.3594063258080576,
+            0.9625165719075423
+          ],
+          "two_source_deviance_improvement": 0.043294630422565206,
+          "conditional_deviance_improvement": [
+            0.003540104620014972,
+            0.02954668500990465
+          ],
+          "conditional_profile_caps_counts": [
+            11.578822682814039,
+            11.404759925755611
+          ],
+          "template_cosine": 0.29446046861828323,
+          "profile_encircled_in_fit": [
+            1.0000000000000004,
+            0.9838763252750523
+          ]
+        }
+      ],
+      "agn_matched_radius_controls": [
+        {
+          "azimuth_offset_deg": 30,
+          "icrs_deg": [
+            53.18681994746031,
+            -27.813458916706008
+          ],
+          "total_image_counts": 270,
+          "fit_pixels": 324,
+          "fitted_background_counts": 263.6608746657387,
+          "point_source_counts_in_template": [
+            0.0,
+            6.516534191166817
+          ],
+          "two_source_deviance_improvement": 1.3529893865741087,
+          "conditional_deviance_improvement": [
+            0.0,
+            1.352989386629929
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.2590259283206115,
+          "profile_encircled_in_fit": [
+            1.0000000000000009,
+            0.9727859035463086
+          ]
+        },
+        {
+          "azimuth_offset_deg": 60,
+          "icrs_deg": [
+            53.184698083550835,
+            -27.813437119907594
+          ],
+          "total_image_counts": 227,
+          "fit_pixels": 323,
+          "fitted_background_counts": 205.09434128584542,
+          "point_source_counts_in_template": [
+            5.933900098345122,
+            16.44651833623702
+          ],
+          "two_source_deviance_improvement": 10.16598155739166,
+          "conditional_deviance_improvement": [
+            1.1408882005001715,
+            7.110119887010001
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.2687515362236478,
+          "profile_encircled_in_fit": [
+            0.9999999999999998,
+            0.9711336692076447
+          ]
+        },
+        {
+          "azimuth_offset_deg": 120,
+          "icrs_deg": [
+            53.18183332171894,
+            -27.810843635192544
+          ],
+          "total_image_counts": 231,
+          "fit_pixels": 323,
+          "fitted_background_counts": 230.99999777112566,
+          "point_source_counts_in_template": [
+            0.0,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.0,
+          "conditional_deviance_improvement": [
+            2.729620973696001e-10,
+            8.391225492232479e-10
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.2639832042516911,
+          "profile_encircled_in_fit": [
+            1.0,
+            0.9738916414809721
+          ]
+        },
+        {
+          "azimuth_offset_deg": 150,
+          "icrs_deg": [
+            53.18185803239392,
+            -27.808966907766756
+          ],
+          "total_image_counts": 243,
+          "fit_pixels": 323,
+          "fitted_background_counts": 232.23397855370922,
+          "point_source_counts_in_template": [
+            0.0,
+            11.061388180268285
+          ],
+          "two_source_deviance_improvement": 4.071105426180225,
+          "conditional_deviance_improvement": [
+            0.0,
+            4.071105426180225
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.25500054379286485,
+          "profile_encircled_in_fit": [
+            0.9999999999999996,
+            0.9732978307207935
+          ]
+        },
+        {
+          "azimuth_offset_deg": 180,
+          "icrs_deg": [
+            53.18294030380598,
+            -27.807352538125006
+          ],
+          "total_image_counts": 232,
+          "fit_pixels": 327,
+          "fitted_background_counts": 231.99998714164067,
+          "point_source_counts_in_template": [
+            0.0,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.0,
+          "conditional_deviance_improvement": [
+            0.0,
+            1.3517365005100146e-10
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.2627082480861319,
+          "profile_encircled_in_fit": [
+            0.9999999999999999,
+            0.9708701050515938
+          ]
+        },
+        {
+          "azimuth_offset_deg": 240,
+          "icrs_deg": [
+            53.186911845300834,
+            -27.806454871268386
+          ],
+          "total_image_counts": 232,
+          "fit_pixels": 323,
+          "fitted_background_counts": 217.36610110178128,
+          "point_source_counts_in_template": [
+            5.399127809429316,
+            9.487345733096664
+          ],
+          "two_source_deviance_improvement": 4.061063237295343,
+          "conditional_deviance_improvement": [
+            0.8025364133942503,
+            2.234321882221707
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.2680930595051186,
+          "profile_encircled_in_fit": [
+            0.9999999999999991,
+            0.9733574561163971
+          ]
+        },
+        {
+          "azimuth_offset_deg": 270,
+          "icrs_deg": [
+            53.18873702015169,
+            -27.807412084760422
+          ],
+          "total_image_counts": 242,
+          "fit_pixels": 324,
+          "fitted_background_counts": 240.2321115227586,
+          "point_source_counts_in_template": [
+            1.767891686527631,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.12628277368082763,
+          "conditional_deviance_improvement": [
+            0.12628277368082763,
+            2.2737367544323206e-13
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.27058583560242205,
+          "profile_encircled_in_fit": [
+            1.0000000000000004,
+            0.9736717330283013
+          ]
+        },
+        {
+          "azimuth_offset_deg": 300,
+          "icrs_deg": [
+            53.189776612636855,
+            -27.809048251200416
+          ],
+          "total_image_counts": 238,
+          "fit_pixels": 323,
+          "fitted_background_counts": 234.69151683337236,
+          "point_source_counts_in_template": [
+            3.3084829318149946,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.35938411606775844,
+          "conditional_deviance_improvement": [
+            0.3593841160691227,
+            1.0390976967755705e-10
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.27355336280656306,
+          "profile_encircled_in_fit": [
+            1.0000000000000004,
+            0.9685841122860971
+          ]
+        },
+        {
+          "azimuth_offset_deg": 330,
+          "icrs_deg": [
+            53.18975203875443,
+            -27.810924980031597
+          ],
+          "total_image_counts": 254,
+          "fit_pixels": 325,
+          "fitted_background_counts": 249.76005893893756,
+          "point_source_counts_in_template": [
+            0.0,
+            4.3625935136509515
+          ],
+          "two_source_deviance_improvement": 0.5311099025258272,
+          "conditional_deviance_improvement": [
+            0.0,
+            0.5311099027600221
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.2724774235627485,
+          "profile_encircled_in_fit": [
+            1.0000000000000002,
+            0.9718816436703962
+          ]
+        }
+      ],
+      "recovery": null
+    },
+    {
+      "band": "0p5to7",
+      "energy_kev": [
+        0.5,
+        7.0
+      ],
+      "science_member": "CDFS-7Ms-0p5to7-asca-im-bin1-01.fits.gz",
+      "pixel_arcsec": 0.492000000000012,
+      "psf_references": [
+        {
+          "id": 818,
+          "raw_counts": 974,
+          "sky_per_pixel": 1.0599315068493151
+        },
+        {
+          "id": 813,
+          "raw_counts": 670,
+          "sky_per_pixel": 1.0291595197255574
+        },
+        {
+          "id": 792,
+          "raw_counts": 875,
+          "sky_per_pixel": 1.098
+        },
+        {
+          "id": 796,
+          "raw_counts": 4346,
+          "sky_per_pixel": 1.0124555160142348
+        },
+        {
+          "id": 814,
+          "raw_counts": 1694,
+          "sky_per_pixel": 1.029585798816568
+        },
+        {
+          "id": 788,
+          "raw_counts": 1461,
+          "sky_per_pixel": 1.0722433460076046
+        }
+      ],
+      "primary": {
+        "total_image_counts": 396,
+        "fit_pixels": 325,
+        "fitted_background_counts": 392.52844450573946,
+        "point_source_counts_in_template": [
+          3.471558019327317,
+          0.0
+        ],
+        "two_source_deviance_improvement": 0.30800900485382954,
+        "conditional_deviance_improvement": [
+          0.30800900485360216,
+          0.0
+        ],
+        "conditional_profile_caps_counts": [
+          15.526034962056325,
+          9.584449518928714
+        ],
+        "template_cosine": 0.23480207244531884,
+        "profile_encircled_in_fit": [
+          1.0000000000000004,
+          0.9867295140822231
+        ]
+      },
+      "variants": [
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 396,
+          "fit_pixels": 325,
+          "fitted_background_counts": 392.52844450573946,
+          "point_source_counts_in_template": [
+            3.471558019327317,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.30800900485382954,
+          "conditional_deviance_improvement": [
+            0.30800900485360216,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            15.526034962056325,
+            9.584449518928714
+          ],
+          "template_cosine": 0.23480207244531884,
+          "profile_encircled_in_fit": [
+            1.0000000000000004,
+            0.9867295140822231
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            -0.154,
+            0.29
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 396,
+          "fit_pixels": 325,
+          "fitted_background_counts": 390.5019187301468,
+          "point_source_counts_in_template": [
+            5.498050629579626,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.7494961297713871,
+          "conditional_deviance_improvement": [
+            0.7494961297712734,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            17.948828479389856,
+            7.576879016294957
+          ],
+          "template_cosine": 0.24200078144201487,
+          "profile_encircled_in_fit": [
+            0.9999999999999998,
+            0.9862354290807241
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.25,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 396,
+          "fit_pixels": 325,
+          "fitted_background_counts": 393.89337638713494,
+          "point_source_counts_in_template": [
+            0.25804491116721423,
+            1.866892056637819
+          ],
+          "two_source_deviance_improvement": 0.10030868370313328,
+          "conditional_deviance_improvement": [
+            0.0016128059087350266,
+            0.08740232760612798
+          ],
+          "conditional_profile_caps_counts": [
+            12.305063859706827,
+            13.564065590330818
+          ],
+          "template_cosine": 0.2332140067040644,
+          "profile_encircled_in_fit": [
+            0.9999999999999999,
+            0.9901563561738074
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            -0.25,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 396,
+          "fit_pixels": 325,
+          "fitted_background_counts": 391.1131651440103,
+          "point_source_counts_in_template": [
+            4.88683129763476,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.6518177011689659,
+          "conditional_deviance_improvement": [
+            0.6518177011733997,
+            1.1368683772161603e-13
+          ],
+          "conditional_profile_caps_counts": [
+            16.888035170959206,
+            7.3671032880125615
+          ],
+          "template_cosine": 0.2333009187676092,
+          "profile_encircled_in_fit": [
+            0.9999999999999999,
+            0.9827428562088097
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.25
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 396,
+          "fit_pixels": 325,
+          "fitted_background_counts": 391.46382994984845,
+          "point_source_counts_in_template": [
+            4.536170475523873,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.4976253264201205,
+          "conditional_deviance_improvement": [
+            0.4976253264198931,
+            5.297806637827307e-11
+          ],
+          "conditional_profile_caps_counts": [
+            17.00779343828757,
+            9.678878290068775
+          ],
+          "template_cosine": 0.24319637569363284,
+          "profile_encircled_in_fit": [
+            0.9999999999999997,
+            0.987985253603037
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            -0.25
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 396,
+          "fit_pixels": 325,
+          "fitted_background_counts": 390.89839346416056,
+          "point_source_counts_in_template": [
+            5.101597424047819,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.6157474159407457,
+          "conditional_deviance_improvement": [
+            0.615747415940632,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            17.654208864554203,
+            8.593771729033074
+          ],
+          "template_cosine": 0.24250890813152357,
+          "profile_encircled_in_fit": [
+            1.0,
+            0.982921597493926
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 6.5,
+          "background_spatial_plane": true,
+          "total_image_counts": 633,
+          "fit_pixels": 548,
+          "fitted_background_counts": 626.9983693883858,
+          "point_source_counts_in_template": [
+            4.918870567456526,
+            1.0827604491967606
+          ],
+          "two_source_deviance_improvement": 0.7589309077563939,
+          "conditional_deviance_improvement": [
+            0.5995492206832296,
+            0.032125882595664734
+          ],
+          "conditional_profile_caps_counts": [
+            17.213148418443627,
+            12.63184570319758
+          ],
+          "template_cosine": 0.23477954476086196,
+          "profile_encircled_in_fit": [
+            1.0000000000000004,
+            1.0000000000000004
+          ]
+        },
+        {
+          "reference_ids": [
+            818,
+            813,
+            792,
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": false,
+          "total_image_counts": 396,
+          "fit_pixels": 325,
+          "fitted_background_counts": 392.5796978216796,
+          "point_source_counts_in_template": [
+            3.296873954759461,
+            0.12509515995363973
+          ],
+          "two_source_deviance_improvement": 0.28521706674087,
+          "conditional_deviance_improvement": [
+            0.2643352509594479,
+            0.00042455200855329167
+          ],
+          "conditional_profile_caps_counts": [
+            15.328851596212381,
+            11.574199016319366
+          ],
+          "template_cosine": 0.23480207244531884,
+          "profile_encircled_in_fit": [
+            1.0000000000000004,
+            0.9867295140822231
+          ]
+        },
+        {
+          "reference_ids": [
+            818
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 396,
+          "fit_pixels": 325,
+          "fitted_background_counts": 392.4801908792359,
+          "point_source_counts_in_template": [
+            3.519810161486514,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.2928882041551333,
+          "conditional_deviance_improvement": [
+            0.2928882041551333,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            15.958426556375953,
+            8.832822035030825
+          ],
+          "template_cosine": 0.2517900564509102,
+          "profile_encircled_in_fit": [
+            0.9999999999999998,
+            0.9930344331829272
+          ]
+        },
+        {
+          "reference_ids": [
+            813
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 396,
+          "fit_pixels": 325,
+          "fitted_background_counts": 391.7814277001144,
+          "point_source_counts_in_template": [
+            4.218565857615025,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.4354691352966711,
+          "conditional_deviance_improvement": [
+            0.4350310618322055,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            16.647051484554115,
+            11.12847454070065
+          ],
+          "template_cosine": 0.23259475155523654,
+          "profile_encircled_in_fit": [
+            1.0000000000000002,
+            0.9733988051083613
+          ]
+        },
+        {
+          "reference_ids": [
+            792
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 396,
+          "fit_pixels": 325,
+          "fitted_background_counts": 392.9595547649463,
+          "point_source_counts_in_template": [
+            3.0405002448402225,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.26013434830940696,
+          "conditional_deviance_improvement": [
+            0.2601343483092933,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            14.599088165858737,
+            10.520344880726972
+          ],
+          "template_cosine": 0.21598018759499807,
+          "profile_encircled_in_fit": [
+            0.9999999999999997,
+            0.9828185982337043
+          ]
+        },
+        {
+          "reference_ids": [
+            796
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 396,
+          "fit_pixels": 325,
+          "fitted_background_counts": 392.9855837319947,
+          "point_source_counts_in_template": [
+            3.014424261732486,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.24928176076127784,
+          "conditional_deviance_improvement": [
+            0.24928176076127784,
+            1.4779288903810084e-12
+          ],
+          "conditional_profile_caps_counts": [
+            14.563359351424584,
+            8.176804700899815
+          ],
+          "template_cosine": 0.22655559788108146,
+          "profile_encircled_in_fit": [
+            1.0000000000000002,
+            0.9976662198038977
+          ]
+        },
+        {
+          "reference_ids": [
+            814
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 396,
+          "fit_pixels": 325,
+          "fitted_background_counts": 391.3270088411201,
+          "point_source_counts_in_template": [
+            4.672956808553997,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.46464294277711815,
+          "conditional_deviance_improvement": [
+            0.46464294277711815,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            17.820646392805216,
+            8.544151660876063
+          ],
+          "template_cosine": 0.2999909248637678,
+          "profile_encircled_in_fit": [
+            1.0000000000000007,
+            0.9866087895301253
+          ]
+        },
+        {
+          "reference_ids": [
+            788
+          ],
+          "offset_east_north_arcsec": [
+            0.0,
+            0.0
+          ],
+          "radius_arcsec": 5.0,
+          "background_spatial_plane": true,
+          "total_image_counts": 396,
+          "fit_pixels": 325,
+          "fitted_background_counts": 391.3854857640675,
+          "point_source_counts_in_template": [
+            4.614514755698833,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.5121409011039759,
+          "conditional_deviance_improvement": [
+            0.5113980696880844,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [
+            17.04861834572039,
+            10.497919443815439
+          ],
+          "template_cosine": 0.29029280538704827,
+          "profile_encircled_in_fit": [
+            1.0000000000000004,
+            0.9936647450836421
+          ]
+        }
+      ],
+      "agn_matched_radius_controls": [
+        {
+          "azimuth_offset_deg": 30,
+          "icrs_deg": [
+            53.18681994746031,
+            -27.813458916706008
+          ],
+          "total_image_counts": 376,
+          "fit_pixels": 324,
+          "fitted_background_counts": 374.8763418401115,
+          "point_source_counts_in_template": [
+            0.0,
+            1.1389457642259009
+          ],
+          "two_source_deviance_improvement": 0.04503047155856166,
+          "conditional_deviance_improvement": [
+            0.0,
+            0.0450304716151777
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.23125260063885067,
+          "profile_encircled_in_fit": [
+            0.9999999999999999,
+            0.9864547300483247
+          ]
+        },
+        {
+          "azimuth_offset_deg": 60,
+          "icrs_deg": [
+            53.184698083550835,
+            -27.813437119907594
+          ],
+          "total_image_counts": 315,
+          "fit_pixels": 323,
+          "fitted_background_counts": 296.838334805169,
+          "point_source_counts_in_template": [
+            4.5217425667377595,
+            13.838122675651674
+          ],
+          "two_source_deviance_improvement": 6.74032324537734,
+          "conditional_deviance_improvement": [
+            0.6055352773115601,
+            5.122881300342556
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.24105869798962526,
+          "profile_encircled_in_fit": [
+            0.9999999999999997,
+            0.9856772741972676
+          ]
+        },
+        {
+          "azimuth_offset_deg": 120,
+          "icrs_deg": [
+            53.18183332171894,
+            -27.810843635192544
+          ],
+          "total_image_counts": 327,
+          "fit_pixels": 323,
+          "fitted_background_counts": 327.0000029419704,
+          "point_source_counts_in_template": [
+            0.0,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.0,
+          "conditional_deviance_improvement": [
+            0.0,
+            2.0474999473663047e-10
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.23571260149201942,
+          "profile_encircled_in_fit": [
+            1.0000000000000007,
+            0.9870002732018169
+          ]
+        },
+        {
+          "azimuth_offset_deg": 150,
+          "icrs_deg": [
+            53.18185803239392,
+            -27.808966907766756
+          ],
+          "total_image_counts": 333,
+          "fit_pixels": 323,
+          "fitted_background_counts": 320.82123140482383,
+          "point_source_counts_in_template": [
+            0.0,
+            12.34365380596888
+          ],
+          "two_source_deviance_improvement": 4.424178958122866,
+          "conditional_deviance_improvement": [
+            0.0,
+            4.4145888341172395
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.22735232688670193,
+          "profile_encircled_in_fit": [
+            0.9999999999999999,
+            0.9866444330917911
+          ]
+        },
+        {
+          "azimuth_offset_deg": 180,
+          "icrs_deg": [
+            53.18294030380598,
+            -27.807352538125006
+          ],
+          "total_image_counts": 317,
+          "fit_pixels": 327,
+          "fitted_background_counts": 316.9999919547106,
+          "point_source_counts_in_template": [
+            0.0,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.0,
+          "conditional_deviance_improvement": [
+            0.0,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.23510382877056457,
+          "profile_encircled_in_fit": [
+            1.0000000000000002,
+            0.9856987768947836
+          ]
+        },
+        {
+          "azimuth_offset_deg": 240,
+          "icrs_deg": [
+            53.186911845300834,
+            -27.806454871268386
+          ],
+          "total_image_counts": 323,
+          "fit_pixels": 323,
+          "fitted_background_counts": 308.0815999919919,
+          "point_source_counts_in_template": [
+            9.297223898037215,
+            5.697611764272036
+          ],
+          "two_source_deviance_improvement": 3.919940728955339,
+          "conditional_deviance_improvement": [
+            2.2539142449003293,
+            0.7721619878665251
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.23985693262326377,
+          "profile_encircled_in_fit": [
+            0.9999999999999996,
+            0.9865857384524334
+          ]
+        },
+        {
+          "azimuth_offset_deg": 270,
+          "icrs_deg": [
+            53.18873702015169,
+            -27.807412084760422
+          ],
+          "total_image_counts": 340,
+          "fit_pixels": 324,
+          "fitted_background_counts": 339.99995552141183,
+          "point_source_counts_in_template": [
+            0.0,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.0,
+          "conditional_deviance_improvement": [
+            0.0,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.24250249864852338,
+          "profile_encircled_in_fit": [
+            1.0000000000000002,
+            0.9868864758055093
+          ]
+        },
+        {
+          "azimuth_offset_deg": 300,
+          "icrs_deg": [
+            53.189776612636855,
+            -27.809048251200416
+          ],
+          "total_image_counts": 337,
+          "fit_pixels": 323,
+          "fitted_background_counts": 335.3243812313726,
+          "point_source_counts_in_template": [
+            1.6756128020583811,
+            0.0
+          ],
+          "two_source_deviance_improvement": 0.08087133283436287,
+          "conditional_deviance_improvement": [
+            0.08087133283459025,
+            0.0
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.2458244867883186,
+          "profile_encircled_in_fit": [
+            1.0,
+            0.9846853667952247
+          ]
+        },
+        {
+          "azimuth_offset_deg": 330,
+          "icrs_deg": [
+            53.18975203875443,
+            -27.810924980031597
+          ],
+          "total_image_counts": 354,
+          "fit_pixels": 325,
+          "fitted_background_counts": 347.64773201179867,
+          "point_source_counts_in_template": [
+            0.0,
+            6.440866620709082
+          ],
+          "two_source_deviance_improvement": 1.0664340163159522,
+          "conditional_deviance_improvement": [
+            6.934897101018578e-11,
+            1.0664340163150428
+          ],
+          "conditional_profile_caps_counts": [],
+          "template_cosine": 0.24477408467591352,
+          "profile_encircled_in_fit": [
+            0.9999999999999996,
+            0.9862440937842456
+          ]
+        }
+      ],
+      "recovery": {
+        "deviance_threshold": 9.0,
+        "simulated_injections": [
+          {
+            "injected_position": "jwst",
+            "expected_counts_within_psf_template": 0,
+            "correct_position": 0,
+            "other_position": 0,
+            "trials": 144,
+            "per_site": [
+              {
+                "azimuth_offset_deg": 30,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 60,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 120,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 150,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 180,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 240,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 270,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 300,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 330,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              }
+            ]
+          },
+          {
+            "injected_position": "jwst",
+            "expected_counts_within_psf_template": 8,
+            "correct_position": 5,
+            "other_position": 0,
+            "trials": 144,
+            "per_site": [
+              {
+                "azimuth_offset_deg": 30,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 60,
+                "correct_position": 1,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 120,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 150,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 180,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 240,
+                "correct_position": 4,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 270,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 300,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 330,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              }
+            ]
+          },
+          {
+            "injected_position": "jwst",
+            "expected_counts_within_psf_template": 16,
+            "correct_position": 33,
+            "other_position": 0,
+            "trials": 144,
+            "per_site": [
+              {
+                "azimuth_offset_deg": 30,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 60,
+                "correct_position": 7,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 120,
+                "correct_position": 1,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 150,
+                "correct_position": 4,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 180,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 240,
+                "correct_position": 14,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 270,
+                "correct_position": 4,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 300,
+                "correct_position": 3,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 330,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              }
+            ]
+          },
+          {
+            "injected_position": "jwst",
+            "expected_counts_within_psf_template": 24,
+            "correct_position": 83,
+            "other_position": 0,
+            "trials": 144,
+            "per_site": [
+              {
+                "azimuth_offset_deg": 30,
+                "correct_position": 1,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 60,
+                "correct_position": 15,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 120,
+                "correct_position": 7,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 150,
+                "correct_position": 10,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 180,
+                "correct_position": 9,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 240,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 270,
+                "correct_position": 8,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 300,
+                "correct_position": 11,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 330,
+                "correct_position": 6,
+                "other_position": 0,
+                "trials": 16
+              }
+            ]
+          },
+          {
+            "injected_position": "jwst",
+            "expected_counts_within_psf_template": 32,
+            "correct_position": 127,
+            "other_position": 0,
+            "trials": 144,
+            "per_site": [
+              {
+                "azimuth_offset_deg": 30,
+                "correct_position": 11,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 60,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 120,
+                "correct_position": 14,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 150,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 180,
+                "correct_position": 13,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 240,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 270,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 300,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 330,
+                "correct_position": 9,
+                "other_position": 0,
+                "trials": 16
+              }
+            ]
+          },
+          {
+            "injected_position": "jwst",
+            "expected_counts_within_psf_template": 48,
+            "correct_position": 142,
+            "other_position": 0,
+            "trials": 144,
+            "per_site": [
+              {
+                "azimuth_offset_deg": 30,
+                "correct_position": 15,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 60,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 120,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 150,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 180,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 240,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 270,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 300,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 330,
+                "correct_position": 15,
+                "other_position": 0,
+                "trials": 16
+              }
+            ]
+          },
+          {
+            "injected_position": "nearby_galaxy",
+            "expected_counts_within_psf_template": 0,
+            "correct_position": 0,
+            "other_position": 0,
+            "trials": 144,
+            "per_site": [
+              {
+                "azimuth_offset_deg": 30,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 60,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 120,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 150,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 180,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 240,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 270,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 300,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 330,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              }
+            ]
+          },
+          {
+            "injected_position": "nearby_galaxy",
+            "expected_counts_within_psf_template": 8,
+            "correct_position": 25,
+            "other_position": 0,
+            "trials": 144,
+            "per_site": [
+              {
+                "azimuth_offset_deg": 30,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 60,
+                "correct_position": 12,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 120,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 150,
+                "correct_position": 11,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 180,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 240,
+                "correct_position": 1,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 270,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 300,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 330,
+                "correct_position": 1,
+                "other_position": 0,
+                "trials": 16
+              }
+            ]
+          },
+          {
+            "injected_position": "nearby_galaxy",
+            "expected_counts_within_psf_template": 16,
+            "correct_position": 57,
+            "other_position": 0,
+            "trials": 144,
+            "per_site": [
+              {
+                "azimuth_offset_deg": 30,
+                "correct_position": 3,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 60,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 120,
+                "correct_position": 1,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 150,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 180,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 240,
+                "correct_position": 10,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 270,
+                "correct_position": 1,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 300,
+                "correct_position": 0,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 330,
+                "correct_position": 10,
+                "other_position": 0,
+                "trials": 16
+              }
+            ]
+          },
+          {
+            "injected_position": "nearby_galaxy",
+            "expected_counts_within_psf_template": 24,
+            "correct_position": 100,
+            "other_position": 0,
+            "trials": 144,
+            "per_site": [
+              {
+                "azimuth_offset_deg": 30,
+                "correct_position": 11,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 60,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 120,
+                "correct_position": 5,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 150,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 180,
+                "correct_position": 7,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 240,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 270,
+                "correct_position": 3,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 300,
+                "correct_position": 10,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 330,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              }
+            ]
+          },
+          {
+            "injected_position": "nearby_galaxy",
+            "expected_counts_within_psf_template": 32,
+            "correct_position": 125,
+            "other_position": 0,
+            "trials": 144,
+            "per_site": [
+              {
+                "azimuth_offset_deg": 30,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 60,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 120,
+                "correct_position": 13,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 150,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 180,
+                "correct_position": 13,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 240,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 270,
+                "correct_position": 7,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 300,
+                "correct_position": 12,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 330,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              }
+            ]
+          },
+          {
+            "injected_position": "nearby_galaxy",
+            "expected_counts_within_psf_template": 48,
+            "correct_position": 143,
+            "other_position": 0,
+            "trials": 144,
+            "per_site": [
+              {
+                "azimuth_offset_deg": 30,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 60,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 120,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 150,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 180,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 240,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 270,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 300,
+                "correct_position": 15,
+                "other_position": 0,
+                "trials": 16
+              },
+              {
+                "azimuth_offset_deg": 330,
+                "correct_position": 16,
+                "other_position": 0,
+                "trials": 16
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "figure": {
+    "path": "figures/jwst_cross_detector/module_b_001_chandra_source_blend.png",
+    "sha256": "7284c5a3ee0cf4923346a6dd39933b10229e997ba4b9fe989d95da2f91bc72fb"
+  },
+  "scope": "Two fixed positions on deep historical mosaics. PSFs are empirical proxies from nearby catalogue sources. Caps use delta Poisson deviance 2.706 conditional on the proxy and background model. The full band reuses soft and hard photons. Azimuth controls share image pixels and are diagnostic rather than independent trials."
+}

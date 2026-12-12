@@ -35,6 +35,7 @@ commands:
   - python scripts/measure_jades_103607_hst_recovery.py
   - python scripts/check_jades_103607_chandra_spitzer_history.py
   - python scripts/measure_jades_103607_chandra_persistent.py
+  - python scripts/measure_jades_103607_chandra_source_blend.py
   - python scripts/measure_jades_103607_acs_history.py
   - python scripts/audit_jades_103607_hst_scene.py
   - python scripts/check_jades_103607_legacy_spectra.py
@@ -146,6 +147,7 @@ inputs:
   short_detectors: [NRCB1, NRCB2, NRCB3, NRCB4]
   long_detector: NRCBLONG
 limitations:
+  - The Chandra two-position fits use empirical nearby-source PSFs on the historical 7 Ms mosaics. The soft and hard bands share their photons with the full band. Conditional count caps depend on the background and PSF choices, and the controls at matched AGN separation share image pixels.
   - The native WFC3/IR comparison uses two F125W and two F160W exposures on each of 18 January and 6 March 2011. The flagged-pixel mask, limited dithers and common smoothing affect the small-aperture response. The exact February ACS residual time has no coverage in these eight infrared frames.
   - The original FourStar Hs and Ks mosaics combine multiple observations. Their reference epochs do not establish the exposure windows at the target. Aperture scatter and point-spread function fits use the released astrometry. The nearby ZFOURGE CDFS 14409 position is separated by less than either seeing FWHM, and the point-source fits cannot establish the contribution of extended host light. Recovery of a 35.9 nJy source is zero in the 48 sampled control positions for both bands and profiles.
   - The Hubble morphology fit reconstructs ten cached CANDELS F160W epoch sections and uses their smoothed shape as a FourStar Hs template with a free amplitude and sky plane. Different source colours and assumed seeing limit the subtraction. The fit variants and split Hubble stacks all use the same FourStar pixels and cannot establish variability.
@@ -328,6 +330,9 @@ outputs:
   - figures/jwst_cross_detector/module_b_001_omegacam_history.png
   - figures/jwst_cross_detector/module_b_001_omegacam_history.pdf
   - results/jwst_cross_detector/module_b_001_chandra_full_history.json
+  - results/jwst_cross_detector/module_b_001_chandra_source_blend.json
+  - figures/jwst_cross_detector/module_b_001_chandra_source_blend.png
+  - figures/jwst_cross_detector/module_b_001_chandra_source_blend.pdf
   - results/jwst_cross_detector/module_b_001_decam_2026_coverage.json
   - results/jwst_cross_detector/module_b_001_optical_nir_20261211.json
   - results/jwst_cross_detector/module_b_001_rubin_2026_alerts.json

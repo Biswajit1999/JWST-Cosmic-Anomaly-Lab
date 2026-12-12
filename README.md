@@ -105,6 +105,7 @@ observing, catalogue and reduction teams for their data.
 [Observed VLA radio images from six archival products](figures/jwst_cross_detector/module_b_001_vla_radio_history.png) ·
 [Observed ROSAT and eROSITA X-ray counts](figures/jwst_cross_detector/module_b_001_xray_surveys.png) ·
 [Observed Chandra counts and historical X-ray flux bounds](figures/jwst_cross_detector/module_b_001_chandra_persistent.png) ·
+[Observed Chandra pixels and separate X-ray fits at the JWST position and JADES 103483](figures/jwst_cross_detector/module_b_001_chandra_source_blend.png) ·
 [MAXI X-ray scans during the 2026 JWST visits](figures/jwst_cross_detector/module_b_001_maxi_2026.png) ·
 [Observed Swift BAT detector counts and coverage during the October 2026 JWST visit](figures/jwst_cross_detector/module_b_001_swift_bat_coverage.png) ·
 [Observed historical CFHT WIRCam images and signed near-infrared photometry](figures/jwst_cross_detector/module_b_001_wircam_history.png) ·
