@@ -1522,6 +1522,53 @@ recovery thresholds are above the tens-of-nJy October 2026 excess.
 
 ![Observed CFHT WIRCam and WIRWolf cutouts with a one-arcsecond aperture centered on the JWST position, and signed nightly photometry with error bars.](../figures/jwst_cross_detector/module_b_001_wircam_history.png)
 
+**Magellan/FourStar ZFOURGE historical near-infrared mosaics.** We
+measured the original v0.9.4 CDFS Hs and Ks mosaics and verified that
+their paired weight maps share the same sky grids. The FITS reference
+epochs are 2011.87494 and 2011.92396. The headers list 623 and 263
+combined inputs and a March 2012 processing date. These coadds average
+multiple observations. The start and end times of the exposures
+contributing at this position remain undetermined.
+[ZFOURGE data release](https://feniks.tamu.edu/data/) ·
+[Straatman et al. 2016](https://doi.org/10.3847/0004-637X/830/1/51).
+
+We used 10 Hs and 9 Ks isolated catalogue stars to place the original
+mosaic pixels on the published flux scale. The robust scatter among
+stellar scale estimates is 2.0% and 4.8%, respectively. Flux errors
+below are the robust scatter of 554 local apertures at similar weight.
+At the fixed JWST position, the Hs signal is 3.4 times that scatter.
+Enlarging the aperture to 0.60″ gives +226 ± 84 nJy in Hs and
++198 ± 122 nJy in Ks.
+
+| FourStar band | JWST-position flux within 0.45″ (nJy) | First tested flux reaching 90% recovery, Gaussian / Moffat (nJy) |
+| --- | ---: | ---: |
+| Hs | +193 ± 57 | 500 / 700 |
+| Ks | +132 ± 83 | 700 / 900 |
+
+ZFOURGE CDFS 14409 lies 0.384″ from the JWST excess after converting
+its catalogue coordinates from FK5 J2000 to ICRS. That separation is
+smaller than either mosaic's seeing FWHM. A fit with two fixed
+point-spread functions gives +217 ± 71 nJy (Gaussian) or
++335 ± 108 nJy (Moffat) at the JWST position in Hs and amplitudes
+consistent with zero at the catalogue position. In Ks the same fit gives
++27 ± 64 nJy (Gaussian) or +21 ± 97 nJy (Moffat) at the JWST position.
+These fits reuse the mosaic pixels. They leave the source association
+open because the fit assumes point-like light profiles at positions on
+the released FITS astrometric grid.
+
+This is evidence for faint historical Hs light near the candidate.
+The coadds alone leave steady host light, blending and variability
+unresolved. For both bands and both profile shapes, the archive
+recovered zero of 48 control injections at 35.9 nJy, the measured JWST
+F200W excess used here as a sensitivity benchmark. The passbands and
+epochs differ. The FourStar coadds supply a historical baseline, with
+sensitivity to substantially brighter emission than the October 2026
+excess. The individual CFHT nights around the February 2011 optical
+residual still lack usable cutouts.
+[Signed measurements, source fits, injection results and archive receipts](../results/jwst_cross_detector/module_b_001_zfourge_history.json).
+
+![Observed FourStar Hs and Ks mosaics at JADES 103607, signed fluxes with uncertainties and point-source recovery curves.](../figures/jwst_cross_detector/module_b_001_zfourge_history.png)
+
 **VISTA VIDEO, November 2010 to August 2018.** ESO publishes
 568 individual pawprint images from 227 observing blocks with
 footprints covering the position in Z, Y, J, H and Ks. In H alone,

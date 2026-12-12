@@ -1,7 +1,7 @@
 experiment: goods-s-nircam-module-b-epoch-search
 status: executed
 date: 2026-11-23
-last_execution: 2026-12-11
+last_execution: 2026-12-12
 prior_snapshot: 2c83389
 commands:
   - python scripts/search_jwst_module_b.py
@@ -66,6 +66,8 @@ commands:
   - python scripts/measure_jades_103607_video_h.py
   - python scripts/download_jades_103607_wircam.py
   - python scripts/measure_jades_103607_wircam.py
+  - python scripts/download_jades_103607_zfourge.py
+  - python scripts/measure_jades_103607_zfourge.py
   - python scripts/check_jades_103607_jan2011_hst.py
   - python scripts/measure_jades_103607_jan2011_hst.py
   - python scripts/check_jades_103607_hst_2011_native.py
@@ -142,6 +144,7 @@ inputs:
   short_detectors: [NRCB1, NRCB2, NRCB3, NRCB4]
   long_detector: NRCBLONG
 limitations:
+  - The original FourStar Hs and Ks mosaics combine multiple observations. Their reference epochs do not establish the exposure windows at the target. Aperture scatter and point-spread function fits use the released astrometry. The nearby ZFOURGE CDFS 14409 position is separated by less than either seeing FWHM, and the point-source fits cannot establish the contribution of extended host light. Recovery of a 35.9 nJy source is zero in the 48 sampled control positions for both bands and profiles.
   - The WIRCam photometry uses a bounded sample of six historical nights and the released 2007 WIRWolf H stack. Download errors leave both selected Ks nights and the second individual H night unmeasured. Two measured nightly stacks use header astrometry. Point-source recovery is evaluated on the final images.
   - The Swift BAT geometry check uses approximate planning contours. HEASoft 6.37.1 imaging excludes histograms containing South Atlantic Anomaly samples. The two remaining snapshots have fewer enabled detectors than the standard survey threshold. Signed 16–49 keV count rates use a fixed position and local control scatter. No energy flux is inferred, and the 143-second fit reuses part of the 443-second snapshot.
   - The Fermi LAT bounds use a 1-degree aperture in the 1–100 GeV band and assign all accepted counts to the target. Flux conversion uses a constant source with a stated photon index during each selected window, plus azimuth-averaged effective areas and PSF containment. Energy dispersion and systematic response uncertainties are omitted.
@@ -296,6 +299,9 @@ outputs:
   - results/jwst_cross_detector/module_b_001_wircam_history.json
   - figures/jwst_cross_detector/module_b_001_wircam_history.png
   - figures/jwst_cross_detector/module_b_001_wircam_history.pdf
+  - results/jwst_cross_detector/module_b_001_zfourge_history.json
+  - figures/jwst_cross_detector/module_b_001_zfourge_history.png
+  - figures/jwst_cross_detector/module_b_001_zfourge_history.pdf
   - figures/jwst_cross_detector/module_b_001_video_h_history.png
   - figures/jwst_cross_detector/module_b_001_video_h_history.pdf
   - results/jwst_cross_detector/module_b_001_jan2011_hst_coverage.json
