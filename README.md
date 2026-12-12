@@ -94,6 +94,7 @@ observing, catalogue and reduction teams for their data.
 [Observed Spitzer 3.6-micron images from March 2016](figures/jwst_cross_detector/module_b_001_spitzer_2016_ch1.png) ·
 [Observed VISTA H-band images and nightly differences](figures/jwst_cross_detector/module_b_001_video_h_history.png) ·
 [Hubble exposure split around the 2011 VISTA residual](figures/jwst_cross_detector/module_b_001_jan2011_hst_optical_splits.png) ·
+[Observed January and March 2011 Hubble infrared frames and flux differences](figures/jwst_cross_detector/module_b_001_hst_native_ir_2011.png) ·
 [Native Hubble pixels and detector flags for the February 2011 residual](figures/jwst_cross_detector/module_b_001_hst_20110206_native.png) ·
 [Observed VST-ATLAS and KiDS images and optical photometry](figures/jwst_cross_detector/module_b_001_omegacam_history.png) ·
 [Observed TESS field images and optical light curves](figures/jwst_cross_detector/module_b_001_tess_history.png) ·

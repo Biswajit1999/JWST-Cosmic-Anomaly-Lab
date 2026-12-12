@@ -1,0 +1,775 @@
+{
+  "executed_utc": "2026-12-12T13:01:00.712835+00:00",
+  "script_sha256": "4bcc24190690b71a3768d35a6b8d3f22af63a5a31de529c88690e5f77ce9a16e",
+  "target_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "coverage_input_sha256": "07dd159f87d212f82328ec03a82c44d2905c6569cbc37dbff95f78f9031ff889",
+  "pam": {
+    "path": "data/raw/instrument/ir_wfc3_map.fits",
+    "url": "https://www.stsci.edu/files/live/sites/www/files/home/hst/instrumentation/wfc3/data-analysis/pixel-area-maps/_documents/ir_wfc3_map.fits",
+    "sha256": "6661d199912dbf0ceccae094ec3b647529e16cee2749337f3a440ed71d928163"
+  },
+  "band_results": [
+    {
+      "band": "F125W",
+      "exposures": [
+        {
+          "exposure_id": "ibeuj8ikq",
+          "filter": "F125W",
+          "utc_start": "2011-01-18T03:53:30.154",
+          "utc_end": "2011-01-18T04:01:53.099",
+          "exptime_s": 502.933838,
+          "native_target_xy": [
+            288.2525831177206,
+            110.50175386970122
+          ],
+          "native_pixel_scale_arcsec": 0.1281878875239358,
+          "calibration_njy_per_electron_second": 117.20795989755287,
+          "pam_at_target": 0.9628884792327881,
+          "central_dq_values": {
+            "0": 25
+          },
+          "archive": {
+            "path": "data/raw/hst_native_ir/ibeuj8ikq_flt.fits",
+            "url": "https://stpubdata.s3.amazonaws.com/hst/public/ibeu/ibeuj8ikq/ibeuj8ikq_flt.fits",
+            "sha256": "70805f3afb3801d0927a6cce1ebf17301dc86c4e37445881e25e36741858cf43"
+          },
+          "east_north_shift_arcsec": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "exposure_id": "ibeuj8ioq",
+          "filter": "F125W",
+          "utc_start": "2011-01-18T04:02:55.146",
+          "utc_end": "2011-01-18T04:11:18.090",
+          "exptime_s": 502.933838,
+          "native_target_xy": [
+            294.86311582500184,
+            110.95462773282969
+          ],
+          "native_pixel_scale_arcsec": 0.12818647736932579,
+          "calibration_njy_per_electron_second": 117.20795989755287,
+          "pam_at_target": 0.9628898501396179,
+          "central_dq_values": {
+            "0": 25
+          },
+          "archive": {
+            "path": "data/raw/hst_native_ir/ibeuj8ioq_flt.fits",
+            "url": "https://stpubdata.s3.amazonaws.com/hst/public/ibeu/ibeuj8ioq/ibeuj8ioq_flt.fits",
+            "sha256": "9a0ed860a6c388a50bef4e480a6a3d5c7587fe25b1aa7ba53c06a2542e7f3c22"
+          },
+          "east_north_shift_arcsec": [
+            0.0,
+            -0.0325
+          ],
+          "registration_rms_njy_per_pixel": 1.4781771112333164
+        },
+        {
+          "exposure_id": "ibeuhbypq",
+          "filter": "F125W",
+          "utc_start": "2011-03-06T05:12:46.306",
+          "utc_end": "2011-03-06T05:21:09.218",
+          "exptime_s": 502.933838,
+          "native_target_xy": [
+            524.0941195743206,
+            180.0575845568417
+          ],
+          "native_pixel_scale_arcsec": 0.12818938191144996,
+          "calibration_njy_per_electron_second": 117.2193590006603,
+          "pam_at_target": 0.9684805274009705,
+          "central_dq_values": {
+            "0": 25
+          },
+          "archive": {
+            "path": "data/raw/hst_native_ir/ibeuhbypq_flt.fits",
+            "url": "https://stpubdata.s3.amazonaws.com/hst/public/ibeu/ibeuhbypq/ibeuhbypq_flt.fits",
+            "sha256": "6e4b5e773137ad55da315ffdd737d2d8c5f1aac89fef4b54db6d6a45fd489cf9"
+          },
+          "east_north_shift_arcsec": [
+            0.0,
+            0.0325
+          ],
+          "registration_rms_njy_per_pixel": 1.6343444500432978
+        },
+        {
+          "exposure_id": "ibeuhbytq",
+          "filter": "F125W",
+          "utc_start": "2011-03-06T05:22:11.298",
+          "utc_end": "2011-03-06T05:30:34.242",
+          "exptime_s": 502.933838,
+          "native_target_xy": [
+            530.6531482238461,
+            180.5488630365234
+          ],
+          "native_pixel_scale_arcsec": 0.12818829681832908,
+          "calibration_njy_per_electron_second": 117.2193590006603,
+          "pam_at_target": 0.9685590267181396,
+          "central_dq_values": {
+            "0": 25
+          },
+          "archive": {
+            "path": "data/raw/hst_native_ir/ibeuhbytq_flt.fits",
+            "url": "https://stpubdata.s3.amazonaws.com/hst/public/ibeu/ibeuhbytq/ibeuhbytq_flt.fits",
+            "sha256": "b2e10731f36f2467dc47edc1033e2bc02b157d69087969dd8217c8bbc61df494"
+          },
+          "east_north_shift_arcsec": [
+            0.0,
+            0.0325
+          ],
+          "registration_rms_njy_per_pixel": 1.5996469346551938
+        }
+      ],
+      "difference_march_minus_january": {
+        "signed_njy": -11.842708391931252,
+        "original_njy": -10.35015533205305,
+        "error_njy": 25.798921451977296,
+        "controls": 129,
+        "center_njy": 1.4925530598782004,
+        "nominal_depth_5sigma_njy": 128.9946072598865,
+        "nominal_upper_5sigma_njy": 128.9946072598865,
+        "control_points_njy": [
+          8.38172730711661,
+          9.65989839800767,
+          -43.0463219059388,
+          1.5086368207968952,
+          -8.382069450211922,
+          4.662610490798498,
+          9.75679922058732,
+          -29.923193019384193,
+          -22.058339734040317,
+          -27.60854765537758,
+          42.469116689920725,
+          null,
+          -14.422857786277037,
+          34.83672923492058,
+          4.6653832293595325,
+          -47.363909852634556,
+          29.474294756430474,
+          15.482420498361936,
+          13.488521559085687,
+          11.511194189961005,
+          -16.38916137938667,
+          -23.973740987430148,
+          52.248179252816286,
+          -9.117603842539818,
+          -10.318042640701531,
+          57.42200250067855,
+          16.38459210609382,
+          27.208589907289728,
+          -5.761010029139788,
+          16.346824608756613,
+          48.45628663254192,
+          -21.35196529717001,
+          12.818387242921968,
+          30.720591027212627,
+          14.232291804322884,
+          -25.083513892135763,
+          -7.368240773883284,
+          9.798019487671652,
+          15.82284981745563,
+          91.81395816133436,
+          -23.211935135038402,
+          5.61229731497437,
+          -38.054629789018456,
+          34.0672703744106,
+          -17.772488630010887,
+          13.495952805709093,
+          -8.093362941875698,
+          14.251256106977902,
+          17.916837123769824,
+          48.312973834504035,
+          23.227675295226412,
+          26.12785280732883,
+          -13.568275004502034,
+          -13.226472898881305,
+          -15.153846914150288,
+          12.398781749191402,
+          1.843017659419247,
+          -20.556004031605745,
+          18.172225153910343,
+          -36.423279056574565,
+          -31.675149026288622,
+          -10.024743854603766,
+          -13.997142919469525,
+          61.25111277058326,
+          -14.961944186092335,
+          -42.21630778369193,
+          26.123776591732778,
+          -34.753017359228025,
+          -8.952996923745832,
+          28.21459604970667,
+          7.843411868063827,
+          21.242814736383806,
+          null,
+          -29.186396910075874,
+          38.64692668080217,
+          -20.2803865333454,
+          -37.62023640437725,
+          -2.483860722910192,
+          -15.908581063942991,
+          -6.559037823093392,
+          3.4623564364346153,
+          27.2452872462178,
+          37.51763095953413,
+          87.24259046562247,
+          -39.08548113525917,
+          3.617801512997115,
+          -15.881711350058541,
+          15.940936333201533,
+          9.272513659810311,
+          25.68910011513008,
+          -5.123435786428819,
+          29.085014923899,
+          -3.638140748499058,
+          45.60686851514038,
+          12.816991988965448,
+          9.46409878000009,
+          1.4925530598782004,
+          -45.143156468258184,
+          -9.033551288880108,
+          -28.802093220551342,
+          -12.329832852174855,
+          12.737531598978219,
+          null,
+          -38.59249389311418,
+          -5.404573395745128,
+          -29.007709900751905,
+          null,
+          -47.14634653209268,
+          -21.848455392879906,
+          -8.811689521876652,
+          22.728827826012854,
+          -13.558877379304377,
+          8.325677310217309,
+          -15.819950943935247,
+          40.75159682682278,
+          -21.630403417355307,
+          -9.658399451946067,
+          null,
+          null,
+          20.314772436047427,
+          40.673443852801796,
+          -71.74594491317609,
+          -5.887852922549083,
+          22.394964634859804,
+          -4.121944576967676,
+          21.28132757970074,
+          -20.653914244197736,
+          -13.79309001372549,
+          null,
+          null,
+          null,
+          11.595663988589795,
+          -14.809266659516226,
+          -36.43395235042822,
+          -6.18180281929339,
+          55.56054752044378,
+          null,
+          null,
+          22.003259925535495,
+          -54.73224490927869
+        ]
+      },
+      "recovery": {
+        "0.22": [
+          {
+            "njy": 0,
+            "recovered": 0,
+            "positions": 129
+          },
+          {
+            "njy": 30,
+            "recovered": 0,
+            "positions": 129
+          },
+          {
+            "njy": 60,
+            "recovered": 2,
+            "positions": 129
+          },
+          {
+            "njy": 90,
+            "recovered": 10,
+            "positions": 129
+          },
+          {
+            "njy": 120,
+            "recovered": 49,
+            "positions": 129
+          },
+          {
+            "njy": 160,
+            "recovered": 111,
+            "positions": 129
+          },
+          {
+            "njy": 200,
+            "recovered": 128,
+            "positions": 129
+          },
+          {
+            "njy": 250,
+            "recovered": 129,
+            "positions": 129
+          },
+          {
+            "njy": 350,
+            "recovered": 129,
+            "positions": 129
+          },
+          {
+            "njy": 500,
+            "recovered": 129,
+            "positions": 129
+          }
+        ],
+        "0.28": [
+          {
+            "njy": 0,
+            "recovered": 0,
+            "positions": 129
+          },
+          {
+            "njy": 30,
+            "recovered": 0,
+            "positions": 129
+          },
+          {
+            "njy": 60,
+            "recovered": 2,
+            "positions": 129
+          },
+          {
+            "njy": 90,
+            "recovered": 9,
+            "positions": 129
+          },
+          {
+            "njy": 120,
+            "recovered": 39,
+            "positions": 129
+          },
+          {
+            "njy": 160,
+            "recovered": 108,
+            "positions": 129
+          },
+          {
+            "njy": 200,
+            "recovered": 128,
+            "positions": 129
+          },
+          {
+            "njy": 250,
+            "recovered": 129,
+            "positions": 129
+          },
+          {
+            "njy": 350,
+            "recovered": 129,
+            "positions": 129
+          },
+          {
+            "njy": 500,
+            "recovered": 129,
+            "positions": 129
+          }
+        ]
+      },
+      "target_stack_fluxes_njy": [
+        57.51440744852921,
+        52.91137220443623
+      ],
+      "same_day_difference_njy": [
+        5.117736983766331,
+        54.30437494442429
+      ]
+    },
+    {
+      "band": "F160W",
+      "exposures": [
+        {
+          "exposure_id": "ibeuj8ihq",
+          "filter": "F160W",
+          "utc_start": "2011-01-18T03:42:25.131",
+          "utc_end": "2011-01-18T03:52:28.075",
+          "exptime_s": 602.934143,
+          "native_target_xy": [
+            290.4434303322677,
+            105.95007191181112
+          ],
+          "native_pixel_scale_arcsec": 0.12819203652458094,
+          "calibration_njy_per_electron_second": 152.76336295088726,
+          "pam_at_target": 0.9624723196029663,
+          "central_dq_values": {
+            "0": 25
+          },
+          "archive": {
+            "path": "data/raw/hst_native_ir/ibeuj8ihq_flt.fits",
+            "url": "https://stpubdata.s3.amazonaws.com/hst/public/ibeu/ibeuj8ihq/ibeuj8ihq_flt.fits",
+            "sha256": "1bbd0b776be8c83e22945f6ba7484e9d6aa44122f14b0abe1059864a463a0dea"
+          },
+          "east_north_shift_arcsec": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "exposure_id": "ibeuj8isq",
+          "filter": "F160W",
+          "utc_start": "2011-01-18T05:14:14.154",
+          "utc_end": "2011-01-18T05:22:37.098",
+          "exptime_s": 502.933838,
+          "native_target_xy": [
+            296.9661619112178,
+            106.45158653609221
+          ],
+          "native_pixel_scale_arcsec": 0.12819238181288745,
+          "calibration_njy_per_electron_second": 152.76338658839694,
+          "pam_at_target": 0.9624736905097961,
+          "central_dq_values": {
+            "0": 25
+          },
+          "archive": {
+            "path": "data/raw/hst_native_ir/ibeuj8isq_flt.fits",
+            "url": "https://stpubdata.s3.amazonaws.com/hst/public/ibeu/ibeuj8isq/ibeuj8isq_flt.fits",
+            "sha256": "f9764b4b922d0d974d89f43e248fe40d37fb6d600eb4284fb9139b25e9332539"
+          },
+          "east_north_shift_arcsec": [
+            0.0,
+            0.0325
+          ],
+          "registration_rms_njy_per_pixel": 1.7621468913998393
+        },
+        {
+          "exposure_id": "ibeuhbylq",
+          "filter": "F160W",
+          "utc_start": "2011-03-06T05:01:41.282",
+          "utc_end": "2011-03-06T05:11:44.226",
+          "exptime_s": 602.934143,
+          "native_target_xy": [
+            526.2138691855566,
+            175.36881770198977
+          ],
+          "native_pixel_scale_arcsec": 0.12819308476198693,
+          "calibration_njy_per_electron_second": 152.7752132224062,
+          "pam_at_target": 0.9680610299110413,
+          "central_dq_values": {
+            "0": 25
+          },
+          "archive": {
+            "path": "data/raw/hst_native_ir/ibeuhbylq_flt.fits",
+            "url": "https://stpubdata.s3.amazonaws.com/hst/public/ibeu/ibeuhbylq/ibeuhbylq_flt.fits",
+            "sha256": "b5514aac27cd9bae14b4196133ffcca88fd62d7f384aa66605258077c4c61735"
+          },
+          "east_north_shift_arcsec": [
+            -0.0325,
+            0.0325
+          ],
+          "registration_rms_njy_per_pixel": 1.620124471968818
+        },
+        {
+          "exposure_id": "ibeuhbyxq",
+          "filter": "F160W",
+          "utc_start": "2011-03-06T05:31:36.290",
+          "utc_end": "2011-03-06T05:39:59.234",
+          "exptime_s": 502.933838,
+          "native_target_xy": [
+            532.7577549257492,
+            175.7990475424597
+          ],
+          "native_pixel_scale_arcsec": 0.12819018803799284,
+          "calibration_njy_per_electron_second": 152.77522110157608,
+          "pam_at_target": 0.9681393504142761,
+          "central_dq_values": {
+            "0": 25
+          },
+          "archive": {
+            "path": "data/raw/hst_native_ir/ibeuhbyxq_flt.fits",
+            "url": "https://stpubdata.s3.amazonaws.com/hst/public/ibeu/ibeuhbyxq/ibeuhbyxq_flt.fits",
+            "sha256": "43b018c26be4167ab99cd80206d59e91f1e83760e847906871dee17b576e5a77"
+          },
+          "east_north_shift_arcsec": [
+            -0.0325,
+            0.0325
+          ],
+          "registration_rms_njy_per_pixel": 1.7442555149423666
+        }
+      ],
+      "difference_march_minus_january": {
+        "signed_njy": 11.793593534223199,
+        "original_njy": 8.31228792155368,
+        "error_njy": 30.435115732129415,
+        "controls": 129,
+        "center_njy": -3.481305612669519,
+        "nominal_depth_5sigma_njy": 152.17557866064706,
+        "nominal_upper_5sigma_njy": 163.96917219487025,
+        "control_points_njy": [
+          -8.045531220534365,
+          28.94550482874267,
+          4.846277849263824,
+          null,
+          0.5439302889411738,
+          14.746778646330196,
+          -85.2207664667296,
+          10.62806575649549,
+          -25.943907846577837,
+          -47.62121903038654,
+          17.562701594431303,
+          51.09553776405346,
+          15.08597396606321,
+          -12.845524563001952,
+          -40.31043174601572,
+          -15.070396014952996,
+          -16.806417336799345,
+          -10.227640263777182,
+          -12.41469215163066,
+          -3.481305612669519,
+          -2.57215779824811,
+          24.351508476401772,
+          null,
+          -1.2049284198875634,
+          -45.79795176250693,
+          23.035587213620616,
+          26.01760359280935,
+          -18.989177848221843,
+          1.8974057112565765,
+          49.0895651479773,
+          82.46699424294404,
+          -4.2109225562904555,
+          22.205912461060525,
+          23.59195613725047,
+          10.582777114421585,
+          0.8215979431180087,
+          -0.3754041185363314,
+          -11.083543308474855,
+          -3.758033524338156,
+          -4.251219275863349,
+          4.762229793157576,
+          -7.837103057127867,
+          19.014164236465838,
+          -76.17468680299693,
+          1.4425968367471038,
+          -4.30059531347484,
+          -23.106155065448377,
+          -0.6268298806998459,
+          -1.2148747914559834,
+          23.296209758700158,
+          -57.435345379154214,
+          35.43763437347143,
+          -16.019707165837566,
+          -49.43688593392051,
+          50.77541928167198,
+          34.27512075800675,
+          14.264654273413981,
+          -11.452145313278276,
+          21.06168350469545,
+          19.800233904852533,
+          -47.15318983617452,
+          -10.184163885748603,
+          -24.32089098037102,
+          14.03222797160728,
+          33.88000918222402,
+          -24.91815256396132,
+          12.681411741965954,
+          -14.205715782594343,
+          -38.49580081556319,
+          1.7293628511872927,
+          28.000909382556586,
+          3.723968710735885,
+          8.808568411202277,
+          -10.627872045231017,
+          -22.572023290035155,
+          -41.27895988170647,
+          -7.834917106808341,
+          34.14005586886573,
+          -19.563501841964285,
+          -4.788317923285488,
+          -42.3168481526548,
+          26.656364377980662,
+          -63.52226323676915,
+          -23.56280177058577,
+          12.477288135956387,
+          -24.835557432476698,
+          19.801957009234492,
+          -36.890095492633165,
+          34.61077063468045,
+          -37.399832120264534,
+          -37.91395432506175,
+          28.136762747047893,
+          -12.755802348495788,
+          -22.65474841927153,
+          35.121003531430034,
+          16.734846171840353,
+          -42.010028798322296,
+          -11.205796899872762,
+          -24.824753715291774,
+          null,
+          21.015525921866193,
+          -75.44037796918485,
+          39.58565151219035,
+          -19.091180141340566,
+          -19.437713506707237,
+          -55.97126862528415,
+          -24.987168475667097,
+          -45.955882937978984,
+          14.992004202896132,
+          -38.26947868426961,
+          17.04689871225252,
+          -70.77907522434276,
+          38.04195416692902,
+          27.73006588433826,
+          26.39667981092871,
+          13.977771050419356,
+          -5.446227430518011,
+          null,
+          null,
+          null,
+          -58.08840189805588,
+          -22.42685647483763,
+          -21.659140025560532,
+          2.6696210470551343,
+          30.129726188903607,
+          -12.625348193669659,
+          69.3959034468086,
+          -77.73932461301305,
+          31.794220847704665,
+          null,
+          null,
+          11.667162174496607,
+          null,
+          -12.624991746396386,
+          32.097797218334165,
+          -41.560922961849634,
+          -1.915218020306106,
+          null,
+          null,
+          8.01341283960444
+        ]
+      },
+      "recovery": {
+        "0.22": [
+          {
+            "njy": 0,
+            "recovered": 0,
+            "positions": 129
+          },
+          {
+            "njy": 30,
+            "recovered": 0,
+            "positions": 129
+          },
+          {
+            "njy": 60,
+            "recovered": 0,
+            "positions": 129
+          },
+          {
+            "njy": 90,
+            "recovered": 2,
+            "positions": 129
+          },
+          {
+            "njy": 120,
+            "recovered": 16,
+            "positions": 129
+          },
+          {
+            "njy": 160,
+            "recovered": 75,
+            "positions": 129
+          },
+          {
+            "njy": 200,
+            "recovered": 120,
+            "positions": 129
+          },
+          {
+            "njy": 250,
+            "recovered": 129,
+            "positions": 129
+          },
+          {
+            "njy": 350,
+            "recovered": 129,
+            "positions": 129
+          },
+          {
+            "njy": 500,
+            "recovered": 129,
+            "positions": 129
+          }
+        ],
+        "0.28": [
+          {
+            "njy": 0,
+            "recovered": 0,
+            "positions": 129
+          },
+          {
+            "njy": 30,
+            "recovered": 0,
+            "positions": 129
+          },
+          {
+            "njy": 60,
+            "recovered": 0,
+            "positions": 129
+          },
+          {
+            "njy": 90,
+            "recovered": 2,
+            "positions": 129
+          },
+          {
+            "njy": 120,
+            "recovered": 13,
+            "positions": 129
+          },
+          {
+            "njy": 160,
+            "recovered": 71,
+            "positions": 129
+          },
+          {
+            "njy": 200,
+            "recovered": 115,
+            "positions": 129
+          },
+          {
+            "njy": 250,
+            "recovered": 129,
+            "positions": 129
+          },
+          {
+            "njy": 350,
+            "recovered": 129,
+            "positions": 129
+          },
+          {
+            "njy": 500,
+            "recovered": 129,
+            "positions": 129
+          }
+        ]
+      },
+      "target_stack_fluxes_njy": [
+        68.47633867691425,
+        76.16147271410277
+      ],
+      "same_day_difference_njy": [
+        -73.89172835481672,
+        null
+      ]
+    }
+  ],
+  "figure": {
+    "path": "figures/jwst_cross_detector/module_b_001_hst_native_ir_2011.png",
+    "sha256": "8529a3360f1d7907e073c65462e0466f93c6cb847b1d92c61ed148c5de72ea1b"
+  },
+  "scope": "Native WFC3/IR pixels from two short visits. Comparison uses 0.32 arcsec aperture, an image-grid fit, matched local controls and approximate Gaussian injection PSFs. The dates bracket the ACS residual and leave its exact epoch uncovered in these bands."
+}

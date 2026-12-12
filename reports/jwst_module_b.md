@@ -1665,6 +1665,34 @@ the 27 January excess untested.
 [Hubble exposure times and footprints](../results/jwst_cross_detector/module_b_001_jan2011_hst_coverage.json) ·
 [CANDELS release](https://archive.stsci.edu/hlsp/candels/goods-s-images).
 
+**Native Hubble infrared comparison, 18 January to 6 March 2011.**
+We retrieved all eight covering F125W and F160W WFC3/IR calibrated
+exposures from the two visits. They began about 19.4 days before and
+27.6 days after the 6 February ACS residual. We excluded nonzero
+detector-quality flags, applied the STScI pixel-area map and calculated
+relative alignment from pixels outside the target region. Each image
+pair was averaged on a common sky grid, with interpolation and mild
+smoothing weighted by valid data. The uncertainties are the robust
+scatter in 129 local control apertures.
+[HST MAST cloud archive](https://registry.opendata.aws/mast-hst/) ·
+[STScI WFC3 pixel-area calibration](https://www.stsci.edu/hst/instrumentation/wfc3/data-analysis/pixel-area-maps).
+
+| Hubble band | 6 March minus 18 January in a 0.32″ aperture (nJy) | First tested flux reaching 90% recovery for 0.22″ / 0.28″ Gaussian FWHM (nJy) |
+| --- | ---: | ---: |
+| F125W | −12 ± 26 | 200 / 200 |
+| F160W | +12 ± 30 | 200 / 250 |
+
+The comparison supplies a detector-level check on the two dates,
+using exposures that can also contribute to the CANDELS mosaics.
+One individual F160W dither comparison in March had inadequate valid
+aperture coverage. In the stacked differences, zero of 129 control
+placements recovered a 30 nJy artificial point source in either band.
+The sparse visits and measured depth leave a short-lived or
+JWST-amplitude episode in February unresolved.
+[FITS checksums, exposure timing, signed differences and recovery trials](../results/jwst_cross_detector/module_b_001_hst_native_ir_2011.json).
+
+![Observed Hubble infrared images bracketing February 2011, their differences, and flux changes with error bars.](../figures/jwst_cross_detector/module_b_001_hst_native_ir_2011.png)
+
 **Exposure split of the February 2011 optical residual.** We measured the
 public single-exposure ACS/WFC products from programme 11563 in a 0.24″
 radius aperture. We used positive release weights and the header WCS.
