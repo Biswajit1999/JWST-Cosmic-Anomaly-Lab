@@ -1,0 +1,2118 @@
+{
+  "executed_utc": "2026-12-12T14:30:17.715170+00:00",
+  "script_sha256": "8d5d065cab5ec3c86a5647601b670a9bff6af341553fd21f3c0ce64e7a2b0bd3",
+  "source_sha256": "e56c669e0ea96ab59e416eadc75e594f83678fe39a63d4f7034fd6c47a90b7b5",
+  "target_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "interval_utc": [
+    "2010-10-01",
+    "2011-03-01"
+  ],
+  "inventory": {
+    "archive": {
+      "path": "data/raw/hawki_epochs/hawki_2010_2011_inventory.csv",
+      "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+500+dp_id%2Cobs_id%2Ct_min%2Ct_max%2Ct_exptime%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27HAWKI%27+AND+dataproduct_subtype%3D%27pawprint%27+AND+t_min%3E%3D55470.00000000+AND+t_min%3C55621.00000000+AND+1%3DINTERSECTS%28s_region%2CPOINT%28%27ICRS%27%2C53.1886698330%2C-27.8125394028%29%29+ORDER+BY+t_min%2Cdp_id",
+      "sha256": "9d8c5e11b580ed2290b2074b7b1390590bed7f687a1afb56ea653364b920787d"
+    },
+    "query": "SELECT TOP 500 dp_id,obs_id,t_min,t_max,t_exptime,em_min,em_max FROM ivoa.ObsCore WHERE obs_collection='HAWKI' AND dataproduct_subtype='pawprint' AND t_min>=55470.00000000 AND t_min<55621.00000000 AND 1=INTERSECTS(s_region,POINT('ICRS',53.1886698330,-27.8125394028)) ORDER BY t_min,dp_id",
+    "all_filter_rows": 28
+  },
+  "eso_phase3_on_vista_utc_date": {
+    "archive": {
+      "path": "data/raw/hawki_epochs/eso_phase3_vista_residual_utc_day.csv",
+      "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+500+dp_id%2Cobs_collection%2Cinstrument_name%2Cdataproduct_type%2Cdataproduct_subtype%2Ct_min%2Ct_max%2Cem_min%2Cem_max+FROM+ivoa.ObsCore+WHERE+t_max%3E%3D55588.00000000+AND+t_min%3C55589.00000000+AND+1%3DINTERSECTS%28s_region%2CPOINT%28%27ICRS%27%2C53.1886698330%2C-27.8125394028%29%29+ORDER+BY+t_min%2Cdp_id",
+      "sha256": "27696dfa97a9f3b210b900e6e7e132481201a27ed82dc8ecf166e4f17e2ab0a7"
+    },
+    "query": "SELECT TOP 500 dp_id,obs_collection,instrument_name,dataproduct_type,dataproduct_subtype,t_min,t_max,em_min,em_max FROM ivoa.ObsCore WHERE t_max>=55588.00000000 AND t_min<55589.00000000 AND 1=INTERSECTS(s_region,POINT('ICRS',53.1886698330,-27.8125394028)) ORDER BY t_min,dp_id",
+    "date_utc": "2011-01-27",
+    "rows": [
+      {
+        "dp_id": "ADP.2014-09-29T13:05:48.740",
+        "obs_collection": "HUGS",
+        "instrument_name": "HAWKI",
+        "dataproduct_type": "image",
+        "dataproduct_subtype": "",
+        "t_min": "54769.26782133",
+        "t_max": "56239.291",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6"
+      },
+      {
+        "dp_id": "ADP.2014-09-29T13:05:48.760",
+        "obs_collection": "HUGS",
+        "instrument_name": "HAWKI",
+        "dataproduct_type": "measurements",
+        "dataproduct_subtype": "catalog",
+        "t_min": "54769.26782133",
+        "t_max": "56319.157",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6"
+      },
+      {
+        "dp_id": "ADP.2014-09-29T13:05:48.790",
+        "obs_collection": "HUGS",
+        "instrument_name": "HAWKI",
+        "dataproduct_type": "image",
+        "dataproduct_subtype": "",
+        "t_min": "54769.26782133",
+        "t_max": "56319.157",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6"
+      },
+      {
+        "dp_id": "ADP.2014-09-29T13:05:48.797",
+        "obs_collection": "HUGS",
+        "instrument_name": "HAWKI",
+        "dataproduct_type": "image",
+        "dataproduct_subtype": "",
+        "t_min": "54769.26782133",
+        "t_max": "56319.157",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6"
+      },
+      {
+        "dp_id": "ADP.2014-09-29T13:05:48.693",
+        "obs_collection": "HUGS",
+        "instrument_name": "HAWKI",
+        "dataproduct_type": "image",
+        "dataproduct_subtype": "",
+        "t_min": "54804.06646514",
+        "t_max": "56238.287",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6"
+      },
+      {
+        "dp_id": "ADP.2020-02-10T10:15:28.532",
+        "obs_collection": "VEXAS",
+        "instrument_name": "VIRCAM",
+        "dataproduct_type": "measurements",
+        "dataproduct_subtype": "catalogtile,multi-band",
+        "t_min": "55139.0195312",
+        "t_max": "57844.1210938",
+        "em_min": "9.74E-7",
+        "em_max": "2.301E-6"
+      },
+      {
+        "dp_id": "ADP.2014-09-29T13:05:48.687",
+        "obs_collection": "HUGS",
+        "instrument_name": "HAWKI",
+        "dataproduct_type": "image",
+        "dataproduct_subtype": "",
+        "t_min": "55485.22161185",
+        "t_max": "55955.16004496",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6"
+      },
+      {
+        "dp_id": "ADP.2022-03-07T17:01:11.113",
+        "obs_collection": "VIDEO",
+        "instrument_name": "VIRCAM",
+        "dataproduct_type": "measurements",
+        "dataproduct_subtype": "catalogtile,multi-band",
+        "t_min": "55503.33261969",
+        "t_max": "58373.25721813",
+        "em_min": "8.29E-7",
+        "em_max": "2.301E-6"
+      },
+      {
+        "dp_id": "ADP.2022-03-07T17:01:11.087",
+        "obs_collection": "VIDEO",
+        "instrument_name": "VIRCAM",
+        "dataproduct_type": "measurements",
+        "dataproduct_subtype": "srctbl",
+        "t_min": "55548.16221095",
+        "t_max": "58034.24963869",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6"
+      },
+      {
+        "dp_id": "ADP.2022-03-07T17:01:11.088",
+        "obs_collection": "VIDEO",
+        "instrument_name": "VIRCAM",
+        "dataproduct_type": "image",
+        "dataproduct_subtype": "",
+        "t_min": "55548.16221095",
+        "t_max": "58034.24963869",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6"
+      },
+      {
+        "dp_id": "ADP.2022-03-07T17:01:11.232",
+        "obs_collection": "VIDEO",
+        "instrument_name": "VIRCAM",
+        "dataproduct_type": "measurements",
+        "dataproduct_subtype": "srctbl",
+        "t_min": "55548.16221095",
+        "t_max": "56926.2870506",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6"
+      },
+      {
+        "dp_id": "ADP.2022-03-07T17:01:11.237",
+        "obs_collection": "VIDEO",
+        "instrument_name": "VIRCAM",
+        "dataproduct_type": "image",
+        "dataproduct_subtype": "",
+        "t_min": "55548.16221095",
+        "t_max": "56926.2870506",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.379",
+        "obs_collection": "VIDEO",
+        "instrument_name": "VIRCAM",
+        "dataproduct_type": "measurements",
+        "dataproduct_subtype": "srctbl",
+        "t_min": "55588.08451972",
+        "t_max": "55588.09107605",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.380",
+        "obs_collection": "VIDEO",
+        "instrument_name": "VIRCAM",
+        "dataproduct_type": "measurements",
+        "dataproduct_subtype": "srctbl",
+        "t_min": "55588.08451972",
+        "t_max": "55588.12470691",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.386",
+        "obs_collection": "VIDEO",
+        "instrument_name": "VIRCAM",
+        "dataproduct_type": "image",
+        "dataproduct_subtype": "pawprint",
+        "t_min": "55588.08451972",
+        "t_max": "55588.09107605",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.398",
+        "obs_collection": "VIDEO",
+        "instrument_name": "VIRCAM",
+        "dataproduct_type": "image",
+        "dataproduct_subtype": "",
+        "t_min": "55588.08451972",
+        "t_max": "55588.12470691",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.382",
+        "obs_collection": "VIDEO",
+        "instrument_name": "VIRCAM",
+        "dataproduct_type": "measurements",
+        "dataproduct_subtype": "srctbl",
+        "t_min": "55588.09830086",
+        "t_max": "55588.10459705",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.390",
+        "obs_collection": "VIDEO",
+        "instrument_name": "VIRCAM",
+        "dataproduct_type": "image",
+        "dataproduct_subtype": "pawprint",
+        "t_min": "55588.09830086",
+        "t_max": "55588.10459705",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6"
+      }
+    ],
+    "same_night_derived_images": {
+      "ADP.2021-08-09T11:00:59.398": {
+        "datalink": {
+          "path": "data/raw/hawki_epochs/ADP.2021-08-09T11-00-59.398_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A59.398",
+          "sha256": "2def0a00369eb4dc4f100127135038a4108997b152a8a86331022e343332ebf0"
+        },
+        "filename": "v20110126_00070_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:59.386",
+          "ADP.2021-08-09T11:00:59.388",
+          "ADP.2021-08-09T11:00:59.390",
+          "ADP.2021-08-09T11:00:59.392",
+          "ADP.2021-08-09T11:00:59.394",
+          "ADP.2021-08-09T11:00:59.396"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:59.399",
+            "filename": "v20110126_00070_st_tl_conf.fits.fz",
+            "size_bytes": 56597760,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:59.399"
+          }
+        }
+      }
+    }
+  },
+  "science_cutout_radius_deg": 0.007,
+  "products": [
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T08:26:25.658",
+        "obs_id": "503748",
+        "t_min": "55485.22161185",
+        "t_max": "55485.26167227",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2010-10-16T05:19:07.264",
+        "utc_end": "2010-10-16T06:16:48.484"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-25.658_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T08%3A26%3A25.658",
+          "sha256": "2a18125015bc5ed96e89ce1d8c7fa8e34ce3b5b67c479a267e84dda185c96d24"
+        },
+        "filename": "HAWKI.2010-10-16T05:19:07.264_st.fits",
+        "progenitors": [
+          "HAWKI.2010-10-16T05:19:07.264",
+          "HAWKI.2010-10-16T05:21:46.230",
+          "HAWKI.2010-10-16T05:24:27.237",
+          "HAWKI.2010-10-16T05:27:06.195",
+          "HAWKI.2010-10-16T05:29:45.203",
+          "HAWKI.2010-10-16T05:32:24.202",
+          "HAWKI.2010-10-16T05:35:03.246",
+          "HAWKI.2010-10-16T05:37:42.249",
+          "HAWKI.2010-10-16T05:40:21.293",
+          "HAWKI.2010-10-16T05:43:00.301",
+          "HAWKI.2010-10-16T05:45:39.349",
+          "HAWKI.2010-10-16T05:48:18.308",
+          "HAWKI.2010-10-16T05:50:57.318",
+          "HAWKI.2010-10-16T05:53:36.321",
+          "HAWKI.2010-10-16T05:56:15.368",
+          "HAWKI.2010-10-16T05:58:54.333",
+          "HAWKI.2010-10-16T06:01:33.385",
+          "HAWKI.2010-10-16T06:04:12.382",
+          "HAWKI.2010-10-16T06:06:51.430",
+          "HAWKI.2010-10-16T06:09:30.439",
+          "HAWKI.2010-10-16T06:12:09.486",
+          "HAWKI.2010-10-16T06:14:48.485"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T08:26:25.659",
+            "filename": "HAWKI.2010-10-16T05:19:07.264_st_conf.fits",
+            "size_bytes": 96531840,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T08:26:25.659"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-25.658_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A25.658&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "ee3c31542a81bb413cb659de22e5673302709ec4a7936503ee11ea3d851bd07b"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-25.659_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A25.659&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "7e47bdf21c4911ae22768bd24a26256171f84aa53c824cac63437cb44493e055"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T08:26:25.671",
+        "obs_id": "503747",
+        "t_min": "55485.27963688",
+        "t_max": "55485.31969567",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2010-10-16T06:42:40.626",
+        "utc_end": "2010-10-16T07:40:21.706"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-25.671_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T08%3A26%3A25.671",
+          "sha256": "889eceb0553d573656a1bd2e498dbe38497f51f4a1863cfe558c7e2250510ed4"
+        },
+        "filename": "HAWKI.2010-10-16T06:42:40.626_st.fits",
+        "progenitors": [
+          "HAWKI.2010-10-16T06:42:40.626",
+          "HAWKI.2010-10-16T06:45:19.660",
+          "HAWKI.2010-10-16T06:47:58.666",
+          "HAWKI.2010-10-16T06:50:37.668",
+          "HAWKI.2010-10-16T06:53:16.669",
+          "HAWKI.2010-10-16T06:55:55.676",
+          "HAWKI.2010-10-16T06:58:34.644",
+          "HAWKI.2010-10-16T07:01:13.691",
+          "HAWKI.2010-10-16T07:03:52.657",
+          "HAWKI.2010-10-16T07:06:33.704",
+          "HAWKI.2010-10-16T07:09:12.671",
+          "HAWKI.2010-10-16T07:11:49.744",
+          "HAWKI.2010-10-16T07:14:28.704",
+          "HAWKI.2010-10-16T07:17:07.746",
+          "HAWKI.2010-10-16T07:19:46.703",
+          "HAWKI.2010-10-16T07:22:25.752",
+          "HAWKI.2010-10-16T07:25:04.712",
+          "HAWKI.2010-10-16T07:27:43.720",
+          "HAWKI.2010-10-16T07:30:22.687",
+          "HAWKI.2010-10-16T07:33:01.689",
+          "HAWKI.2010-10-16T07:35:40.651",
+          "HAWKI.2010-10-16T07:38:21.707"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T08:26:25.672",
+            "filename": "HAWKI.2010-10-16T06:42:40.626_st_conf.fits",
+            "size_bytes": 96903360,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T08:26:25.672"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-25.671_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A25.671&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "affda2b8ccf32e0bdf3e22913100aeebd0af2de76ce05d3a0482757c22a191da"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-25.672_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A25.672&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "c86db18d5c3aeb569765a946406f46f620ca7b9941ce6657c0f5b21a368bd55c"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T08:26:26.016",
+        "obs_id": "503749",
+        "t_min": "55499.14678285",
+        "t_max": "55499.18685162",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2010-10-30T03:31:22.038",
+        "utc_end": "2010-10-30T04:29:03.980"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.016_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T08%3A26%3A26.016",
+          "sha256": "814e164d36adb46ffd4e910fe4ddfab8a6a94cfc29d62938b2c00aa573a1fa2c"
+        },
+        "filename": "HAWKI.2010-10-30T03:31:22.038_st.fits",
+        "progenitors": [
+          "HAWKI.2010-10-30T03:31:22.038",
+          "HAWKI.2010-10-30T03:34:00.954",
+          "HAWKI.2010-10-30T03:36:41.878",
+          "HAWKI.2010-10-30T03:39:20.831",
+          "HAWKI.2010-10-30T03:41:59.802",
+          "HAWKI.2010-10-30T03:44:38.760",
+          "HAWKI.2010-10-30T03:47:17.728",
+          "HAWKI.2010-10-30T03:49:58.682",
+          "HAWKI.2010-10-30T03:52:37.605",
+          "HAWKI.2010-10-30T03:55:16.562",
+          "HAWKI.2010-10-30T03:57:57.487",
+          "HAWKI.2010-10-30T04:00:36.446",
+          "HAWKI.2010-10-30T04:03:15.416",
+          "HAWKI.2010-10-30T04:05:54.366",
+          "HAWKI.2010-10-30T04:08:33.334",
+          "HAWKI.2010-10-30T04:11:12.250",
+          "HAWKI.2010-10-30T04:13:51.215",
+          "HAWKI.2010-10-30T04:16:30.169",
+          "HAWKI.2010-10-30T04:19:07.112",
+          "HAWKI.2010-10-30T04:21:46.061",
+          "HAWKI.2010-10-30T04:24:25.032",
+          "HAWKI.2010-10-30T04:27:03.981"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T08:26:26.017",
+            "filename": "HAWKI.2010-10-30T03:31:22.038_st_conf.fits",
+            "size_bytes": 96105600,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T08:26:26.017"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.016_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A26.016&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "edbff618d270751631d88f54c9be0a4ee0299e1725638ddbed3f457fc8dd6ff5"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.017_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A26.017&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "30923c9969a8bca02e483196b22227bcd6b5d32daf3bd8cd2c9f7d62e6b96813"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T08:26:26.079",
+        "obs_id": "503746",
+        "t_min": "55499.18759104",
+        "t_max": "55499.22763458",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2010-10-30T04:30:07.866",
+        "utc_end": "2010-10-30T05:27:47.628"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.079_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T08%3A26%3A26.079",
+          "sha256": "1c9912529894832a8efba8b338942e9d6324a82d4bea041d1447c3982bf85be8"
+        },
+        "filename": "HAWKI.2010-10-30T04:30:07.866_st.fits",
+        "progenitors": [
+          "HAWKI.2010-10-30T04:30:07.866",
+          "HAWKI.2010-10-30T04:32:46.797",
+          "HAWKI.2010-10-30T04:35:25.747",
+          "HAWKI.2010-10-30T04:38:06.714",
+          "HAWKI.2010-10-30T04:40:45.622",
+          "HAWKI.2010-10-30T04:43:24.548",
+          "HAWKI.2010-10-30T04:46:03.461",
+          "HAWKI.2010-10-30T04:48:42.386",
+          "HAWKI.2010-10-30T04:51:21.302",
+          "HAWKI.2010-10-30T04:54:00.227",
+          "HAWKI.2010-10-30T04:56:39.181",
+          "HAWKI.2010-10-30T04:59:18.114",
+          "HAWKI.2010-10-30T05:01:57.060",
+          "HAWKI.2010-10-30T05:04:36.028",
+          "HAWKI.2010-10-30T05:07:14.937",
+          "HAWKI.2010-10-30T05:09:53.912",
+          "HAWKI.2010-10-30T05:12:32.860",
+          "HAWKI.2010-10-30T05:15:11.826",
+          "HAWKI.2010-10-30T05:17:50.782",
+          "HAWKI.2010-10-30T05:20:29.706",
+          "HAWKI.2010-10-30T05:23:08.662",
+          "HAWKI.2010-10-30T05:25:47.628"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T08:26:26.080",
+            "filename": "HAWKI.2010-10-30T04:30:07.866_st_conf.fits",
+            "size_bytes": 97427520,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T08:26:26.080"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.079_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A26.079&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "0bb35ee47b6c5801e6e649f0372c857fafc1311a289c967bd9fbd293c5a48b2f"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.080_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A26.080&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "d8b500ef45fc55f74cc0f1e8a0534c359d12ddb47dd13335632f39efbcc0031c"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T08:26:26.207",
+        "obs_id": "503745",
+        "t_min": "55557.10788098",
+        "t_max": "55557.14783687",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2010-12-27T02:35:20.917",
+        "utc_end": "2010-12-27T03:32:53.106"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.207_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T08%3A26%3A26.207",
+          "sha256": "812412032ae95d4f2983ce0d8e62f09c777f7d87dc61319f4b0e02fbf5bdb135"
+        },
+        "filename": "HAWKI.2010-12-27T02:35:20.917_st.fits",
+        "progenitors": [
+          "HAWKI.2010-12-27T02:35:20.917",
+          "HAWKI.2010-12-27T02:37:59.896",
+          "HAWKI.2010-12-27T02:40:38.822",
+          "HAWKI.2010-12-27T02:43:19.758",
+          "HAWKI.2010-12-27T02:45:58.695",
+          "HAWKI.2010-12-27T02:48:37.630",
+          "HAWKI.2010-12-27T02:51:16.609",
+          "HAWKI.2010-12-27T02:53:55.587",
+          "HAWKI.2010-12-27T02:56:34.523",
+          "HAWKI.2010-12-27T02:59:13.467",
+          "HAWKI.2010-12-27T03:01:52.404",
+          "HAWKI.2010-12-27T03:04:29.406",
+          "HAWKI.2010-12-27T03:07:08.381",
+          "HAWKI.2010-12-27T03:09:47.363",
+          "HAWKI.2010-12-27T03:12:26.299",
+          "HAWKI.2010-12-27T03:15:03.341",
+          "HAWKI.2010-12-27T03:17:42.317",
+          "HAWKI.2010-12-27T03:20:21.261",
+          "HAWKI.2010-12-27T03:22:58.269",
+          "HAWKI.2010-12-27T03:25:37.205",
+          "HAWKI.2010-12-27T03:28:14.174",
+          "HAWKI.2010-12-27T03:30:53.106"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T08:26:26.208",
+            "filename": "HAWKI.2010-12-27T02:35:20.917_st_conf.fits",
+            "size_bytes": 96649920,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T08:26:26.208"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.207_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A26.207&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "9464a95eb9bcf7aad5d0cf90e18352c062c6092f1a789a176335d7e47417840e"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.208_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A26.208&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "94a4a215b348e8f97db7f2c021e3d1b785f3b81ad786512214ce7aa319b88520"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T08:26:26.293",
+        "obs_id": "503744",
+        "t_min": "55557.15063022",
+        "t_max": "55557.19058519",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2010-12-27T03:36:54.451",
+        "utc_end": "2010-12-27T04:34:26.560"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.293_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T08%3A26%3A26.293",
+          "sha256": "549a8739b66a72b11970d357aa35a040b7667eead993c9f5dd3dd1793ae53253"
+        },
+        "filename": "HAWKI.2010-12-27T03:36:54.451_st.fits",
+        "progenitors": [
+          "HAWKI.2010-12-27T03:36:54.451",
+          "HAWKI.2010-12-27T03:39:33.391",
+          "HAWKI.2010-12-27T03:42:12.326",
+          "HAWKI.2010-12-27T03:44:51.298",
+          "HAWKI.2010-12-27T03:47:30.274",
+          "HAWKI.2010-12-27T03:50:09.254",
+          "HAWKI.2010-12-27T03:52:48.191",
+          "HAWKI.2010-12-27T03:55:25.238",
+          "HAWKI.2010-12-27T03:58:04.174",
+          "HAWKI.2010-12-27T04:00:43.115",
+          "HAWKI.2010-12-27T04:03:22.051",
+          "HAWKI.2010-12-27T04:06:01.024",
+          "HAWKI.2010-12-27T04:08:37.988",
+          "HAWKI.2010-12-27T04:11:16.930",
+          "HAWKI.2010-12-27T04:13:55.868",
+          "HAWKI.2010-12-27T04:16:34.804",
+          "HAWKI.2010-12-27T04:19:13.739",
+          "HAWKI.2010-12-27T04:21:52.678",
+          "HAWKI.2010-12-27T04:24:31.614",
+          "HAWKI.2010-12-27T04:27:10.585",
+          "HAWKI.2010-12-27T04:29:49.559",
+          "HAWKI.2010-12-27T04:32:26.561"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T08:26:26.294",
+            "filename": "HAWKI.2010-12-27T03:36:54.451_st_conf.fits",
+            "size_bytes": 95895360,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T08:26:26.294"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.293_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A26.293&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "ffa65522bbee51d80647f38d67a37d4bb036f319875fc1c1866239b6f9599f0d"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.294_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A26.294&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "e8a5bca2178b47416fb95d2518e94a6b42ac966e0c1f54c93ae7bc84d9a8deb9"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T08:26:26.308",
+        "obs_id": "503742",
+        "t_min": "55557.19288874",
+        "t_max": "55557.23284715",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2010-12-27T04:37:45.587",
+        "utc_end": "2010-12-27T05:35:17.994"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.308_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T08%3A26%3A26.308",
+          "sha256": "ca835c52b6d4bae1e2039f7617d288b2d9b330ddace9b18ef4ea45ab7f5617c6"
+        },
+        "filename": "HAWKI.2010-12-27T04:37:45.587_st.fits",
+        "progenitors": [
+          "HAWKI.2010-12-27T04:37:45.587",
+          "HAWKI.2010-12-27T04:40:24.567",
+          "HAWKI.2010-12-27T04:43:03.542",
+          "HAWKI.2010-12-27T04:45:42.477",
+          "HAWKI.2010-12-27T04:48:21.413",
+          "HAWKI.2010-12-27T04:51:00.393",
+          "HAWKI.2010-12-27T04:53:39.371",
+          "HAWKI.2010-12-27T04:56:18.351",
+          "HAWKI.2010-12-27T04:58:57.325",
+          "HAWKI.2010-12-27T05:01:36.299",
+          "HAWKI.2010-12-27T05:04:13.266",
+          "HAWKI.2010-12-27T05:06:52.246",
+          "HAWKI.2010-12-27T05:09:29.292",
+          "HAWKI.2010-12-27T05:12:08.267",
+          "HAWKI.2010-12-27T05:14:47.244",
+          "HAWKI.2010-12-27T05:17:26.186",
+          "HAWKI.2010-12-27T05:20:05.162",
+          "HAWKI.2010-12-27T05:22:44.138",
+          "HAWKI.2010-12-27T05:25:23.112",
+          "HAWKI.2010-12-27T05:28:00.115",
+          "HAWKI.2010-12-27T05:30:39.055",
+          "HAWKI.2010-12-27T05:33:17.995"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T08:26:26.309",
+            "filename": "HAWKI.2010-12-27T04:37:45.587_st_conf.fits",
+            "size_bytes": 96459840,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T08:26:26.309"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.308_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A26.308&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "2a943c6ac137713722285e8437e7f60a2a44fe02ec587e8255becc40736b801c"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.309_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A26.309&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "1b17bbb434f29ac575701984251d0d2199eb3290dc494f93797163be4d4bba9e"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T08:26:26.336",
+        "obs_id": "503730",
+        "t_min": "55558.12061801",
+        "t_max": "55558.16050812",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2010-12-28T02:53:41.396",
+        "utc_end": "2010-12-28T03:51:07.902"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.336_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T08%3A26%3A26.336",
+          "sha256": "de232fecfaf67d7447350064b25ca169c4fed40a107b4ca1115f0126b69a9b04"
+        },
+        "filename": "HAWKI.2010-12-28T02:53:41.396_st.fits",
+        "progenitors": [
+          "HAWKI.2010-12-28T02:53:41.396",
+          "HAWKI.2010-12-28T02:56:20.331",
+          "HAWKI.2010-12-28T02:59:01.308",
+          "HAWKI.2010-12-28T03:01:38.274",
+          "HAWKI.2010-12-28T03:04:17.211",
+          "HAWKI.2010-12-28T03:06:56.191",
+          "HAWKI.2010-12-28T03:09:35.167",
+          "HAWKI.2010-12-28T03:12:14.102",
+          "HAWKI.2010-12-28T03:14:53.041",
+          "HAWKI.2010-12-28T03:17:32.021",
+          "HAWKI.2010-12-28T03:20:09.071",
+          "HAWKI.2010-12-28T03:22:48.055",
+          "HAWKI.2010-12-28T03:25:26.998",
+          "HAWKI.2010-12-28T03:28:04.047",
+          "HAWKI.2010-12-28T03:30:41.050",
+          "HAWKI.2010-12-28T03:33:19.991",
+          "HAWKI.2010-12-28T03:35:56.994",
+          "HAWKI.2010-12-28T03:38:34.005",
+          "HAWKI.2010-12-28T03:41:12.982",
+          "HAWKI.2010-12-28T03:43:51.961",
+          "HAWKI.2010-12-28T03:46:28.966",
+          "HAWKI.2010-12-28T03:49:07.902"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T08:26:26.337",
+            "filename": "HAWKI.2010-12-28T02:53:41.396_st_conf.fits",
+            "size_bytes": 95929920,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T08:26:26.337"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.336_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A26.336&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "de0ad94d9098d24d99f42f8106744caab42a462b6f2fc4496c282da21845932e"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.337_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A26.337&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "e15aab260efc54a0c660a7a4a6586d3f7cf5f98d6e4f44dd38a9ec1d2ffd437b"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T08:26:26.346",
+        "obs_id": "503736",
+        "t_min": "55558.17130223",
+        "t_max": "55558.21116762",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2010-12-28T04:06:40.513",
+        "utc_end": "2010-12-28T05:04:04.882"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.346_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T08%3A26%3A26.346",
+          "sha256": "76db1d54463f9b2fdf37267896eacf49c6fb82cd98e9034a1f828df59b3bf51b"
+        },
+        "filename": "HAWKI.2010-12-28T04:06:40.513_st.fits",
+        "progenitors": [
+          "HAWKI.2010-12-28T04:06:40.513",
+          "HAWKI.2010-12-28T04:09:19.451",
+          "HAWKI.2010-12-28T04:11:58.391",
+          "HAWKI.2010-12-28T04:14:37.367",
+          "HAWKI.2010-12-28T04:17:16.350",
+          "HAWKI.2010-12-28T04:19:55.326",
+          "HAWKI.2010-12-28T04:22:34.261",
+          "HAWKI.2010-12-28T04:25:13.198",
+          "HAWKI.2010-12-28T04:27:52.132",
+          "HAWKI.2010-12-28T04:30:31.069",
+          "HAWKI.2010-12-28T04:33:08.078",
+          "HAWKI.2010-12-28T04:35:45.082",
+          "HAWKI.2010-12-28T04:38:24.025",
+          "HAWKI.2010-12-28T04:41:00.990",
+          "HAWKI.2010-12-28T04:43:39.966",
+          "HAWKI.2010-12-28T04:46:17.015",
+          "HAWKI.2010-12-28T04:48:53.987",
+          "HAWKI.2010-12-28T04:51:32.922",
+          "HAWKI.2010-12-28T04:54:11.904",
+          "HAWKI.2010-12-28T04:56:50.837",
+          "HAWKI.2010-12-28T04:59:27.885",
+          "HAWKI.2010-12-28T05:02:04.883"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T08:26:26.347",
+            "filename": "HAWKI.2010-12-28T04:06:40.513_st_conf.fits",
+            "size_bytes": 96860160,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T08:26:26.347"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.346_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A26.346&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "c5f45928f74849c02e82ce32d51ea8cc1cfae9d2d5b1d4bb03ffcc41fb3fc2f4"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T08-26-26.347_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T08%3A26%3A26.347&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "98750947bd1b1ec5589c629fb4dd39985d5f999aafafb4fd5b9a8cb27c9c94eb"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:37.914",
+        "obs_id": "503741",
+        "t_min": "55563.0242834",
+        "t_max": "55563.05513315",
+        "t_exptime": "2040.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-02T00:34:58.086",
+        "utc_end": "2011-01-02T01:19:23.504"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-37.914_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A37.914",
+          "sha256": "334a52e07083c877487ac00df1fbfb3159f3628672d1bb2fd4a803d536088cf8"
+        },
+        "filename": "HAWKI.2011-01-02T00:34:58.086_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-02T00:34:58.086",
+          "HAWKI.2011-01-02T00:37:35.094",
+          "HAWKI.2011-01-02T00:40:14.072",
+          "HAWKI.2011-01-02T00:42:53.007",
+          "HAWKI.2011-01-02T00:45:33.944",
+          "HAWKI.2011-01-02T00:48:12.922",
+          "HAWKI.2011-01-02T00:50:51.860",
+          "HAWKI.2011-01-02T00:53:32.837",
+          "HAWKI.2011-01-02T00:56:11.817",
+          "HAWKI.2011-01-02T00:58:50.794",
+          "HAWKI.2011-01-02T01:01:29.770",
+          "HAWKI.2011-01-02T01:04:08.745",
+          "HAWKI.2011-01-02T01:06:47.679",
+          "HAWKI.2011-01-02T01:09:26.616",
+          "HAWKI.2011-01-02T01:12:05.554",
+          "HAWKI.2011-01-02T01:14:44.532",
+          "HAWKI.2011-01-02T01:17:23.505"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:37.915",
+            "filename": "HAWKI.2011-01-02T00:34:58.086_st_conf.fits",
+            "size_bytes": 95950080,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:37.915"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-37.914_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A37.914&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "68af5da5c779a7e7fb6c18980beb6b99be1983ecbab733434fccf762f4677b19"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-37.915_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A37.915&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "1d76068b30c61bd31f642665c90616c420847cd0968733be50921060c406ffe7"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:37.925",
+        "obs_id": "503741",
+        "t_min": "55563.0574706",
+        "t_max": "55563.0716921",
+        "t_exptime": "960.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-02T01:22:45.460",
+        "utc_end": "2011-01-02T01:43:14.197"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-37.925_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A37.925",
+          "sha256": "dedfbd010134915fcf7d8c8bce4d8ae672babe731343f31e4d616aabbf1dcb5c"
+        },
+        "filename": "HAWKI.2011-01-02T01:22:45.460_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-02T01:22:45.460",
+          "HAWKI.2011-01-02T01:25:24.438",
+          "HAWKI.2011-01-02T01:28:03.414",
+          "HAWKI.2011-01-02T01:30:42.352",
+          "HAWKI.2011-01-02T01:33:19.358",
+          "HAWKI.2011-01-02T01:35:58.295",
+          "HAWKI.2011-01-02T01:38:37.235",
+          "HAWKI.2011-01-02T01:41:14.198"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:37.926",
+            "filename": "HAWKI.2011-01-02T01:22:45.460_st_conf.fits",
+            "size_bytes": 90823680,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:37.926"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-37.925_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A37.925&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "04a408d0eb1512fa7d33b4cb0637bf10d9a14b335a35da701420e7da83c42df9"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-37.926_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A37.926&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "7e90afeb1ef9cb6e3b023f52d63c783766875026d812cdb54267dc1f757cbf2c"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:37.950",
+        "obs_id": "503743",
+        "t_min": "55565.11112779",
+        "t_max": "55565.15108328",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-04T02:40:01.441",
+        "utc_end": "2011-01-04T03:37:33.595"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-37.950_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A37.950",
+          "sha256": "00d528dfa7cd1ab4c7852cea25d73d9f56dc4004271a969272aa228ba6aade6d"
+        },
+        "filename": "HAWKI.2011-01-04T02:40:01.441_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-04T02:40:01.441",
+          "HAWKI.2011-01-04T02:42:40.374",
+          "HAWKI.2011-01-04T02:45:17.338",
+          "HAWKI.2011-01-04T02:47:56.316",
+          "HAWKI.2011-01-04T02:50:35.251",
+          "HAWKI.2011-01-04T02:53:14.185",
+          "HAWKI.2011-01-04T02:55:53.122",
+          "HAWKI.2011-01-04T02:58:32.056",
+          "HAWKI.2011-01-04T03:01:10.997",
+          "HAWKI.2011-01-04T03:03:49.938",
+          "HAWKI.2011-01-04T03:06:28.876",
+          "HAWKI.2011-01-04T03:09:05.923",
+          "HAWKI.2011-01-04T03:11:44.902",
+          "HAWKI.2011-01-04T03:14:23.876",
+          "HAWKI.2011-01-04T03:17:02.852",
+          "HAWKI.2011-01-04T03:19:41.824",
+          "HAWKI.2011-01-04T03:22:20.760",
+          "HAWKI.2011-01-04T03:24:57.761",
+          "HAWKI.2011-01-04T03:27:36.698",
+          "HAWKI.2011-01-04T03:30:15.685",
+          "HAWKI.2011-01-04T03:32:54.621",
+          "HAWKI.2011-01-04T03:35:33.596"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:37.951",
+            "filename": "HAWKI.2011-01-04T02:40:01.441_st_conf.fits",
+            "size_bytes": 96125760,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:37.951"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-37.950_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A37.950&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "f4f52986275d2c6cd9862626b6512fb28ac89909c25fb7f64ff9ea9a3ac434b7"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-37.951_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A37.951&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "441553b9f84f1b9ef38f34bd6c1a746290dd1959a65b7a82a1dc9aa14882d8a2"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:37.962",
+        "obs_id": "503740",
+        "t_min": "55565.16615922",
+        "t_max": "55565.20618188",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-04T03:59:16.157",
+        "utc_end": "2011-01-04T04:56:54.114"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-37.962_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A37.962",
+          "sha256": "cd05ebc4c9de80aa052d6f2d69ec0eb5abdc5746faed53731cfacca12494edbc"
+        },
+        "filename": "HAWKI.2011-01-04T03:59:16.157_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-04T03:59:16.157",
+          "HAWKI.2011-01-04T04:01:55.136",
+          "HAWKI.2011-01-04T04:04:34.070",
+          "HAWKI.2011-01-04T04:07:13.006",
+          "HAWKI.2011-01-04T04:09:51.940",
+          "HAWKI.2011-01-04T04:12:30.872",
+          "HAWKI.2011-01-04T04:15:09.854",
+          "HAWKI.2011-01-04T04:17:48.789",
+          "HAWKI.2011-01-04T04:20:27.727",
+          "HAWKI.2011-01-04T04:23:06.664",
+          "HAWKI.2011-01-04T04:25:45.643",
+          "HAWKI.2011-01-04T04:28:24.587",
+          "HAWKI.2011-01-04T04:31:03.523",
+          "HAWKI.2011-01-04T04:33:42.458",
+          "HAWKI.2011-01-04T04:36:21.395",
+          "HAWKI.2011-01-04T04:39:00.329",
+          "HAWKI.2011-01-04T04:41:39.271",
+          "HAWKI.2011-01-04T04:44:18.246",
+          "HAWKI.2011-01-04T04:46:57.181",
+          "HAWKI.2011-01-04T04:49:36.161",
+          "HAWKI.2011-01-04T04:52:15.137",
+          "HAWKI.2011-01-04T04:54:54.115"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:37.963",
+            "filename": "HAWKI.2011-01-04T03:59:16.157_st_conf.fits",
+            "size_bytes": 95947200,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:37.963"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-37.962_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A37.962&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "c21df02217c02ef9f1411996b38ce90c392788e89d944bffc4371c5c48bea401"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-37.963_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A37.963&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "1b4af3565ef2166e9cc6542dceab0fddd80e8dd2b9bd7e6388896b85e6f1674a"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:38.038",
+        "obs_id": "503739",
+        "t_min": "55567.11524819",
+        "t_max": "55567.15527392",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-06T02:45:57.444",
+        "utc_end": "2011-01-06T03:43:35.667"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-38.038_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A38.038",
+          "sha256": "18c8c13eb29658cbaf77bc1ecc6033191b753c934b3923b8524d97c03bae3548"
+        },
+        "filename": "HAWKI.2011-01-06T02:45:57.444_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-06T02:45:57.444",
+          "HAWKI.2011-01-06T02:48:36.391",
+          "HAWKI.2011-01-06T02:51:15.326",
+          "HAWKI.2011-01-06T02:53:54.309",
+          "HAWKI.2011-01-06T02:56:33.244",
+          "HAWKI.2011-01-06T02:59:12.225",
+          "HAWKI.2011-01-06T03:01:51.201",
+          "HAWKI.2011-01-06T03:04:30.187",
+          "HAWKI.2011-01-06T03:07:09.125",
+          "HAWKI.2011-01-06T03:09:48.072",
+          "HAWKI.2011-01-06T03:12:27.048",
+          "HAWKI.2011-01-06T03:15:08.028",
+          "HAWKI.2011-01-06T03:17:47.005",
+          "HAWKI.2011-01-06T03:20:23.967",
+          "HAWKI.2011-01-06T03:23:02.943",
+          "HAWKI.2011-01-06T03:25:41.920",
+          "HAWKI.2011-01-06T03:28:20.899",
+          "HAWKI.2011-01-06T03:30:59.840",
+          "HAWKI.2011-01-06T03:33:38.817",
+          "HAWKI.2011-01-06T03:36:17.752",
+          "HAWKI.2011-01-06T03:38:56.729",
+          "HAWKI.2011-01-06T03:41:35.667"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:38.039",
+            "filename": "HAWKI.2011-01-06T02:45:57.444_st_conf.fits",
+            "size_bytes": 96831360,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:38.039"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-38.038_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A38.038&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "cef2a2b20acd58d91cd0cc8bb42325bbfba536ea73eefc44d55600741d1278d2"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-38.039_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A38.039&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "cb2153761dd3ffdd09675a03ff592907ce7ff2be09edb4c0eb07009ed88b93bf"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:38.565",
+        "obs_id": "503737",
+        "t_min": "55568.11282269",
+        "t_max": "55568.15262157",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-07T02:42:27.880",
+        "utc_end": "2011-01-07T03:39:46.504"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-38.565_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A38.565",
+          "sha256": "546027cf5ca3b3ac8214d0c8361f0bf4499326f83eb02d820e7f299e01a3bb19"
+        },
+        "filename": "HAWKI.2011-01-07T02:42:27.880_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-07T02:42:27.880",
+          "HAWKI.2011-01-07T02:45:06.818",
+          "HAWKI.2011-01-07T02:47:43.825",
+          "HAWKI.2011-01-07T02:50:22.803",
+          "HAWKI.2011-01-07T02:53:01.742",
+          "HAWKI.2011-01-07T02:55:40.721",
+          "HAWKI.2011-01-07T02:58:19.705",
+          "HAWKI.2011-01-07T03:00:58.679",
+          "HAWKI.2011-01-07T03:03:35.729",
+          "HAWKI.2011-01-07T03:06:14.705",
+          "HAWKI.2011-01-07T03:08:53.688",
+          "HAWKI.2011-01-07T03:11:32.622",
+          "HAWKI.2011-01-07T03:14:09.584",
+          "HAWKI.2011-01-07T03:16:46.589",
+          "HAWKI.2011-01-07T03:19:23.552",
+          "HAWKI.2011-01-07T03:22:02.528",
+          "HAWKI.2011-01-07T03:24:39.584",
+          "HAWKI.2011-01-07T03:27:16.553",
+          "HAWKI.2011-01-07T03:29:53.516",
+          "HAWKI.2011-01-07T03:32:30.481",
+          "HAWKI.2011-01-07T03:35:07.527",
+          "HAWKI.2011-01-07T03:37:46.504"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:38.566",
+            "filename": "HAWKI.2011-01-07T02:42:27.880_st_conf.fits",
+            "size_bytes": 97200000,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:38.566"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-38.565_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A38.565&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "bbca56d2aaafcbbab8cf62fed02d954c1b968aec60f9a16064836b16533b4302"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-38.566_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A38.566&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "3c13429353fea6dccd5a2522696077ff399ff0a4bb3b9660dce0fdfec08c4854"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:38.581",
+        "obs_id": "503735",
+        "t_min": "55568.15598472",
+        "t_max": "55568.19594126",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-07T03:44:37.080",
+        "utc_end": "2011-01-07T04:42:09.325"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-38.581_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A38.581",
+          "sha256": "cab31f21ef49dca2fdf685d8e803bfc9111663a0674067e6a6c4d8f6639eb8d5"
+        },
+        "filename": "HAWKI.2011-01-07T03:44:37.080_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-07T03:44:37.080",
+          "HAWKI.2011-01-07T03:47:16.054",
+          "HAWKI.2011-01-07T03:49:55.035",
+          "HAWKI.2011-01-07T03:52:33.972",
+          "HAWKI.2011-01-07T03:55:12.908",
+          "HAWKI.2011-01-07T03:57:51.889",
+          "HAWKI.2011-01-07T04:00:30.871",
+          "HAWKI.2011-01-07T04:03:09.806",
+          "HAWKI.2011-01-07T04:05:48.743",
+          "HAWKI.2011-01-07T04:08:27.677",
+          "HAWKI.2011-01-07T04:11:06.659",
+          "HAWKI.2011-01-07T04:13:45.634",
+          "HAWKI.2011-01-07T04:16:24.616",
+          "HAWKI.2011-01-07T04:19:03.553",
+          "HAWKI.2011-01-07T04:21:40.560",
+          "HAWKI.2011-01-07T04:24:19.532",
+          "HAWKI.2011-01-07T04:26:56.493",
+          "HAWKI.2011-01-07T04:29:35.430",
+          "HAWKI.2011-01-07T04:32:14.406",
+          "HAWKI.2011-01-07T04:34:51.412",
+          "HAWKI.2011-01-07T04:37:30.386",
+          "HAWKI.2011-01-07T04:40:09.326"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:38.582",
+            "filename": "HAWKI.2011-01-07T03:44:37.080_st_conf.fits",
+            "size_bytes": 95849280,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:38.582"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-38.581_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A38.581&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "f22e5074cac468c51b12f86112b28edfd9b552e18516f90edaa5fa52d919cb0d"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-38.582_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A38.582&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "c3a58e942fd2f33b102779df801f96b3c0376838b6637f8e5791b4ec63c35a58"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:38.882",
+        "obs_id": "503733",
+        "t_min": "55569.12303071",
+        "t_max": "55569.16300913",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-08T02:57:09.853",
+        "utc_end": "2011-01-08T03:54:43.989"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-38.882_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A38.882",
+          "sha256": "e6ee7b4c001a2b631b055a9a1486bf31056274445616771d03a7d3807a730951"
+        },
+        "filename": "HAWKI.2011-01-08T02:57:09.853_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-08T02:57:09.853",
+          "HAWKI.2011-01-08T02:59:48.792",
+          "HAWKI.2011-01-08T03:02:27.731",
+          "HAWKI.2011-01-08T03:05:06.666",
+          "HAWKI.2011-01-08T03:07:45.642",
+          "HAWKI.2011-01-08T03:10:24.580",
+          "HAWKI.2011-01-08T03:13:01.589",
+          "HAWKI.2011-01-08T03:15:40.529",
+          "HAWKI.2011-01-08T03:18:19.470",
+          "HAWKI.2011-01-08T03:20:58.449",
+          "HAWKI.2011-01-08T03:23:37.387",
+          "HAWKI.2011-01-08T03:26:16.364",
+          "HAWKI.2011-01-08T03:28:53.340",
+          "HAWKI.2011-01-08T03:31:32.316",
+          "HAWKI.2011-01-08T03:34:11.256",
+          "HAWKI.2011-01-08T03:36:50.191",
+          "HAWKI.2011-01-08T03:39:29.174",
+          "HAWKI.2011-01-08T03:42:08.158",
+          "HAWKI.2011-01-08T03:44:47.091",
+          "HAWKI.2011-01-08T03:47:26.072",
+          "HAWKI.2011-01-08T03:50:05.053",
+          "HAWKI.2011-01-08T03:52:43.990"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:38.883",
+            "filename": "HAWKI.2011-01-08T02:57:09.853_st_conf.fits",
+            "size_bytes": 96626880,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:38.883"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-38.882_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A38.882&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "3afeca6309562afe8d9093fb93ef8091af0f43284cd04fd59ea749ec9b11d791"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-38.883_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A38.883&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "1cdc74f5f7db097f21d39f0e5a531ab3c3442de28a8f924fd50b5f36eee2891f"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:38.894",
+        "obs_id": "503734",
+        "t_min": "55569.16874485",
+        "t_max": "55569.20870025",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-08T04:02:59.555",
+        "utc_end": "2011-01-08T05:00:31.702"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-38.894_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A38.894",
+          "sha256": "11b36170bcd23d8e53402fd2d53bb07414f647e87a87065443e47af0bd608951"
+        },
+        "filename": "HAWKI.2011-01-08T04:02:59.555_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-08T04:02:59.555",
+          "HAWKI.2011-01-08T04:05:38.539",
+          "HAWKI.2011-01-08T04:08:17.510",
+          "HAWKI.2011-01-08T04:10:56.444",
+          "HAWKI.2011-01-08T04:13:35.379",
+          "HAWKI.2011-01-08T04:16:14.313",
+          "HAWKI.2011-01-08T04:18:53.295",
+          "HAWKI.2011-01-08T04:21:30.297",
+          "HAWKI.2011-01-08T04:24:09.274",
+          "HAWKI.2011-01-08T04:26:46.284",
+          "HAWKI.2011-01-08T04:29:25.221",
+          "HAWKI.2011-01-08T04:32:04.194",
+          "HAWKI.2011-01-08T04:34:41.214",
+          "HAWKI.2011-01-08T04:37:20.154",
+          "HAWKI.2011-01-08T04:39:59.092",
+          "HAWKI.2011-01-08T04:42:38.078",
+          "HAWKI.2011-01-08T04:45:17.016",
+          "HAWKI.2011-01-08T04:47:55.957",
+          "HAWKI.2011-01-08T04:50:34.892",
+          "HAWKI.2011-01-08T04:53:13.834",
+          "HAWKI.2011-01-08T04:55:52.769",
+          "HAWKI.2011-01-08T04:58:31.702"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:38.895",
+            "filename": "HAWKI.2011-01-08T04:02:59.555_st_conf.fits",
+            "size_bytes": 95469120,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:38.895"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-38.894_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A38.894&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "4f08699bb9e483445e1335d608e59d9d30d6ed7793433ba40a9c0bc1f7d37664"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-38.895_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A38.895&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "e884b56c0924ed64470b57d6f410b1ee94300de4efa95be55cad3f2dc3589954"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:39.204",
+        "obs_id": "503732",
+        "t_min": "55570.11181478",
+        "t_max": "55570.15174777",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-09T02:41:00.797",
+        "utc_end": "2011-01-09T03:38:31.007"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.204_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A39.204",
+          "sha256": "64698b9d6d1b0b2fa733156e11b4526e7b8f01654bfbcb68ad3df684ac034755"
+        },
+        "filename": "HAWKI.2011-01-09T02:41:00.797_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-09T02:41:00.797",
+          "HAWKI.2011-01-09T02:43:37.763",
+          "HAWKI.2011-01-09T02:46:16.736",
+          "HAWKI.2011-01-09T02:48:53.743",
+          "HAWKI.2011-01-09T02:51:32.684",
+          "HAWKI.2011-01-09T02:54:09.691",
+          "HAWKI.2011-01-09T02:56:46.655",
+          "HAWKI.2011-01-09T02:59:25.595",
+          "HAWKI.2011-01-09T03:02:04.536",
+          "HAWKI.2011-01-09T03:04:43.471",
+          "HAWKI.2011-01-09T03:07:22.403",
+          "HAWKI.2011-01-09T03:10:01.380",
+          "HAWKI.2011-01-09T03:12:40.323",
+          "HAWKI.2011-01-09T03:15:19.300",
+          "HAWKI.2011-01-09T03:17:58.275",
+          "HAWKI.2011-01-09T03:20:37.251",
+          "HAWKI.2011-01-09T03:23:16.233",
+          "HAWKI.2011-01-09T03:25:55.168",
+          "HAWKI.2011-01-09T03:28:34.111",
+          "HAWKI.2011-01-09T03:31:13.089",
+          "HAWKI.2011-01-09T03:33:52.032",
+          "HAWKI.2011-01-09T03:36:31.008"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:39.205",
+            "filename": "HAWKI.2011-01-09T02:41:00.797_st_conf.fits",
+            "size_bytes": 95811840,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:39.205"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.204_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A39.204&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "0fdfcf5ddd6864b7697cc21b11accdcce0a7b723f2b7dbb95a5de4ff77e62219"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.205_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A39.205&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "8b1f3c2ac07f5189aa55349cb8414286aa6d2bb90babc67800a762ddf313e20a"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:39.220",
+        "obs_id": "503731",
+        "t_min": "55570.15363998",
+        "t_max": "55570.19362064",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-09T03:41:14.494",
+        "utc_end": "2011-01-09T04:38:48.823"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.220_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A39.220",
+          "sha256": "ee882fa2373c1a4ed987b2752dfd79aa5f320dafc1d268ad53d111adb38ebaee"
+        },
+        "filename": "HAWKI.2011-01-09T03:41:14.494_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-09T03:41:14.494",
+          "HAWKI.2011-01-09T03:43:53.478",
+          "HAWKI.2011-01-09T03:46:32.413",
+          "HAWKI.2011-01-09T03:49:09.458",
+          "HAWKI.2011-01-09T03:51:48.393",
+          "HAWKI.2011-01-09T03:54:27.369",
+          "HAWKI.2011-01-09T03:57:06.346",
+          "HAWKI.2011-01-09T03:59:45.292",
+          "HAWKI.2011-01-09T04:02:24.229",
+          "HAWKI.2011-01-09T04:05:05.169",
+          "HAWKI.2011-01-09T04:07:44.104",
+          "HAWKI.2011-01-09T04:10:23.045",
+          "HAWKI.2011-01-09T04:13:01.981",
+          "HAWKI.2011-01-09T04:15:40.957",
+          "HAWKI.2011-01-09T04:18:17.959",
+          "HAWKI.2011-01-09T04:20:56.933",
+          "HAWKI.2011-01-09T04:23:35.936",
+          "HAWKI.2011-01-09T04:26:12.946",
+          "HAWKI.2011-01-09T04:28:51.919",
+          "HAWKI.2011-01-09T04:31:30.898",
+          "HAWKI.2011-01-09T04:34:09.881",
+          "HAWKI.2011-01-09T04:36:48.824"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:39.221",
+            "filename": "HAWKI.2011-01-09T03:41:14.494_st_conf.fits",
+            "size_bytes": 95883840,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:39.221"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.220_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A39.220&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "52d159dbf4366e52abda00e4791f5c40a4d4f4f85e1f21682520957afe121ad9"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.221_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A39.221&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "379db9e252b98978387101ca0eefdd7b533a424ef5b5f46084160b2979a757b9"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:39.281",
+        "obs_id": "503741",
+        "t_min": "55573.11018085",
+        "t_max": "55573.1501152",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-12T02:38:39.625",
+        "utc_end": "2011-01-12T03:36:09.953"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.281_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A39.281",
+          "sha256": "c0f0042e6383345b7ff1700d448a2fed84260fa3ab7046a91bf2da070f669c6a"
+        },
+        "filename": "HAWKI.2011-01-12T02:38:39.625_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-12T02:38:39.625",
+          "HAWKI.2011-01-12T02:41:18.561",
+          "HAWKI.2011-01-12T02:43:57.493",
+          "HAWKI.2011-01-12T02:46:34.533",
+          "HAWKI.2011-01-12T02:49:13.470",
+          "HAWKI.2011-01-12T02:51:52.447",
+          "HAWKI.2011-01-12T02:54:31.381",
+          "HAWKI.2011-01-12T02:57:10.320",
+          "HAWKI.2011-01-12T02:59:49.295",
+          "HAWKI.2011-01-12T03:02:28.230",
+          "HAWKI.2011-01-12T03:05:05.239",
+          "HAWKI.2011-01-12T03:07:44.215",
+          "HAWKI.2011-01-12T03:10:23.194",
+          "HAWKI.2011-01-12T03:13:02.170",
+          "HAWKI.2011-01-12T03:15:41.152",
+          "HAWKI.2011-01-12T03:18:20.128",
+          "HAWKI.2011-01-12T03:20:59.123",
+          "HAWKI.2011-01-12T03:23:36.131",
+          "HAWKI.2011-01-12T03:26:15.074",
+          "HAWKI.2011-01-12T03:28:54.010",
+          "HAWKI.2011-01-12T03:31:32.990",
+          "HAWKI.2011-01-12T03:34:09.954"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:39.282",
+            "filename": "HAWKI.2011-01-12T02:38:39.625_st_conf.fits",
+            "size_bytes": 94858560,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:39.282"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.281_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A39.281&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "b0dccfc7f3edfe971bb3d4bbd0025eba4fdf5e602d19457ac94536d315bdca99"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.282_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A39.282&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "1ba691337ba3342d76fd529b67ecbbe71b1ef5d6cc4a5e7f08d7deb522caf89c"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:39.297",
+        "obs_id": "503740",
+        "t_min": "55573.1508396",
+        "t_max": "55573.19077417",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-12T03:37:12.541",
+        "utc_end": "2011-01-12T04:34:42.888"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.297_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A39.297",
+          "sha256": "2dbc4a9035ee6783e338f094beae35c1b80e4be4f8330a34278290d62ebc1722"
+        },
+        "filename": "HAWKI.2011-01-12T03:37:12.541_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-12T03:37:12.541",
+          "HAWKI.2011-01-12T03:39:51.479",
+          "HAWKI.2011-01-12T03:42:30.457",
+          "HAWKI.2011-01-12T03:45:09.393",
+          "HAWKI.2011-01-12T03:47:48.376",
+          "HAWKI.2011-01-12T03:50:27.355",
+          "HAWKI.2011-01-12T03:53:06.337",
+          "HAWKI.2011-01-12T03:55:45.281",
+          "HAWKI.2011-01-12T03:58:24.258",
+          "HAWKI.2011-01-12T04:01:03.233",
+          "HAWKI.2011-01-12T04:03:42.173",
+          "HAWKI.2011-01-12T04:06:19.175",
+          "HAWKI.2011-01-12T04:08:58.147",
+          "HAWKI.2011-01-12T04:11:35.165",
+          "HAWKI.2011-01-12T04:14:14.103",
+          "HAWKI.2011-01-12T04:16:51.066",
+          "HAWKI.2011-01-12T04:19:28.112",
+          "HAWKI.2011-01-12T04:22:07.047",
+          "HAWKI.2011-01-12T04:24:45.987",
+          "HAWKI.2011-01-12T04:27:24.969",
+          "HAWKI.2011-01-12T04:30:03.953",
+          "HAWKI.2011-01-12T04:32:42.889"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:39.298",
+            "filename": "HAWKI.2011-01-12T03:37:12.541_st_conf.fits",
+            "size_bytes": 95843520,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:39.298"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.297_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A39.297&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "c0d61c4caef52e38f24fd9175b47f680e69b8cb9aadd12dca8eb339b7c15b71d"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.298_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A39.298&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "fabdf60b6f4ddd71de52eab171af10bcd287d61a76ad566a8b88ddc44662eeb6"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:39.672",
+        "obs_id": "503739",
+        "t_min": "55574.11470325",
+        "t_max": "55574.15470349",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-13T02:45:10.361",
+        "utc_end": "2011-01-13T03:42:46.382"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.672_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A39.672",
+          "sha256": "1b1eca063163459f83cdca77fd03da64f86e3b2cf5c81411956b6595848b42f8"
+        },
+        "filename": "HAWKI.2011-01-13T02:45:10.361_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-13T02:45:10.361",
+          "HAWKI.2011-01-13T02:47:49.335",
+          "HAWKI.2011-01-13T02:50:28.273",
+          "HAWKI.2011-01-13T02:53:07.246",
+          "HAWKI.2011-01-13T02:55:46.182",
+          "HAWKI.2011-01-13T02:58:25.122",
+          "HAWKI.2011-01-13T03:01:04.097",
+          "HAWKI.2011-01-13T03:03:43.076",
+          "HAWKI.2011-01-13T03:06:22.057",
+          "HAWKI.2011-01-13T03:09:01.001",
+          "HAWKI.2011-01-13T03:11:39.936",
+          "HAWKI.2011-01-13T03:14:18.869",
+          "HAWKI.2011-01-13T03:16:57.812",
+          "HAWKI.2011-01-13T03:19:36.746",
+          "HAWKI.2011-01-13T03:22:15.683",
+          "HAWKI.2011-01-13T03:24:54.660",
+          "HAWKI.2011-01-13T03:27:33.596",
+          "HAWKI.2011-01-13T03:30:10.556",
+          "HAWKI.2011-01-13T03:32:49.489",
+          "HAWKI.2011-01-13T03:35:28.425",
+          "HAWKI.2011-01-13T03:38:07.403",
+          "HAWKI.2011-01-13T03:40:46.382"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:39.673",
+            "filename": "HAWKI.2011-01-13T02:45:10.361_st_conf.fits",
+            "size_bytes": 96575040,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:39.673"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.672_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A39.672&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "434c1a42c15d2408704602c4611ee529aed0d3cfdf54fece6d15caba815338cf"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.673_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A39.673&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "5d43a61e03366bd46879da17c154dfa3d28b8834a838c5e4cdc257d52e7c795a"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:39.685",
+        "obs_id": "503737",
+        "t_min": "55574.15758798",
+        "t_max": "55574.19759192",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-13T03:46:55.601",
+        "utc_end": "2011-01-13T04:44:31.942"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.685_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A39.685",
+          "sha256": "d7deae6ac389880636dcd7727e3c52417aa02f0d2da29f85409bf5fe2072096e"
+        },
+        "filename": "HAWKI.2011-01-13T03:46:55.601_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-13T03:46:55.601",
+          "HAWKI.2011-01-13T03:49:32.611",
+          "HAWKI.2011-01-13T03:52:11.584",
+          "HAWKI.2011-01-13T03:54:50.559",
+          "HAWKI.2011-01-13T03:57:29.495",
+          "HAWKI.2011-01-13T04:00:08.479",
+          "HAWKI.2011-01-13T04:02:47.456",
+          "HAWKI.2011-01-13T04:05:26.396",
+          "HAWKI.2011-01-13T04:08:05.372",
+          "HAWKI.2011-01-13T04:10:44.346",
+          "HAWKI.2011-01-13T04:13:23.282",
+          "HAWKI.2011-01-13T04:16:02.218",
+          "HAWKI.2011-01-13T04:18:41.196",
+          "HAWKI.2011-01-13T04:21:20.139",
+          "HAWKI.2011-01-13T04:23:59.116",
+          "HAWKI.2011-01-13T04:26:38.100",
+          "HAWKI.2011-01-13T04:29:17.038",
+          "HAWKI.2011-01-13T04:31:56.023",
+          "HAWKI.2011-01-13T04:34:35.003",
+          "HAWKI.2011-01-13T04:37:13.975",
+          "HAWKI.2011-01-13T04:39:52.961",
+          "HAWKI.2011-01-13T04:42:31.943"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:39.686",
+            "filename": "HAWKI.2011-01-13T03:46:55.601_st_conf.fits",
+            "size_bytes": 96212160,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:39.686"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.685_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A39.685&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "61b3a98c2e31a2ad7f813366caf210537a48b3f703c34b5d702468329a2fbad0"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.686_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A39.686&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "04419df797d91ea784245133db0a0eb773d8c968c9edc75428f7949d996ed7ff"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:39.748",
+        "obs_id": "503735",
+        "t_min": "55582.07622437",
+        "t_max": "55582.11615982",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-21T01:49:45.786",
+        "utc_end": "2011-01-21T02:47:16.208"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.748_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A39.748",
+          "sha256": "7dbf22a9217a4e7cf277fc9f5a8a5e2b7266ecf24f4d6f38f696f0be2e6bc6e8"
+        },
+        "filename": "HAWKI.2011-01-21T01:49:45.786_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-21T01:49:45.786",
+          "HAWKI.2011-01-21T01:52:24.763",
+          "HAWKI.2011-01-21T01:55:03.751",
+          "HAWKI.2011-01-21T01:57:42.694",
+          "HAWKI.2011-01-21T02:00:19.706",
+          "HAWKI.2011-01-21T02:02:58.648",
+          "HAWKI.2011-01-21T02:05:37.598",
+          "HAWKI.2011-01-21T02:08:16.581",
+          "HAWKI.2011-01-21T02:10:55.523",
+          "HAWKI.2011-01-21T02:13:34.498",
+          "HAWKI.2011-01-21T02:16:13.448",
+          "HAWKI.2011-01-21T02:18:52.422",
+          "HAWKI.2011-01-21T02:21:31.409",
+          "HAWKI.2011-01-21T02:24:10.391",
+          "HAWKI.2011-01-21T02:26:49.336",
+          "HAWKI.2011-01-21T02:29:26.339",
+          "HAWKI.2011-01-21T02:32:03.308",
+          "HAWKI.2011-01-21T02:34:42.288",
+          "HAWKI.2011-01-21T02:37:21.273",
+          "HAWKI.2011-01-21T02:40:00.250",
+          "HAWKI.2011-01-21T02:42:37.225",
+          "HAWKI.2011-01-21T02:45:16.209"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:39.749",
+            "filename": "HAWKI.2011-01-21T01:49:45.786_st_conf.fits",
+            "size_bytes": 96517440,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:39.749"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.748_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A39.748&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "9208afe0e1e9e9ffdec4b965b62ad2fcdff9f61878b5372be1baf15a34eed5d8"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.749_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A39.749&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "a6cf0c6aa034215b1dedffd1b7b036c69332f29c504bd8c73a54f901f00331f9"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:39.764",
+        "obs_id": "503734",
+        "t_min": "55582.11896482",
+        "t_max": "55582.15896878",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-21T02:51:18.560",
+        "utc_end": "2011-01-21T03:48:54.903"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.764_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A39.764",
+          "sha256": "5bd7d897e5da770cbbadf9224ea14d3e728f91e0e6d7bc17deb6fb6c5a182972"
+        },
+        "filename": "HAWKI.2011-01-21T02:51:18.560_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-21T02:51:18.560",
+          "HAWKI.2011-01-21T02:53:57.492",
+          "HAWKI.2011-01-21T02:56:36.476",
+          "HAWKI.2011-01-21T02:59:15.412",
+          "HAWKI.2011-01-21T03:01:54.397",
+          "HAWKI.2011-01-21T03:04:31.371",
+          "HAWKI.2011-01-21T03:07:10.355",
+          "HAWKI.2011-01-21T03:09:49.340",
+          "HAWKI.2011-01-21T03:12:28.324",
+          "HAWKI.2011-01-21T03:15:07.260",
+          "HAWKI.2011-01-21T03:17:46.201",
+          "HAWKI.2011-01-21T03:20:25.183",
+          "HAWKI.2011-01-21T03:23:02.197",
+          "HAWKI.2011-01-21T03:25:41.172",
+          "HAWKI.2011-01-21T03:28:20.157",
+          "HAWKI.2011-01-21T03:30:59.096",
+          "HAWKI.2011-01-21T03:33:38.086",
+          "HAWKI.2011-01-21T03:36:17.067",
+          "HAWKI.2011-01-21T03:38:56.013",
+          "HAWKI.2011-01-21T03:41:34.987",
+          "HAWKI.2011-01-21T03:44:15.930",
+          "HAWKI.2011-01-21T03:46:54.903"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:39.765",
+            "filename": "HAWKI.2011-01-21T02:51:18.560_st_conf.fits",
+            "size_bytes": 95538240,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:39.765"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.764_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A39.764&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "fb32faad72554d1bb3efa2121b10ae3adde8f4f3e558a6d4506903df1e266c0c"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-39.765_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A39.765&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "593cc44167fdb837167b74bc0933edd651a18e61490c462f73937e8d46575362"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:40.061",
+        "obs_id": "503733",
+        "t_min": "55583.10987379",
+        "t_max": "55583.14989859",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-01-22T02:38:13.095",
+        "utc_end": "2011-01-22T03:35:51.238"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-40.061_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A40.061",
+          "sha256": "2f76194126fc727eb3d2e9485875348a16f14409338755091430a4dfe7b9d17f"
+        },
+        "filename": "HAWKI.2011-01-22T02:38:13.095_st.fits",
+        "progenitors": [
+          "HAWKI.2011-01-22T02:38:13.095",
+          "HAWKI.2011-01-22T02:40:52.077",
+          "HAWKI.2011-01-22T02:43:31.023",
+          "HAWKI.2011-01-22T02:46:09.960",
+          "HAWKI.2011-01-22T02:48:48.913",
+          "HAWKI.2011-01-22T02:51:27.848",
+          "HAWKI.2011-01-22T02:54:06.834",
+          "HAWKI.2011-01-22T02:56:45.768",
+          "HAWKI.2011-01-22T02:59:24.713",
+          "HAWKI.2011-01-22T03:02:03.694",
+          "HAWKI.2011-01-22T03:04:42.642",
+          "HAWKI.2011-01-22T03:07:21.577",
+          "HAWKI.2011-01-22T03:10:00.523",
+          "HAWKI.2011-01-22T03:12:39.466",
+          "HAWKI.2011-01-22T03:15:18.410",
+          "HAWKI.2011-01-22T03:17:57.385",
+          "HAWKI.2011-01-22T03:20:36.368",
+          "HAWKI.2011-01-22T03:23:15.345",
+          "HAWKI.2011-01-22T03:25:54.337",
+          "HAWKI.2011-01-22T03:28:33.271",
+          "HAWKI.2011-01-22T03:31:12.256",
+          "HAWKI.2011-01-22T03:33:51.239"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:40.062",
+            "filename": "HAWKI.2011-01-22T02:38:13.095_st_conf.fits",
+            "size_bytes": 96540480,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:40.062"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-40.061_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A40.061&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "898e0140cbf7a04fcd0682bf5f43ff835718773e559345c2c647651f9d162067"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-40.062_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A40.062&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "963ad805afc1a52a94341982b9293aae76accbb6ed7cf4259736aae1c30df09e"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2016-07-28T14:48:40.577",
+        "obs_id": "503729",
+        "t_min": "55614.0511746",
+        "t_max": "55614.09108598",
+        "t_exptime": "2640.0",
+        "em_min": "1.982E-6",
+        "em_max": "2.307E-6",
+        "utc_start": "2011-02-22T01:13:41.485",
+        "utc_end": "2011-02-22T02:11:09.829"
+      },
+      "datalink": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-40.577_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2016-07-28T14%3A48%3A40.577",
+          "sha256": "6dd4bf3ead2835dc7602a6d1017ca102bac862ec9bd7ed292774270af1d5fbdf"
+        },
+        "filename": "HAWKI.2011-02-22T01:13:41.485_st.fits",
+        "progenitors": [
+          "HAWKI.2011-02-22T01:13:41.485",
+          "HAWKI.2011-02-22T01:16:20.410",
+          "HAWKI.2011-02-22T01:18:59.349",
+          "HAWKI.2011-02-22T01:21:38.273",
+          "HAWKI.2011-02-22T01:24:17.212",
+          "HAWKI.2011-02-22T01:26:56.174",
+          "HAWKI.2011-02-22T01:29:33.176",
+          "HAWKI.2011-02-22T01:32:12.139",
+          "HAWKI.2011-02-22T01:34:51.115",
+          "HAWKI.2011-02-22T01:37:30.039",
+          "HAWKI.2011-02-22T01:40:08.977",
+          "HAWKI.2011-02-22T01:42:46.008",
+          "HAWKI.2011-02-22T01:45:23.021",
+          "HAWKI.2011-02-22T01:48:01.985",
+          "HAWKI.2011-02-22T01:50:42.964",
+          "HAWKI.2011-02-22T01:53:21.929",
+          "HAWKI.2011-02-22T01:55:58.933",
+          "HAWKI.2011-02-22T01:58:35.885",
+          "HAWKI.2011-02-22T02:01:14.859",
+          "HAWKI.2011-02-22T02:03:51.887",
+          "HAWKI.2011-02-22T02:06:30.866",
+          "HAWKI.2011-02-22T02:09:09.829"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2016-07-28T14:48:40.578",
+            "filename": "HAWKI.2011-02-22T01:13:41.485_st_conf.fits",
+            "size_bytes": 95140800,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2016-07-28T14:48:40.578"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-40.577_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A40.577&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "6b2de180b24e51066f8805e0a052a3ddf277615fc96c7b15a409b370b2d9c7c2"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/hawki_epochs/ADP.2016-07-28T14-48-40.578_weight.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2016-07-28T14%3A48%3A40.578&CIRCLE=53.188669832987+-27.812539402768+0.007",
+        "sha256": "cb674dabe35ff96d0fdd22d53f6aa21af0d639e3ea057e1c55cf7ac38ddc0499"
+      }
+    }
+  ]
+}

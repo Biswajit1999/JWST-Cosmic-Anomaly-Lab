@@ -27,6 +27,7 @@ KEYS = (
     "spitzer_cbcd_40861696_ch2",
     "spitzer_2016",
     "video_h_history",
+    "hawki_2011",
     "chandra_full_history",
     "rapidxmm",
     "meerkat",
@@ -167,6 +168,7 @@ def collect(data, hashes):
             for r in data["video_h_history"]["nightly"]
             if r["status"] == "measured"
         ),
+        "VLT HAWK-I Ks measured": day_list(r["date_utc"] for r in data["hawki_2011"]["nightly"]),
         "Swift XRT measured": day_list(
             row["xrt"]["date_obs_utc"]
             for row in data["swift_xrt_history"]["native_observations"] if row["status"] == "measured"

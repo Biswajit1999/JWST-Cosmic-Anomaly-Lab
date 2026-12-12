@@ -1,0 +1,3359 @@
+{
+  "executed_utc": "2026-12-12T14:31:22.434517+00:00",
+  "script_sha256": "b5256a056429709440642e958e5a4d82c92b1f9476f02bce3caa26a419dd2c5d",
+  "inputs": {
+    "module_b_001_hawki_2011_products.json": "0de7e373602cd6ec697f5288d97418b52da3d00ec09981395d4f23e544235e50",
+    "module_b_001_vlt_nir_products.json": "31bc1ee45501fe15297131a68e4dc0919e6e4edd2d818a0ee04512dd7c8fd7ea",
+    "module_b_001_muse_cube.json": "24aa43839e570e53a3cc4017c64ec661d903a15f95377e25723a7f3301c3ede9",
+    "module_b_001_video_h_history.json": "3b3a86786ebd55e8ada924ce3e83fc5fafb7b2feec3c55e192d51f56e934c3c6"
+  },
+  "target_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "neighbor_icrs_deg": [
+    53.1883107,
+    -27.8128336
+  ],
+  "source_date_utc": "2011-01-27",
+  "comparison_reference": "leave-one-night-out same-band stack",
+  "hugs_alignment_reference": {
+    "path": "data/raw/vlt_nir/ADP.2014-09-29T13-05-48.797.fits",
+    "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2014-09-29T13%3A05%3A48.797&CIRCLE=53.18866983298658+-27.812539402767552+0.007",
+    "sha256": "3f5f2ff23a48c4e4b9c3f7470c53fae2b6ca33af4718aac419249ac29a390197"
+  },
+  "vega_zero_point_jy": 665.51,
+  "filter_calibration": "https://svo2.cab.inta-csic.es/theory/fps/index.php?id=Paranal/HAWKI.Ks",
+  "block_audits": [
+    {
+      "dp_id": "ADP.2016-07-28T08:26:25.658",
+      "utc_start": "2010-10-16T05:19:07.264",
+      "utc_end": "2010-10-16T06:16:48.484",
+      "detector": "CHIP4.INT1",
+      "native_pixel_arcsec": 0.10652887776493701,
+      "fits_start_utc": "2010-10-16T05:19:07.2638",
+      "seeing": 0.3224292,
+      "vega_photzp": 27.965881226718853,
+      "photzp_error_mag": 0.209957048296928,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.3119568286422962,
+      "status": "used",
+      "flux_scale_njy_per_count": 4.333133753857889,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.9371207835914324,
+          1.5648942021944117,
+          1.2160928449248118,
+          1.453064397843348,
+          1.697187079082553,
+          1.2609020825421875,
+          1.2815367208771384,
+          1.2096053798627835,
+          1.231133537626453
+        ],
+        "applied_gain": 1.2609020825421875,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            0.002699977165273992,
+            -0.12577864359894306
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.04964404366623383
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T08:26:25.671",
+      "utc_start": "2010-10-16T06:42:40.626",
+      "utc_end": "2010-10-16T07:40:21.706",
+      "detector": "CHIP3.INT1",
+      "native_pixel_arcsec": 0.10654213307981666,
+      "fits_start_utc": "2010-10-16T06:42:40.6267",
+      "seeing": 0.3380089,
+      "vega_photzp": 28.119037656197058,
+      "photzp_error_mag": 0.219406619668007,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.0008498863938176,
+      "status": "used",
+      "flux_scale_njy_per_count": 3.7630459644014183,
+      "calibration": {
+        "reference_aperture_ratios": [
+          1.0711059574167168,
+          1.3134541905944197,
+          1.2242850187865497,
+          1.1883099413212006,
+          0.9974194687138027,
+          1.0387738130835362,
+          1.2499302834489647,
+          0.9655593920445983,
+          1.2435029081775286
+        ],
+        "applied_gain": 1.1883099413212006,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.02211705127520389,
+            -0.13503694956765172
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.07255659124145018
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T08:26:26.016",
+      "utc_start": "2010-10-30T03:31:22.038",
+      "utc_end": "2010-10-30T04:29:03.980",
+      "detector": "CHIP1.INT1",
+      "native_pixel_arcsec": 0.10655207453141881,
+      "fits_start_utc": "2010-10-30T03:31:22.0384",
+      "seeing": 0.3147695,
+      "vega_photzp": 28.087002066797073,
+      "photzp_error_mag": 0.209296494722366,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.6193682856569072,
+      "status": "used",
+      "flux_scale_njy_per_count": 3.875732179886655,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.8059686479465413,
+          1.1362915906387228,
+          0.9030751054313475,
+          0.8572539366838268,
+          1.2326920519697484,
+          0.97731657245818,
+          1.1197255071945098,
+          1.0366855359992717,
+          1.210158384533624
+        ],
+        "applied_gain": 1.0366855359992717,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.05960953010728502,
+            -0.11118856097250997
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.02672862223196371
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T08:26:26.079",
+      "utc_start": "2010-10-30T04:30:07.866",
+      "utc_end": "2010-10-30T05:27:47.628",
+      "detector": "CHIP1.INT1",
+      "native_pixel_arcsec": 0.10655314063480324,
+      "fits_start_utc": "2010-10-30T04:30:07.8658",
+      "seeing": 0.2982846,
+      "vega_photzp": 28.083157829609142,
+      "photzp_error_mag": 0.213314861059189,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.76042804511431,
+      "status": "used",
+      "flux_scale_njy_per_count": 3.88947920382168,
+      "calibration": {
+        "reference_aperture_ratios": [
+          1.081990858561075,
+          1.1542465193485991,
+          1.1317497285676708,
+          1.1834634676844569,
+          1.0654061813055025,
+          1.1773512728114004,
+          1.1700657407695851,
+          1.2601886582514832,
+          1.2599161711130726
+        ],
+        "applied_gain": 1.1700657407695851,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.048117824017532486,
+            -0.11765226752372228
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.06347326188600977
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T08:26:26.207",
+      "utc_start": "2010-12-27T02:35:20.917",
+      "utc_end": "2010-12-27T03:32:53.106",
+      "detector": "CHIP1.INT1",
+      "native_pixel_arcsec": 0.10657421219563074,
+      "fits_start_utc": "2010-12-27T02:35:20.9167",
+      "seeing": 0.379988,
+      "vega_photzp": 28.075930075039533,
+      "photzp_error_mag": 0.101699754595757,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 0.7495810575037636,
+      "status": "used",
+      "flux_scale_njy_per_count": 3.9154578720471225,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.893029473973697,
+          1.0759037792270127,
+          1.1189769472947397,
+          1.1481972309434172,
+          1.1457129396571122,
+          0.9090922519641148,
+          1.0586441642146414,
+          1.0630786496215632,
+          1.1146035734067934
+        ],
+        "applied_gain": 1.0759037792270127,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.06760711305997731,
+            -0.06583664106840174
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.06979784020745383
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T08:26:26.293",
+      "utc_start": "2010-12-27T03:36:54.451",
+      "utc_end": "2010-12-27T04:34:26.560",
+      "detector": "CHIP4.INT1",
+      "native_pixel_arcsec": 0.10650148170657925,
+      "fits_start_utc": "2010-12-27T03:36:54.4508",
+      "seeing": 0.3584975,
+      "vega_photzp": 28.034761301609198,
+      "photzp_error_mag": 0.114618644118309,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.4602039856228541,
+      "status": "used",
+      "flux_scale_njy_per_count": 4.066774249320096,
+      "calibration": {
+        "reference_aperture_ratios": [
+          1.3337758191787534,
+          1.1692986708658928,
+          1.1656929421139743,
+          1.0838960094332681,
+          1.7197194146834356,
+          1.2374219362622192,
+          1.2024908275590707,
+          0.7048495367749531,
+          1.0253588414432528
+        ],
+        "applied_gain": 1.1692986708658928,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            0.008175288527874257,
+            -0.13582423104331445
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.061643542208406676
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T08:26:26.308",
+      "utc_start": "2010-12-27T04:37:45.587",
+      "utc_end": "2010-12-27T05:35:17.994",
+      "detector": "CHIP2.INT1",
+      "native_pixel_arcsec": 0.1065663265201048,
+      "fits_start_utc": "2010-12-27T04:37:45.5874",
+      "seeing": 0.3553293,
+      "vega_photzp": 27.990610913275194,
+      "photzp_error_mag": 0.150690764188766,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 0.8816987128095772,
+      "status": "used",
+      "flux_scale_njy_per_count": 4.235553973293557,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.7932295565460764,
+          1.1046907366250234,
+          1.01006044776328,
+          1.1599777894967096,
+          1.1091848844373189,
+          1.3471058828748141,
+          1.0172900570398054,
+          1.1434593957516002,
+          1.1037398268958145
+        ],
+        "applied_gain": 1.1046907366250234,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.0158464096742712,
+            -0.1631678948729217
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.044150959212795875
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T08:26:26.336",
+      "utc_start": "2010-12-28T02:53:41.396",
+      "utc_end": "2010-12-28T03:51:07.902",
+      "detector": "CHIP3.INT1",
+      "native_pixel_arcsec": 0.10651203247239065,
+      "fits_start_utc": "2010-12-28T02:53:41.3958",
+      "seeing": 0.3839097,
+      "vega_photzp": 28.126500968373776,
+      "photzp_error_mag": 0.146025955677032,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.504937285215502,
+      "status": "used",
+      "flux_scale_njy_per_count": 3.737267621075114,
+      "calibration": {
+        "reference_aperture_ratios": [
+          1.0033481754400078,
+          1.0312440179680742,
+          1.076828455963356,
+          0.9806782620592761,
+          0.800083576913578,
+          1.0752788689602302,
+          1.0044427154888327,
+          0.4721658440373085,
+          1.0615635158174632
+        ],
+        "applied_gain": 1.0044427154888327,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.010803353302497954,
+            -0.15014132320520018
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.062012913617875004
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T08:26:26.346",
+      "utc_start": "2010-12-28T04:06:40.513",
+      "utc_end": "2010-12-28T05:04:04.882",
+      "detector": "CHIP1.INT1",
+      "native_pixel_arcsec": 0.106538098933788,
+      "fits_start_utc": "2010-12-28T04:06:40.5124",
+      "seeing": 0.3577365,
+      "vega_photzp": 28.09858484649508,
+      "photzp_error_mag": 0.103536032140255,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.853979785164168,
+      "status": "used",
+      "flux_scale_njy_per_count": 3.8346051128878824,
+      "calibration": {
+        "reference_aperture_ratios": [
+          1.0171176573905987,
+          0.9736697999808038,
+          1.0415325614688573,
+          0.770684705712204,
+          1.225040724869602,
+          0.8965896769895675,
+          0.864396246592649,
+          1.125989642217521,
+          1.0432088045131007
+        ],
+        "applied_gain": 1.0171176573905987,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.04443189596422172,
+            -0.13160825942068968
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.07478297093951003
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:37.914",
+      "utc_start": "2011-01-02T00:34:58.086",
+      "utc_end": "2011-01-02T01:19:23.504",
+      "detector": "CHIP1.INT1",
+      "native_pixel_arcsec": 0.10652255522545827,
+      "fits_start_utc": "2011-01-02T00:34:58.0855",
+      "seeing": 0.4674086,
+      "vega_photzp": 28.710235754860953,
+      "photzp_error_mag": 0.0193649288266897,
+      "declared_total_exposure_s": 2040.0,
+      "maximum_confidence_grid_offset_pixels": 1.8939730814798466,
+      "status": "used",
+      "flux_scale_njy_per_count": 2.1830329137798747,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.4578273314507196,
+          0.4556130693111626,
+          0.35610270379558695,
+          0.570889765119656,
+          0.528396806458756,
+          0.5424580408155691,
+          0.642482977577275,
+          0.5291106777779668
+        ],
+        "applied_gain": 0.5287537421183615,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.037561073639203,
+            -0.02027870017716893
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.06642954986222702
+        }
+      },
+      "progenitors": 17
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:37.925",
+      "utc_start": "2011-01-02T01:22:45.460",
+      "utc_end": "2011-01-02T01:43:14.197",
+      "detector": "CHIP1.INT1",
+      "native_pixel_arcsec": 0.1064973310470556,
+      "fits_start_utc": "2011-01-02T01:22:45.4602",
+      "seeing": 0.4380511,
+      "vega_photzp": 28.698200253853358,
+      "photzp_error_mag": 0.158261716365814,
+      "declared_total_exposure_s": 960.0,
+      "maximum_confidence_grid_offset_pixels": 1.30886219076552,
+      "status": "used",
+      "flux_scale_njy_per_count": 2.207366687264961,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.5552934935902785,
+          0.12374574533311326,
+          0.6314513359583889,
+          0.4263836104991188,
+          0.9400358040645859,
+          0.46604674490967174,
+          0.6916168883894921,
+          0.4909351320786969
+        ],
+        "applied_gain": 0.5231143128344877,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.040353403128693795,
+            -0.15626145774694605
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.1569579606375665
+        }
+      },
+      "progenitors": 8
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:37.950",
+      "utc_start": "2011-01-04T02:40:01.441",
+      "utc_end": "2011-01-04T03:37:33.595",
+      "detector": "CHIP3.INT1",
+      "native_pixel_arcsec": 0.1065231444352955,
+      "fits_start_utc": "2011-01-04T02:40:01.4411",
+      "seeing": 0.295162,
+      "vega_photzp": 28.69499494241965,
+      "photzp_error_mag": 0.177104413509369,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.635919366728022,
+      "status": "used",
+      "flux_scale_njy_per_count": 2.213892905866913,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.48558990398785834,
+          0.7725161183576661,
+          0.490087206177242,
+          0.6274977941279514,
+          0.4178771899412239,
+          0.7675346021224666,
+          0.7123197700770034,
+          0.81662718486956,
+          0.6260833785851089
+        ],
+        "applied_gain": 0.6274977941279514,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.018331332138684073,
+            -0.15121261992261878
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.08173024114553742
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:37.962",
+      "utc_start": "2011-01-04T03:59:16.157",
+      "utc_end": "2011-01-04T04:56:54.114",
+      "detector": "CHIP4.INT1",
+      "native_pixel_arcsec": 0.10647323559743015,
+      "fits_start_utc": "2011-01-04T03:59:16.1568",
+      "seeing": 0.4841788,
+      "vega_photzp": 28.5366702535138,
+      "photzp_error_mag": 0.190668329596519,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 0.5105827766037256,
+      "status": "used",
+      "flux_scale_njy_per_count": 2.5614535470976656,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.5658703754749763,
+          0.7670583790079055,
+          0.47593749191390416,
+          0.4993275437935641,
+          0.5363167485491077,
+          0.7950828438677908,
+          0.7486110849031113,
+          0.6879082061346804,
+          0.5788930029488515
+        ],
+        "applied_gain": 0.5788930029488515,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            0.023017258297149113,
+            -0.15675226507380557
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.03207629339317247
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:38.038",
+      "utc_start": "2011-01-06T02:45:57.444",
+      "utc_end": "2011-01-06T03:43:35.667",
+      "detector": "CHIP3.INT1",
+      "native_pixel_arcsec": 0.10652135334001678,
+      "fits_start_utc": "2011-01-06T02:45:57.4437",
+      "seeing": 0.4079993,
+      "vega_photzp": 28.711323205748986,
+      "photzp_error_mag": 0.261031329631805,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.6934201768361496,
+      "status": "used",
+      "flux_scale_njy_per_count": 2.1808475278435773,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.42126062022327554,
+          0.668527492750729,
+          0.5177354682360483,
+          0.5740191363396434,
+          0.4591033983590685,
+          0.6849975286727636,
+          0.6515909875683102,
+          0.7990968734326019,
+          0.5945599274940078
+        ],
+        "applied_gain": 0.5945599274940078,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.0028695396356638978,
+            -0.15050668476847165
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.020808843550476297
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:38.565",
+      "utc_start": "2011-01-07T02:42:27.880",
+      "utc_end": "2011-01-07T03:39:46.504",
+      "detector": "CHIP2.INT1",
+      "native_pixel_arcsec": 0.10652922643184097,
+      "fits_start_utc": "2011-01-07T02:42:27.8805",
+      "seeing": 0.4854065,
+      "vega_photzp": 28.739178125182587,
+      "photzp_error_mag": 0.116121828556061,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.8366611320428947,
+      "status": "used",
+      "flux_scale_njy_per_count": 2.1256087811328395,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.5323080640469214,
+          0.5305288251033576,
+          0.227033495421924,
+          0.5979687904820046,
+          0.5099872159922995,
+          0.5878783239760849,
+          0.6039773031868017,
+          0.6437757622694861,
+          0.39766458425734164
+        ],
+        "applied_gain": 0.5323080640469214,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.03618930305059962,
+            -0.15524458535038121
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.09008944923489053
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:38.581",
+      "utc_start": "2011-01-07T03:44:37.080",
+      "utc_end": "2011-01-07T04:42:09.325",
+      "detector": "CHIP4.INT1",
+      "native_pixel_arcsec": 0.10651224263387699,
+      "fits_start_utc": "2011-01-07T03:44:37.0795",
+      "seeing": 0.4783093,
+      "vega_photzp": 28.635285762971627,
+      "photzp_error_mag": 0.123925663530827,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.2658698379107522,
+      "status": "used",
+      "flux_scale_njy_per_count": 2.3390541737044455,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.3909933353163863,
+          0.6159244079758183,
+          0.5362803448579067,
+          0.5948654982363265,
+          0.9089763045243092,
+          0.7745292435775346,
+          0.6630767251697768,
+          0.6461152690981942,
+          0.5561736652660108
+        ],
+        "applied_gain": 0.6159244079758183,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.004298007705322959,
+            -0.13410006740971808
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.05062073498463277
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:38.882",
+      "utc_start": "2011-01-08T02:57:09.853",
+      "utc_end": "2011-01-08T03:54:43.989",
+      "detector": "CHIP2.INT1",
+      "native_pixel_arcsec": 0.1065425323006882,
+      "fits_start_utc": "2011-01-08T02:57:09.8530",
+      "seeing": 0.4889769,
+      "vega_photzp": 28.69087015222242,
+      "photzp_error_mag": 0.248455435037613,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.405737571456105,
+      "status": "used",
+      "flux_scale_njy_per_count": 2.2223196415416817,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.4471093253204147,
+          0.5849573268851143,
+          0.38224400336657083,
+          0.6837452203220822,
+          0.6707835767963717,
+          0.6712255105160423,
+          0.6941370151924734,
+          0.6148393162782692
+        ],
+        "applied_gain": 0.6428114465373205,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            0.01862173177628632,
+            -0.17167520573504405
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.04026287053502241
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:38.894",
+      "utc_start": "2011-01-08T04:02:59.555",
+      "utc_end": "2011-01-08T05:00:31.702",
+      "detector": "CHIP3.INT1",
+      "native_pixel_arcsec": 0.10652601628310439,
+      "fits_start_utc": "2011-01-08T04:02:59.5553",
+      "seeing": 0.5941615,
+      "vega_photzp": 28.713608024543582,
+      "photzp_error_mag": 0.289268583059311,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.2243442895938723,
+      "status": "used",
+      "flux_scale_njy_per_count": 2.1762629868305066,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.2875420734982068,
+          0.5075628522006425,
+          0.44890969562594035,
+          0.6112343605873013,
+          0.543985066795533,
+          0.6586957738358754,
+          0.48733152086312687,
+          0.6313905883063262,
+          0.5222450463571358
+        ],
+        "applied_gain": 0.5222450463571358,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.010528040246688875,
+            -0.14205036227328163
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.07218517428258209
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:39.204",
+      "utc_start": "2011-01-09T02:41:00.797",
+      "utc_end": "2011-01-09T03:38:31.007",
+      "detector": "CHIP1.INT1",
+      "native_pixel_arcsec": 0.10654552267545486,
+      "fits_start_utc": "2011-01-09T02:41:00.7968",
+      "seeing": 0.4324709,
+      "vega_photzp": 28.077079508820923,
+      "photzp_error_mag": 0.129561543464661,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.4751178058504752,
+      "status": "used",
+      "flux_scale_njy_per_count": 3.9113148969210187,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.9499522130463081,
+          0.8182838861165819,
+          0.9702616560839156,
+          1.1802266330094324,
+          0.5808818066107315,
+          0.8389782766493553,
+          0.8752045921071792,
+          0.6881469457951506,
+          0.9169563864201068
+        ],
+        "applied_gain": 0.8752045921071792,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.06438507168857015,
+            -0.14499975187549694
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.06821530465491304
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:39.220",
+      "utc_start": "2011-01-09T03:41:14.494",
+      "utc_end": "2011-01-09T04:38:48.823",
+      "detector": "CHIP4.INT1",
+      "native_pixel_arcsec": 0.10651244081529122,
+      "fits_start_utc": "2011-01-09T03:41:14.4939",
+      "seeing": 0.4065974,
+      "vega_photzp": 28.033551189950156,
+      "photzp_error_mag": 0.129135280847549,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.6077685814356097,
+      "status": "used",
+      "flux_scale_njy_per_count": 4.071309415810272,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.9233169054958953,
+          1.1385647829450432,
+          0.9452094069937965,
+          1.33662699406446,
+          1.043203667821469,
+          1.0911900920238249,
+          0.9390959385453669,
+          0.8993172478758047,
+          0.8990053411997565
+        ],
+        "applied_gain": 0.9452094069937965,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            0.012950253742677375,
+            -0.15294141704686978
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.026402093605570703
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:39.281",
+      "utc_start": "2011-01-12T02:38:39.625",
+      "utc_end": "2011-01-12T03:36:09.953",
+      "detector": "CHIP1.INT1",
+      "native_pixel_arcsec": 0.10654480646926591,
+      "fits_start_utc": "2011-01-12T02:38:39.6253",
+      "seeing": 0.5331036,
+      "vega_photzp": 28.06013339561821,
+      "photzp_error_mag": 0.176980212330818,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.2371363227947345,
+      "status": "used",
+      "flux_scale_njy_per_count": 3.9728413948965673,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.9332828899597551,
+          0.856942452004218,
+          0.7345352007901862,
+          0.9316078050322026,
+          0.7231480711369247,
+          0.6816970418089687,
+          1.0065071526488978,
+          1.026460151742587,
+          1.0523589353419027
+        ],
+        "applied_gain": 0.9316078050322026,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.05163815033617567,
+            -0.13081581469171297
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.053176139705421906
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:39.297",
+      "utc_start": "2011-01-12T03:37:12.541",
+      "utc_end": "2011-01-12T04:34:42.888",
+      "detector": "CHIP1.INT1",
+      "native_pixel_arcsec": 0.10656136475899425,
+      "fits_start_utc": "2011-01-12T03:37:12.5415",
+      "seeing": 0.477605,
+      "vega_photzp": 28.02226730985043,
+      "photzp_error_mag": 0.222949326038361,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.2115201128058652,
+      "status": "used",
+      "flux_scale_njy_per_count": 4.113842510502652,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.9600551257336497,
+          1.1429127112491693,
+          0.9427681656706295,
+          1.0280974716757054,
+          0.5122632674553191,
+          0.8507924870679789,
+          0.8970558993760993,
+          1.0854997502485388,
+          1.0215125500921163
+        ],
+        "applied_gain": 0.9600551257336497,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.11070907805244302,
+            -0.12019104501548056
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.06277249028688539
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:39.672",
+      "utc_start": "2011-01-13T02:45:10.361",
+      "utc_end": "2011-01-13T03:42:46.382",
+      "detector": "CHIP3.INT1",
+      "native_pixel_arcsec": 0.10652513564939554,
+      "fits_start_utc": "2011-01-13T02:45:10.3609",
+      "seeing": 0.4124385,
+      "vega_photzp": 28.08044910234808,
+      "photzp_error_mag": 0.245768055319786,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.2245558511800712,
+      "status": "used",
+      "flux_scale_njy_per_count": 3.899194907718339,
+      "calibration": {
+        "reference_aperture_ratios": [
+          1.2283506916586104,
+          0.9121879534855081,
+          1.0705601062694134,
+          0.5990026478575233,
+          0.7204184353222746,
+          0.9174585472433215,
+          0.8991399450646679,
+          1.1922395735837685,
+          0.7922281803882909
+        ],
+        "applied_gain": 0.9121879534855081,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            0.01548968005348854,
+            -0.12208665699227622
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.07917213419246252
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:39.685",
+      "utc_start": "2011-01-13T03:46:55.601",
+      "utc_end": "2011-01-13T04:44:31.942",
+      "detector": "CHIP2.INT1",
+      "native_pixel_arcsec": 0.10655264373642372,
+      "fits_start_utc": "2011-01-13T03:46:55.6019",
+      "seeing": 0.576764,
+      "vega_photzp": 28.022146043269352,
+      "photzp_error_mag": 0.0378237143158913,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 0.4403929869515775,
+      "status": "used",
+      "flux_scale_njy_per_count": 4.114302013902137,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.9475461348528502,
+          0.8823543040437468,
+          1.1352516575041616,
+          1.0936802402812429,
+          0.9927204519073287,
+          0.8740888618324633,
+          0.7840120242526483,
+          0.8772713930071939
+        ],
+        "applied_gain": 0.9149502194482986,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            0.0006336753189202681,
+            -0.2176763608991905
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.09108325819175085
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:39.748",
+      "utc_start": "2011-01-21T01:49:45.786",
+      "utc_end": "2011-01-21T02:47:16.208",
+      "detector": "CHIP4.INT1",
+      "native_pixel_arcsec": 0.10650074939263673,
+      "fits_start_utc": "2011-01-21T01:49:45.7854",
+      "seeing": 0.4329042,
+      "vega_photzp": 27.947491381684745,
+      "photzp_error_mag": 0.274891674518585,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 0.8765434312682636,
+      "status": "used",
+      "flux_scale_njy_per_count": 4.407152036569352,
+      "calibration": {
+        "reference_aperture_ratios": [
+          1.0773061302323363,
+          1.154941362941446,
+          1.0521973410755598,
+          0.9374571531284165,
+          1.4963776698359164,
+          1.1265734306236213,
+          1.0464845627051942,
+          1.1513651255605044,
+          1.1842115471617984
+        ],
+        "applied_gain": 1.1265734306236213,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.003460918231020571,
+            -0.15890714620785928
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.03129398323426578
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:39.764",
+      "utc_start": "2011-01-21T02:51:18.560",
+      "utc_end": "2011-01-21T03:48:54.903",
+      "detector": "CHIP3.INT1",
+      "native_pixel_arcsec": 0.10654838386643024,
+      "fits_start_utc": "2011-01-21T02:51:18.5602",
+      "seeing": 0.4799052,
+      "vega_photzp": 28.07888341964631,
+      "photzp_error_mag": 0.198404431343079,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 0.17405712057606293,
+      "status": "used",
+      "flux_scale_njy_per_count": 3.9048217864073806,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.9592804165218072,
+          1.0933429718874068,
+          0.9202743032533303,
+          0.8582424769761959,
+          0.7974263308930362,
+          1.0433484759069418,
+          0.9394048510609818,
+          0.8026256669291822,
+          1.0730552402506315
+        ],
+        "applied_gain": 0.9394048510609818,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            0.012574068537442428,
+            -0.1600723676189709
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.07401067181398062
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:40.061",
+      "utc_start": "2011-01-22T02:38:13.095",
+      "utc_end": "2011-01-22T03:35:51.238",
+      "detector": "CHIP2.INT1",
+      "native_pixel_arcsec": 0.10654949083254604,
+      "fits_start_utc": "2011-01-22T02:38:13.0955",
+      "seeing": 0.3993943,
+      "vega_photzp": 28.11916472101063,
+      "photzp_error_mag": 0.103718109428883,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 1.4265185692903266,
+      "status": "used",
+      "flux_scale_njy_per_count": 3.7626055970693755,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.7995952215941633,
+          0.719116933654882,
+          0.98030543825423,
+          1.1161917021741032,
+          0.7436057159708565,
+          0.8872330059207267,
+          1.0029272108623606,
+          0.8572746114726462,
+          1.0857574457282506
+        ],
+        "applied_gain": 0.8872330059207267,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              50,
+              123
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            0.030293780570899997,
+            -0.16713340368575302
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.09128565133561548
+        }
+      },
+      "progenitors": 22
+    },
+    {
+      "dp_id": "ADP.2016-07-28T14:48:40.577",
+      "utc_start": "2011-02-22T01:13:41.485",
+      "utc_end": "2011-02-22T02:11:09.829",
+      "detector": "CHIP2.INT1",
+      "native_pixel_arcsec": 0.10655650450140869,
+      "fits_start_utc": "2011-02-22T01:13:41.4857",
+      "seeing": 0.5105742,
+      "vega_photzp": 28.085996721772847,
+      "photzp_error_mag": 0.127368167042732,
+      "declared_total_exposure_s": 2640.0,
+      "maximum_confidence_grid_offset_pixels": 0.7356799587758591,
+      "status": "used",
+      "flux_scale_njy_per_count": 3.8793226032084314,
+      "calibration": {
+        "reference_aperture_ratios": [
+          0.702767005921517,
+          0.8979719440872467,
+          0.7022432695132504,
+          1.10102924729293,
+          0.9747193861303319,
+          0.8172549203779069,
+          0.8589581147831374,
+          0.995866355378695
+        ],
+        "applied_gain": 0.8784650294351921,
+        "registration": {
+          "anchors": [
+            [
+              87,
+              33
+            ],
+            [
+              141,
+              49
+            ],
+            [
+              81,
+              66
+            ],
+            [
+              173,
+              101
+            ],
+            [
+              26,
+              127
+            ],
+            [
+              162,
+              142
+            ],
+            [
+              201,
+              170
+            ],
+            [
+              195,
+              197
+            ]
+          ],
+          "new_minus_hugs_offset_arcsec": [
+            -0.014626396991490242,
+            -0.1562720776426918
+          ],
+          "median_absolute_anchor_residual_arcsec": 0.11163536393711088
+        }
+      },
+      "progenitors": 22
+    }
+  ],
+  "nightly": [
+    {
+      "date_utc": "2010-10-16",
+      "observing_blocks": [
+        "ADP.2016-07-28T08:26:25.658",
+        "ADP.2016-07-28T08:26:25.671"
+      ],
+      "difference": {
+        "jwst_position": {
+          "signed_njy": -19.93702109906559,
+          "original_njy": -19.61064385707077,
+          "error_njy": 79.8411795772449,
+          "controls": 428,
+          "center_njy": 0.3263772419948199,
+          "nominal_depth_5sigma_njy": 399.20589788622453,
+          "nominal_upper_5sigma_njy": 399.20589788622453
+        },
+        "nearby_galaxy": {
+          "signed_njy": 54.851575696906906,
+          "original_njy": 57.254382694848054,
+          "error_njy": 76.46268497012966,
+          "controls": 427,
+          "center_njy": 2.4028069979411475,
+          "nominal_depth_5sigma_njy": 382.3134248506483,
+          "nominal_upper_5sigma_njy": 437.1650005475552
+        },
+        "gaussian": [
+          {
+            "signed_njy": -7.970998375076352,
+            "error_njy": 111.73824612262044,
+            "controls": 428
+          },
+          {
+            "signed_njy": 132.76852581267005,
+            "error_njy": 105.90092904050775,
+            "controls": 428
+          }
+        ],
+        "moffat": [
+          {
+            "signed_njy": -12.534952017914435,
+            "error_njy": 173.9518454777647,
+            "controls": 428
+          },
+          {
+            "signed_njy": 226.9198684201138,
+            "error_njy": 168.32636935062206,
+            "controls": 428
+          }
+        ]
+      },
+      "days_from_vista_utc_date": -103.0,
+      "recovery": null
+    },
+    {
+      "date_utc": "2010-10-30",
+      "observing_blocks": [
+        "ADP.2016-07-28T08:26:26.016",
+        "ADP.2016-07-28T08:26:26.079"
+      ],
+      "difference": {
+        "jwst_position": {
+          "signed_njy": 55.24941644566393,
+          "original_njy": 54.77440843565791,
+          "error_njy": 67.96908147747774,
+          "controls": 428,
+          "center_njy": -0.47500801000602105,
+          "nominal_depth_5sigma_njy": 339.8454073873887,
+          "nominal_upper_5sigma_njy": 395.09482383305266
+        },
+        "nearby_galaxy": {
+          "signed_njy": -28.105805198037398,
+          "original_njy": -26.442420259095343,
+          "error_njy": 66.29451732818981,
+          "controls": 427,
+          "center_njy": 1.6633849389420554,
+          "nominal_depth_5sigma_njy": 331.4725866409491,
+          "nominal_upper_5sigma_njy": 331.4725866409491
+        },
+        "gaussian": [
+          {
+            "signed_njy": 83.86024411041012,
+            "error_njy": 94.64206642119136,
+            "controls": 428
+          },
+          {
+            "signed_njy": 6.398339592057272,
+            "error_njy": 91.3815860878405,
+            "controls": 428
+          }
+        ],
+        "moffat": [
+          {
+            "signed_njy": 135.2820430198481,
+            "error_njy": 148.23765419591996,
+            "controls": 428
+          },
+          {
+            "signed_njy": 7.797360095663457,
+            "error_njy": 147.04277299532328,
+            "controls": 428
+          }
+        ]
+      },
+      "days_from_vista_utc_date": -89.0,
+      "recovery": null
+    },
+    {
+      "date_utc": "2010-12-27",
+      "observing_blocks": [
+        "ADP.2016-07-28T08:26:26.207",
+        "ADP.2016-07-28T08:26:26.293",
+        "ADP.2016-07-28T08:26:26.308"
+      ],
+      "difference": {
+        "jwst_position": {
+          "signed_njy": -193.67913816813459,
+          "original_njy": -194.67595231913842,
+          "error_njy": 85.60473736592412,
+          "controls": 428,
+          "center_njy": -0.9968141510038253,
+          "nominal_depth_5sigma_njy": 428.0236868296206,
+          "nominal_upper_5sigma_njy": 428.0236868296206
+        },
+        "nearby_galaxy": {
+          "signed_njy": -22.442877719818508,
+          "original_njy": -17.121213315024814,
+          "error_njy": 78.63924117860687,
+          "controls": 427,
+          "center_njy": 5.321664404793694,
+          "nominal_depth_5sigma_njy": 393.19620589303435,
+          "nominal_upper_5sigma_njy": 393.19620589303435
+        },
+        "gaussian": [
+          {
+            "signed_njy": -281.4891814827186,
+            "error_njy": 123.25732078153435,
+            "controls": 428
+          },
+          {
+            "signed_njy": -57.26481071844005,
+            "error_njy": 111.23884810601281,
+            "controls": 428
+          }
+        ],
+        "moffat": [
+          {
+            "signed_njy": -426.2672063452898,
+            "error_njy": 184.4306363166086,
+            "controls": 428
+          },
+          {
+            "signed_njy": -91.60940330375406,
+            "error_njy": 173.21054439075297,
+            "controls": 428
+          }
+        ]
+      },
+      "days_from_vista_utc_date": -31.0,
+      "recovery": null
+    },
+    {
+      "date_utc": "2010-12-28",
+      "observing_blocks": [
+        "ADP.2016-07-28T08:26:26.336",
+        "ADP.2016-07-28T08:26:26.346"
+      ],
+      "difference": {
+        "jwst_position": {
+          "signed_njy": 117.82599718745006,
+          "original_njy": 117.424978031678,
+          "error_njy": 77.079167090967,
+          "controls": 428,
+          "center_njy": -0.40101915577206215,
+          "nominal_depth_5sigma_njy": 385.39583545483504,
+          "nominal_upper_5sigma_njy": 503.2218326422851
+        },
+        "nearby_galaxy": {
+          "signed_njy": 84.00405381915587,
+          "original_njy": 79.51056640290996,
+          "error_njy": 79.81912968724704,
+          "controls": 427,
+          "center_njy": -4.493487416245916,
+          "nominal_depth_5sigma_njy": 399.0956484362352,
+          "nominal_upper_5sigma_njy": 483.0997022553911
+        },
+        "gaussian": [
+          {
+            "signed_njy": 166.96771226119134,
+            "error_njy": 107.47492391468938,
+            "controls": 428
+          },
+          {
+            "signed_njy": 92.80172082168833,
+            "error_njy": 109.96100284164433,
+            "controls": 428
+          }
+        ],
+        "moffat": [
+          {
+            "signed_njy": 307.6445079093898,
+            "error_njy": 167.04776756166927,
+            "controls": 428
+          },
+          {
+            "signed_njy": 163.5910692714465,
+            "error_njy": 170.84058702535097,
+            "controls": 428
+          }
+        ]
+      },
+      "days_from_vista_utc_date": -30.0,
+      "recovery": null
+    },
+    {
+      "date_utc": "2011-01-02",
+      "observing_blocks": [
+        "ADP.2016-07-28T14:48:37.914",
+        "ADP.2016-07-28T14:48:37.925"
+      ],
+      "difference": {
+        "jwst_position": {
+          "signed_njy": 246.0163188391912,
+          "original_njy": 232.50100719304436,
+          "error_njy": 179.49349699428092,
+          "controls": 428,
+          "center_njy": -13.515311646146836,
+          "nominal_depth_5sigma_njy": 897.4674849714046,
+          "nominal_upper_5sigma_njy": 1143.4838038105959
+        },
+        "nearby_galaxy": {
+          "signed_njy": 120.77359602096499,
+          "original_njy": 113.14027358909655,
+          "error_njy": 172.87759726383726,
+          "controls": 427,
+          "center_njy": -7.63332243186843,
+          "nominal_depth_5sigma_njy": 864.3879863191863,
+          "nominal_upper_5sigma_njy": 985.1615823401513
+        },
+        "gaussian": [
+          {
+            "signed_njy": 346.37590471646917,
+            "error_njy": 277.09789590081675,
+            "controls": 428
+          },
+          {
+            "signed_njy": 448.5459190417724,
+            "error_njy": 249.4000125844485,
+            "controls": 428
+          }
+        ],
+        "moffat": [
+          {
+            "signed_njy": 484.40874770577267,
+            "error_njy": 432.2213578202745,
+            "controls": 428
+          },
+          {
+            "signed_njy": 712.9394654100528,
+            "error_njy": 394.8319382919279,
+            "controls": 428
+          }
+        ]
+      },
+      "days_from_vista_utc_date": -25.0,
+      "recovery": null
+    },
+    {
+      "date_utc": "2011-01-04",
+      "observing_blocks": [
+        "ADP.2016-07-28T14:48:37.950",
+        "ADP.2016-07-28T14:48:37.962"
+      ],
+      "difference": {
+        "jwst_position": {
+          "signed_njy": 51.50481855609419,
+          "original_njy": 49.54752657551752,
+          "error_njy": 79.2585005613119,
+          "controls": 428,
+          "center_njy": -1.9572919805766726,
+          "nominal_depth_5sigma_njy": 396.2925028065595,
+          "nominal_upper_5sigma_njy": 447.79732136265375
+        },
+        "nearby_galaxy": {
+          "signed_njy": 137.07996182377292,
+          "original_njy": 136.86549495709056,
+          "error_njy": 77.01911728453763,
+          "controls": 427,
+          "center_njy": -0.2144668666823495,
+          "nominal_depth_5sigma_njy": 385.09558642268814,
+          "nominal_upper_5sigma_njy": 522.1755482464611
+        },
+        "gaussian": [
+          {
+            "signed_njy": 82.66628672387199,
+            "error_njy": 107.34535936354668,
+            "controls": 428
+          },
+          {
+            "signed_njy": 212.05212958750695,
+            "error_njy": 109.09943570389314,
+            "controls": 428
+          }
+        ],
+        "moffat": [
+          {
+            "signed_njy": 153.39200764206373,
+            "error_njy": 165.59513122245687,
+            "controls": 428
+          },
+          {
+            "signed_njy": 342.19950489340164,
+            "error_njy": 174.9553960607059,
+            "controls": 428
+          }
+        ]
+      },
+      "days_from_vista_utc_date": -23.0,
+      "recovery": null
+    },
+    {
+      "date_utc": "2011-01-06",
+      "observing_blocks": [
+        "ADP.2016-07-28T14:48:38.038"
+      ],
+      "difference": {
+        "jwst_position": {
+          "signed_njy": 77.56280019607637,
+          "original_njy": 79.02551418940574,
+          "error_njy": 87.29060656646689,
+          "controls": 428,
+          "center_njy": 1.462713993329377,
+          "nominal_depth_5sigma_njy": 436.45303283233443,
+          "nominal_upper_5sigma_njy": 514.0158330284108
+        },
+        "nearby_galaxy": {
+          "signed_njy": -196.10782194759287,
+          "original_njy": -205.16999968530598,
+          "error_njy": 96.71481153652523,
+          "controls": 427,
+          "center_njy": -9.062177737713125,
+          "nominal_depth_5sigma_njy": 483.5740576826262,
+          "nominal_upper_5sigma_njy": 483.5740576826262
+        },
+        "gaussian": [
+          {
+            "signed_njy": 81.60446874828965,
+            "error_njy": 114.94702471775929,
+            "controls": 428
+          },
+          {
+            "signed_njy": -302.92240994606806,
+            "error_njy": 142.09070055180027,
+            "controls": 428
+          }
+        ],
+        "moffat": [
+          {
+            "signed_njy": 110.17970642380254,
+            "error_njy": 187.5385807267537,
+            "controls": 428
+          },
+          {
+            "signed_njy": -496.0602579629276,
+            "error_njy": 225.33926809506025,
+            "controls": 428
+          }
+        ]
+      },
+      "days_from_vista_utc_date": -21.0,
+      "recovery": null
+    },
+    {
+      "date_utc": "2011-01-07",
+      "observing_blocks": [
+        "ADP.2016-07-28T14:48:38.565",
+        "ADP.2016-07-28T14:48:38.581"
+      ],
+      "difference": {
+        "jwst_position": {
+          "signed_njy": -91.3047943711829,
+          "original_njy": -83.56203150422411,
+          "error_njy": 110.48604401813814,
+          "controls": 428,
+          "center_njy": 7.74276286695879,
+          "nominal_depth_5sigma_njy": 552.4302200906907,
+          "nominal_upper_5sigma_njy": 552.4302200906907
+        },
+        "nearby_galaxy": {
+          "signed_njy": -121.85578506186164,
+          "original_njy": -122.42123065714122,
+          "error_njy": 119.03039018521943,
+          "controls": 427,
+          "center_njy": -0.5654455952795914,
+          "nominal_depth_5sigma_njy": 595.1519509260971,
+          "nominal_upper_5sigma_njy": 595.1519509260971
+        },
+        "gaussian": [
+          {
+            "signed_njy": -106.30760622036739,
+            "error_njy": 148.74814319305202,
+            "controls": 428
+          },
+          {
+            "signed_njy": -179.6720205977511,
+            "error_njy": 158.4264422884256,
+            "controls": 428
+          }
+        ],
+        "moffat": [
+          {
+            "signed_njy": -171.3550469171139,
+            "error_njy": 214.7562728356825,
+            "controls": 428
+          },
+          {
+            "signed_njy": -262.37581717651324,
+            "error_njy": 255.9675171868192,
+            "controls": 428
+          }
+        ]
+      },
+      "days_from_vista_utc_date": -20.0,
+      "recovery": null
+    },
+    {
+      "date_utc": "2011-01-08",
+      "observing_blocks": [
+        "ADP.2016-07-28T14:48:38.882",
+        "ADP.2016-07-28T14:48:38.894"
+      ],
+      "difference": {
+        "jwst_position": {
+          "signed_njy": 3.381893093849267,
+          "original_njy": 2.284634410964869,
+          "error_njy": 92.3116583571487,
+          "controls": 428,
+          "center_njy": -1.0972586828843978,
+          "nominal_depth_5sigma_njy": 461.5582917857435,
+          "nominal_upper_5sigma_njy": 464.9401848795928
+        },
+        "nearby_galaxy": {
+          "signed_njy": 118.14513682930188,
+          "original_njy": 117.90395010678407,
+          "error_njy": 96.6105427968468,
+          "controls": 427,
+          "center_njy": -0.24118672251781526,
+          "nominal_depth_5sigma_njy": 483.052713984234,
+          "nominal_upper_5sigma_njy": 601.1978508135359
+        },
+        "gaussian": [
+          {
+            "signed_njy": -2.214375970838649,
+            "error_njy": 120.39378824252745,
+            "controls": 428
+          },
+          {
+            "signed_njy": 129.83700582999123,
+            "error_njy": 139.81739773310494,
+            "controls": 428
+          }
+        ],
+        "moffat": [
+          {
+            "signed_njy": -40.00935777358311,
+            "error_njy": 193.55627377305456,
+            "controls": 428
+          },
+          {
+            "signed_njy": 182.27005993502317,
+            "error_njy": 217.23326439518704,
+            "controls": 428
+          }
+        ]
+      },
+      "days_from_vista_utc_date": -19.0,
+      "recovery": null
+    },
+    {
+      "date_utc": "2011-01-09",
+      "observing_blocks": [
+        "ADP.2016-07-28T14:48:39.204",
+        "ADP.2016-07-28T14:48:39.220"
+      ],
+      "difference": {
+        "jwst_position": {
+          "signed_njy": -33.76291648404069,
+          "original_njy": -34.771526318664755,
+          "error_njy": 104.07655902642485,
+          "controls": 428,
+          "center_njy": -1.0086098346240688,
+          "nominal_depth_5sigma_njy": 520.3827951321242,
+          "nominal_upper_5sigma_njy": 520.3827951321242
+        },
+        "nearby_galaxy": {
+          "signed_njy": 12.15821746556595,
+          "original_njy": 5.279343925387412,
+          "error_njy": 103.14459709597227,
+          "controls": 427,
+          "center_njy": -6.87887354017854,
+          "nominal_depth_5sigma_njy": 515.7229854798613,
+          "nominal_upper_5sigma_njy": 527.8812029454273
+        },
+        "gaussian": [
+          {
+            "signed_njy": -61.074180687644606,
+            "error_njy": 142.0512204183985,
+            "controls": 428
+          },
+          {
+            "signed_njy": -67.08889519788953,
+            "error_njy": 144.74721238311008,
+            "controls": 428
+          }
+        ],
+        "moffat": [
+          {
+            "signed_njy": -126.29885641602958,
+            "error_njy": 208.16608495571026,
+            "controls": 428
+          },
+          {
+            "signed_njy": -115.45011872373527,
+            "error_njy": 220.2535350102035,
+            "controls": 428
+          }
+        ]
+      },
+      "days_from_vista_utc_date": -18.0,
+      "recovery": null
+    },
+    {
+      "date_utc": "2011-01-12",
+      "observing_blocks": [
+        "ADP.2016-07-28T14:48:39.281",
+        "ADP.2016-07-28T14:48:39.297"
+      ],
+      "difference": {
+        "jwst_position": {
+          "signed_njy": -28.124415721639256,
+          "original_njy": -28.591642269554043,
+          "error_njy": 115.56111160664769,
+          "controls": 428,
+          "center_njy": -0.4672265479147863,
+          "nominal_depth_5sigma_njy": 577.8055580332384,
+          "nominal_upper_5sigma_njy": 577.8055580332384
+        },
+        "nearby_galaxy": {
+          "signed_njy": -67.12514892273995,
+          "original_njy": -67.55486270245983,
+          "error_njy": 116.8561155206318,
+          "controls": 427,
+          "center_njy": -0.42971377971987,
+          "nominal_depth_5sigma_njy": 584.280577603159,
+          "nominal_upper_5sigma_njy": 584.280577603159
+        },
+        "gaussian": [
+          {
+            "signed_njy": -43.66188847783287,
+            "error_njy": 157.2938666914444,
+            "controls": 428
+          },
+          {
+            "signed_njy": 0.8729242224833084,
+            "error_njy": 167.4181137074039,
+            "controls": 428
+          }
+        ],
+        "moffat": [
+          {
+            "signed_njy": -60.95735838270337,
+            "error_njy": 236.5853743301372,
+            "controls": 428
+          },
+          {
+            "signed_njy": -6.14035465368433,
+            "error_njy": 266.4489079264791,
+            "controls": 428
+          }
+        ]
+      },
+      "days_from_vista_utc_date": -15.0,
+      "recovery": null
+    },
+    {
+      "date_utc": "2011-01-13",
+      "observing_blocks": [
+        "ADP.2016-07-28T14:48:39.672",
+        "ADP.2016-07-28T14:48:39.685"
+      ],
+      "difference": {
+        "jwst_position": {
+          "signed_njy": -17.90878670239867,
+          "original_njy": -19.201116840666735,
+          "error_njy": 122.46624576747445,
+          "controls": 428,
+          "center_njy": -1.2923301382680623,
+          "nominal_depth_5sigma_njy": 612.3312288373722,
+          "nominal_upper_5sigma_njy": 612.3312288373722
+        },
+        "nearby_galaxy": {
+          "signed_njy": -231.80463246529482,
+          "original_njy": -228.86013618288015,
+          "error_njy": 114.12147605935539,
+          "controls": 427,
+          "center_njy": 2.9444962824146588,
+          "nominal_depth_5sigma_njy": 570.6073802967769,
+          "nominal_upper_5sigma_njy": 570.6073802967769
+        },
+        "gaussian": [
+          {
+            "signed_njy": -68.35198931542543,
+            "error_njy": 160.6853546456704,
+            "controls": 428
+          },
+          {
+            "signed_njy": -392.02855074858223,
+            "error_njy": 148.95713794775477,
+            "controls": 428
+          }
+        ],
+        "moffat": [
+          {
+            "signed_njy": -85.13448048943155,
+            "error_njy": 259.66977018013756,
+            "controls": 428
+          },
+          {
+            "signed_njy": -606.6983634915006,
+            "error_njy": 227.57352223457588,
+            "controls": 428
+          }
+        ]
+      },
+      "days_from_vista_utc_date": -14.0,
+      "recovery": null
+    },
+    {
+      "date_utc": "2011-01-21",
+      "observing_blocks": [
+        "ADP.2016-07-28T14:48:39.748",
+        "ADP.2016-07-28T14:48:39.764"
+      ],
+      "difference": {
+        "jwst_position": {
+          "signed_njy": -94.21738918274959,
+          "original_njy": -94.22426358988449,
+          "error_njy": 101.86937360154819,
+          "controls": 428,
+          "center_njy": -0.0068744071348983415,
+          "nominal_depth_5sigma_njy": 509.34686800774097,
+          "nominal_upper_5sigma_njy": 509.34686800774097
+        },
+        "nearby_galaxy": {
+          "signed_njy": 71.4253163999459,
+          "original_njy": 75.66188335863987,
+          "error_njy": 94.20397695631544,
+          "controls": 427,
+          "center_njy": 4.236566958693972,
+          "nominal_depth_5sigma_njy": 471.0198847815772,
+          "nominal_upper_5sigma_njy": 542.4452011815231
+        },
+        "gaussian": [
+          {
+            "signed_njy": -132.68258141009906,
+            "error_njy": 138.82584108277146,
+            "controls": 428
+          },
+          {
+            "signed_njy": -48.32028339319289,
+            "error_njy": 137.59993549124252,
+            "controls": 428
+          }
+        ],
+        "moffat": [
+          {
+            "signed_njy": -208.3303730713897,
+            "error_njy": 222.50435400654493,
+            "controls": 428
+          },
+          {
+            "signed_njy": -41.88670009415306,
+            "error_njy": 205.49377552710774,
+            "controls": 428
+          }
+        ]
+      },
+      "days_from_vista_utc_date": -6.0,
+      "recovery": {
+        "gaussian": [
+          {
+            "input_njy": 0,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 40,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 120,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 200,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 300,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 450,
+            "at_target": false,
+            "recovered_controls": 2,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 600,
+            "at_target": false,
+            "recovered_controls": 12,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 800,
+            "at_target": false,
+            "recovered_controls": 40,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 1000,
+            "at_target": true,
+            "recovered_controls": 61,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 1500,
+            "at_target": true,
+            "recovered_controls": 64,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 2200,
+            "at_target": true,
+            "recovered_controls": 64,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 3000,
+            "at_target": true,
+            "recovered_controls": 64,
+            "control_trials": 64
+          }
+        ],
+        "moffat": [
+          {
+            "input_njy": 0,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 40,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 120,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 200,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 300,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 450,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 600,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 800,
+            "at_target": false,
+            "recovered_controls": 8,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 1000,
+            "at_target": false,
+            "recovered_controls": 20,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 1500,
+            "at_target": true,
+            "recovered_controls": 61,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 2200,
+            "at_target": true,
+            "recovered_controls": 64,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 3000,
+            "at_target": true,
+            "recovered_controls": 64,
+            "control_trials": 64
+          }
+        ]
+      }
+    },
+    {
+      "date_utc": "2011-01-22",
+      "observing_blocks": [
+        "ADP.2016-07-28T14:48:40.061"
+      ],
+      "difference": {
+        "jwst_position": {
+          "signed_njy": -2.4040081708583223,
+          "original_njy": -9.90695927740789,
+          "error_njy": 153.44933407267163,
+          "controls": 428,
+          "center_njy": -7.502951106549567,
+          "nominal_depth_5sigma_njy": 767.2466703633581,
+          "nominal_upper_5sigma_njy": 767.2466703633581
+        },
+        "nearby_galaxy": {
+          "signed_njy": -126.75778370245615,
+          "original_njy": -120.10074750108402,
+          "error_njy": 159.13325066510984,
+          "controls": 427,
+          "center_njy": 6.6570362013721365,
+          "nominal_depth_5sigma_njy": 795.6662533255492,
+          "nominal_upper_5sigma_njy": 795.6662533255492
+        },
+        "gaussian": [
+          {
+            "signed_njy": -47.80689104200461,
+            "error_njy": 212.6953098863633,
+            "controls": 428
+          },
+          {
+            "signed_njy": -184.7701709122466,
+            "error_njy": 212.01290546622002,
+            "controls": 428
+          }
+        ],
+        "moffat": [
+          {
+            "signed_njy": -100.99620074907739,
+            "error_njy": 320.7717430420778,
+            "controls": 428
+          },
+          {
+            "signed_njy": -332.5357444756712,
+            "error_njy": 318.99598568825786,
+            "controls": 428
+          }
+        ]
+      },
+      "days_from_vista_utc_date": -5.0,
+      "recovery": {
+        "gaussian": [
+          {
+            "input_njy": 0,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 40,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 120,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 200,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 300,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 450,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 600,
+            "at_target": false,
+            "recovered_controls": 1,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 800,
+            "at_target": false,
+            "recovered_controls": 4,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 1000,
+            "at_target": false,
+            "recovered_controls": 22,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 1500,
+            "at_target": true,
+            "recovered_controls": 64,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 2200,
+            "at_target": true,
+            "recovered_controls": 64,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 3000,
+            "at_target": true,
+            "recovered_controls": 64,
+            "control_trials": 64
+          }
+        ],
+        "moffat": [
+          {
+            "input_njy": 0,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 40,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 120,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 200,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 300,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 450,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 600,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 800,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 1000,
+            "at_target": false,
+            "recovered_controls": 1,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 1500,
+            "at_target": false,
+            "recovered_controls": 25,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 2200,
+            "at_target": true,
+            "recovered_controls": 64,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 3000,
+            "at_target": true,
+            "recovered_controls": 64,
+            "control_trials": 64
+          }
+        ]
+      }
+    },
+    {
+      "date_utc": "2011-02-22",
+      "observing_blocks": [
+        "ADP.2016-07-28T14:48:40.577"
+      ],
+      "difference": {
+        "jwst_position": {
+          "signed_njy": -9.513205239045849,
+          "original_njy": -16.454448634995465,
+          "error_njy": 183.04034977206217,
+          "controls": 428,
+          "center_njy": -6.941243395949616,
+          "nominal_depth_5sigma_njy": 915.2017488603109,
+          "nominal_upper_5sigma_njy": 915.2017488603109
+        },
+        "nearby_galaxy": {
+          "signed_njy": 124.257635977038,
+          "original_njy": 115.9024017113035,
+          "error_njy": 177.90965367546133,
+          "controls": 427,
+          "center_njy": -8.355234265734504,
+          "nominal_depth_5sigma_njy": 889.5482683773066,
+          "nominal_upper_5sigma_njy": 1013.8059043543446
+        },
+        "gaussian": [
+          {
+            "signed_njy": -27.51235705407077,
+            "error_njy": 256.1279846023229,
+            "controls": 428
+          },
+          {
+            "signed_njy": 167.3602220836285,
+            "error_njy": 243.10290475404616,
+            "controls": 428
+          }
+        ],
+        "moffat": [
+          {
+            "signed_njy": -48.633135928576095,
+            "error_njy": 397.8102051611238,
+            "controls": 428
+          },
+          {
+            "signed_njy": 211.86517790661185,
+            "error_njy": 388.48024324345084,
+            "controls": 428
+          }
+        ]
+      },
+      "days_from_vista_utc_date": 26.0,
+      "recovery": {
+        "gaussian": [
+          {
+            "input_njy": 0,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 40,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 120,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 200,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 300,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 450,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 600,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 800,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 1000,
+            "at_target": false,
+            "recovered_controls": 5,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 1500,
+            "at_target": true,
+            "recovered_controls": 57,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 2200,
+            "at_target": true,
+            "recovered_controls": 64,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 3000,
+            "at_target": true,
+            "recovered_controls": 64,
+            "control_trials": 64
+          }
+        ],
+        "moffat": [
+          {
+            "input_njy": 0,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 40,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 120,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 200,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 300,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 450,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 600,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 800,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 1000,
+            "at_target": false,
+            "recovered_controls": 0,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 1500,
+            "at_target": false,
+            "recovered_controls": 7,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 2200,
+            "at_target": true,
+            "recovered_controls": 57,
+            "control_trials": 64
+          },
+          {
+            "input_njy": 3000,
+            "at_target": true,
+            "recovered_controls": 64,
+            "control_trials": 64
+          }
+        ]
+      }
+    }
+  ],
+  "psf_fwhm_arcsec": 0.85,
+  "strongest_night_and_spatial_controls": {
+    "date_utc": "2010-12-27",
+    "signed_local_scatter": -2.2624815416492434,
+    "complete_control_positions": 428,
+    "controls_at_least_as_extreme": 126
+  },
+  "figure": {
+    "path": "figures/jwst_cross_detector/module_b_001_hawki_2011.png",
+    "sha256": "81349f679d638f6ab093c275bb360d76e2ff115c35dde1a310442e61f7331c30"
+  },
+  "aperture_radius_arcsec": 0.56,
+  "scope": "Historical Ks visits surrounding the VISTA H residual. HUGS is used for photometric and registration checks only. Nightly differences share reference observations. Simulated point sources are added to final difference images without additional shot noise. Recovery uses a five-local-scatter aperture threshold and correlated spatial controls."
+}

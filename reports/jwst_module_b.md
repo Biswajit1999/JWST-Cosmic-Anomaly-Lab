@@ -1728,6 +1728,51 @@ no extra term for the absolute calibration uncertainty.
 
 ![Observed VISTA H-band cutouts and nightly aperture differences with empirical uncertainties](../figures/jwst_cross_detector/module_b_001_video_h_history.png)
 
+**VLT/HAWK-I Ks visits around 27 January 2011.** The ESO Phase 3
+footprint query for that UTC date returns two VISTA VIDEO H-band
+pawprints at the target and one VIDEO H-band tile derived by mosaicking
+six pawprints, including the two at the target. The other overlapping image
+records are coadds with multi-year date ranges. Those ranges cannot
+establish individual exposure times.
+The nearest covering HAWK-I Ks blocks are from 21 and 22 January and
+22 February. They sample six and five days before and 26 days after the
+VISTA observation by UTC date. The 27 January colour and the duration
+of any short-lived activity remain unconstrained by these Ks visits.
+
+We measured 28 CASU-calibrated observing blocks on 15 nights from
+16 October 2010 to 22 February 2011. We checked the FITS product pairs
+and raw progenitors, kept pixels with positive confidence, and matched
+all images to a nominal 0.85″ PSF. Nearby sources in the HUGS Ks image anchor
+the relative position and photometric scale. The historical reference
+for each measurement uses the other HAWK-I nights. We estimate
+uncertainties from local aperture scatter and keep JADES 103483
+separate from the JWST position. The shared references correlate
+the nightly measurements.
+
+| HAWK-I date (UTC) | Observing blocks | JWST position difference (nJy) | JADES 103483 difference (nJy) | First tested ≥90% recovery, Gaussian / Moffat (µJy) |
+| --- | ---: | ---: | ---: | ---: |
+| 21 January 2011 | 2 | −94 ± 102 | +71 ± 94 | 1.0 / 1.5 |
+| 22 January 2011 | 1 | −2 ± 153 | −127 ± 159 | 1.5 / 2.2 |
+| 22 February 2011 | 1 | −10 ± 183 | +124 ± 178 | 2.2 / 3.0 |
+
+All three visits are consistent with the historical reference at the
+JWST position. Across all 15 nights, the largest absolute deviation
+at the target is −194 ± 86 nJy on 27 December 2010. Of 428 control
+positions with measurements on every night, 126 reach a deviation at
+least as large in units of their nightly local scatter. The recovery
+column gives the first simulated total flux
+above a five-local-scatter aperture threshold at 90% or more of 64
+sampled control positions per night. A simulated 40 nJy Ks source was
+recovered at zero control positions on all three visits for both
+profiles. The measurements test for brighter Ks activity on the sampled
+nights. Each image panel uses its own display scale.
+[ESO HAWK-I release](https://www.eso.org/sci/observing/phase3/news.html) ·
+[Ks zeropoint](https://svo2.cab.inta-csic.es/theory/fps/index.php?id=Paranal/HAWKI.Ks) ·
+[Coverage, observing blocks and confidence receipts](../results/jwst_cross_detector/module_b_001_hawki_2011_products.json) ·
+[Signed photometry and point-source recovery](../results/jwst_cross_detector/module_b_001_hawki_2011.json).
+
+![Observed VLT HAWK-I Ks images and nightly differences from October 2010 to February 2011. The dashed line marks the VISTA H-band date. Teal marks the JWST position and amber marks nearby JADES 103483.](../figures/jwst_cross_detector/module_b_001_hawki_2011.png)
+
 **Hubble coverage around the January 2011 VISTA residual.** Five
 MAST queries from 13 January through 10 March screen 570 calibrated
 product rows near the position, including alternate reductions of
@@ -3180,7 +3225,8 @@ The DSS row marks five measured photographic exposures on four calendar dates.
 The DES z-band measurements, Swift XRT visits, Swift UVOT snapshot,
 Euclid H-band visits, ZTF public image dates, TESS cadence days,
 Las Cumbres r′ measurements, WISE visit metadata, SPHEREx Level 2
-measurements, nightly VISTA VIDEO H images, NTT SOFI near-infrared imaging, VLT ISAAC nightly images,
+measurements, nightly VISTA VIDEO H and VLT HAWK-I Ks images,
+NTT SOFI near-infrared imaging, VLT ISAAC nightly images,
 VLT VIMOS optical imaging,
 VLT MUSE spectra, historical JWST MIRI imaging, dated VLA images and ALMA datasets
 extend the earlier baseline. The 1990s NVSS mosaic provides an
