@@ -27,6 +27,22 @@ transient candidate was already catalogued by JADES.
 [Target index](../README.md#target-and-catalogue-id-index) ·
 [AAS professional and ethical standards](https://aas.org/policies/ethics).
 
+## Citing other targets
+
+Use the target’s report as the reference for Jana’s analysis. Include
+Biswajit Jana, the report title, the date, and a link pinned to the commit
+you used. On GitHub, open the report and press `y` to get its permanent
+link. Cite the survey papers for the input observations and any earlier
+identification. For example, cite Jana’s **GLIMPSE-17775** section for the
+archival reanalysis and the paper cited in that section for the original
+black-hole-star interpretation. [Target reports](../README.md#target-and-catalogue-id-index) ·
+[GitHub permalink instructions](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files).
+
+Authorship of this project records responsibility for this analysis.
+Credit in a follow-up paper can take the form of a citation or
+acknowledgment. Coauthorship depends on contributions to that paper and
+accountability for its contents. [AAS Code of Ethics](https://aas.org/policies/ethics).
+
 ## Data and measurements
 
 The [download manifest](../data/manifests/downloads.json) identifies
