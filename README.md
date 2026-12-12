@@ -2,37 +2,55 @@
 
 **Biswajit Jana · Independent researcher**
 
-Public JWST archive research by Biswajit Jana. The project studies astronomical
-transients, early galaxy evolution and unusual spectra using measured images,
-uncertainties and reproducible archive queries.
+Biswajit Jana's public archive research on the JADES 103607 infrared
+transient candidate, early galaxies, and unusual spectra observed by the
+James Webb Space Telescope (JWST). The reports include calibrated images,
+measurements with uncertainties, and the archive records needed to reproduce them.
 
-[Research record and report index](docs/research_record.md) · [Citation](CITATION.cff).
+[Target and catalogue ID index](#target-and-catalogue-id-index) ·
+[Research record](docs/research_record.md) ·
+[Cite this work](#cite-the-jades-103607-analysis)
 
 ## JADES 103607 infrared transient candidate in JWST GOODS-S
 
-The **JADES 103607 transient candidate** in GOODS-S is a compact infrared
-brightening measured by Biswajit Jana using public James Webb Space Telescope
-(JWST) NIRCam images. The variable component is at **RA 53.18866983°,
-Dec −27.81253940° (ICRS)**. It brightened in five filters on 9–10 October
-2026 and largely returned to its earlier brightness on 24 November. In F200W,
-the excess fell from **35.9 ± 4.3 nJy** to **1.3 ± 4.0 nJy** above the October
-2025 baseline. The October signal
-appears in individual detector exposures and in two data reductions.
-The November fade also appears on the original pixels of a different
-NIRCam module. The fitted positions of the rise and fade agree within
-9–21 mas in three filters. The 10 December Transient Name Server
-snapshot has no entry within 5 arcsec. Its physical cause remains open.
+Biswajit Jana measured a compact infrared brightening in the Great
+Observatories Origins Deep Survey South field (GOODS-S) at
+**RA 53.18866983°, Dec −27.81253940° (ICRS)**, about 0.05″ from the
+catalogued galaxy JADES 103607. The October excess appears in five
+filters, in individual NIRCam exposures, and in two reductions of the
+same observations. The November fade appears on a different NIRCam
+module. The fitted positions of the rise and fade agree within 9–21 mas
+in three filters.
 
-**Cite the analysis.** Jana, Biswajit (2026). *JADES 103607 infrared
-transient candidate in JWST GOODS-S*. JWST Cosmic Anomaly Lab.
-[12 December research release](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/releases/tag/jades-103607-2026-12-12) ·
-[Citation metadata](CITATION.cff).
+| JWST/NIRCam epoch (UTC) | Public visit ID | F200W excess over the 2025 baseline |
+| --- | --- | ---: |
+| 6 October 2025 | `jw08060001001` | Reference |
+| 9–10 October 2026 | `jw12577001001` | +35.9 ± 4.3 nJy |
+| 24 November 2026 | `jw12577004001` | +1.3 ± 4.0 nJy |
+
+The 10 December 2026 Transient Name Server snapshot has no entry within
+5″. The host association, physical cause, and confirmation by a separate
+observatory remain open.
 
 [Full research report](reports/jwst_module_b.md) ·
 [Technical review brief with public JWST visit IDs](reports/jades103607_review_brief.md) ·
 [Cross-survey observing timeline and uncertainties](reports/jwst_module_b.md#historical-cross-survey-comparison).
 
 <img src="figures/jwst_cross_detector/module_b_001_november_photometry.png" width="810" alt="Observed JWST GOODS-S images and signed photometry showing the October 2026 brightening and November fade near JADES 103607.">
+
+### Cite the JADES 103607 analysis
+
+Jana, Biswajit (2026). *JADES 103607 infrared transient candidate in JWST
+GOODS-S*. JWST Cosmic Anomaly Lab, 12 December research release.
+[Release and evidence](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/releases/tag/jades-103607-2026-12-12) ·
+[Report at the release commit](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/393cda317df08143917fd286abf357c390f134c3/reports/jwst_module_b.md) ·
+[BibTeX](CITATION.bib) · [Software citation](CITATION.cff).
+
+The public Git history records the [23 November 2026 brightening analysis](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/ed23af0174380eaf165751bf9905668adc7e0e25/reports/jwst_module_b.md)
+and the [25 November 2026 fade analysis](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/15783221cf405f49a54638490ee1f72a712dc9cc/reports/jwst_module_b.md).
+Please cite the version you use and credit the original observing and
+data reduction teams. For results added after the release, cite the
+commit containing the relevant measurements.
 
 <details>
 <summary>Observed images, archive records, and measurement tables</summary>
@@ -63,7 +81,7 @@ transient candidate in JWST GOODS-S*. JWST Cosmic Anomaly Lab.
 [Observed Las Cumbres optical images and measurements](figures/jwst_cross_detector/module_b_001_lco_r_history.png) ·
 [Observed ALMA millimeter images and measurements](figures/jwst_cross_detector/module_b_001_alma_continuum.png) ·
 [Observed historical ASKAP FITS cutouts](figures/jwst_cross_detector/module_b_001_askap.png) ·
-[ATCA historical pointings and ATLAS catalogue check](reports/jwst_module_b.md#atca-radio-archive-and-atlas-source-catalogues) ·
+[ATCA historical pointings and ATLAS catalogue results](results/jwst_cross_detector/module_b_001_atca.json) ·
 [Observed VLA radio images from six archival products](figures/jwst_cross_detector/module_b_001_vla_radio_history.png) ·
 [Observed ROSAT and eROSITA X-ray counts](figures/jwst_cross_detector/module_b_001_xray_surveys.png) ·
 [Observed Chandra counts and historical X-ray flux bounds](figures/jwst_cross_detector/module_b_001_chandra_persistent.png) ·
@@ -87,12 +105,6 @@ transient candidate in JWST GOODS-S*. JWST Cosmic Anomaly Lab.
 
 </details>
 
-The public record includes the initial analysis on 23 November 2026 and
-the measured fade on 25 November. Please cite the version you use and
-credit the original observing and data reduction teams.
-[23 November brightening analysis](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/ed23af0174380eaf165751bf9905668adc7e0e25/reports/jwst_module_b.md) ·
-[25 November fade analysis](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/15783221cf405f49a54638490ee1f72a712dc9cc/reports/jwst_module_b.md).
-
 The separate source-catalogue search of 40 public NIRCam products recovered
 both the JADES 103607 fade and the known transient 2510042. The search
 report includes the candidate measurements, observed cutouts, and a
@@ -102,6 +114,18 @@ native detector check that identified a saturation artefact.
 The [additional Module A search](reports/jwst_module_a_pointing1.md)
 covered 3.850 arcmin², recovered known transient 2510131 and traced a
 three-filter false positive to a diffraction spike.
+
+## Target and catalogue ID index
+
+| Name or catalogue ID | Analysis by Biswajit Jana |
+| --- | --- |
+| JADES 103607 (GOODS-S) | [2026 infrared brightening and fade near the galaxy](reports/jwst_module_b.md) |
+| JWST GOODS-S transient 2510038 (GO 8060) | [Multi-epoch infrared light curve of the known transient](reports/jwst_cross_detector.md) |
+| ZFOURGE CDFS 18559 | [2025 F444W brightening and earlier public NIRSpec record](reports/jwst_epoch_search.md) |
+| GOODS-N 58441 (JADES DR5 1058441) | [Lyman-alpha candidate in G140M and PRISM and the foreground diffraction spike](reports/jades_reionization_58441.md) |
+| GLIMPSE-17775 | [Independent reanalysis of the published black-hole-star candidate](reports/expanded_search.md#published-glimpse-17775-benchmark) |
+| The Cliff (RUBIES-UDS-154183) | [Line-profile sensitivity in the published source](reports/expanded_search.md) |
+| K08223.01 (Kepler) | [Multi-quarter transit measurements for an unvalidated catalogue candidate](reports/transit_followup.md) |
 
 ## Early galaxy evolution with JWST · 25 November 2026
 

@@ -1,8 +1,15 @@
-# Research record
+# Research record for the JWST Cosmic Anomaly Lab
 
 Biswajit Jana leads the JWST Cosmic Anomaly Lab. The reports link to
 the numerical methods, input products and figures for each analysis.
 Observation and catalogue credits belong to the teams identified there.
+
+The [target index](../README.md#target-and-catalogue-id-index) lists the
+catalogue names used in the reports. Cite the [12 December 2026 research release](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/releases/tag/jades-103607-2026-12-12)
+when using Biswajit Jana's released analysis of the JADES 103607 transient
+candidate. For later results, use the commit containing the result and its
+archive receipts. [BibTeX for the report](../CITATION.bib) ·
+[Citation metadata for the software](../CITATION.cff).
 
 ## Data and measurements
 
