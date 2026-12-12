@@ -1091,7 +1091,8 @@ excess. The deeper stack's aperture sensitivity is about
 nearby F356W and F444W passbands. The fluxes use different
 apertures and bandpasses. The stacks share observations and
 blend nearby galaxies. They constrain the time-averaged
-signal, with individual visit limits still unmeasured.
+signal. The measurement of the 26–27 January 2011 visit is described
+below with the VISTA comparison.
 [WISE single-exposure inventory](https://irsa.ipac.caltech.edu/ibe/docs/wise/merge/merge_p1bm_frm/) ·
 [Lang 2014](https://doi.org/10.1088/0004-6256/147/5/108) ·
 [Meisner, Lang and Schlegel 2017](https://doi.org/10.3847/1538-3881/153/1/38) ·
@@ -1727,6 +1728,75 @@ no extra term for the absolute calibration uncertainty.
 [Nightly and seasonal measurements and point-source recovery](../results/jwst_cross_detector/module_b_001_video_h_history.json).
 
 ![Observed VISTA H-band cutouts and nightly aperture differences with empirical uncertainties](../figures/jwst_cross_detector/module_b_001_video_h_history.png)
+
+**Check using the published VIDEO H-band tiles.** The ESO tile for
+27 January combines six pawprints, including both with direct coverage
+of the target. We measured 44 such observing-block tiles grouped into
+41 UTC nights. Each night was compared with a reference made from the
+other 40 nights. The 27 January excess is **+3.54 ± 1.39 µJy** at
+1.35″ matched FWHM and **+2.84 ± 1.24 µJy** at 1.60″. These
+agree with the pawprint measurements and share their input exposures.
+Across the tile series, 26 of 72 complete control positions produce
+a residual at least as large in units of local scatter at 1.35″.
+At 1.60″, 51 of 68 controls reach the target's peak score.
+The excess survives the mosaicking, with little evidence against
+chance fluctuations over the sampled nights.
+
+An exact-position CADC ObsCore search returned no products for
+27 January. The 20 January–3 February comparison interval returned
+24 HST or Hubble Legacy Archive records, including alternate products
+from the same observations. Archive footprint results depend on which
+programmes and products have been ingested.
+[ESO reduced images](https://support.eso.org/en-US/kb/articles/description-of-reduced-data-products-in-the-eso-science-archive) ·
+[CADC TAP](https://www1.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/doc/tap/) ·
+[Tile products and CADC query receipts](../results/jwst_cross_detector/module_b_001_video_h_tiles_products.json) ·
+[Tile photometry and temporal controls](../results/jwst_cross_detector/module_b_001_video_h_tiles.json).
+
+![Observed 27 January 2011 VISTA VIDEO H-band tile, other-night reference made from observed tiles, and signed pixel differences in the JWST aperture.](../figures/jwst_cross_detector/module_b_001_video_h_tiles.png)
+
+**WISE coverage during the VISTA sequence.** A WISE Post-Cryo
+frameset, `12353a054`, contains the target in both W1 (3.4 µm)
+and W2 (4.6 µm). Its mid-exposure time is 02:07:19.702 UTC on
+27 January, within the 02:01:42–02:11:09 UTC span of the first
+VISTA pawprint. The next recorded VISTA dither starts at
+02:07:22.623 UTC. The WISE timestamp refers to the frameset
+boresight and the VISTA span includes gaps between dithers.
+[WISE frame metadata and products](https://irsa.ipac.caltech.edu/ibe/docs/wise/merge/merge_p1bm_frm/) ·
+[Post-Cryo time definitions](https://irsa.ipac.caltech.edu/data/WISE/docs/release/All-Sky/expsup/sec8_2d.html).
+
+We retrieved 17 intensity and bitmask pairs in each band. After applying
+the detector masks, 13 W1 and 14 W2 frames from 26 January contribute
+to the references. Three frames in each band were usable on 27 January.
+The masked pixels remain excluded. We fit fixed-centre Gaussian and
+Moffat profiles with a local constant background and estimate errors
+from identical fits at neighbouring positions.
+
+| WISE band | 02:07 frame minus mean reference (µJy) | 02:07 frame minus median reference (µJy) | Three 27 January frames minus median reference (µJy) |
+| --- | ---: | ---: | ---: |
+| W1 · 3.4 µm | +256 ± 84 | −12 ± 29 | −6 ± 15 |
+| W2 · 4.6 µm | +137 ± 101 | +0.4 ± 39 | +1 ± 30 |
+
+The table uses the Gaussian fits. The apparent excess from the mean
+reference disappears with the median reference. At the most discrepant
+pixels within 25″ of the target and outside the 8.25″ aperture,
+the same 26 January frameset, `12346a078`, contributes **8.09 and
+11.79 mJy per reprojected pixel** in W1 and W2, respectively. Those
+pixels are 12.3″ and 19.8″ from the JWST position. The corresponding
+median-reference pixels are near zero. This establishes the sensitivity
+of the initial positive fit to outliers in the reference.
+
+The closest-frame median-reference tests first recover at least 90% of
+matching simulated point sources at 250–400 µJy in W1 and 400–650 µJy
+in W2 across the two profiles. They use a threshold of five times local
+scatter. A 3 µJy trial was recovered at zero control positions in
+either band on that frame. WISE blends nearby galaxies at this
+resolution. Its same-morning observations give no clear counterpart
+and leave an event of a few µJy at these wavelengths unconstrained.
+The image panels use individual display scales.
+[WISE bitmask guidance](https://irsa.ipac.caltech.edu/data/WISE/docs/release/NEOWISE/expsup/sec3_3.html) ·
+[Frame receipts, reference diagnostics and recovery tests](../results/jwst_cross_detector/module_b_001_wise_vista_2011.json).
+
+![Observed WISE W1 and W2 frames during the first VISTA observing sequence, the observed median reference, and the differences from both mean and median references. The circles show the target aperture and the difference annotations give Gaussian fits.](../figures/jwst_cross_detector/module_b_001_wise_vista_2011.png)
 
 **VLT/HAWK-I Ks visits around 27 January 2011.** The ESO Phase 3
 footprint query for that UTC date returns two VISTA VIDEO H-band
@@ -3224,7 +3294,8 @@ The Harvard figure above shows the earlier measured plates.
 The DSS row marks five measured photographic exposures on four calendar dates.
 The DES z-band measurements, Swift XRT visits, Swift UVOT snapshot,
 Euclid H-band visits, ZTF public image dates, TESS cadence days,
-Las Cumbres r′ measurements, WISE visit metadata, SPHEREx Level 2
+Las Cumbres r′ measurements, WISE visit metadata and the measured
+26–27 January 2011 WISE frames, SPHEREx Level 2
 measurements, nightly VISTA VIDEO H and VLT HAWK-I Ks images,
 NTT SOFI near-infrared imaging, VLT ISAAC nightly images,
 VLT VIMOS optical imaging,

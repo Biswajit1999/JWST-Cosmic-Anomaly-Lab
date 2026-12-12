@@ -68,6 +68,8 @@ commands:
   - python scripts/check_jades_103607_vista_video.py
   - python scripts/download_jades_103607_video_h.py
   - python scripts/measure_jades_103607_video_h.py
+  - python scripts/check_jades_103607_video_tiles.py
+  - python scripts/measure_jades_103607_wise_vista.py
   - python scripts/download_jades_103607_hawki_epochs.py
   - python scripts/measure_jades_103607_hawki_epochs.py
   - python scripts/download_jades_103607_wircam.py
@@ -152,6 +154,8 @@ inputs:
   short_detectors: [NRCB1, NRCB2, NRCB3, NRCB4]
   long_detector: NRCBLONG
 limitations:
+  - The 2011 WISE W1 and W2 point-source fits blend nearby galaxies. The mean reference is sensitive to off-target single-frame outliers. The median-reference recovery tests use the linear response to each adopted profile and the observed spatial controls.
+  - The released VIDEO tile and the pawprint check share event exposures. The CADC footprint query is limited to public ingested ObsCore products.
   - The 2011 HAWK-I Ks nights bracket the VISTA H residual with a gap at its date. The ESO same-date search uses public Phase 3 footprint records. Recovery tests use final difference images, with correlated control apertures and shared reference nights.
   - The detector reconstruction of the February 2006 off-target IRAC peak splits input frames from the same two Spitzer visits. The masks, median stacking, PSF and different detector footprints can affect the peak. The closest Hubble galaxy is 0.50 arcsec from the IRAC peak. Its modern JWST colour and aperture measurements cannot establish variability in the historical Spitzer observations.
   - The Spitzer joint fits use fixed Gaussian and Moffat profiles and intervals represented by the observed mosaics. The two combined-image comparisons reuse the February 2006 image. The nearby control apertures and artificial-source assignments share spatial data, and the effects of IRAC sampling and crowding remain.
@@ -318,6 +322,13 @@ outputs:
   - results/jwst_cross_detector/module_b_001_vista_video_coverage.json
   - results/jwst_cross_detector/module_b_001_video_h_products.json
   - results/jwst_cross_detector/module_b_001_video_h_history.json
+  - results/jwst_cross_detector/module_b_001_video_h_tiles_products.json
+  - results/jwst_cross_detector/module_b_001_video_h_tiles.json
+  - figures/jwst_cross_detector/module_b_001_video_h_tiles.png
+  - figures/jwst_cross_detector/module_b_001_video_h_tiles.pdf
+  - results/jwst_cross_detector/module_b_001_wise_vista_2011.json
+  - figures/jwst_cross_detector/module_b_001_wise_vista_2011.png
+  - figures/jwst_cross_detector/module_b_001_wise_vista_2011.pdf
   - results/jwst_cross_detector/module_b_001_hawki_2011_products.json
   - results/jwst_cross_detector/module_b_001_hawki_2011.json
   - figures/jwst_cross_detector/module_b_001_hawki_2011.png

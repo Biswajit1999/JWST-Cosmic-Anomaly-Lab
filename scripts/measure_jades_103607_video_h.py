@@ -38,7 +38,7 @@ PRIMARY_SEEING = 1.35
 CHECK_SEEING = 1.60
 
 
-def pixel_image(row, target, grid):
+def pixel_image(row, target, grid, *, metadata_in_primary=True):
     if not row["science"].get("path") or not (row["confidence"] or {}).get("path"):
         return dict(status="science or released confidence pixels unavailable"), None
     with ExitStack() as stack:
@@ -50,14 +50,16 @@ def pixel_image(row, target, grid):
         quality, quality_wcs = applicable_hdu(confidence, target)
         if quality is None or quality.name != image.name or quality.data.shape != image.data.shape:
             return dict(status="science and confidence cutouts have different CCD or pixel coverage"), None
-        primary, header = science[0].header, image.header
-        if (primary.get("FILTER"), primary.get("INSTRUME"), header.get("BUNIT"), header["PHOTSYS"].strip().lower()) != (
+        header = image.header
+        metadata = science[0].header if metadata_in_primary else header
+        mask_metadata = confidence[0].header if metadata_in_primary else quality.header
+        if (metadata.get("FILTER"), metadata.get("INSTRUME"), header.get("BUNIT"), header["PHOTSYS"].strip().lower()) != (
             "H", "VIRCAM", "ADU", "vega"
         ):
             raise ValueError(f"Unexpected VISTA filter or photometric system for {row['product_id']}")
-        if (primary.get("ORIGFILE") != row["links"]["filename"]
-                or confidence[0].header.get("ORIGFILE") != row["links"]["auxiliaries"]["weight"]["filename"]
-                or primary["DATE-OBS"] != confidence[0].header["DATE-OBS"]):
+        if (metadata.get("ORIGFILE") != row["links"]["filename"]
+                or mask_metadata.get("ORIGFILE") != row["links"]["auxiliaries"]["weight"]["filename"]
+                or metadata["DATE-OBS"] != mask_metadata["DATE-OBS"]):
             raise ValueError(f"VISTA science and confidence identity differs for {row['product_id']}")
         seeing = float(header["PSF_FWHM"])
         fields = dict(chip=image.name, seeing_arcsec=seeing, ab_zeropoint=float(header["PHOTZP"])+H_VEGA_TO_AB,

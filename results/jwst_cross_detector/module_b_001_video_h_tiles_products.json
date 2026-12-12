@@ -1,0 +1,2858 @@
+{
+  "executed_utc": "2026-12-12T21:10:00.698089+00:00",
+  "script_sha256": "0fc0f224176f9f8298f485518dc4c279c150d9f34b843cfa652e0f582ba0317a",
+  "eso": {
+    "query": "SELECT TOP 500 dp_id,obs_id,t_min,t_max,em_min,em_max,t_exptime FROM ivoa.ObsCore WHERE obs_collection='VIDEO' AND instrument_name='VIRCAM' AND dataproduct_type='image' AND t_min>=55501.0 AND t_max<57023.0 AND t_max-t_min<0.12 AND em_min BETWEEN 1.48E-6 AND 1.53E-6 AND em_max BETWEEN 1.77E-6 AND 1.84E-6 AND 1=INTERSECTS(s_region,POINT('ICRS',53.1886698330,-27.8125394028)) AND (dataproduct_subtype IS NULL OR dataproduct_subtype<>'pawprint') ORDER BY t_min,dp_id",
+    "archive": {
+      "path": "data/raw/cross_detector/vista_video_tiles/eso_h_tiles.csv",
+      "url": "https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+500+dp_id%2Cobs_id%2Ct_min%2Ct_max%2Cem_min%2Cem_max%2Ct_exptime+FROM+ivoa.ObsCore+WHERE+obs_collection%3D%27VIDEO%27+AND+instrument_name%3D%27VIRCAM%27+AND+dataproduct_type%3D%27image%27+AND+t_min%3E%3D55501.0+AND+t_max%3C57023.0+AND+t_max-t_min%3C0.12+AND+em_min+BETWEEN+1.48E-6+AND+1.53E-6+AND+em_max+BETWEEN+1.77E-6+AND+1.84E-6+AND+1%3DINTERSECTS%28s_region%2CPOINT%28%27ICRS%27%2C53.1886698330%2C-27.8125394028%29%29+AND+%28dataproduct_subtype+IS+NULL+OR+dataproduct_subtype%3C%3E%27pawprint%27%29+ORDER+BY+t_min%2Cdp_id",
+      "sha256": "cfa50618955b3587121bdeede2118afe24aacae76ed1e89650587ac94ef03ba8"
+    },
+    "rows": [
+      {
+        "dp_id": "ADP.2021-08-09T11:00:58.850",
+        "obs_id": "506968",
+        "t_min": "55548.16221095",
+        "t_max": "55548.20347124",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:58.852",
+        "obs_id": "506971",
+        "t_min": "55548.20423671",
+        "t_max": "55548.2456178",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:58.873",
+        "obs_id": "506974",
+        "t_min": "55549.20159763",
+        "t_max": "55549.24316516",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:58.939",
+        "obs_id": "506974",
+        "t_min": "55551.22095248",
+        "t_max": "55551.26126317",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.176",
+        "obs_id": "506974",
+        "t_min": "55574.08180807",
+        "t_max": "55574.12435509",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.207",
+        "obs_id": "506977",
+        "t_min": "55579.08326026",
+        "t_max": "55579.12481356",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.227",
+        "obs_id": "506980",
+        "t_min": "55580.11920264",
+        "t_max": "55580.1599822",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.248",
+        "obs_id": "506980",
+        "t_min": "55581.14051847",
+        "t_max": "55581.1821726",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.269",
+        "obs_id": "506983",
+        "t_min": "55583.12715496",
+        "t_max": "55583.16987219",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.312",
+        "obs_id": "506986",
+        "t_min": "55584.08033348",
+        "t_max": "55584.1208554",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.314",
+        "obs_id": "506989",
+        "t_min": "55584.12182281",
+        "t_max": "55584.17423728",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.356",
+        "obs_id": "506992",
+        "t_min": "55585.13280884",
+        "t_max": "55585.17378839",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.398",
+        "obs_id": "506986",
+        "t_min": "55588.08451972",
+        "t_max": "55588.12470691",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.419",
+        "obs_id": "506995",
+        "t_min": "55596.08416235",
+        "t_max": "55596.12475351",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.440",
+        "obs_id": "506998",
+        "t_min": "55599.07017691",
+        "t_max": "55599.11023597",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.462",
+        "obs_id": "507001",
+        "t_min": "55600.07413465",
+        "t_max": "55600.11447379",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.482",
+        "obs_id": "507004",
+        "t_min": "55603.08439959",
+        "t_max": "55603.12384653",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.804",
+        "obs_id": "507010",
+        "t_min": "55761.37262439",
+        "t_max": "55761.41285393",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:00:59.951",
+        "obs_id": "507007",
+        "t_min": "55776.38665132",
+        "t_max": "55776.42696157",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:16.144",
+        "obs_id": "987649",
+        "t_min": "56610.10995576",
+        "t_max": "56610.15216084",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:17.083",
+        "obs_id": "987652",
+        "t_min": "56647.21763453",
+        "t_max": "56647.25758462",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:17.581",
+        "obs_id": "987655",
+        "t_min": "56669.05607971",
+        "t_max": "56669.09585924",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:17.602",
+        "obs_id": "987658",
+        "t_min": "56670.06729872",
+        "t_max": "56670.10714583",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:17.623",
+        "obs_id": "987661",
+        "t_min": "56671.07439885",
+        "t_max": "56671.11414829",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:17.644",
+        "obs_id": "987664",
+        "t_min": "56677.13449775",
+        "t_max": "56677.17406802",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:17.669",
+        "obs_id": "987667",
+        "t_min": "56680.11408922",
+        "t_max": "56680.15412931",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:17.735",
+        "obs_id": "987670",
+        "t_min": "56694.04871325",
+        "t_max": "56694.09317038",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:17.783",
+        "obs_id": "987673",
+        "t_min": "56698.07199829",
+        "t_max": "56698.11149448",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:17.804",
+        "obs_id": "987676",
+        "t_min": "56699.06335561",
+        "t_max": "56699.10739093",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:17.825",
+        "obs_id": "987679",
+        "t_min": "56700.09180257",
+        "t_max": "56700.1313762",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:17.846",
+        "obs_id": "987682",
+        "t_min": "56701.06160284",
+        "t_max": "56701.10163663",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:17.867",
+        "obs_id": "987685",
+        "t_min": "56702.06390995",
+        "t_max": "56702.1039341",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:17.888",
+        "obs_id": "987688",
+        "t_min": "56704.05917408",
+        "t_max": "56704.0991155",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:17.909",
+        "obs_id": "987691",
+        "t_min": "56708.04638194",
+        "t_max": "56708.08614298",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:18.227",
+        "obs_id": "987694",
+        "t_min": "56876.33464537",
+        "t_max": "56876.37387454",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:18.248",
+        "obs_id": "987697",
+        "t_min": "56881.33607267",
+        "t_max": "56881.3754676",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:18.269",
+        "obs_id": "987628",
+        "t_min": "56882.34440338",
+        "t_max": "56882.38381846",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:18.290",
+        "obs_id": "987631",
+        "t_min": "56885.34631527",
+        "t_max": "56885.38598491",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:18.482",
+        "obs_id": "987634",
+        "t_min": "56907.27937307",
+        "t_max": "56907.3193813",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:18.503",
+        "obs_id": "987637",
+        "t_min": "56908.25120693",
+        "t_max": "56908.29062447",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:18.545",
+        "obs_id": "987640",
+        "t_min": "56909.26008529",
+        "t_max": "56909.29970526",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:18.524",
+        "obs_id": "987643",
+        "t_min": "56909.30269638",
+        "t_max": "56909.34240042",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:18.587",
+        "obs_id": "987646",
+        "t_min": "56910.25394867",
+        "t_max": "56910.29376305",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      {
+        "dp_id": "ADP.2021-08-09T11:01:19.009",
+        "obs_id": "987676",
+        "t_min": "56926.24346734",
+        "t_max": "56926.2870506",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      }
+    ]
+  },
+  "cadc": {
+    "same_utc_date": {
+      "query": "SELECT TOP 500 obs_collection,obs_id,instrument_name,t_min,t_max,dataproduct_type,obs_publisher_did FROM ivoa.ObsCore WHERE t_min<55589.0 AND (t_min>=55588.0 OR t_max>=55588.0) AND 1=INTERSECTS(s_region,POINT('ICRS',53.1886698330,-27.8125394028)) ORDER BY t_min,obs_publisher_did",
+      "archive": {
+        "path": "data/raw/cross_detector/vista_video_tiles/cadc_same_utc_date.csv",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+500+obs_collection%2Cobs_id%2Cinstrument_name%2Ct_min%2Ct_max%2Cdataproduct_type%2Cobs_publisher_did+FROM+ivoa.ObsCore+WHERE+t_min%3C55589.0+AND+%28t_min%3E%3D55588.0+OR+t_max%3E%3D55588.0%29+AND+1%3DINTERSECTS%28s_region%2CPOINT%28%27ICRS%27%2C53.1886698330%2C-27.8125394028%29%29+ORDER+BY+t_min%2Cobs_publisher_did",
+        "sha256": "fb1136ea6ff0791a3fab6581aabe98acb72afa7494775d5dd6f189619f225c3e"
+      },
+      "rows": []
+    },
+    "comparison_dates": {
+      "query": "SELECT TOP 500 obs_collection,obs_id,instrument_name,t_min,t_max,dataproduct_type,obs_publisher_did FROM ivoa.ObsCore WHERE t_min<55596.0 AND (t_min>=55581.0 OR t_max>=55581.0) AND 1=INTERSECTS(s_region,POINT('ICRS',53.1886698330,-27.8125394028)) ORDER BY t_min,obs_publisher_did",
+      "archive": {
+        "path": "data/raw/cross_detector/vista_video_tiles/cadc_comparison_dates.csv",
+        "url": "https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/argus/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+500+obs_collection%2Cobs_id%2Cinstrument_name%2Ct_min%2Ct_max%2Cdataproduct_type%2Cobs_publisher_did+FROM+ivoa.ObsCore+WHERE+t_min%3C55596.0+AND+%28t_min%3E%3D55581.0+OR+t_max%3E%3D55581.0%29+AND+1%3DINTERSECTS%28s_region%2CPOINT%28%27ICRS%27%2C53.1886698330%2C-27.8125394028%29%29+ORDER+BY+t_min%2Cobs_publisher_did",
+        "sha256": "c2db9b7da785df5efe1e53555827cc412e17a1e333e2d8ff35ae17b2ea3d70a6"
+      },
+      "rows": [
+        {
+          "obs_collection": "HST",
+          "obs_id": "jb5x55j6q",
+          "instrument_name": "ACS/WFC",
+          "t_min": "55584.21994934028",
+          "t_max": "55584.23412758102",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/mirror/HST?jb5x55j6q/jb5x55j6q-CALIBRATED"
+        },
+        {
+          "obs_collection": "HST",
+          "obs_id": "jb5x55j6q",
+          "instrument_name": "ACS/WFC",
+          "t_min": "55584.21994934028",
+          "t_max": "55584.23412758102",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/mirror/HST?jb5x55j6q/jb5x55j6q-RAW_STANDARD"
+        },
+        {
+          "obs_collection": "HST",
+          "obs_id": "hst_11563_55_acs_wfc_f775w_jb5x55",
+          "instrument_name": "ACS/WFC",
+          "t_min": "55584.21994936",
+          "t_max": "55584.29251963",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/mirror/HST?hst_11563_55_acs_wfc_f775w_jb5x55/hst_11563_55_acs_wfc_f775w_jb5x55-PRODUCT"
+        },
+        {
+          "obs_collection": "HST",
+          "obs_id": "hst_11563_55_acs_wfc_f775w_jb5x55j6",
+          "instrument_name": "ACS/WFC",
+          "t_min": "55584.21994936",
+          "t_max": "55584.23413836",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/mirror/HST?hst_11563_55_acs_wfc_f775w_jb5x55j6/hst_11563_55_acs_wfc_f775w_jb5x55j6-CALIBRATED"
+        },
+        {
+          "obs_collection": "HST",
+          "obs_id": "hst_11563_55_acs_wfc_total_jb5x55",
+          "instrument_name": "ACS/WFC",
+          "t_min": "55584.21994936",
+          "t_max": "55584.29251963",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/mirror/HST?hst_11563_55_acs_wfc_total_jb5x55/hst_11563_55_acs_wfc_total_jb5x55-PRODUCT"
+        },
+        {
+          "obs_collection": "HSTHLA",
+          "obs_id": "hst_11563_55_acs_wfc_f775w",
+          "instrument_name": "ACS",
+          "t_min": "55584.2199494",
+          "t_max": "55584.2925196",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/HSTHLA?hst_11563_55_acs_wfc_f775w/hst_11563_55_acs_wfc_f775w_drz"
+        },
+        {
+          "obs_collection": "HSTHLA",
+          "obs_id": "hst_11563_55_acs_wfc_f775w_02",
+          "instrument_name": "ACS",
+          "t_min": "55584.2199494",
+          "t_max": "55584.2341384",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/HSTHLA?hst_11563_55_acs_wfc_f775w_02/hst_11563_55_acs_wfc_f775w_02_drz"
+        },
+        {
+          "obs_collection": "HSTHLA",
+          "obs_id": "hst_11563_55_acs_wfc_total",
+          "instrument_name": "ACS",
+          "t_min": "55584.2199494",
+          "t_max": "55584.2925196",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/HSTHLA?hst_11563_55_acs_wfc_total/hst_11563_55_acs_wfc_total_drz"
+        },
+        {
+          "obs_collection": "HSTHLA",
+          "obs_id": "hst_11563_55_acs_wfc_f775w_01",
+          "instrument_name": "ACS",
+          "t_min": "55584.2771019",
+          "t_max": "55584.2925196",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/HSTHLA?hst_11563_55_acs_wfc_f775w_01/hst_11563_55_acs_wfc_f775w_01_drz"
+        },
+        {
+          "obs_collection": "HST",
+          "obs_id": "jb5x55j8q",
+          "instrument_name": "ACS/WFC",
+          "t_min": "55584.27710193287",
+          "t_max": "55584.292507025464",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/mirror/HST?jb5x55j8q/jb5x55j8q-CALIBRATED"
+        },
+        {
+          "obs_collection": "HST",
+          "obs_id": "jb5x55j8q",
+          "instrument_name": "ACS/WFC",
+          "t_min": "55584.27710193287",
+          "t_max": "55584.292507025464",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/mirror/HST?jb5x55j8q/jb5x55j8q-RAW_STANDARD"
+        },
+        {
+          "obs_collection": "HST",
+          "obs_id": "hst_11563_55_acs_wfc_f775w_jb5x55j8",
+          "instrument_name": "ACS/WFC",
+          "t_min": "55584.27710195",
+          "t_max": "55584.29251963",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/mirror/HST?hst_11563_55_acs_wfc_f775w_jb5x55j8/hst_11563_55_acs_wfc_f775w_jb5x55j8-CALIBRATED"
+        },
+        {
+          "obs_collection": "HST",
+          "obs_id": "hst_11563_5g_acs_wfc_f850lp_jb5x5g",
+          "instrument_name": "ACS/WFC",
+          "t_min": "55584.54556269",
+          "t_max": "55584.57698704",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/mirror/HST?hst_11563_5g_acs_wfc_f850lp_jb5x5g/hst_11563_5g_acs_wfc_f850lp_jb5x5g-PRODUCT"
+        },
+        {
+          "obs_collection": "HST",
+          "obs_id": "hst_11563_5g_acs_wfc_f850lp_jb5x5gkp",
+          "instrument_name": "ACS/WFC",
+          "t_min": "55584.54556269",
+          "t_max": "55584.55975334",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/mirror/HST?hst_11563_5g_acs_wfc_f850lp_jb5x5gkp/hst_11563_5g_acs_wfc_f850lp_jb5x5gkp-CALIBRATED"
+        },
+        {
+          "obs_collection": "HST",
+          "obs_id": "hst_11563_5g_acs_wfc_total_jb5x5g",
+          "instrument_name": "ACS/WFC",
+          "t_min": "55584.54556269",
+          "t_max": "55584.57698704",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/mirror/HST?hst_11563_5g_acs_wfc_total_jb5x5g/hst_11563_5g_acs_wfc_total_jb5x5g-PRODUCT"
+        },
+        {
+          "obs_collection": "HST",
+          "obs_id": "jb5x5gkpq",
+          "instrument_name": "ACS/WFC",
+          "t_min": "55584.54556269676",
+          "t_max": "55584.5597409375",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/mirror/HST?jb5x5gkpq/jb5x5gkpq-CALIBRATED"
+        },
+        {
+          "obs_collection": "HST",
+          "obs_id": "jb5x5gkpq",
+          "instrument_name": "ACS/WFC",
+          "t_min": "55584.54556269676",
+          "t_max": "55584.5597409375",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/mirror/HST?jb5x5gkpq/jb5x5gkpq-RAW_STANDARD"
+        },
+        {
+          "obs_collection": "HSTHLA",
+          "obs_id": "hst_11563_5g_acs_wfc_f850lp",
+          "instrument_name": "ACS",
+          "t_min": "55584.5455627",
+          "t_max": "55584.576987",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/HSTHLA?hst_11563_5g_acs_wfc_f850lp/hst_11563_5g_acs_wfc_f850lp_drz"
+        },
+        {
+          "obs_collection": "HSTHLA",
+          "obs_id": "hst_11563_5g_acs_wfc_f850lp_02",
+          "instrument_name": "ACS",
+          "t_min": "55584.5455627",
+          "t_max": "55584.5597533",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/HSTHLA?hst_11563_5g_acs_wfc_f850lp_02/hst_11563_5g_acs_wfc_f850lp_02_drz"
+        },
+        {
+          "obs_collection": "HSTHLA",
+          "obs_id": "hst_11563_5g_acs_wfc_total",
+          "instrument_name": "ACS",
+          "t_min": "55584.5455627",
+          "t_max": "55584.576987",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/HSTHLA?hst_11563_5g_acs_wfc_total/hst_11563_5g_acs_wfc_total_drz"
+        },
+        {
+          "obs_collection": "HSTHLA",
+          "obs_id": "hst_11563_5g_acs_wfc_f850lp_01",
+          "instrument_name": "ACS",
+          "t_min": "55584.5615697",
+          "t_max": "55584.576987",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/HSTHLA?hst_11563_5g_acs_wfc_f850lp_01/hst_11563_5g_acs_wfc_f850lp_01_drz"
+        },
+        {
+          "obs_collection": "HST",
+          "obs_id": "jb5x5gkrq",
+          "instrument_name": "ACS/WFC",
+          "t_min": "55584.56156971065",
+          "t_max": "55584.57697480324",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/mirror/HST?jb5x5gkrq/jb5x5gkrq-CALIBRATED"
+        },
+        {
+          "obs_collection": "HST",
+          "obs_id": "jb5x5gkrq",
+          "instrument_name": "ACS/WFC",
+          "t_min": "55584.56156971065",
+          "t_max": "55584.57697480324",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/mirror/HST?jb5x5gkrq/jb5x5gkrq-RAW_STANDARD"
+        },
+        {
+          "obs_collection": "HST",
+          "obs_id": "hst_11563_5g_acs_wfc_f850lp_jb5x5gkr",
+          "instrument_name": "ACS/WFC",
+          "t_min": "55584.56156973",
+          "t_max": "55584.57698704",
+          "dataproduct_type": "image",
+          "obs_publisher_did": "ivo://cadc.nrc.ca/mirror/HST?hst_11563_5g_acs_wfc_f850lp_jb5x5gkr/hst_11563_5g_acs_wfc_f850lp_jb5x5gkr-CALIBRATED"
+        }
+      ]
+    }
+  },
+  "products": [
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:58.850",
+        "obs_id": "506968",
+        "t_min": "55548.16221095",
+        "t_max": "55548.20347124",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:58.850",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-58.850_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A58.850",
+          "sha256": "8c977a6eb745bb28dae2aae7f51da026cc37b52a2273299b85d21d7a7c470541"
+        },
+        "filename": "v20101217_00176_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:58.820",
+          "ADP.2021-08-09T11:00:58.822",
+          "ADP.2021-08-09T11:00:58.824",
+          "ADP.2021-08-09T11:00:58.826",
+          "ADP.2021-08-09T11:00:58.828",
+          "ADP.2021-08-09T11:00:58.830"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:58.851",
+            "filename": "v20101217_00176_st_tl_conf.fits.fz",
+            "size_bytes": 57072960,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:58.851"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-58.850_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A58.850&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "c22c6f1892923b03c01d0f865482208f7dab8d1f4afe2127b1cccb07f71975ad"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-58.851_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A58.851&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "642e5eb4fad8d795fdafbb5fdb813fbeeb4f7e64349e5dba6fbff694e31fa5da"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:58.852",
+        "obs_id": "506971",
+        "t_min": "55548.20423671",
+        "t_max": "55548.2456178",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:58.852",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-58.852_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A58.852",
+          "sha256": "6b210acb4d9aaf59dd7657640dc648b395951b48c2a25cbcb91b5d3cc44e0273"
+        },
+        "filename": "v20101217_00218_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:58.832",
+          "ADP.2021-08-09T11:00:58.834",
+          "ADP.2021-08-09T11:00:58.836",
+          "ADP.2021-08-09T11:00:58.838",
+          "ADP.2021-08-09T11:00:58.840",
+          "ADP.2021-08-09T11:00:58.842"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:58.853",
+            "filename": "v20101217_00218_st_tl_conf.fits.fz",
+            "size_bytes": 57790080,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:58.853"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-58.852_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A58.852&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "5f91209039bb20277399cc24967394e03cc73e2a22f83bf9b624693ebc991ab8"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-58.853_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A58.853&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "d4b4f164f04008738d0b7f56943bd7abea1195c46fb10c31483d02309ea032b7"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:58.873",
+        "obs_id": "506974",
+        "t_min": "55549.20159763",
+        "t_max": "55549.24316516",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:58.873",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-58.873_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A58.873",
+          "sha256": "b637374b263d8e4f9e4ff6712f9235ed144dd726ee7078347e0d641e5d1565f1"
+        },
+        "filename": "v20101218_00418_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:58.861",
+          "ADP.2021-08-09T11:00:58.863",
+          "ADP.2021-08-09T11:00:58.865",
+          "ADP.2021-08-09T11:00:58.867",
+          "ADP.2021-08-09T11:00:58.869",
+          "ADP.2021-08-09T11:00:58.871"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:58.874",
+            "filename": "v20101218_00418_st_tl_conf.fits.fz",
+            "size_bytes": 58821120,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:58.874"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-58.873_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A58.873&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "a4ca050ffee0b65875ddf52e17aa3384a1a283d0f0b8de6fab611f916f77048e"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-58.874_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A58.874&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "6b42d0bdb6f353f241edf821536918673bd9d2ed87ac9192782feac48a6f6cb4"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:58.939",
+        "obs_id": "506974",
+        "t_min": "55551.22095248",
+        "t_max": "55551.26126317",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:58.939",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-58.939_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A58.939",
+          "sha256": "d9b7e4ec3212c04c30e87fd60c451f991f2e7feba1e851bd8a151c1349d01fc1"
+        },
+        "filename": "v20101220_00304_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:58.901",
+          "ADP.2021-08-09T11:00:58.908",
+          "ADP.2021-08-09T11:00:58.911",
+          "ADP.2021-08-09T11:00:58.928",
+          "ADP.2021-08-09T11:00:58.930",
+          "ADP.2021-08-09T11:00:58.932"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:58.940",
+            "filename": "v20101220_00304_st_tl_conf.fits.fz",
+            "size_bytes": 58904640,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:58.940"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-58.939_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A58.939&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "4775e118712c72a31a2962515e62196d7a31c8e076718ea8a519e4d284d179b0"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-58.940_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A58.940&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "8691c46a2b8c994be8079f89faf0b85f16c3fdefb5ce29e97364c755ad256c48"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:59.176",
+        "obs_id": "506974",
+        "t_min": "55574.08180807",
+        "t_max": "55574.12435509",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:59.176",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.176_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A59.176",
+          "sha256": "e43b2d18c63928003f8fb709e71ceaf49534b5deda2f4229a974a93623f4c964"
+        },
+        "filename": "v20110112_00112_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:59.164",
+          "ADP.2021-08-09T11:00:59.166",
+          "ADP.2021-08-09T11:00:59.168",
+          "ADP.2021-08-09T11:00:59.170",
+          "ADP.2021-08-09T11:00:59.172",
+          "ADP.2021-08-09T11:00:59.174"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:59.177",
+            "filename": "v20110112_00112_st_tl_conf.fits.fz",
+            "size_bytes": 57882240,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:59.177"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.176_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.176&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "3d2151235a8aa9b324bd3e285bba021ce10f263bcfd989d509b74dde7049ade1"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.177_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.177&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "19359d62168544930169798ae8a6348c6e56f805b69dcfa5e8e1c32d3cda929c"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:59.207",
+        "obs_id": "506977",
+        "t_min": "55579.08326026",
+        "t_max": "55579.12481356",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:59.207",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.207_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A59.207",
+          "sha256": "19cf97834ae704bd18ede9b53e9dabcd821e163d562f5e0ae7d6a3fd5293bf88"
+        },
+        "filename": "v20110117_00110_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:59.194",
+          "ADP.2021-08-09T11:00:59.196",
+          "ADP.2021-08-09T11:00:59.198",
+          "ADP.2021-08-09T11:00:59.200",
+          "ADP.2021-08-09T11:00:59.202",
+          "ADP.2021-08-09T11:00:59.204"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:59.208",
+            "filename": "v20110117_00110_st_tl_conf.fits.fz",
+            "size_bytes": 56666880,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:59.208"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.207_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.207&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "0af0af28f0181c263408789f302b21803a95d660d6cf09555dff43457b5f5393"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.208_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.208&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "4c3c7bca29c24d0089d03d48ae00114b9556cc9b6a3107b39871cd5149f5b46c"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:59.227",
+        "obs_id": "506980",
+        "t_min": "55580.11920264",
+        "t_max": "55580.1599822",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:59.227",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.227_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A59.227",
+          "sha256": "50a005a867ee7ac2d0cc7a9ada96fc4e2ee6e471fb5c3960febd6140d8668468"
+        },
+        "filename": "v20110118_00138_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:59.215",
+          "ADP.2021-08-09T11:00:59.217",
+          "ADP.2021-08-09T11:00:59.219",
+          "ADP.2021-08-09T11:00:59.221",
+          "ADP.2021-08-09T11:00:59.223",
+          "ADP.2021-08-09T11:00:59.225"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:59.228",
+            "filename": "v20110118_00138_st_tl_conf.fits.fz",
+            "size_bytes": 56116800,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:59.228"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.227_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.227&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "5d4bf81bcffb658eff8859fd8211aeec635ca2d8b39ceadd8c7b55affcd1e8e4"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.228_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.228&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "d5faf6d82919bfcfad34848a761b2da0270d61a62190bf86727e7239687eae56"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:59.248",
+        "obs_id": "506980",
+        "t_min": "55581.14051847",
+        "t_max": "55581.1821726",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:59.248",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.248_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A59.248",
+          "sha256": "d9c543348b34cff2e60748c6333e9aee55d07d64c03719f4a95f37752fa7f4dc"
+        },
+        "filename": "v20110119_00136_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:59.236",
+          "ADP.2021-08-09T11:00:59.238",
+          "ADP.2021-08-09T11:00:59.240",
+          "ADP.2021-08-09T11:00:59.242",
+          "ADP.2021-08-09T11:00:59.244",
+          "ADP.2021-08-09T11:00:59.246"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:59.249",
+            "filename": "v20110119_00136_st_tl_conf.fits.fz",
+            "size_bytes": 57476160,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:59.249"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.248_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.248&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "b761342b03ef46fc432bea9fb4830d11b943939129b702387982a4c1dc268146"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.249_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.249&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "a10a389d0837e04bc99acb85b462e9d7c0b13256986ba6a2e9abee47516f710b"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:59.269",
+        "obs_id": "506983",
+        "t_min": "55583.12715496",
+        "t_max": "55583.16987219",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:59.269",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.269_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A59.269",
+          "sha256": "c67db63b7cac64acdcd94976dc6c587603d84ec2e75d9553572ad31753cd4428"
+        },
+        "filename": "v20110121_00145_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:59.257",
+          "ADP.2021-08-09T11:00:59.259",
+          "ADP.2021-08-09T11:00:59.261",
+          "ADP.2021-08-09T11:00:59.263",
+          "ADP.2021-08-09T11:00:59.265",
+          "ADP.2021-08-09T11:00:59.267"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:59.270",
+            "filename": "v20110121_00145_st_tl_conf.fits.fz",
+            "size_bytes": 57634560,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:59.270"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.269_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.269&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "09518204007571ccf066c9864842cef287309b53bb8b328b0fd5fb8db61947ac"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.270_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.270&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "9d805ca359e6a466a69c695f10892d53946d2797ab10918e535e6308e4b1eb20"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:59.312",
+        "obs_id": "506986",
+        "t_min": "55584.08033348",
+        "t_max": "55584.1208554",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:59.312",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.312_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A59.312",
+          "sha256": "ed5d445af042d2c9aaecc61bfe8592edb1b716f290efb4a510ec18d0a78f672a"
+        },
+        "filename": "v20110122_00091_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:59.294",
+          "ADP.2021-08-09T11:00:59.296",
+          "ADP.2021-08-09T11:00:59.298",
+          "ADP.2021-08-09T11:00:59.300",
+          "ADP.2021-08-09T11:00:59.302",
+          "ADP.2021-08-09T11:00:59.304"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:59.313",
+            "filename": "v20110122_00091_st_tl_conf.fits.fz",
+            "size_bytes": 57657600,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:59.313"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.312_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.312&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "fd1ef2bf6a1d9cf9215b9d5d99051d76c10a9247b30e785073adc93095f9ddfb"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.313_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.313&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "95edb4c405548a42c133e3522a5ecde4690c65466312849843038ed0ba4e127b"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:59.314",
+        "obs_id": "506989",
+        "t_min": "55584.12182281",
+        "t_max": "55584.17423728",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:59.314",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.314_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A59.314",
+          "sha256": "77b2bd47249a963402d06e5c778b59050468e4de5748aa8baa9bbdbd86da800a"
+        },
+        "filename": "v20110122_00133_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:59.275",
+          "ADP.2021-08-09T11:00:59.281",
+          "ADP.2021-08-09T11:00:59.284",
+          "ADP.2021-08-09T11:00:59.306",
+          "ADP.2021-08-09T11:00:59.308",
+          "ADP.2021-08-09T11:00:59.310"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:59.315",
+            "filename": "v20110122_00133_st_tl_conf.fits.fz",
+            "size_bytes": 56888640,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:59.315"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.314_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.314&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "7d4dafa1a8fdd6f717310e7c50d79a1ea0ffc3b73a08333fe306c1c314f1cb84"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.315_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.315&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "88a65c7132a313a2cf0017767c4a0da55ec1dfb3ac5c171033749a26b9fc777f"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:59.356",
+        "obs_id": "506992",
+        "t_min": "55585.13280884",
+        "t_max": "55585.17378839",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:59.356",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.356_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A59.356",
+          "sha256": "d25ff0441be750b1dc064c788055b96ea86e13afc063d860f5a186e9b90d7c78"
+        },
+        "filename": "v20110123_00280_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:59.321",
+          "ADP.2021-08-09T11:00:59.328",
+          "ADP.2021-08-09T11:00:59.331",
+          "ADP.2021-08-09T11:00:59.348",
+          "ADP.2021-08-09T11:00:59.350",
+          "ADP.2021-08-09T11:00:59.352"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:59.357",
+            "filename": "v20110123_00280_st_tl_conf.fits.fz",
+            "size_bytes": 56689920,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:59.357"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.356_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.356&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "2a93f25e6ed20be89d590fe069789ab14cb9cb0bdd6f28ae19fb91c6e63e86bf"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.357_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.357&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "56ca03b850885739096a85cf5aa35a05ff4d7e0b901bc2d6c4d307086e651dfa"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:59.398",
+        "obs_id": "506986",
+        "t_min": "55588.08451972",
+        "t_max": "55588.12470691",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:59.398",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.398_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A59.398",
+          "sha256": "2def0a00369eb4dc4f100127135038a4108997b152a8a86331022e343332ebf0"
+        },
+        "filename": "v20110126_00070_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:59.386",
+          "ADP.2021-08-09T11:00:59.388",
+          "ADP.2021-08-09T11:00:59.390",
+          "ADP.2021-08-09T11:00:59.392",
+          "ADP.2021-08-09T11:00:59.394",
+          "ADP.2021-08-09T11:00:59.396"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:59.399",
+            "filename": "v20110126_00070_st_tl_conf.fits.fz",
+            "size_bytes": 56597760,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:59.399"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.398_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.398&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "b1b9dbb4c096cc470a48144f68ac646a2d88f91aed761ab6923f58d98ed8751c"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.399_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.399&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "cd7c89fab19e2508b2e3c6544ca26546c04f0a4b254b7fc8b26815e4fa8a98b6"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:59.419",
+        "obs_id": "506995",
+        "t_min": "55596.08416235",
+        "t_max": "55596.12475351",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:59.419",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.419_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A59.419",
+          "sha256": "3ec8742cbcc60ef5eaa70df437b63f515f3a22d269f9a78641f48e877a5e3309"
+        },
+        "filename": "v20110203_00032_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:59.407",
+          "ADP.2021-08-09T11:00:59.409",
+          "ADP.2021-08-09T11:00:59.411",
+          "ADP.2021-08-09T11:00:59.413",
+          "ADP.2021-08-09T11:00:59.415",
+          "ADP.2021-08-09T11:00:59.417"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:59.420",
+            "filename": "v20110203_00032_st_tl_conf.fits.fz",
+            "size_bytes": 57398400,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:59.420"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.419_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.419&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "e69e697c0473b543a26dfae4ce4542733a3313746ebd3f5e71921dd9f64ba1b0"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.420_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.420&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "d7441f111b8d622441c019ab8a29e2541a784a3a38bccc1545b1de57e2015a68"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:59.440",
+        "obs_id": "506998",
+        "t_min": "55599.07017691",
+        "t_max": "55599.11023597",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:59.440",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.440_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A59.440",
+          "sha256": "e2e9d965e8cec1c17f9f65889a8501de16f616cf4407c7b9cdffaa0125bd2a71"
+        },
+        "filename": "v20110206_00188_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:59.428",
+          "ADP.2021-08-09T11:00:59.430",
+          "ADP.2021-08-09T11:00:59.432",
+          "ADP.2021-08-09T11:00:59.434",
+          "ADP.2021-08-09T11:00:59.436",
+          "ADP.2021-08-09T11:00:59.438"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:59.441",
+            "filename": "v20110206_00188_st_tl_conf.fits.fz",
+            "size_bytes": 58633920,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:59.441"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.440_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.440&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "e14a85d95b14e9dac7406734aee5f305282fb0fa4634e0b344ab6f11ef393971"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.441_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.441&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "8bedace63214dd380ea750ef467a9caf9509665b858af08f25dd200579dcbef7"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:59.462",
+        "obs_id": "507001",
+        "t_min": "55600.07413465",
+        "t_max": "55600.11447379",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:59.462",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.462_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A59.462",
+          "sha256": "03f92458a18470f0de9164135ac72bebfc45d1348090ea41d3f56bd90b296c99"
+        },
+        "filename": "v20110207_00001_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:59.449",
+          "ADP.2021-08-09T11:00:59.451",
+          "ADP.2021-08-09T11:00:59.453",
+          "ADP.2021-08-09T11:00:59.455",
+          "ADP.2021-08-09T11:00:59.457",
+          "ADP.2021-08-09T11:00:59.459"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:59.463",
+            "filename": "v20110207_00001_st_tl_conf.fits.fz",
+            "size_bytes": 58348800,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:59.463"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.462_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.462&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "b993c428c9a0460ea790653417c989919bd0e2cb4a8a708b4357c9dd559dc0d6"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.463_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.463&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "d4e9c4b4c89d39a61ba0e10ea59884a37eed35242e38ca34a19fbbb98434c139"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:59.482",
+        "obs_id": "507004",
+        "t_min": "55603.08439959",
+        "t_max": "55603.12384653",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:59.482",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.482_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A59.482",
+          "sha256": "9db9ebb7e450f0d91330b9d47e0534b64c2ba70b4d0e0bed26c9bfeb6e5a00ee"
+        },
+        "filename": "v20110210_00149_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:59.470",
+          "ADP.2021-08-09T11:00:59.472",
+          "ADP.2021-08-09T11:00:59.474",
+          "ADP.2021-08-09T11:00:59.476",
+          "ADP.2021-08-09T11:00:59.478",
+          "ADP.2021-08-09T11:00:59.480"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:59.483",
+            "filename": "v20110210_00149_st_tl_conf.fits.fz",
+            "size_bytes": 58006080,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:59.483"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.482_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.482&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "63efa08cbbd687840561ee882597225f0a37b3701eb0f111e503810a1608628f"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.483_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.483&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "bf5ab262aba407ad780978a28229dd81ddf26f4734123fabb29cf3e5a4b2c6ae"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:59.804",
+        "obs_id": "507010",
+        "t_min": "55761.37262439",
+        "t_max": "55761.41285393",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:59.804",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.804_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A59.804",
+          "sha256": "5ef63ea56cfc4f4f73c2567167fe0de7f588485f998c3d87a53aa12711f540e3"
+        },
+        "filename": "v20110718_00725_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:59.765",
+          "ADP.2021-08-09T11:00:59.769",
+          "ADP.2021-08-09T11:00:59.774",
+          "ADP.2021-08-09T11:00:59.794",
+          "ADP.2021-08-09T11:00:59.796",
+          "ADP.2021-08-09T11:00:59.798"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:59.805",
+            "filename": "v20110718_00725_st_tl_conf.fits.fz",
+            "size_bytes": 57467520,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:59.805"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.804_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.804&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "418ecd698d5186a4471d23093e3ef9e143ed82b024e08a7c84a51de500ce4fc1"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.805_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.805&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "720de9412d85b14aca4ed2b78657278833cc74fc243af9294a95968a4e331caf"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:00:59.951",
+        "obs_id": "507007",
+        "t_min": "55776.38665132",
+        "t_max": "55776.42696157",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:00:59.951",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.951_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A00%3A59.951",
+          "sha256": "20f8df039c0580426dce7dbdd945c4f3c83dffa1a8e9c5d15101f82831695f1e"
+        },
+        "filename": "v20110802_00881_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:00:59.939",
+          "ADP.2021-08-09T11:00:59.941",
+          "ADP.2021-08-09T11:00:59.943",
+          "ADP.2021-08-09T11:00:59.945",
+          "ADP.2021-08-09T11:00:59.947",
+          "ADP.2021-08-09T11:00:59.949"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:00:59.952",
+            "filename": "v20110802_00881_st_tl_conf.fits.fz",
+            "size_bytes": 56525760,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:00:59.952"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.951_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.951&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "7a1da5d83ba0ae5ebeeb41de2161b47505a182657c2752c786d10280eb4b7698"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-00-59.952_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A00%3A59.952&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "162673c2c2095a30efada5ab6e1f1647894c3977c6b4f126bd1b6f60b2f167d3"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:16.144",
+        "obs_id": "987649",
+        "t_min": "56610.10995576",
+        "t_max": "56610.15216084",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:16.144",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-16.144_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A16.144",
+          "sha256": "6b80a05dc0edc226ad1e8933cfa704cd3b33c7fac9c86cc6a322969c65ac56dc"
+        },
+        "filename": "v20131113_00162_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:16.131",
+          "ADP.2021-08-09T11:01:16.133",
+          "ADP.2021-08-09T11:01:16.135",
+          "ADP.2021-08-09T11:01:16.137",
+          "ADP.2021-08-09T11:01:16.139",
+          "ADP.2021-08-09T11:01:16.141"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:16.145",
+            "filename": "v20131113_00162_st_tl_conf.fits.fz",
+            "size_bytes": 56704320,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:16.145"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-16.144_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A16.144&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "c2a41f47010a28c58623a1c6d75e0ec9c715bab27fb361783b7d9d2876941b10"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-16.145_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A16.145&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "2560fc521ceb00c3ad00cca679012185fcaa28a3914bc242218f5a0af063f326"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:17.083",
+        "obs_id": "987652",
+        "t_min": "56647.21763453",
+        "t_max": "56647.25758462",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:17.083",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.083_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A17.083",
+          "sha256": "a9313123042cf252263149d21bab89e5946211015685727f3fae7c2a4ebec593"
+        },
+        "filename": "v20131220_00268_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:17.044",
+          "ADP.2021-08-09T11:01:17.048",
+          "ADP.2021-08-09T11:01:17.053",
+          "ADP.2021-08-09T11:01:17.073",
+          "ADP.2021-08-09T11:01:17.075",
+          "ADP.2021-08-09T11:01:17.077"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:17.084",
+            "filename": "v20131220_00268_st_tl_conf.fits.fz",
+            "size_bytes": 56436480,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:17.084"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.083_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.083&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "7b41fe1f6f0b5d1b5c55e82d03adb671aa520195d02d647d0909761195f9a991"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.084_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.084&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "9451137668b07d22948e0ef36d76280d22e38b6e6e05d4c3f454313697914630"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:17.581",
+        "obs_id": "987655",
+        "t_min": "56669.05607971",
+        "t_max": "56669.09585924",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:17.581",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.581_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A17.581",
+          "sha256": "d96537d5234ce71d340e78a2e100c6d8a8e3597547a9b17e0fc9d3b8f956af3c"
+        },
+        "filename": "v20140111_00045_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:17.568",
+          "ADP.2021-08-09T11:01:17.570",
+          "ADP.2021-08-09T11:01:17.572",
+          "ADP.2021-08-09T11:01:17.574",
+          "ADP.2021-08-09T11:01:17.576",
+          "ADP.2021-08-09T11:01:17.578"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:17.582",
+            "filename": "v20140111_00045_st_tl_conf.fits.fz",
+            "size_bytes": 57196800,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:17.582"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.581_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.581&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "f604a708bc506bdb0191ec58451b72f7c6e082ed13bcc7aafaadd3463fc9ace5"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.582_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.582&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "4f5187fb54b33c4aa30ae1edb9c088b814df6a69c388fac5ab733dd545c8ee36"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:17.602",
+        "obs_id": "987658",
+        "t_min": "56670.06729872",
+        "t_max": "56670.10714583",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:17.602",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.602_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A17.602",
+          "sha256": "74e37ef17c3c3f7dca1838a355ce50b420ac0a465ca3c4dd1dc3af3533410c2a"
+        },
+        "filename": "v20140112_00078_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:17.589",
+          "ADP.2021-08-09T11:01:17.591",
+          "ADP.2021-08-09T11:01:17.593",
+          "ADP.2021-08-09T11:01:17.595",
+          "ADP.2021-08-09T11:01:17.597",
+          "ADP.2021-08-09T11:01:17.599"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:17.603",
+            "filename": "v20140112_00078_st_tl_conf.fits.fz",
+            "size_bytes": 55975680,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:17.603"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.602_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.602&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "6684c75f0c408248450e62567d6048ab8e918bd16d0e22ce3a306288ed860288"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.603_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.603&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "3fbad78c4d215613e109b21ea9a9dccb9742d6c45b5213f6f43866c74e6607d1"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:17.623",
+        "obs_id": "987661",
+        "t_min": "56671.07439885",
+        "t_max": "56671.11414829",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:17.623",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.623_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A17.623",
+          "sha256": "0267b65086cbb5ef88369b3c8bba3928839f60a3ec4292ab80ceedfe80560ace"
+        },
+        "filename": "v20140113_00068_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:17.610",
+          "ADP.2021-08-09T11:01:17.612",
+          "ADP.2021-08-09T11:01:17.614",
+          "ADP.2021-08-09T11:01:17.616",
+          "ADP.2021-08-09T11:01:17.618",
+          "ADP.2021-08-09T11:01:17.620"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:17.624",
+            "filename": "v20140113_00068_st_tl_conf.fits.fz",
+            "size_bytes": 55958400,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:17.624"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.623_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.623&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "2cdf23d8504b2e1f700ead281e15be13cf25961f934b326b74342078497fa848"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.624_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.624&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "bb336fe0b06037469c8c224c2be7462f54170254e896093e9eb4e2b414c58ca3"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:17.644",
+        "obs_id": "987664",
+        "t_min": "56677.13449775",
+        "t_max": "56677.17406802",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:17.644",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.644_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A17.644",
+          "sha256": "560dc4d95b9af1fc54daf4501ad6db92da33b38bbd773696612f2e476fc8756a"
+        },
+        "filename": "v20140119_00183_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:17.631",
+          "ADP.2021-08-09T11:01:17.633",
+          "ADP.2021-08-09T11:01:17.635",
+          "ADP.2021-08-09T11:01:17.637",
+          "ADP.2021-08-09T11:01:17.639",
+          "ADP.2021-08-09T11:01:17.641"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:17.645",
+            "filename": "v20140119_00183_st_tl_conf.fits.fz",
+            "size_bytes": 56465280,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:17.645"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.644_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.644&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "921023d685522452e4eba3542e4faec89dd5dcfcaa078f02c2a4cbb8fb810699"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.645_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.645&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "6999d1ddf2474669f66a1ff4d034617a80608a1a60f338fca1b782e20d296d0f"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:17.669",
+        "obs_id": "987667",
+        "t_min": "56680.11408922",
+        "t_max": "56680.15412931",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:17.669",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.669_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A17.669",
+          "sha256": "baa861a9a781c4d77fb6fc15179d77c35a5862197f2e8015cae4645fe6c26e0d"
+        },
+        "filename": "v20140122_00040_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:17.656",
+          "ADP.2021-08-09T11:01:17.658",
+          "ADP.2021-08-09T11:01:17.660",
+          "ADP.2021-08-09T11:01:17.662",
+          "ADP.2021-08-09T11:01:17.664",
+          "ADP.2021-08-09T11:01:17.666"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:17.670",
+            "filename": "v20140122_00040_st_tl_conf.fits.fz",
+            "size_bytes": 55592640,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:17.670"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.669_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.669&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "62b6858bbb7ab99076d86ededb5ce8a0674377d46e6fb94653f7fc92a7934a68"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.670_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.670&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "252e7d53d64d719a409cd5e4bbe9e2542cd03dbc16c9290cabffca8a77fc7549"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:17.735",
+        "obs_id": "987670",
+        "t_min": "56694.04871325",
+        "t_max": "56694.09317038",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:17.735",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.735_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A17.735",
+          "sha256": "4c142ddc1577864d53be417d1fb21faab7b7b9ed34757e8ccce913c86e26d3db"
+        },
+        "filename": "v20140205_00016_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:17.745",
+          "ADP.2021-08-09T11:01:17.747",
+          "ADP.2021-08-09T11:01:17.749",
+          "ADP.2021-08-09T11:01:17.751",
+          "ADP.2021-08-09T11:01:17.753",
+          "ADP.2021-08-09T11:01:17.755"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:17.736",
+            "filename": "v20140205_00016_st_tl_conf.fits.fz",
+            "size_bytes": 56511360,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:17.736"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.735_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.735&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "a06c0082c050f46596a802a445376f571d325cbb0151adbf5ede78cfc7f43260"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.736_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.736&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "d270c137f17e5f49c69693ba7ac65ed1ecafb5bad88aafd30e97da6cc6f70d66"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:17.783",
+        "obs_id": "987673",
+        "t_min": "56698.07199829",
+        "t_max": "56698.11149448",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:17.783",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.783_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A17.783",
+          "sha256": "54c44033c2a0f62fbb8f0bc009282caad59b6d841410538a7be44ad7fe27e2fe"
+        },
+        "filename": "v20140209_00062_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:17.770",
+          "ADP.2021-08-09T11:01:17.772",
+          "ADP.2021-08-09T11:01:17.774",
+          "ADP.2021-08-09T11:01:17.776",
+          "ADP.2021-08-09T11:01:17.778",
+          "ADP.2021-08-09T11:01:17.780"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:17.784",
+            "filename": "v20140209_00062_st_tl_conf.fits.fz",
+            "size_bytes": 56427840,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:17.784"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.783_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.783&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "0e7232150412eb0d11aff67a5e188d3c60b7acb13e6312cd152a14e622675f10"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.784_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.784&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "f1cbaa79030d8c77881a820f6c5149688ae0742d1a6c2526cb3a64d3b6923f37"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:17.804",
+        "obs_id": "987676",
+        "t_min": "56699.06335561",
+        "t_max": "56699.10739093",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:17.804",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.804_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A17.804",
+          "sha256": "510e53e6960dc7fd95e1725a3afd8d391a833203b1ffc11fcbb9a1391075196e"
+        },
+        "filename": "v20140210_00079_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:17.791",
+          "ADP.2021-08-09T11:01:17.793",
+          "ADP.2021-08-09T11:01:17.795",
+          "ADP.2021-08-09T11:01:17.797",
+          "ADP.2021-08-09T11:01:17.799",
+          "ADP.2021-08-09T11:01:17.801"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:17.805",
+            "filename": "v20140210_00079_st_tl_conf.fits.fz",
+            "size_bytes": 56373120,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:17.805"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.804_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.804&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "8762e5da6d42ec7b2f6b0f16e16ce83774deef4dfa6697688d9b1151a6f10102"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.805_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.805&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "88e3c0140b899d965d36c3de5253e8d206d1b63e6b3faf5e7b23105e1ba06ba4"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:17.825",
+        "obs_id": "987679",
+        "t_min": "56700.09180257",
+        "t_max": "56700.1313762",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:17.825",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.825_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A17.825",
+          "sha256": "8e9c015d64d7199ef29ba9a4c5f26d45ec1a01feded5d9084a8bba0c8962184b"
+        },
+        "filename": "v20140211_00016_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:17.812",
+          "ADP.2021-08-09T11:01:17.814",
+          "ADP.2021-08-09T11:01:17.816",
+          "ADP.2021-08-09T11:01:17.818",
+          "ADP.2021-08-09T11:01:17.820",
+          "ADP.2021-08-09T11:01:17.822"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:17.826",
+            "filename": "v20140211_00016_st_tl_conf.fits.fz",
+            "size_bytes": 56914560,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:17.826"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.825_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.825&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "df3aff828bcf98a7b1d1e4ec1db4c8d42a542e040ec894530c7000a1cebb2295"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.826_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.826&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "3a6ce33b55105583c9652b847d44b6393e9b647743228f8ff1907705bde2ed0f"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:17.846",
+        "obs_id": "987682",
+        "t_min": "56701.06160284",
+        "t_max": "56701.10163663",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:17.846",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.846_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A17.846",
+          "sha256": "714d559c6d2771c5c2dd75529e3ea8d5f518d8b4744e75b170d8057a5d185b9f"
+        },
+        "filename": "v20140212_00080_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:17.833",
+          "ADP.2021-08-09T11:01:17.835",
+          "ADP.2021-08-09T11:01:17.837",
+          "ADP.2021-08-09T11:01:17.839",
+          "ADP.2021-08-09T11:01:17.841",
+          "ADP.2021-08-09T11:01:17.843"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:17.847",
+            "filename": "v20140212_00080_st_tl_conf.fits.fz",
+            "size_bytes": 56496960,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:17.847"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.846_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.846&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "079a3fb4326c38e4da1adc27346c3e2b690ad83ea4237da65cad5d6f4c26c61e"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.847_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.847&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "19e03e67b39410f161bd65364ae027e0fc21baee70880d405e7a5e353bc3b819"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:17.867",
+        "obs_id": "987685",
+        "t_min": "56702.06390995",
+        "t_max": "56702.1039341",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:17.867",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.867_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A17.867",
+          "sha256": "94dd3537814168426e1da105d1077f83eda5e4d8c0d70e3149b71b1f10fdc44c"
+        },
+        "filename": "v20140213_00079_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:17.854",
+          "ADP.2021-08-09T11:01:17.856",
+          "ADP.2021-08-09T11:01:17.858",
+          "ADP.2021-08-09T11:01:17.860",
+          "ADP.2021-08-09T11:01:17.862",
+          "ADP.2021-08-09T11:01:17.864"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:17.868",
+            "filename": "v20140213_00079_st_tl_conf.fits.fz",
+            "size_bytes": 56373120,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:17.868"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.867_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.867&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "cded602ff5971d4758fd2ca39d7f287e574951d4f83e2913b2ce05bb019d6c04"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.868_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.868&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "feb05c16e1f23c52e64df24751442f298b7d69acf2223d7ac7485e4c43417865"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:17.888",
+        "obs_id": "987688",
+        "t_min": "56704.05917408",
+        "t_max": "56704.0991155",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:17.888",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.888_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A17.888",
+          "sha256": "9ee8a79a472bcde403da8f39b6e8f88154e37f3f9b2e87f1ec72225e9753e86b"
+        },
+        "filename": "v20140215_00075_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:17.875",
+          "ADP.2021-08-09T11:01:17.877",
+          "ADP.2021-08-09T11:01:17.879",
+          "ADP.2021-08-09T11:01:17.881",
+          "ADP.2021-08-09T11:01:17.883",
+          "ADP.2021-08-09T11:01:17.885"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:17.889",
+            "filename": "v20140215_00075_st_tl_conf.fits.fz",
+            "size_bytes": 56410560,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:17.889"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.888_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.888&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "a88b34177ae65d472bd9466dc264dc90dbf761bd5137825c9360d90ec65194ea"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.889_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.889&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "b99f38bd34938ac244c21109688f8136ed8116e1985745f32a9151ecb9ef98fa"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:17.909",
+        "obs_id": "987691",
+        "t_min": "56708.04638194",
+        "t_max": "56708.08614298",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:17.909",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.909_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A17.909",
+          "sha256": "9653c88bd4bf70f3187b98e21814cd867214cb4527c2d67cf4ae8f4063698c57"
+        },
+        "filename": "v20140219_00048_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:17.896",
+          "ADP.2021-08-09T11:01:17.898",
+          "ADP.2021-08-09T11:01:17.900",
+          "ADP.2021-08-09T11:01:17.902",
+          "ADP.2021-08-09T11:01:17.904",
+          "ADP.2021-08-09T11:01:17.906"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:17.910",
+            "filename": "v20140219_00048_st_tl_conf.fits.fz",
+            "size_bytes": 55854720,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:17.910"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.909_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.909&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "a2ebf27e7a30ee2f3c0362e38e6fe13927c4f4e53e656b6a8d0c11157e5e2dd0"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-17.910_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A17.910&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "d413021d265777969cb6bf758ae03bf36538b6449f4c3f748098cae3ca8ea49b"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:18.227",
+        "obs_id": "987694",
+        "t_min": "56876.33464537",
+        "t_max": "56876.37387454",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:18.227",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.227_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A18.227",
+          "sha256": "8b802f38802df6be488c28d3730f3eb72af9e64218b49afe80722166f5955bd3"
+        },
+        "filename": "v20140806_00270_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:18.214",
+          "ADP.2021-08-09T11:01:18.216",
+          "ADP.2021-08-09T11:01:18.218",
+          "ADP.2021-08-09T11:01:18.220",
+          "ADP.2021-08-09T11:01:18.222",
+          "ADP.2021-08-09T11:01:18.224"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:18.228",
+            "filename": "v20140806_00270_st_tl_conf.fits.fz",
+            "size_bytes": 56649600,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:18.228"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.227_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.227&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "68227332a977252b3563f55805aa6267a9822008780bf83795ca496d71906c0e"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.228_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.228&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "d70769ca04026051f48842802416e57c84381961746d0f9550d16fc307706513"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:18.248",
+        "obs_id": "987697",
+        "t_min": "56881.33607267",
+        "t_max": "56881.3754676",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:18.248",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.248_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A18.248",
+          "sha256": "f0b40df19a18a8e5dfd0f31ca2bbf3162c72555d20a04d8e58c3831b8c013868"
+        },
+        "filename": "v20140811_00825_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:18.235",
+          "ADP.2021-08-09T11:01:18.237",
+          "ADP.2021-08-09T11:01:18.239",
+          "ADP.2021-08-09T11:01:18.241",
+          "ADP.2021-08-09T11:01:18.243",
+          "ADP.2021-08-09T11:01:18.245"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:18.249",
+            "filename": "v20140811_00825_st_tl_conf.fits.fz",
+            "size_bytes": 56174400,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:18.249"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.248_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.248&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "42143082ae04404735b2407cc3e2406ac5e6a1ec05fbb5d5eb618933ef8634ef"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.249_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.249&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "a4a65acbf41928d12da53b180ea13da2c648bc70ed07478f721f1079b81977e6"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:18.269",
+        "obs_id": "987628",
+        "t_min": "56882.34440338",
+        "t_max": "56882.38381846",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:18.269",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.269_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A18.269",
+          "sha256": "943b6ec112a07696c928f893f28769ff4844bf9e501ff47a2df89e730ac6bcba"
+        },
+        "filename": "v20140812_01013_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:18.256",
+          "ADP.2021-08-09T11:01:18.258",
+          "ADP.2021-08-09T11:01:18.260",
+          "ADP.2021-08-09T11:01:18.262",
+          "ADP.2021-08-09T11:01:18.264",
+          "ADP.2021-08-09T11:01:18.266"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:18.270",
+            "filename": "v20140812_01013_st_tl_conf.fits.fz",
+            "size_bytes": 56131200,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:18.270"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.269_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.269&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "871859a724db204acb9db5efd7c15afb69e30baabd30d9001b77a6b2eca3639d"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.270_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.270&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "5cd32800ee0dad687f3881d435ec67d06c81b4c3ce15a3bb1fcf0e3a5d7a590b"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:18.290",
+        "obs_id": "987631",
+        "t_min": "56885.34631527",
+        "t_max": "56885.38598491",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:18.290",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.290_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A18.290",
+          "sha256": "2050c48e2bcad5b684f6b6fa92a42efd0fb38820b20d6b5164661fc61d3b302c"
+        },
+        "filename": "v20140815_00870_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:18.277",
+          "ADP.2021-08-09T11:01:18.279",
+          "ADP.2021-08-09T11:01:18.281",
+          "ADP.2021-08-09T11:01:18.283",
+          "ADP.2021-08-09T11:01:18.285",
+          "ADP.2021-08-09T11:01:18.287"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:18.291",
+            "filename": "v20140815_00870_st_tl_conf.fits.fz",
+            "size_bytes": 55601280,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:18.291"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.290_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.290&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "d9368763bcc02d82f5d125365c72f29b11cdc862f5df7666f389d545de451e80"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.291_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.291&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "617ffa1a7fa10e534b238c7ceed1fbaa287d11113cef530f709583767a21891c"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:18.482",
+        "obs_id": "987634",
+        "t_min": "56907.27937307",
+        "t_max": "56907.3193813",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:18.482",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.482_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A18.482",
+          "sha256": "3583ea620da993243b73bba9669659aed9d831883fac0efe23e9d55dc777f78a"
+        },
+        "filename": "v20140906_00394_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:18.467",
+          "ADP.2021-08-09T11:01:18.469",
+          "ADP.2021-08-09T11:01:18.471",
+          "ADP.2021-08-09T11:01:18.473",
+          "ADP.2021-08-09T11:01:18.475",
+          "ADP.2021-08-09T11:01:18.477"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:18.483",
+            "filename": "v20140906_00394_st_tl_conf.fits.fz",
+            "size_bytes": 56894400,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:18.483"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.482_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.482&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "61a1e3749fcadedb18337da2ad7f08b66ae2671959fc9abd88e2bd1c25f18021"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.483_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.483&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "3cb03cb258f696f190ecf4c92c9d6d67c805686b5673c455fa79b50a07dd6687"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:18.503",
+        "obs_id": "987637",
+        "t_min": "56908.25120693",
+        "t_max": "56908.29062447",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:18.503",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.503_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A18.503",
+          "sha256": "c276b789568e7be9d1378f1e95339d91e116bc47c3a9f0b1199a8549ad49c4d1"
+        },
+        "filename": "v20140907_00232_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:18.490",
+          "ADP.2021-08-09T11:01:18.492",
+          "ADP.2021-08-09T11:01:18.494",
+          "ADP.2021-08-09T11:01:18.496",
+          "ADP.2021-08-09T11:01:18.498",
+          "ADP.2021-08-09T11:01:18.500"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:18.504",
+            "filename": "v20140907_00232_st_tl_conf.fits.fz",
+            "size_bytes": 56174400,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:18.504"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.503_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.503&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "5b91f02f582a37fabea789c599ead95513c735a50ffd473ae95e0c5dceaef95e"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.504_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.504&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "d77483349fe0704e7fc7982df39d435bdd3d6f52f25c23ee2c658af2764f63d4"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:18.545",
+        "obs_id": "987640",
+        "t_min": "56909.26008529",
+        "t_max": "56909.29970526",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:18.545",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.545_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A18.545",
+          "sha256": "4beb70f85794d4f04bea366ff8975d1678eb4602eeab53e47d6a550db95bf7d4"
+        },
+        "filename": "v20140908_00394_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:18.526",
+          "ADP.2021-08-09T11:01:18.528",
+          "ADP.2021-08-09T11:01:18.530",
+          "ADP.2021-08-09T11:01:18.532",
+          "ADP.2021-08-09T11:01:18.534",
+          "ADP.2021-08-09T11:01:18.536"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:18.546",
+            "filename": "v20140908_00394_st_tl_conf.fits.fz",
+            "size_bytes": 56286720,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:18.546"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.545_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.545&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "e2fa9a0bac98abccb6b3c86702fe1d4d18b9285f0b1b12cdc0de93d5ee7f0b9e"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.546_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.546&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "5ffd7ff9434c2d240b81e1e1140474abf75d1ae5cdc4d1563d22abcad299e0ed"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:18.524",
+        "obs_id": "987643",
+        "t_min": "56909.30269638",
+        "t_max": "56909.34240042",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:18.524",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.524_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A18.524",
+          "sha256": "cd761ac03b5a203869d5ab8dc21dcb14eb9eddefdce00ec908cba39b89c05db2"
+        },
+        "filename": "v20140908_00436_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:18.509",
+          "ADP.2021-08-09T11:01:18.516",
+          "ADP.2021-08-09T11:01:18.519",
+          "ADP.2021-08-09T11:01:18.538",
+          "ADP.2021-08-09T11:01:18.540",
+          "ADP.2021-08-09T11:01:18.542"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:18.525",
+            "filename": "v20140908_00436_st_tl_conf.fits.fz",
+            "size_bytes": 56180160,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:18.525"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.524_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.524&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "91f2969461d3210c95ee56115b6cdc74f749ff243943047ba9cae498ece3188f"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.525_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.525&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "96da057a1df5af2b6b3c99279112231567ac7ee872b2f778f497ff4ad13ded3e"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:18.587",
+        "obs_id": "987646",
+        "t_min": "56910.25394867",
+        "t_max": "56910.29376305",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:18.587",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.587_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A18.587",
+          "sha256": "1bf8214e214b81e455766e1849a9d12a74f6e8e4f30a9b9414d85a41ecd5a861"
+        },
+        "filename": "v20140909_00643_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:18.552",
+          "ADP.2021-08-09T11:01:18.559",
+          "ADP.2021-08-09T11:01:18.562",
+          "ADP.2021-08-09T11:01:18.579",
+          "ADP.2021-08-09T11:01:18.581",
+          "ADP.2021-08-09T11:01:18.583"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:18.588",
+            "filename": "v20140909_00643_st_tl_conf.fits.fz",
+            "size_bytes": 56568960,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:18.588"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.587_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.587&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "e17d8883b887829442cd53321108b145174e379051e421d0b4fbbbe408cc9d68"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-18.588_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A18.588&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "e91f69bd455ed19414ae3fdfe72f34bc938991f3ec3bede0aee7dbb81be3632c"
+      }
+    },
+    {
+      "metadata": {
+        "dp_id": "ADP.2021-08-09T11:01:19.009",
+        "obs_id": "987676",
+        "t_min": "56926.24346734",
+        "t_max": "56926.2870506",
+        "em_min": "1.499E-6",
+        "em_max": "1.791E-6",
+        "t_exptime": "840.0"
+      },
+      "product_id": "ADP.2021-08-09T11:01:19.009",
+      "links": {
+        "datalink": {
+          "status": "downloaded",
+          "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-19.009_links.xml",
+          "url": "https://archive.eso.org/datalink/links?ID=ADP.2021-08-09T11%3A01%3A19.009",
+          "sha256": "775149bde900387063452df9da17cd836acb107532cc20a834bd4d720d641550"
+        },
+        "filename": "v20140925_00450_st_tl.fits.fz",
+        "progenitors": [
+          "ADP.2021-08-09T11:01:18.969",
+          "ADP.2021-08-09T11:01:18.971",
+          "ADP.2021-08-09T11:01:18.973",
+          "ADP.2021-08-09T11:01:18.975",
+          "ADP.2021-08-09T11:01:18.977",
+          "ADP.2021-08-09T11:01:18.979"
+        ],
+        "auxiliaries": {
+          "weight": {
+            "url": "https://dataportal.eso.org/dataPortal/file/ADP.2021-08-09T11:01:19.010",
+            "filename": "v20140925_00450_st_tl_conf.fits.fz",
+            "size_bytes": 56160000,
+            "category": "ANCILLARY.WEIGHTMAP",
+            "id": "ADP.2021-08-09T11:01:19.010"
+          }
+        }
+      },
+      "science": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-19.009_science.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A19.009&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "26f0f604acf0cee0973f162149560e5d25798ae35af9ae8df7299ddb917bef5f"
+      },
+      "confidence": {
+        "status": "downloaded",
+        "path": "data/raw/cross_detector/vista_video_tiles/ADP.2021-08-09T11-01-19.010_confidence.fits",
+        "url": "https://dataportal.eso.org/dataPortal/soda/sync?ID=ivo%3A%2F%2Feso.org%2FID%3FADP.2021-08-09T11%3A01%3A19.010&CIRCLE=53.188669832987+-27.812539402768+0.01",
+        "sha256": "9cf0f344a228b77f16e7a42d3c2bb0cb63c24e51a13d44494edf249184355111"
+      }
+    }
+  ],
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "utc_interval": [
+    "2010-11-01",
+    "2015-01-01"
+  ],
+  "cutout_radius_deg": 0.01
+}

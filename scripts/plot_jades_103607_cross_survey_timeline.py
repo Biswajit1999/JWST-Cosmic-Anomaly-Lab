@@ -49,6 +49,7 @@ KEYS = (
     "fermi",
     "rubin_ppdb",
     "wise_history",
+    "wise_vista_2011",
     "spherex_history",
     "miri_followup",
     "muse_eso",
@@ -147,6 +148,10 @@ def collect(data, hashes):
         "Spitzer IRAC 2016 stack inputs": data["spitzer_2016"]["channels"]["1"].get("used_dates_utc", []),
         "WISE L1b metadata": day_list(
             visit["first_last_utc"][0] for visit in data["wise_history"]["coverage"]["groups"]
+        ),
+        "WISE W1/W2 measured": day_list(
+            row["midpoint_utc"] for row in data["wise_vista_2011"]["frame_audits"]
+            if row["status"] == "usable target pixel"
         ),
         "SPHEREx Level 2 measured": day_list(
             row["start_utc"]
