@@ -2451,14 +2451,56 @@ the JADES position lies between the BAT team's approximate 5% and 50%
 coding contours throughout all three intervals. The target clears the
 Earth limb throughout, using an equatorial-radius sphere with a 5 km
 atmospheric margin. The 16–49 keV figure sums the recorded detector
-counts by pixel over each full BAT snapshot. Calibrated coded-mask
-imaging and background fitting are needed to measure a signed
-source rate or flux bound at the candidate position.
+counts by pixel over each full BAT snapshot.
 [NASA proposal coding contours](https://swift.gsfc.nasa.gov/proposals/bat_cal/index.html) ·
 [BAT Earth-occultation parameters](https://heasarc.gsfc.nasa.gov/docs/software/lheasoft/help/batoccultmap.html) ·
 [Timing, spacecraft geometry and FITS receipts](../results/jwst_cross_detector/module_b_001_swift_bat_coverage.json).
 
 ![Observed Swift BAT detector-plane count rates at 16–49 keV in the three October snapshots, with the overlap with JWST marked above each image.](../figures/jwst_cross_detector/module_b_001_swift_bat_coverage.png)
+
+All three native histograms in observation 00074542030 contain
+South Atlantic Anomaly samples. The spacecraft filter file marks 697 of
+893 seconds inside the anomaly, so we excluded those histograms.
+The 677- and 443-second snapshots in
+observation 00035004004 contain zero such samples. Their flight maps
+have 15,883 and 15,852 enabled detectors. Both fall below the standard
+BAT survey threshold of 22,000, so this targeted reduction estimates
+its own sensitivity from the reconstructed snapshots.
+[BAT survey screening defaults](https://heasarc.gsfc.nasa.gov/docs/software/lheasoft/help/batsurvey-gti.html) ·
+[Native histogram quality checks](../results/jwst_cross_detector/module_b_001_swift_bat_coverage.json).
+
+HEASoft 6.37.1 reconstructed both remaining snapshots using the BAT
+CALDB flux aperture, attitude solution, detector enable and bad-pixel
+maps, hot-pixel screening, and a fitted detector-plane background.
+We fit the BAT point-spread function at the fixed JWST position with
+the CALDB distortion correction. We also processed the 143-second
+histogram from 01:53:35 to 01:55:58 UTC, which lies wholly inside a
+F150W integration. That histogram contributes to the 443-second image.
+Partial coding at JADES 103607 was 16.9–18.7%. The Crab was recovered
+at 11.1σ, 10.3σ and 8.5σ, respectively.
+[BAT calibration and distortion](https://swift.gsfc.nasa.gov/caldb/docs/bat/SWIFT-BAT-CALDB-CENTROID-v2.pdf) ·
+[BAT fitted source extraction](https://heasarc.gsfc.nasa.gov/docs/software/lheasoft/help/batcelldetect.html).
+
+| Start on 10 October (UTC) | BAT exposure (s) | F150W overlap (s) | Signed rate ± 1σ | Nominal 3σ upper rate |
+| --- | ---: | ---: | ---: | ---: |
+| 00:13:41 | 677 | 0 | (−1.14 ± 2.76) × 10⁻³ | 8.29 × 10⁻³ |
+| 01:48:35 | 443 | 372.3 | (+0.56 ± 3.28) × 10⁻³ | 1.04 × 10⁻² |
+| 01:53:35 | 143 | 143.0 | (−0.62 ± 4.28) × 10⁻³ | 1.28 × 10⁻² |
+
+Rates are mask-weighted counts per second per fully illuminated
+detector for an equivalent on-axis source. The uncertainty starts
+with the larger of the formal fit error and local background
+scatter. We multiply that uncertainty by the RMS of the normalized
+residuals at 18–19 nearby control positions of similar coding when
+the RMS exceeds one. The nominal upper rate is three times the
+resulting uncertainty plus the positive part of the signed rate.
+These measurements show no significant hard X-ray source at the
+JWST position in the sampled intervals. An energy-flux conversion
+would require a spectral assumption and a BAT response.
+[BAT count-rate definition](https://swift.gsfc.nasa.gov/analysis/threads/batfluxunitsthread.html) ·
+[Fit results, control positions, calibration and commands](../results/jwst_cross_detector/module_b_001_swift_bat_imaging.json).
+
+![Swift BAT 16–49 keV sky significance around JADES 103607 from the two October snapshots and the native histogram entirely inside F150W. The circle marks the JWST position.](../figures/jwst_cross_detector/module_b_001_swift_bat_imaging.png)
 
 **Gemini through CADC.** No public Gemini footprint in the CADC
 collection covers the position from 1 October through 30 November 2026.

@@ -87,6 +87,7 @@ commit containing the relevant measurements.
 [Observed Chandra counts and historical X-ray flux bounds](figures/jwst_cross_detector/module_b_001_chandra_persistent.png) ·
 [MAXI X-ray scans during the 2026 JWST visits](figures/jwst_cross_detector/module_b_001_maxi_2026.png) ·
 [Observed Swift BAT detector counts and coverage during the October 2026 JWST visit](figures/jwst_cross_detector/module_b_001_swift_bat_coverage.png) ·
+[Swift BAT sky maps and count-rate limits at JADES 103607](reports/jwst_module_b.md#october-swift-burst-alert-telescope-coverage) ·
 [Fermi gamma-ray photons and exposure during the 2026 visits](figures/jwst_cross_detector/module_b_001_fermi.png) ·
 [Observed WISE infrared images](figures/jwst_cross_detector/module_b_001_wise_history.png) ·
 [Historical SPHEREx measurements and observed detector images](figures/jwst_cross_detector/module_b_001_spherex_history.png) ·

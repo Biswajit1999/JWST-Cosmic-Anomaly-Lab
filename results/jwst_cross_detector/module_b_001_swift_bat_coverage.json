@@ -1,6 +1,6 @@
 {
-  "executed_utc": "2026-12-12T06:18:01.539838+00:00",
-  "script_sha256": "c6683603ad731cd8ff1f0bc5dfb5dabaf112aa4e572dabb433dacd159a87ef84",
+  "executed_utc": "2026-12-12T06:33:41.787397+00:00",
+  "script_sha256": "2215f4ba63552839554b5ccd7cca696fbf3c4d3a2f7ca05ed288404b89cf03f9",
   "position_source_sha256": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
   "position_icrs_deg": [
     53.18866983298658,
@@ -158,7 +158,57 @@
             },
             "minimum_planning_coding_pct": 5,
             "earth_clear_and_inside_5pct_all_samples": true,
-            "exact_jwst_overlap_s": {}
+            "exact_jwst_overlap_s": {},
+            "histogram_screen": [
+              {
+                "index": 0,
+                "interval_utc": [
+                  "2026-10-10T00:13:41.000",
+                  "2026-10-10T00:18:41.000"
+                ],
+                "exposure_s": 300.0,
+                "data_flags": 0,
+                "saa_samples": 0,
+                "minimum_boresight_elevation_deg": 79.75769805908203,
+                "prior_map_enabled": 15883,
+                "enable_map_changes_during_row": false,
+                "exact_jwst_overlap_s": {},
+                "excludes_saa_and_low_boresight_elevation": true,
+                "meets_standard_enabled_detector_minimum": false
+              },
+              {
+                "index": 1,
+                "interval_utc": [
+                  "2026-10-10T00:18:41.000",
+                  "2026-10-10T00:23:41.000"
+                ],
+                "exposure_s": 300.0,
+                "data_flags": 0,
+                "saa_samples": 0,
+                "minimum_boresight_elevation_deg": 93.20568084716797,
+                "prior_map_enabled": 15883,
+                "enable_map_changes_during_row": false,
+                "exact_jwst_overlap_s": {},
+                "excludes_saa_and_low_boresight_elevation": true,
+                "meets_standard_enabled_detector_minimum": false
+              },
+              {
+                "index": 2,
+                "interval_utc": [
+                  "2026-10-10T00:23:41.000",
+                  "2026-10-10T00:24:58.000"
+                ],
+                "exposure_s": 77.0,
+                "data_flags": 0,
+                "saa_samples": 0,
+                "minimum_boresight_elevation_deg": 88.4187240600586,
+                "prior_map_enabled": 15883,
+                "enable_map_changes_during_row": false,
+                "exact_jwst_overlap_s": {},
+                "excludes_saa_and_low_boresight_elevation": true,
+                "meets_standard_enabled_detector_minimum": false
+              }
+            ]
           }
         },
         {
@@ -220,7 +270,63 @@
             "earth_clear_and_inside_5pct_all_samples": true,
             "exact_jwst_overlap_s": {
               "F150W": 893.0
-            }
+            },
+            "histogram_screen": [
+              {
+                "index": 0,
+                "interval_utc": [
+                  "2026-10-10T01:30:05.000",
+                  "2026-10-10T01:35:05.000"
+                ],
+                "exposure_s": 300.0,
+                "data_flags": 0,
+                "saa_samples": 268,
+                "minimum_boresight_elevation_deg": 42.95787811279297,
+                "prior_map_enabled": null,
+                "enable_map_changes_during_row": false,
+                "exact_jwst_overlap_s": {
+                  "F150W": 300.0
+                },
+                "excludes_saa_and_low_boresight_elevation": false,
+                "meets_standard_enabled_detector_minimum": null
+              },
+              {
+                "index": 1,
+                "interval_utc": [
+                  "2026-10-10T01:35:05.000",
+                  "2026-10-10T01:40:05.000"
+                ],
+                "exposure_s": 300.0,
+                "data_flags": 0,
+                "saa_samples": 300,
+                "minimum_boresight_elevation_deg": 43.11420440673828,
+                "prior_map_enabled": null,
+                "enable_map_changes_during_row": true,
+                "exact_jwst_overlap_s": {
+                  "F150W": 300.0
+                },
+                "excludes_saa_and_low_boresight_elevation": false,
+                "meets_standard_enabled_detector_minimum": null
+              },
+              {
+                "index": 2,
+                "interval_utc": [
+                  "2026-10-10T01:40:05.000",
+                  "2026-10-10T01:44:58.000"
+                ],
+                "exposure_s": 293.0,
+                "data_flags": 0,
+                "saa_samples": 129,
+                "minimum_boresight_elevation_deg": 38.35090637207031,
+                "prior_map_enabled": 15853,
+                "enable_map_changes_during_row": false,
+                "exact_jwst_overlap_s": {
+                  "F150W": 293.0
+                },
+                "excludes_saa_and_low_boresight_elevation": false,
+                "meets_standard_enabled_detector_minimum": false
+              }
+            ]
           }
         },
         {
@@ -282,7 +388,45 @@
             "earth_clear_and_inside_5pct_all_samples": true,
             "exact_jwst_overlap_s": {
               "F150W": 372.34499990940094
-            }
+            },
+            "histogram_screen": [
+              {
+                "index": 0,
+                "interval_utc": [
+                  "2026-10-10T01:48:35.000",
+                  "2026-10-10T01:53:35.000"
+                ],
+                "exposure_s": 300.0,
+                "data_flags": 0,
+                "saa_samples": 0,
+                "minimum_boresight_elevation_deg": 95.2166748046875,
+                "prior_map_enabled": 15852,
+                "enable_map_changes_during_row": false,
+                "exact_jwst_overlap_s": {
+                  "F150W": 229.34499990940094
+                },
+                "excludes_saa_and_low_boresight_elevation": true,
+                "meets_standard_enabled_detector_minimum": false
+              },
+              {
+                "index": 1,
+                "interval_utc": [
+                  "2026-10-10T01:53:35.000",
+                  "2026-10-10T01:55:58.000"
+                ],
+                "exposure_s": 143.0,
+                "data_flags": 0,
+                "saa_samples": 0,
+                "minimum_boresight_elevation_deg": 86.2873306274414,
+                "prior_map_enabled": 15852,
+                "enable_map_changes_during_row": false,
+                "exact_jwst_overlap_s": {
+                  "F150W": 143.0
+                },
+                "excludes_saa_and_low_boresight_elevation": true,
+                "meets_standard_enabled_detector_minimum": false
+              }
+            ]
           }
         }
       ]
@@ -414,6 +558,8 @@
     49
   ],
   "detector_figure": "figures/jwst_cross_detector/module_b_001_swift_bat_coverage.png",
+  "survey_min_enabled_detectors": 22000,
+  "survey_min_boresight_elevation_deg": 30.0,
   "source_count_rate": null,
   "source_flux_limit": null
 }

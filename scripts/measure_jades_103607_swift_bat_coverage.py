@@ -27,6 +27,8 @@ MAX_POINTING_DEG = 70
 TIME_MARGIN_H = .5
 EARTH_SCREEN_KM = 6378.1 + 5.0
 ENERGY_KEV = (16, 49)
+SURVEY_MIN_ENABLED = 22_000
+SURVEY_MIN_ELEVATION_DEG = 30.0
 FIELDS = (
     "obsid", "ra", "dec", "start_time", "stop_time", "exposure", "operation_mode",
     "pointing_mode", "filename", "roll_angle", "name",
@@ -108,11 +110,55 @@ def coding_contours(cache):
     return polygons, provenance
 
 
+def screen_histograms(histogram, orbit, enable, exposures, ref):
+    if abs((clock(enable.header) - ref).sec) > 1e-6:
+        raise ValueError("Swift DPH and detector-enable time references differ")
+    maps = enable.data
+    rows = []
+    for index, row in enumerate(histogram.data):
+        start = float(row["TIME"])
+        stop = start + float(row["EXPOSURE"])
+        samples = orbit[(orbit["TIME"] >= start) & (orbit["TIME"] < stop)]
+        if len(samples) != row["EXPOSURE"]:
+            raise ValueError("Expected one Swift orbit sample per histogram second")
+        active = (maps["TIME"] <= start) & (maps["DATA_FLAGS"] == 0)
+        candidates = maps[active]
+        enabled = None
+        changed_during = bool(np.any((maps["TIME"] > start) & (maps["TIME"] < stop)))
+        if len(candidates):
+            selected = candidates[np.argmax(candidates["TIME"])]
+            enabled = int(np.count_nonzero(selected["FLAG"] == enable.header["GOODVAL"]))
+        band_overlap = {}
+        for exposure in exposures:
+            a, b = (Time(exposure["interval_utc"], scale="utc") - ref).sec
+            overlap = min(stop, b) - max(start, a)
+            if overlap > 0:
+                band = exposure["band"]
+                band_overlap[band] = band_overlap.get(band, 0.) + float(overlap)
+        flags = int(row["DATA_FLAGS"])
+        saa = int(np.count_nonzero(samples["SAA"]))
+        elevation = float(np.min(samples["ELV"]))
+        rows.append(dict(
+            index=index, interval_utc=(ref + np.array([start, stop]) * u.s).utc.isot.tolist(),
+            exposure_s=stop-start, data_flags=flags, saa_samples=saa,
+            minimum_boresight_elevation_deg=elevation, prior_map_enabled=enabled,
+            enable_map_changes_during_row=changed_during, exact_jwst_overlap_s=band_overlap,
+            excludes_saa_and_low_boresight_elevation=(
+                not saa and elevation > SURVEY_MIN_ELEVATION_DEG
+            ),
+            meets_standard_enabled_detector_minimum=(
+                None if enabled is None or changed_during else enabled >= SURVEY_MIN_ENABLED
+            ),
+        ))
+    return rows
+
+
 def measure_snapshot(row, exposures, target, polygons):
     products = row["products"]
     with (
         fits.open(ROOT / products["dph"]["path"]) as dph,
         fits.open(ROOT / products["orbit"]["path"]) as orbit,
+        fits.open(ROOT / products["detector_enable"]["path"]) as detectors,
     ):
         histogram = dph["BAT_DPH"]
         gti = dph["GTI"].data
@@ -153,6 +199,7 @@ def measure_snapshot(row, exposures, target, polygons):
         if not np.isclose(live, np.sum(stops - starts), atol=.01, rtol=0):
             raise ValueError("BAT histogram exposure and GTIs differ")
         image = histogram.data["DPH_COUNTS"][..., mask].sum(axis=(0, 3)) / live
+        histogram_screen = screen_histograms(histogram, data, detectors["Det_Enable_Map"], exposures, ref)
         return dict(
             observed_product=products["dph"]["path"],
             gti_utc=(ref + np.column_stack((starts, stops)) * u.s).utc.isot.tolist(),
@@ -162,6 +209,7 @@ def measure_snapshot(row, exposures, target, polygons):
             minimum_planning_coding_pct=lowest_coding,
             earth_clear_and_inside_5pct_all_samples=bool(useful.all()),
             exact_jwst_overlap_s=bands,
+            histogram_screen=histogram_screen,
         ), image
 
 
@@ -173,7 +221,9 @@ def plot_detector_rates(snapshots):
         rate = ax.imshow(image, origin="lower", cmap="magma", vmin=0, vmax=vmax)
         start = record["gti_utc"][0][0][11:19]
         overlap = sum(record["exact_jwst_overlap_s"].values())
-        ax.set_title(f"{start} UTC · {record['exposure_s']:.0f} s BAT\n{overlap:.1f} s overlap with JWST")
+        affected = any(row["saa_samples"] for row in record["histogram_screen"])
+        qualifier = " · SAA" if affected else ""
+        ax.set_title(f"{start} UTC · {record['exposure_s']:.0f} s BAT{qualifier}\n{overlap:.1f} s overlap with JWST")
         ax.set(xlabel="Detector column", ylabel="Detector row")
     fig.colorbar(rate, ax=axes, fraction=.02, label="Counts s⁻¹ per detector bin")
     lo, hi = ENERGY_KEV
@@ -222,6 +272,8 @@ def main():
         time_margin_hours=TIME_MARGIN_H, geometrical_prescreen_deg=MAX_POINTING_DEG,
         planning_contours=calibration, earth_screen_radius_km=EARTH_SCREEN_KM,
         detector_rate_energy_kev=ENERGY_KEV, detector_figure=plot_detector_rates(snapshots),
+        survey_min_enabled_detectors=SURVEY_MIN_ENABLED,
+        survey_min_boresight_elevation_deg=SURVEY_MIN_ELEVATION_DEG,
         source_count_rate=None, source_flux_limit=None,
     ))
 
