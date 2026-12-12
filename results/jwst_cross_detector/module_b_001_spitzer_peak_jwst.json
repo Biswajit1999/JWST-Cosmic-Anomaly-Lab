@@ -1,0 +1,1816 @@
+{
+  "executed_utc": "2026-12-12T13:31:25.385545+00:00",
+  "script_sha256": "6e4f471bbeb0d1d29472a0f5991148488ba1720da9977325e8bc53f9a44f3efd",
+  "inputs": {
+    "module_b_001_spitzer_two_positions.json": "c2511e8fd7dcfb95a78d2f586c6173eed7a1f09b361e2acce9ff673b30be6d25",
+    "module_b_001_hst_optical_scene.json": "28efd3781d4897e0e3cf0b5479d56d8a9f3a28dc384d98e7e76ea9de149dda9e",
+    "module_b_001_november_photometry.json": "3338976405a65fe67423663302ac4958c542528856e85840c026c87394a72660"
+  },
+  "spitzer_peak_icrs_deg": [
+    53.1873383910574,
+    -27.812212703332925
+  ],
+  "hlf_catalogue_counterpart": {
+    "hlf_id": 90135,
+    "original_fk5_deg": [
+      53.18740845,
+      -27.81224632
+    ],
+    "original_separation_arcsec": 4.166269247191092,
+    "gaia_corrected_icrs_deg": [
+      53.18743896,
+      -27.8123188
+    ],
+    "gaia_corrected_separation_arcsec": 3.998909212074117,
+    "sextractor_flag": 2,
+    "flux_njy": {
+      "F606W": 1033.67308,
+      "F775W": 1275.82447,
+      "F814W": 1333.41213
+    },
+    "flux_error_njy": {
+      "F606W": 5.19233,
+      "F775W": 13.94304,
+      "F814W": 8.678090000000001
+    },
+    "separation_from_f200w_excess_arcsec": 3.9720819068580804
+  },
+  "angular_separation_arcsec": 0.49842571270502456,
+  "jwst_results": {
+    "F200W": {
+      "filenames": [
+        "jw08060-o001_t001_nircam_clear-f200w_i2d.fits",
+        "jw12577-o001_t001_nircam_clear-f200w_i2d.fits",
+        "jw12577-o004_t004_nircam_clear-f200w_i2d.fits"
+      ],
+      "measurements": [
+        {
+          "label": "Oct 2026 minus Oct 2025",
+          "alignment": {
+            "reference_count": 20,
+            "reference_sources": [
+              {
+                "offset_arcsec": [
+                  -5.583287986668689,
+                  -9.263331253945246
+                ],
+                "old_njy": 77.07412719726562,
+                "new_njy": 86.31820678710938,
+                "new_to_old": 1.1199375189314074,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.004795332674942823,
+                  -0.006743160810910816
+                ],
+                "new_minus_old_variance_arcsec2": -0.0001974576518980302
+              },
+              {
+                "offset_arcsec": [
+                  -4.927473496345198,
+                  -8.295224149181998
+                ],
+                "old_njy": 84.700927734375,
+                "new_njy": 89.5412368774414,
+                "new_to_old": 1.0571458810728234,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.009765247648980728,
+                  -0.016878478279829523
+                ],
+                "new_minus_old_variance_arcsec2": -0.0036558651565544043
+              },
+              {
+                "offset_arcsec": [
+                  1.8180469755535662,
+                  -7.795555966078386
+                ],
+                "old_njy": 80.81015014648438,
+                "new_njy": 80.15938568115234,
+                "new_to_old": 0.9919469959633488,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0003055424608273821,
+                  -0.010527087354289838
+                ],
+                "new_minus_old_variance_arcsec2": -0.0001835108900727243
+              },
+              {
+                "offset_arcsec": [
+                  3.0047589104246453,
+                  -6.952365907091041
+                ],
+                "old_njy": 119.58213806152344,
+                "new_njy": 105.2904281616211,
+                "new_to_old": 0.8804862487694488,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0028548223067706158,
+                  -0.010509870336964391
+                ],
+                "new_minus_old_variance_arcsec2": -0.0007565633708408485
+              },
+              {
+                "offset_arcsec": [
+                  -7.1447510588674765,
+                  -6.858678122759113
+                ],
+                "old_njy": 123.63548278808594,
+                "new_njy": 130.23658752441406,
+                "new_to_old": 1.053391668697914,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.002591887002272684,
+                  -0.007649812896051268
+                ],
+                "new_minus_old_variance_arcsec2": 6.531429226408047e-05
+              },
+              {
+                "offset_arcsec": [
+                  1.224691008118027,
+                  -6.234092893879598
+                ],
+                "old_njy": 102.05858612060547,
+                "new_njy": 104.15750122070312,
+                "new_to_old": 1.0205657865729916,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0033304191230187764,
+                  -0.00951029037134931
+                ],
+                "new_minus_old_variance_arcsec2": -3.56409162045445e-06
+              },
+              {
+                "offset_arcsec": [
+                  -6.9573754902036224,
+                  -3.86066902413744
+                ],
+                "old_njy": 293.68353271484375,
+                "new_njy": 293.1927490234375,
+                "new_to_old": 0.998328868878451,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.002554378299899362,
+                  -0.00801375157238969
+                ],
+                "new_minus_old_variance_arcsec2": -0.0005110370813645182
+              },
+              {
+                "offset_arcsec": [
+                  1.849276236997542,
+                  -3.236083795257925
+                ],
+                "old_njy": 139.67523193359375,
+                "new_njy": 139.11732482910156,
+                "new_to_old": 0.9960056833500914,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.000763860633402353,
+                  -0.011436359294933609
+                ],
+                "new_minus_old_variance_arcsec2": -0.0011803621929404725
+              },
+              {
+                "offset_arcsec": [
+                  6.158914316266197,
+                  -1.6121622001711855
+                ],
+                "old_njy": 800.0703125,
+                "new_njy": 816.800537109375,
+                "new_to_old": 1.0209109428858791,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0012588644788821557,
+                  -0.010909523032226335
+                ],
+                "new_minus_old_variance_arcsec2": -9.972291286937471e-05
+              },
+              {
+                "offset_arcsec": [
+                  -10.173989418933125,
+                  -1.424786631507331
+                ],
+                "old_njy": 147.03903198242188,
+                "new_njy": 137.65911865234375,
+                "new_to_old": 0.9362080040679303,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.00016333815100907922,
+                  -0.002421123454857976
+                ],
+                "new_minus_old_variance_arcsec2": -0.00047183517410183395
+              },
+              {
+                "offset_arcsec": [
+                  12.62337143516918,
+                  -0.6752843568519127
+                ],
+                "old_njy": 109.35832214355469,
+                "new_njy": 103.68081665039062,
+                "new_to_old": 0.9480834619452995,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0028531405796725752,
+                  -0.009225953190763657
+                ],
+                "new_minus_old_variance_arcsec2": -3.7188092277619204e-05
+              },
+              {
+                "offset_arcsec": [
+                  1.9741932827734452,
+                  0.5426568394631419
+                ],
+                "old_njy": 321.664794921875,
+                "new_njy": 317.74591064453125,
+                "new_to_old": 0.9878168691780661,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0001855997606734043,
+                  -0.00919945598200905
+                ],
+                "new_minus_old_variance_arcsec2": -0.00027642287686751275
+              },
+              {
+                "offset_arcsec": [
+                  12.62337143516918,
+                  0.7300324081269965
+                ],
+                "old_njy": 92.9404525756836,
+                "new_njy": 89.68728637695312,
+                "new_to_old": 0.9649973062474455,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0004938175965519993,
+                  -0.0041435098500287
+                ],
+                "new_minus_old_variance_arcsec2": -0.0005003269670837375
+              },
+              {
+                "offset_arcsec": [
+                  -6.207873215548204,
+                  1.9167443429980755
+                ],
+                "old_njy": 124.13473510742188,
+                "new_njy": 117.90616607666016,
+                "new_to_old": 0.949824124364774,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.007073018567837921,
+                  -0.012774664733477138
+                ],
+                "new_minus_old_variance_arcsec2": -0.001243437064252468
+              },
+              {
+                "offset_arcsec": [
+                  0.5064179949065843,
+                  2.5725588333215663
+                ],
+                "old_njy": 133.88629150390625,
+                "new_njy": 135.84158325195312,
+                "new_to_old": 1.0146041220955757,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.003025334677931705,
+                  -0.014616173526474069
+                ],
+                "new_minus_old_variance_arcsec2": -0.001897952529798159
+              },
+              {
+                "offset_arcsec": [
+                  -1.898235136279549,
+                  4.16525116696433
+                ],
+                "old_njy": 176.93292236328125,
+                "new_njy": 174.82925415039062,
+                "new_to_old": 0.9881103630415862,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.002178684514631197,
+                  -0.010500057421348349
+                ],
+                "new_minus_old_variance_arcsec2": 0.00028355759373789504
+              },
+              {
+                "offset_arcsec": [
+                  -8.487609300958434,
+                  5.3207338403914335
+                ],
+                "old_njy": 97.8025894165039,
+                "new_njy": 93.50332641601562,
+                "new_to_old": 0.95604141949474,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0016945762582124407,
+                  -0.01216545599626835
+                ],
+                "new_minus_old_variance_arcsec2": -0.001047455161784866
+              },
+              {
+                "offset_arcsec": [
+                  -0.49291837130064,
+                  7.225718788473954
+                ],
+                "old_njy": 553.4834594726562,
+                "new_njy": 558.912841796875,
+                "new_to_old": 1.0098094752992108,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0013565676054826184,
+                  -0.011153683249768537
+                ],
+                "new_minus_old_variance_arcsec2": 0.000630452712614504
+              },
+              {
+                "offset_arcsec": [
+                  -4.521493097573513,
+                  8.568577030564912
+                ],
+                "old_njy": 1743.269287109375,
+                "new_njy": 1771.8294677734375,
+                "new_to_old": 1.0163831146887352,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0012707535759442304,
+                  -0.009815462951968022
+                ],
+                "new_minus_old_variance_arcsec2": -4.880132371343302e-05
+              },
+              {
+                "offset_arcsec": [
+                  4.503763459735482,
+                  8.724723337784791
+                ],
+                "old_njy": 93.46781158447266,
+                "new_njy": 100.66788482666016,
+                "new_to_old": 1.0770326502796137,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.005842815496277291,
+                  -0.006158192264270782
+                ],
+                "new_minus_old_variance_arcsec2": -0.002096915959028718
+              }
+            ],
+            "old_to_new_xy_arcsec": [
+              -0.0013136605907134243,
+              -0.010157760186658185
+            ],
+            "held_out_reference_radius68_arcsec": 0.00501049315221517,
+            "matched_variance_arcsec2": -0.00037412902548467335,
+            "new_to_old_scale": 0.9971672761142711
+          },
+          "positions": [
+            {
+              "location": "hlf_90135",
+              "apertures": [
+                {
+                  "radius_arcsec": 0.24,
+                  "flux_njy": -6.983517169952393,
+                  "local_mad_sigma_njy": 4.366977822232246,
+                  "control_median_njy": -0.18043887615203857,
+                  "control_count": 334,
+                  "old_njy": 1771.12548828125,
+                  "nearby_galaxy_control": {
+                    "control_count": 4,
+                    "controls_above_quarter_target": 2,
+                    "fractional_scatter": null,
+                    "estimated_flux_scatter_njy": null
+                  }
+                },
+                {
+                  "radius_arcsec": 0.44,
+                  "flux_njy": 20.368654251098633,
+                  "local_mad_sigma_njy": 10.421618933343886,
+                  "control_median_njy": 0.3528749942779541,
+                  "control_count": 330,
+                  "old_njy": 2804.7607421875,
+                  "nearby_galaxy_control": {
+                    "control_count": 6,
+                    "controls_above_quarter_target": 3,
+                    "fractional_scatter": 0.019352094887441166,
+                    "estimated_flux_scatter_njy": 54.27799601938241
+                  }
+                }
+              ]
+            },
+            {
+              "location": "spitzer_peak",
+              "apertures": [
+                {
+                  "radius_arcsec": 0.24,
+                  "flux_njy": 1.3244657516479492,
+                  "local_mad_sigma_njy": 4.370091091918945,
+                  "control_median_njy": 0.23782730102539062,
+                  "control_count": 335,
+                  "old_njy": 603.268798828125,
+                  "nearby_galaxy_control": {
+                    "control_count": 4,
+                    "controls_above_quarter_target": 4,
+                    "fractional_scatter": null,
+                    "estimated_flux_scatter_njy": null
+                  }
+                },
+                {
+                  "radius_arcsec": 0.44,
+                  "flux_njy": -1.9500315189361572,
+                  "local_mad_sigma_njy": 11.142869229125976,
+                  "control_median_njy": 1.4895985126495361,
+                  "control_count": 328,
+                  "old_njy": 1925.8642578125,
+                  "nearby_galaxy_control": {
+                    "control_count": 9,
+                    "controls_above_quarter_target": 3,
+                    "fractional_scatter": 0.025419784902267543,
+                    "estimated_flux_scatter_njy": 48.95505518455887
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Nov 2026 minus Oct 2025",
+          "alignment": {
+            "reference_count": 20,
+            "reference_sources": [
+              {
+                "offset_arcsec": [
+                  -5.583287986668689,
+                  -9.263331253945246
+                ],
+                "old_njy": 77.07412719726562,
+                "new_njy": 83.69302368164062,
+                "new_to_old": 1.08587702157735,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0021582596324221867,
+                  0.02278831069425345
+                ],
+                "new_minus_old_variance_arcsec2": -0.00042960262726010915
+              },
+              {
+                "offset_arcsec": [
+                  -4.927473496345198,
+                  -8.295224149181998
+                ],
+                "old_njy": 84.700927734375,
+                "new_njy": 86.9243392944336,
+                "new_to_old": 1.0262501441192153,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.014912042103332628,
+                  0.025028673614253823
+                ],
+                "new_minus_old_variance_arcsec2": 4.327479196099271e-05
+              },
+              {
+                "offset_arcsec": [
+                  1.8180469755535662,
+                  -7.795555966078386
+                ],
+                "old_njy": 80.81015014648438,
+                "new_njy": 83.17503356933594,
+                "new_to_old": 1.029264682945951,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.00018688065785310223,
+                  0.0204089146786277
+                ],
+                "new_minus_old_variance_arcsec2": -0.00010069220681475184
+              },
+              {
+                "offset_arcsec": [
+                  3.0047589104246453,
+                  -6.952365907091041
+                ],
+                "old_njy": 119.58213806152344,
+                "new_njy": 104.85678100585938,
+                "new_to_old": 0.876859894844094,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0010775855067201405,
+                  0.01566441349297366
+                ],
+                "new_minus_old_variance_arcsec2": 0.0001839379412787766
+              },
+              {
+                "offset_arcsec": [
+                  -7.1447510588674765,
+                  -6.858678122759113
+                ],
+                "old_njy": 123.63548278808594,
+                "new_njy": 127.3581771850586,
+                "new_to_old": 1.0301102427314774,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0016797800928930334,
+                  0.02222331329195661
+                ],
+                "new_minus_old_variance_arcsec2": 0.00019657003205520059
+              },
+              {
+                "offset_arcsec": [
+                  1.224691008118027,
+                  -6.234092893879598
+                ],
+                "old_njy": 102.05858612060547,
+                "new_njy": 98.3392333984375,
+                "new_to_old": 0.9635566897059233,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0051753165376370435,
+                  0.020792614841865998
+                ],
+                "new_minus_old_variance_arcsec2": 6.715031836538893e-05
+              },
+              {
+                "offset_arcsec": [
+                  -6.9573754902036224,
+                  -3.86066902413744
+                ],
+                "old_njy": 293.68353271484375,
+                "new_njy": 294.03680419921875,
+                "new_to_old": 1.0012028985115689,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0031960021933854707,
+                  0.02118408885472129
+                ],
+                "new_minus_old_variance_arcsec2": -0.000706717398969282
+              },
+              {
+                "offset_arcsec": [
+                  1.849276236997542,
+                  -3.236083795257925
+                ],
+                "old_njy": 139.67523193359375,
+                "new_njy": 137.4595184326172,
+                "new_to_old": 0.9841366756990245,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0019469833643293646,
+                  0.021326165042826584
+                ],
+                "new_minus_old_variance_arcsec2": -0.00023342252020412593
+              },
+              {
+                "offset_arcsec": [
+                  6.158914316266197,
+                  -1.6121622001711855
+                ],
+                "old_njy": 800.0703125,
+                "new_njy": 807.5458374023438,
+                "new_to_old": 1.009343584914412,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0001827186630902122,
+                  0.021588153978593122
+                ],
+                "new_minus_old_variance_arcsec2": -6.321741925634141e-05
+              },
+              {
+                "offset_arcsec": [
+                  -10.173989418933125,
+                  -1.424786631507331
+                ],
+                "old_njy": 147.03903198242188,
+                "new_njy": 138.5972900390625,
+                "new_to_old": 0.942588428191172,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0032651053865198833,
+                  0.030481174671652213
+                ],
+                "new_minus_old_variance_arcsec2": -0.0033207373201838784
+              },
+              {
+                "offset_arcsec": [
+                  12.62337143516918,
+                  -0.6752843568519127
+                ],
+                "old_njy": 109.35832214355469,
+                "new_njy": 107.4759750366211,
+                "new_to_old": 0.9827873446662556,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.003598581320717497,
+                  0.018904759102272635
+                ],
+                "new_minus_old_variance_arcsec2": -0.00020696613964370962
+              },
+              {
+                "offset_arcsec": [
+                  1.9741932827734452,
+                  0.5426568394631419
+                ],
+                "old_njy": 321.664794921875,
+                "new_njy": 317.32177734375,
+                "new_to_old": 0.9864983123839218,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0016211720619161013,
+                  0.023290117561382655
+                ],
+                "new_minus_old_variance_arcsec2": -0.0006506173206271473
+              },
+              {
+                "offset_arcsec": [
+                  12.62337143516918,
+                  0.7300324081269965
+                ],
+                "old_njy": 92.9404525756836,
+                "new_njy": 92.24826049804688,
+                "new_to_old": 0.9925523057134561,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0004353926843099522,
+                  0.022886599379189253
+                ],
+                "new_minus_old_variance_arcsec2": -0.00035820870433936596
+              },
+              {
+                "offset_arcsec": [
+                  -6.207873215548204,
+                  1.9167443429980755
+                ],
+                "old_njy": 124.13473510742188,
+                "new_njy": 120.20606231689453,
+                "new_to_old": 0.9683515432878025,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0040193833382728555,
+                  0.02254528492277847
+                ],
+                "new_minus_old_variance_arcsec2": 0.0007502314734620669
+              },
+              {
+                "offset_arcsec": [
+                  0.5064179949065843,
+                  2.5725588333215663
+                ],
+                "old_njy": 133.88629150390625,
+                "new_njy": 127.1292724609375,
+                "new_to_old": 0.9495316587899396,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0030881043096822602,
+                  0.02590836632467102
+                ],
+                "new_minus_old_variance_arcsec2": 0.0006831958309956232
+              },
+              {
+                "offset_arcsec": [
+                  -1.898235136279549,
+                  4.16525116696433
+                ],
+                "old_njy": 176.93292236328125,
+                "new_njy": 172.7696990966797,
+                "new_to_old": 0.9764700474564391,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0020346661369670463,
+                  0.02745016537054007
+                ],
+                "new_minus_old_variance_arcsec2": 0.00042979217462887995
+              },
+              {
+                "offset_arcsec": [
+                  -8.487609300958434,
+                  5.3207338403914335
+                ],
+                "old_njy": 97.8025894165039,
+                "new_njy": 103.88468933105469,
+                "new_to_old": 1.0621875141633463,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.007286977857177301,
+                  0.027966915867548316
+                ],
+                "new_minus_old_variance_arcsec2": -0.0024769926058326643
+              },
+              {
+                "offset_arcsec": [
+                  -0.49291837130064,
+                  7.225718788473954
+                ],
+                "old_njy": 553.4834594726562,
+                "new_njy": 540.54296875,
+                "new_to_old": 0.9766199142879797,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.004719341976378272,
+                  0.02065484789105742
+                ],
+                "new_minus_old_variance_arcsec2": -0.00029165151899412413
+              },
+              {
+                "offset_arcsec": [
+                  -4.521493097573513,
+                  8.568577030564912
+                ],
+                "old_njy": 1743.269287109375,
+                "new_njy": 1734.567138671875,
+                "new_to_old": 0.9950081444663494,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0025053390293745606,
+                  0.02323277045550041
+                ],
+                "new_minus_old_variance_arcsec2": -9.39485649584064e-05
+              },
+              {
+                "offset_arcsec": [
+                  4.503763459735482,
+                  8.724723337784791
+                ],
+                "old_njy": 93.46781158447266,
+                "new_njy": 103.25537109375,
+                "new_to_old": 1.1047158304378586,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.005940392936704689,
+                  0.023015663440881327
+                ],
+                "new_minus_old_variance_arcsec2": -0.0009185871694169911
+              }
+            ],
+            "old_to_new_xy_arcsec": [
+              -0.00018479966047165721,
+              0.022666797808515958
+            ],
+            "held_out_reference_radius68_arcsec": 0.005341444479038704,
+            "matched_variance_arcsec2": -0.00015382917322923073,
+            "new_to_old_scale": 0.989525309048689
+          },
+          "positions": [
+            {
+              "location": "hlf_90135",
+              "apertures": [
+                {
+                  "radius_arcsec": 0.24,
+                  "flux_njy": -22.708189010620117,
+                  "local_mad_sigma_njy": 4.722925023937225,
+                  "control_median_njy": -0.17876219749450684,
+                  "control_count": 336,
+                  "old_njy": 1771.12548828125,
+                  "nearby_galaxy_control": {
+                    "control_count": 4,
+                    "controls_above_quarter_target": 2,
+                    "fractional_scatter": null,
+                    "estimated_flux_scatter_njy": null
+                  }
+                },
+                {
+                  "radius_arcsec": 0.44,
+                  "flux_njy": -21.3902587890625,
+                  "local_mad_sigma_njy": 10.233333543491362,
+                  "control_median_njy": 0.6927776336669922,
+                  "control_count": 335,
+                  "old_njy": 2804.7607421875,
+                  "nearby_galaxy_control": {
+                    "control_count": 6,
+                    "controls_above_quarter_target": 3,
+                    "fractional_scatter": 0.01885178956318561,
+                    "estimated_flux_scatter_njy": 52.87475928680304
+                  }
+                }
+              ]
+            },
+            {
+              "location": "spitzer_peak",
+              "apertures": [
+                {
+                  "radius_arcsec": 0.24,
+                  "flux_njy": -3.308018922805786,
+                  "local_mad_sigma_njy": 4.106589177131653,
+                  "control_median_njy": -0.008101224899291992,
+                  "control_count": 338,
+                  "old_njy": 603.268798828125,
+                  "nearby_galaxy_control": {
+                    "control_count": 4,
+                    "controls_above_quarter_target": 4,
+                    "fractional_scatter": null,
+                    "estimated_flux_scatter_njy": null
+                  }
+                },
+                {
+                  "radius_arcsec": 0.44,
+                  "flux_njy": -16.869569778442383,
+                  "local_mad_sigma_njy": 9.945643387842178,
+                  "control_median_njy": 0.6163513660430908,
+                  "control_count": 335,
+                  "old_njy": 1925.8642578125,
+                  "nearby_galaxy_control": {
+                    "control_count": 9,
+                    "controls_above_quarter_target": 3,
+                    "fractional_scatter": 0.022250368004962714,
+                    "estimated_flux_scatter_njy": 42.851188463932516
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Nov 2026 minus Oct 2026",
+          "alignment": {
+            "reference_count": 20,
+            "reference_sources": [
+              {
+                "offset_arcsec": [
+                  -5.614517248112665,
+                  -9.263331253945246
+                ],
+                "old_njy": 86.73577880859375,
+                "new_njy": 82.77214050292969,
+                "new_to_old": 0.954302153504485,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.002658220243352774,
+                  0.029463938767986676
+                ],
+                "new_minus_old_variance_arcsec2": -0.00010912073060964688
+              },
+              {
+                "offset_arcsec": [
+                  -4.927473496345198,
+                  -8.263994887738022
+                ],
+                "old_njy": 87.99365234375,
+                "new_njy": 88.41627502441406,
+                "new_to_old": 1.0048028769054054,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.006379074969442712,
+                  0.04264823157790898
+                ],
+                "new_minus_old_variance_arcsec2": 0.0022482875848929516
+              },
+              {
+                "offset_arcsec": [
+                  1.8180469755535662,
+                  -7.795555966078386
+                ],
+                "old_njy": 80.15938568115234,
+                "new_njy": 83.17503356933594,
+                "new_to_old": 1.0376206461982986,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.00011866180297427989,
+                  0.030936002032917537
+                ],
+                "new_minus_old_variance_arcsec2": 8.281868325797246e-05
+              },
+              {
+                "offset_arcsec": [
+                  3.0047589104246453,
+                  -6.983595168535016
+                ],
+                "old_njy": 105.04621887207031,
+                "new_njy": 105.78706359863281,
+                "new_to_old": 1.007052559668661,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0024373022103149344,
+                  0.026134604498766808
+                ],
+                "new_minus_old_variance_arcsec2": 0.0003911053892078284
+              },
+              {
+                "offset_arcsec": [
+                  -7.1447510588674765,
+                  -6.858678122759113
+                ],
+                "old_njy": 130.23658752441406,
+                "new_njy": 127.3581771850586,
+                "new_to_old": 0.9778986044239228,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0009121069093796508,
+                  0.029873126188007876
+                ],
+                "new_minus_old_variance_arcsec2": 0.00013125573979112012
+              },
+              {
+                "offset_arcsec": [
+                  1.224691008118027,
+                  -6.265322155323574
+                ],
+                "old_njy": 100.67466735839844,
+                "new_njy": 95.17083740234375,
+                "new_to_old": 0.9453305374582343,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0018537162005591136,
+                  0.030470257597282793
+                ],
+                "new_minus_old_variance_arcsec2": 0.00013062623330887266
+              },
+              {
+                "offset_arcsec": [
+                  -6.988604751647598,
+                  -3.891898285581416
+                ],
+                "old_njy": 302.6484375,
+                "new_njy": 300.59332275390625,
+                "new_to_old": 0.9932095643279383,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0004922915218883318,
+                  0.029402575022990575
+                ],
+                "new_minus_old_variance_arcsec2": -3.12425905795383e-05
+              },
+              {
+                "offset_arcsec": [
+                  1.849276236997542,
+                  -3.236083795257925
+                ],
+                "old_njy": 139.11732482910156,
+                "new_njy": 137.4595184326172,
+                "new_to_old": 0.9880833936497779,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0027108439977317177,
+                  0.032762524337760196
+                ],
+                "new_minus_old_variance_arcsec2": 0.0009469396727363466
+              },
+              {
+                "offset_arcsec": [
+                  6.158914316266197,
+                  -1.6121622001711855
+                ],
+                "old_njy": 816.800537109375,
+                "new_njy": 807.5458374023438,
+                "new_to_old": 0.9886695719621056,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0010761458157919435,
+                  0.03249767701081946
+                ],
+                "new_minus_old_variance_arcsec2": 3.6505493613033305e-05
+              },
+              {
+                "offset_arcsec": [
+                  -10.14276015748915,
+                  -1.3935573700633552
+                ],
+                "old_njy": 132.2627410888672,
+                "new_njy": 137.02455139160156,
+                "new_to_old": 1.0360026585229691,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0021739563212420966,
+                  0.028807750452641886
+                ],
+                "new_minus_old_variance_arcsec2": -0.0008269001441316044
+              },
+              {
+                "offset_arcsec": [
+                  12.62337143516918,
+                  -0.6752843568519127
+                ],
+                "old_njy": 103.68081665039062,
+                "new_njy": 107.4759750366211,
+                "new_to_old": 1.036604248585615,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0007454407410449216,
+                  0.028130712293036295
+                ],
+                "new_minus_old_variance_arcsec2": -0.00016977804736609042
+              },
+              {
+                "offset_arcsec": [
+                  1.9741932827734452,
+                  0.5426568394631419
+                ],
+                "old_njy": 317.74591064453125,
+                "new_njy": 317.32177734375,
+                "new_to_old": 0.9986651809305085,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0018067718225895056,
+                  0.0324895735433917
+                ],
+                "new_minus_old_variance_arcsec2": -0.0003741944437596345
+              },
+              {
+                "offset_arcsec": [
+                  12.592142173725204,
+                  0.6988031466830208
+                ],
+                "old_njy": 90.96115112304688,
+                "new_njy": 90.5038070678711,
+                "new_to_old": 0.9949720946851572,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.00019433316731284206,
+                  0.02698817372416968
+                ],
+                "new_minus_old_variance_arcsec2": 0.0004846706039512037
+              },
+              {
+                "offset_arcsec": [
+                  -6.23910247699218,
+                  1.8855150815540997
+                ],
+                "old_njy": 117.89019775390625,
+                "new_njy": 116.04273986816406,
+                "new_to_old": 0.9843289949381651,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.009037525915500945,
+                  0.03607290199053026
+                ],
+                "new_minus_old_variance_arcsec2": 0.0019447640637788397
+              },
+              {
+                "offset_arcsec": [
+                  0.5376472563505601,
+                  2.6037880947655423
+                ],
+                "old_njy": 136.49765014648438,
+                "new_njy": 129.23489379882812,
+                "new_to_old": 0.9467920778133387,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0028044278087751007,
+                  0.0415892791492708
+                ],
+                "new_minus_old_variance_arcsec2": 0.003078343304936299
+              },
+              {
+                "offset_arcsec": [
+                  -1.898235136279549,
+                  4.134021905520354
+                ],
+                "old_njy": 175.57772827148438,
+                "new_njy": 169.0246124267578,
+                "new_to_old": 0.9626768388608269,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.00014243870109772148,
+                  0.03757423681725969
+                ],
+                "new_minus_old_variance_arcsec2": 0.0003342857109688135
+              },
+              {
+                "offset_arcsec": [
+                  -8.487609300958434,
+                  5.289504578947457
+                ],
+                "old_njy": 95.48545837402344,
+                "new_njy": 103.47774505615234,
+                "new_to_old": 1.083701610886367,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.005429389167437418,
+                  0.04113445890158966
+                ],
+                "new_minus_old_variance_arcsec2": -0.001658143368062132
+              },
+              {
+                "offset_arcsec": [
+                  -0.49291837130064,
+                  7.225718788473954
+                ],
+                "old_njy": 558.912841796875,
+                "new_njy": 540.54296875,
+                "new_to_old": 0.9671328484995678,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.00607590958186089,
+                  0.031808531140825956
+                ],
+                "new_minus_old_variance_arcsec2": -0.0009221042316086281
+              },
+              {
+                "offset_arcsec": [
+                  -4.521493097573513,
+                  8.537347769120936
+                ],
+                "old_njy": 1784.764404296875,
+                "new_njy": 1733.403076171875,
+                "new_to_old": 0.9712223484503916,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0012189113541327934,
+                  0.03299800515086625
+                ],
+                "new_minus_old_variance_arcsec2": -2.7054660161696456e-07
+              },
+              {
+                "offset_arcsec": [
+                  4.472534198291506,
+                  8.693494076340816
+                ],
+                "old_njy": 102.64503479003906,
+                "new_njy": 105.48524475097656,
+                "new_to_old": 1.027670212852937,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0003228952742011081,
+                  0.029160287033770684
+                ],
+                "new_minus_old_variance_arcsec2": 0.0010881864502262951
+              }
+            ],
+            "old_to_new_xy_arcsec": [
+              0.0014414588191907244,
+              0.03137226658687175
+            ],
+            "held_out_reference_radius68_arcsec": 0.005207709392927998,
+            "matched_variance_arcsec2": 0.00010672245828342256,
+            "new_to_old_scale": 0.9883764828059418
+          },
+          "positions": [
+            {
+              "location": "hlf_90135",
+              "apertures": [
+                {
+                  "radius_arcsec": 0.24,
+                  "flux_njy": -26.17937469482422,
+                  "local_mad_sigma_njy": 4.149085175800323,
+                  "control_median_njy": 0.20063376426696777,
+                  "control_count": 337,
+                  "old_njy": 1812.7822265625,
+                  "nearby_galaxy_control": {
+                    "control_count": 4,
+                    "controls_above_quarter_target": 2,
+                    "fractional_scatter": null,
+                    "estimated_flux_scatter_njy": null
+                  }
+                },
+                {
+                  "radius_arcsec": 0.44,
+                  "flux_njy": -40.8350715637207,
+                  "local_mad_sigma_njy": 10.494467323136329,
+                  "control_median_njy": 1.1663469076156616,
+                  "control_count": 334,
+                  "old_njy": 2832.8916015625,
+                  "nearby_galaxy_control": {
+                    "control_count": 6,
+                    "controls_above_quarter_target": 3,
+                    "fractional_scatter": 0.009831913285233224,
+                    "estimated_flux_scatter_njy": 27.85274457302797
+                  }
+                }
+              ]
+            },
+            {
+              "location": "spitzer_peak",
+              "apertures": [
+                {
+                  "radius_arcsec": 0.24,
+                  "flux_njy": 5.133655071258545,
+                  "local_mad_sigma_njy": 4.457214216470718,
+                  "control_median_njy": 0.3141489028930664,
+                  "control_count": 337,
+                  "old_njy": 563.3050537109375,
+                  "nearby_galaxy_control": {
+                    "control_count": 4,
+                    "controls_above_quarter_target": 4,
+                    "fractional_scatter": null,
+                    "estimated_flux_scatter_njy": null
+                  }
+                },
+                {
+                  "radius_arcsec": 0.44,
+                  "flux_njy": -10.98522663116455,
+                  "local_mad_sigma_njy": 10.779583618640899,
+                  "control_median_njy": 1.0085699558258057,
+                  "control_count": 334,
+                  "old_njy": 1895.8135986328125,
+                  "nearby_galaxy_control": {
+                    "control_count": 9,
+                    "controls_above_quarter_target": 3,
+                    "fractional_scatter": 0.024111215536044762,
+                    "estimated_flux_scatter_njy": 45.7103702928004
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "aperture_0p44_epoch_closure_njy": {
+        "hlf_90135": 0.9238414764404297,
+        "spitzer_peak": 3.934311628341675
+      }
+    },
+    "F356W": {
+      "filenames": [
+        "jw08060-o001_t001_nircam_clear-f356w_i2d.fits",
+        "jw12577-o001_t001_nircam_clear-f356w_i2d.fits",
+        "jw12577-o004_t004_nircam_clear-f356w_i2d.fits"
+      ],
+      "measurements": [
+        {
+          "label": "Oct 2026 minus Oct 2025",
+          "alignment": {
+            "reference_count": 9,
+            "reference_sources": [
+              {
+                "offset_arcsec": [
+                  1.732909008498429,
+                  -7.8001806134524365
+                ],
+                "old_njy": 82.86880493164062,
+                "new_njy": 82.72065734863281,
+                "new_to_old": 0.9982122635516463,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.015956238098084552,
+                  0.0015523354104585198
+                ],
+                "new_minus_old_variance_arcsec2": -0.0006033168986918436
+              },
+              {
+                "offset_arcsec": [
+                  2.9281616618572026,
+                  -6.9823761664174855
+                ],
+                "old_njy": 117.45679473876953,
+                "new_njy": 117.80084228515625,
+                "new_to_old": 1.0029291412825618,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.01730189374438661,
+                  0.0024225662677392758
+                ],
+                "new_minus_old_variance_arcsec2": -0.0012819038517112337
+              },
+              {
+                "offset_arcsec": [
+                  -7.011307771336811,
+                  -3.8369744470522917
+                ],
+                "old_njy": 298.68658447265625,
+                "new_njy": 294.82904052734375,
+                "new_to_old": 0.9870849775455327,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.01399260781075646,
+                  -0.0033837293401835803
+                ],
+                "new_minus_old_variance_arcsec2": 0.0002658126593069344
+              },
+              {
+                "offset_arcsec": [
+                  1.795817042885733,
+                  -3.2078941031792527
+                ],
+                "old_njy": 75.35269927978516,
+                "new_njy": 73.08206939697266,
+                "new_to_old": 0.9698666417458831,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.012422107507401551,
+                  0.002572194409562273
+                ],
+                "new_minus_old_variance_arcsec2": 0.0014457761317618698
+              },
+              {
+                "offset_arcsec": [
+                  6.136471415609701,
+                  -1.6981012778839595
+                ],
+                "old_njy": 1259.761962890625,
+                "new_njy": 1269.744873046875,
+                "new_to_old": 1.0079244416408186,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.014950568440030208,
+                  -0.001821607223577694
+                ],
+                "new_minus_old_variance_arcsec2": 0.0007419151701753435
+              },
+              {
+                "offset_arcsec": [
+                  0.5376563551396552,
+                  2.6425530948400087
+                ],
+                "old_njy": 112.42539978027344,
+                "new_njy": 112.98410034179688,
+                "new_to_old": 1.0049695225688802,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.012980867583154303,
+                  -0.005883126538672418
+                ],
+                "new_minus_old_variance_arcsec2": 0.0004247191429473957
+              },
+              {
+                "offset_arcsec": [
+                  -1.8528489515778925,
+                  4.152345920135302
+                ],
+                "old_njy": 178.05569458007812,
+                "new_njy": 178.6032257080078,
+                "new_to_old": 1.0030750554157841,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.015069328083082614,
+                  -0.0036679048825174537
+                ],
+                "new_minus_old_variance_arcsec2": 0.00045306179366764836
+              },
+              {
+                "offset_arcsec": [
+                  -0.46887219505720695,
+                  7.2348396051131925
+                ],
+                "old_njy": 282.4928283691406,
+                "new_njy": 292.51019287109375,
+                "new_to_old": 1.0354605975655538,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.013839737509546276,
+                  0.0037319645906484025
+                ],
+                "new_minus_old_variance_arcsec2": 0.0014286176324560893
+              },
+              {
+                "offset_arcsec": [
+                  -4.432078361457352,
+                  8.618816361633877
+                ],
+                "old_njy": 3627.23046875,
+                "new_njy": 3734.86474609375,
+                "new_to_old": 1.0296739560033643,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.011939431006029956,
+                  -0.004891628939826753
+                ],
+                "new_minus_old_variance_arcsec2": -0.000801717098029401
+              }
+            ],
+            "old_to_new_xy_arcsec": [
+              0.01399260781075646,
+              -0.001821607223577694
+            ],
+            "held_out_reference_radius68_arcsec": 0.005729920340273363,
+            "matched_variance_arcsec2": 0.0004247191429473957,
+            "new_to_old_scale": 1.0030750554157841
+          },
+          "positions": [
+            {
+              "location": "hlf_90135",
+              "apertures": [
+                {
+                  "radius_arcsec": 0.24,
+                  "flux_njy": -6.934700965881348,
+                  "local_mad_sigma_njy": 3.313450718307495,
+                  "control_median_njy": 0.319580078125,
+                  "control_count": 327,
+                  "old_njy": 1811.6983642578125,
+                  "nearby_galaxy_control": {
+                    "control_count": 4,
+                    "controls_above_quarter_target": 1,
+                    "fractional_scatter": null,
+                    "estimated_flux_scatter_njy": null
+                  }
+                },
+                {
+                  "radius_arcsec": 0.44,
+                  "flux_njy": -6.882291793823242,
+                  "local_mad_sigma_njy": 8.44932838768959,
+                  "control_median_njy": 0.21229243278503418,
+                  "control_count": 326,
+                  "old_njy": 3223.73193359375,
+                  "nearby_galaxy_control": {
+                    "control_count": 5,
+                    "controls_above_quarter_target": 2,
+                    "fractional_scatter": 0.005269246873052164,
+                    "estimated_flux_scatter_njy": 16.986639410647275
+                  }
+                }
+              ]
+            },
+            {
+              "location": "spitzer_peak",
+              "apertures": [
+                {
+                  "radius_arcsec": 0.24,
+                  "flux_njy": -9.834338188171387,
+                  "local_mad_sigma_njy": 3.6613030653476715,
+                  "control_median_njy": 0.15849041938781738,
+                  "control_count": 328,
+                  "old_njy": 769.2088012695312,
+                  "nearby_galaxy_control": {
+                    "control_count": 4,
+                    "controls_above_quarter_target": 4,
+                    "fractional_scatter": null,
+                    "estimated_flux_scatter_njy": null
+                  }
+                },
+                {
+                  "radius_arcsec": 0.44,
+                  "flux_njy": -2.707339286804199,
+                  "local_mad_sigma_njy": 9.128049104261398,
+                  "control_median_njy": -0.4538559913635254,
+                  "control_count": 328,
+                  "old_njy": 2253.839111328125,
+                  "nearby_galaxy_control": {
+                    "control_count": 6,
+                    "controls_above_quarter_target": 2,
+                    "fractional_scatter": 0.0026809774364669192,
+                    "estimated_flux_scatter_njy": 6.042491802897356
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Nov 2026 minus Oct 2025",
+          "alignment": {
+            "reference_count": 9,
+            "reference_sources": [
+              {
+                "offset_arcsec": [
+                  1.732909008498429,
+                  -7.8001806134524365
+                ],
+                "old_njy": 82.86880493164062,
+                "new_njy": 81.84162902832031,
+                "new_to_old": 0.9876047940576959,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0008132387740274229,
+                  0.017376928442342395
+                ],
+                "new_minus_old_variance_arcsec2": -0.0010801331273538025
+              },
+              {
+                "offset_arcsec": [
+                  2.9281616618572026,
+                  -6.9823761664174855
+                ],
+                "old_njy": 117.45679473876953,
+                "new_njy": 124.7022476196289,
+                "new_to_old": 1.061686111024685,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.003879054091139684,
+                  0.019899490405190786
+                ],
+                "new_minus_old_variance_arcsec2": -0.0012879412932200697
+              },
+              {
+                "offset_arcsec": [
+                  -7.011307771336811,
+                  -3.8369744470522917
+                ],
+                "old_njy": 298.68658447265625,
+                "new_njy": 297.7489013671875,
+                "new_to_old": 0.9968606453914752,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0008603167007038273,
+                  0.021146897466708503
+                ],
+                "new_minus_old_variance_arcsec2": 0.0005363827371028329
+              },
+              {
+                "offset_arcsec": [
+                  1.795817042885733,
+                  -3.2078941031792527
+                ],
+                "old_njy": 75.35269927978516,
+                "new_njy": 79.4830551147461,
+                "new_to_old": 1.0548136413750075,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0020050941904424056,
+                  0.024575308590437973
+                ],
+                "new_minus_old_variance_arcsec2": -0.0009248547203472429
+              },
+              {
+                "offset_arcsec": [
+                  6.136471415609701,
+                  -1.6981012778839595
+                ],
+                "old_njy": 1259.761962890625,
+                "new_njy": 1251.58056640625,
+                "new_to_old": 0.9935056012759726,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0033217820924808655,
+                  0.02060104455434395
+                ],
+                "new_minus_old_variance_arcsec2": 0.0003276212993693732
+              },
+              {
+                "offset_arcsec": [
+                  0.5376563551396552,
+                  2.6425530948400087
+                ],
+                "old_njy": 112.42539978027344,
+                "new_njy": 117.42949676513672,
+                "new_to_old": 1.0445103775004883,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0004207635063044725,
+                  0.022149810589418804
+                ],
+                "new_minus_old_variance_arcsec2": -0.002262786339273886
+              },
+              {
+                "offset_arcsec": [
+                  -1.8528489515778925,
+                  4.152345920135302
+                ],
+                "old_njy": 178.05569458007812,
+                "new_njy": 180.57232666015625,
+                "new_to_old": 1.0141339600848671,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.0009835956367382666,
+                  0.019517394496029933
+                ],
+                "new_minus_old_variance_arcsec2": -0.0004705488712897785
+              },
+              {
+                "offset_arcsec": [
+                  -0.46887219505720695,
+                  7.2348396051131925
+                ],
+                "old_njy": 282.4928283691406,
+                "new_njy": 283.67083740234375,
+                "new_to_old": 1.004170049342505,
+                "new_minus_old_centroid_xy_arcsec": [
+                  0.00494424755581533,
+                  0.018087595065677364
+                ],
+                "new_minus_old_variance_arcsec2": -0.00019070712808720407
+              },
+              {
+                "offset_arcsec": [
+                  -4.432078361457352,
+                  8.618816361633877
+                ],
+                "old_njy": 3627.23046875,
+                "new_njy": 3729.967529296875,
+                "new_to_old": 1.0283238303802293,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.0035129157602564118,
+                  0.018133273281666737
+                ],
+                "new_minus_old_variance_arcsec2": -0.00048046834554854936
+              }
+            ],
+            "old_to_new_xy_arcsec": [
+              -0.0008132387740274229,
+              0.019899490405190786
+            ],
+            "held_out_reference_radius68_arcsec": 0.0037955926747941884,
+            "matched_variance_arcsec2": -0.00048046834554854936,
+            "new_to_old_scale": 1.0141339600848671
+          },
+          "positions": [
+            {
+              "location": "hlf_90135",
+              "apertures": [
+                {
+                  "radius_arcsec": 0.24,
+                  "flux_njy": -25.62957000732422,
+                  "local_mad_sigma_njy": 3.31396326341629,
+                  "control_median_njy": -0.10561895370483398,
+                  "control_count": 328,
+                  "old_njy": 1813.9188232421875,
+                  "nearby_galaxy_control": {
+                    "control_count": 4,
+                    "controls_above_quarter_target": 1,
+                    "fractional_scatter": null,
+                    "estimated_flux_scatter_njy": null
+                  }
+                },
+                {
+                  "radius_arcsec": 0.44,
+                  "flux_njy": -49.212677001953125,
+                  "local_mad_sigma_njy": 8.727476013851165,
+                  "control_median_njy": 0.7728571891784668,
+                  "control_count": 326,
+                  "old_njy": 3224.3505859375,
+                  "nearby_galaxy_control": {
+                    "control_count": 5,
+                    "controls_above_quarter_target": 2,
+                    "fractional_scatter": 0.020262334525554267,
+                    "estimated_flux_scatter_njy": 65.33287019993253
+                  }
+                }
+              ]
+            },
+            {
+              "location": "spitzer_peak",
+              "apertures": [
+                {
+                  "radius_arcsec": 0.24,
+                  "flux_njy": -13.107481956481934,
+                  "local_mad_sigma_njy": 3.713790512323379,
+                  "control_median_njy": 0.2411491870880127,
+                  "control_count": 328,
+                  "old_njy": 769.5197143554688,
+                  "nearby_galaxy_control": {
+                    "control_count": 4,
+                    "controls_above_quarter_target": 4,
+                    "fractional_scatter": null,
+                    "estimated_flux_scatter_njy": null
+                  }
+                },
+                {
+                  "radius_arcsec": 0.44,
+                  "flux_njy": -52.86101150512695,
+                  "local_mad_sigma_njy": 8.871728476667403,
+                  "control_median_njy": 0.624913215637207,
+                  "control_count": 328,
+                  "old_njy": 2255.617919921875,
+                  "nearby_galaxy_control": {
+                    "control_count": 6,
+                    "controls_above_quarter_target": 2,
+                    "fractional_scatter": 0.02559842593562382,
+                    "estimated_flux_scatter_njy": 57.74026826218598
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Nov 2026 minus Oct 2026",
+          "alignment": {
+            "reference_count": 11,
+            "reference_sources": [
+              {
+                "offset_arcsec": [
+                  1.732909008498429,
+                  -7.8001806134524365
+                ],
+                "old_njy": 82.72065734863281,
+                "new_njy": 81.84162902832031,
+                "new_to_old": 0.9893735331840054,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.016769476872111975,
+                  0.015824593031883875
+                ],
+                "new_minus_old_variance_arcsec2": -0.00047681622866195886
+              },
+              {
+                "offset_arcsec": [
+                  2.9281616618572026,
+                  -6.9823761664174855
+                ],
+                "old_njy": 117.80084228515625,
+                "new_njy": 124.7022476196289,
+                "new_to_old": 1.0585853649311494,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.021180947835526296,
+                  0.01747692413745151
+                ],
+                "new_minus_old_variance_arcsec2": -6.037441508835971e-06
+              },
+              {
+                "offset_arcsec": [
+                  -7.011307771336811,
+                  -3.8369744470522917
+                ],
+                "old_njy": 294.82904052734375,
+                "new_njy": 297.7489013671875,
+                "new_to_old": 1.00990357270987,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.014852924511460287,
+                  0.02453062680689208
+                ],
+                "new_minus_old_variance_arcsec2": 0.00027057007779589855
+              },
+              {
+                "offset_arcsec": [
+                  6.136471415609701,
+                  -1.6981012778839595
+                ],
+                "old_njy": 1269.744873046875,
+                "new_njy": 1251.58056640625,
+                "new_to_old": 0.9856945225563006,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.018272350532511073,
+                  0.022422651777921646
+                ],
+                "new_minus_old_variance_arcsec2": -0.00041429387080597034
+              },
+              {
+                "offset_arcsec": [
+                  -10.156709490702005,
+                  -1.3206530715601361
+                ],
+                "old_njy": 78.71771240234375,
+                "new_njy": 74.51416778564453,
+                "new_to_old": 0.9465997614969556,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.015755421121088877,
+                  0.03314417334333896
+                ],
+                "new_minus_old_variance_arcsec2": 0.00666016381266675
+              },
+              {
+                "offset_arcsec": [
+                  1.9845411460476445,
+                  0.5036799256716764
+                ],
+                "old_njy": 344.9193420410156,
+                "new_njy": 345.000732421875,
+                "new_to_old": 1.0002359693149643,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.018046080459263744,
+                  0.025266132494557017
+                ],
+                "new_minus_old_variance_arcsec2": 0.00019930491378042023
+              },
+              {
+                "offset_arcsec": [
+                  0.6005643895269591,
+                  2.6425530948400087
+                ],
+                "old_njy": 110.99051666259766,
+                "new_njy": 114.92507934570312,
+                "new_to_old": 1.035449539306734,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.012661644173341993,
+                  0.028407125005142562
+                ],
+                "new_minus_old_variance_arcsec2": 0.00071508750408464
+              },
+              {
+                "offset_arcsec": [
+                  -1.8528489515778925,
+                  4.152345920135302
+                ],
+                "old_njy": 178.6032257080078,
+                "new_njy": 180.57232666015625,
+                "new_to_old": 1.0110250021764313,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.014085732446344347,
+                  0.023185299378547387
+                ],
+                "new_minus_old_variance_arcsec2": -0.0009236106649574269
+              },
+              {
+                "offset_arcsec": [
+                  -8.332376493470193,
+                  5.41050660788138
+                ],
+                "old_njy": 77.6759033203125,
+                "new_njy": 80.72222900390625,
+                "new_to_old": 1.03921841334798,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.013769511460839151,
+                  0.016630229718873735
+                ],
+                "new_minus_old_variance_arcsec2": 0.0011481722699242785
+              },
+              {
+                "offset_arcsec": [
+                  -0.46887219505720695,
+                  7.297747639500496
+                ],
+                "old_njy": 296.3009338378906,
+                "new_njy": 295.2558288574219,
+                "new_to_old": 0.996472825897199,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.008141288396276317,
+                  0.014087182670079523
+                ],
+                "new_minus_old_variance_arcsec2": -0.002125461582139481
+              },
+              {
+                "offset_arcsec": [
+                  -4.432078361457352,
+                  8.618816361633877
+                ],
+                "old_njy": 3734.86474609375,
+                "new_njy": 3729.967529296875,
+                "new_to_old": 0.9986887833617009,
+                "new_minus_old_centroid_xy_arcsec": [
+                  -0.015452346766286368,
+                  0.02302490222149349
+                ],
+                "new_minus_old_variance_arcsec2": 0.0003212487524808516
+              }
+            ],
+            "old_to_new_xy_arcsec": [
+              -0.015452346766286368,
+              0.02302490222149349
+            ],
+            "held_out_reference_radius68_arcsec": 0.00731224395857422,
+            "matched_variance_arcsec2": 0.00019930491378042023,
+            "new_to_old_scale": 0.9986887833617009
+          },
+          "positions": [
+            {
+              "location": "hlf_90135",
+              "apertures": [
+                {
+                  "radius_arcsec": 0.24,
+                  "flux_njy": 13.986557960510254,
+                  "local_mad_sigma_njy": 4.038009934616088,
+                  "control_median_njy": 0.013045787811279297,
+                  "control_count": 329,
+                  "old_njy": 1825.47216796875,
+                  "nearby_galaxy_control": {
+                    "control_count": 4,
+                    "controls_above_quarter_target": 1,
+                    "fractional_scatter": null,
+                    "estimated_flux_scatter_njy": null
+                  }
+                },
+                {
+                  "radius_arcsec": 0.44,
+                  "flux_njy": -0.10478591918945312,
+                  "local_mad_sigma_njy": 8.711361595630645,
+                  "control_median_njy": -0.09505319595336914,
+                  "control_count": 329,
+                  "old_njy": 3226.30517578125,
+                  "nearby_galaxy_control": {
+                    "control_count": 5,
+                    "controls_above_quarter_target": 2,
+                    "fractional_scatter": 0.010790710426120368,
+                    "estimated_flux_scatter_njy": 34.81412489814884
+                  }
+                }
+              ]
+            },
+            {
+              "location": "spitzer_peak",
+              "apertures": [
+                {
+                  "radius_arcsec": 0.24,
+                  "flux_njy": -2.6169872283935547,
+                  "local_mad_sigma_njy": 3.9095993574142454,
+                  "control_median_njy": 0.04658365249633789,
+                  "control_count": 329,
+                  "old_njy": 736.2766723632812,
+                  "nearby_galaxy_control": {
+                    "control_count": 4,
+                    "controls_above_quarter_target": 4,
+                    "fractional_scatter": null,
+                    "estimated_flux_scatter_njy": null
+                  }
+                },
+                {
+                  "radius_arcsec": 0.44,
+                  "flux_njy": -24.409011840820312,
+                  "local_mad_sigma_njy": 8.625118281269073,
+                  "control_median_njy": 0.4196653366088867,
+                  "control_count": 329,
+                  "old_njy": 2232.966796875,
+                  "nearby_galaxy_control": {
+                    "control_count": 6,
+                    "controls_above_quarter_target": 2,
+                    "fractional_scatter": 0.012313127160037862,
+                    "estimated_flux_scatter_njy": 27.49480411406431
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "aperture_0p44_epoch_closure_njy": {
+        "hlf_90135": 42.22559928894043,
+        "spitzer_peak": 25.74466037750244
+      }
+    }
+  },
+  "figure": {
+    "path": "figures/jwst_cross_detector/module_b_001_spitzer_peak_jwst.png",
+    "sha256": "e9ec5baef4b50838c26bc7ba6996e2be13db5bc05591d837a61ec2d339fd117a"
+  },
+  "scope": "The HST catalogue position and Spitzer peak are separately measured. Local registration and similar-brightness catalogue controls share the same NIRCam images. The dates and passbands do not coincide with the February 2006 Spitzer visits."
+}

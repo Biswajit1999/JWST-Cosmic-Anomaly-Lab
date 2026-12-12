@@ -51,6 +51,8 @@ commands:
   - python scripts/measure_jades_103607_spitzer_neighbor.py
   - python scripts/measure_jades_103607_spitzer_aors.py --epoch 2006
   - python scripts/measure_jades_103607_spitzer_two_positions.py
+  - python scripts/measure_jades_103607_spitzer_native_peak.py
+  - python scripts/check_jades_103607_spitzer_peak_jwst.py
   - python scripts/check_jades_103607_vista_spitzer_feb11.py
   - python scripts/measure_jades_103607_spitzer_cbcd.py 40855552 2 2011-02-20
   - python scripts/measure_jades_103607_spitzer_cbcd.py 40861696 2 2011-02-13
@@ -148,6 +150,7 @@ inputs:
   short_detectors: [NRCB1, NRCB2, NRCB3, NRCB4]
   long_detector: NRCBLONG
 limitations:
+  - The detector reconstruction of the February 2006 off-target IRAC peak splits input frames from the same two Spitzer visits. The masks, median stacking, PSF and different detector footprints can affect the peak. The closest Hubble galaxy is 0.50 arcsec from the IRAC peak. Its modern JWST colour and aperture measurements cannot establish variability in the historical Spitzer observations.
   - The Spitzer joint fits use fixed Gaussian and Moffat profiles and intervals represented by the observed mosaics. The two combined-image comparisons reuse the February 2006 image. The nearby control apertures and artificial-source assignments share spatial data, and the effects of IRAC sampling and crowding remain.
   - The Chandra two-position fits use empirical nearby-source PSFs on the historical 7 Ms mosaics. The soft and hard bands share their photons with the full band. Conditional count caps depend on the background and PSF choices, and the controls at matched AGN separation share image pixels.
   - The native WFC3/IR comparison uses two F125W and two F160W exposures on each of 18 January and 6 March 2011. The flagged-pixel mask, limited dithers and common smoothing affect the small-aperture response. The exact February ACS residual time has no coverage in these eight infrared frames.
@@ -283,6 +286,12 @@ outputs:
   - results/jwst_cross_detector/module_b_001_spitzer_two_positions.json
   - figures/jwst_cross_detector/module_b_001_spitzer_two_positions.png
   - figures/jwst_cross_detector/module_b_001_spitzer_two_positions.pdf
+  - results/jwst_cross_detector/module_b_001_spitzer_native_peak_2006.json
+  - figures/jwst_cross_detector/module_b_001_spitzer_native_peak_2006.png
+  - figures/jwst_cross_detector/module_b_001_spitzer_native_peak_2006.pdf
+  - results/jwst_cross_detector/module_b_001_spitzer_peak_jwst.json
+  - figures/jwst_cross_detector/module_b_001_spitzer_peak_jwst.png
+  - figures/jwst_cross_detector/module_b_001_spitzer_peak_jwst.pdf
   - results/jwst_cross_detector/module_b_001_vista_spitzer_20110211.json
   - figures/jwst_cross_detector/module_b_001_vista_spitzer_20110211.png
   - figures/jwst_cross_detector/module_b_001_vista_spitzer_20110211.pdf

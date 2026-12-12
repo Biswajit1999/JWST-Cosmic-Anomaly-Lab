@@ -1405,6 +1405,50 @@ residual and recurrence at the JWST flux scale unresolved.
 
 ![Observed February 2006 Spitzer image, matched differences, and separate flux uncertainties at the JWST position and JADES 103483.](../figures/jwst_cross_detector/module_b_001_spitzer_two_positions.png)
 
+**Detector check at the brighter Spitzer peak.** We reconstructed
+the 10 and 11 February 2006 visits from 18 and 12 individual
+artifact-corrected IRAC exposures with matching masks. We kept
+frames with at least 11″ of footprint margin at the brighter peak
+and required at least three contributing exposures per stacked pixel.
+The colour-coded markers distinguish the JWST transient position,
+the Spitzer peak 4.40″ away and the nearby optical galaxy HLF 90135.
+The galaxy's Gaia-aligned position lies 0.50″ from the Spitzer peak.
+Hubble and JWST resolve extended light in this region.
+[Spitzer Heritage Archive](https://irsa.ipac.caltech.edu/onlinehelp/heritage/heritage/results.html) ·
+[Hubble Legacy Field catalogue](https://doi.org/10.3847/1538-4365/ab3853).
+
+| Detector reconstruction, 11 February minus 10 February | Spitzer peak (µJy) | JWST transient position (µJy) |
+| --- | ---: | ---: |
+| All usable frames | +0.51 ± 0.37 | −0.06 ± 0.33 |
+| Odd frames | +0.66 ± 0.52 | +0.16 ± 0.60 |
+| Even frames | +1.40 ± 0.44 | −0.16 ± 0.44 |
+
+The stronger difference is concentrated in the even-frame stack.
+Leaving out any one detector frame from the full stack gives
+Spitzer-peak fits between +0.35 and +0.75 µJy. Centering the fit on
+HLF 90135 gives +0.56 ± 0.36 µJy using all frames. The exposures are
+the inputs to the same two visits, so this tests whether the
+published mosaic difference survives a separate reduction. The
+result leaves variability of the off-target peak unresolved and
+shows no corresponding historical change at the JWST position.
+[Detector-frame checksums, disjoint subsets and omission tests](../results/jwst_cross_detector/module_b_001_spitzer_native_peak_2006.json).
+
+![Observed Spitzer detector stacks and signed differences split by exposure. Teal marks the JWST transient, purple marks the Spitzer peak, and yellow marks HLF 90135.](../figures/jwst_cross_detector/module_b_001_spitzer_native_peak_2006.png)
+
+In the 2025 and 2026 JWST mosaics, the 0.44″ F356W aperture on
+HLF 90135 contains about 3.22 µJy. Its October-to-November 2026
+change is −0.1 nJy, with 35 nJy scatter estimated from five
+nearby galaxy controls after scaling the fractional scatter to
+the target's flux. The F356W differences from separate image
+registrations miss closure across the three epochs by 42 nJy at
+HLF 90135. This measures the scale of reduction differences in
+the bright, extended image. These modern observations contextualize
+the neighbouring light, while the February 2006 variability test
+comes from the Spitzer frames.
+[Resolved images, aperture comparisons and closure checks](../results/jwst_cross_detector/module_b_001_spitzer_peak_jwst.json).
+
+![Hubble and JWST views of the resolved galaxy beside the off-target Spitzer peak, with matched JWST differences.](../figures/jwst_cross_detector/module_b_001_spitzer_peak_jwst.png)
+
 The 2011 IRAC queries returned zero products from 13 through
 30 January. The earliest observation-request mosaics returned after
 that interval start on 11 February. This leaves both the
