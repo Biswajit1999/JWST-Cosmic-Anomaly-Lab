@@ -1569,6 +1569,32 @@ residual still lack usable cutouts.
 
 ![Observed FourStar Hs and Ks mosaics at JADES 103607, signed fluxes with uncertainties and point-source recovery curves.](../figures/jwst_cross_detector/module_b_001_zfourge_history.png)
 
+**Hubble morphology test on the FourStar Hs signal.** We reconstructed
+the F160W scene from the ten public CANDELS epoch mosaics that cover
+the position. A local translation of 0.05″ east and 0.05″ north, fit
+using pixels outside the target region, aligns the smoothed Hubble
+scene to the FourStar Hs image. We broadened the Hubble template to
+the FourStar header seeing of 0.53″ and fitted its amplitude and a
+local sky plane. With an additional point source allowed at the JWST
+position, its fitted flux was **+134 ± 91 nJy**. The residual pixel
+RMS changed from 7.32 to 7.24 nJy per pixel after adding that source.
+The error comes from fitting the same model at 554 nearby control
+positions.
+[MAST CANDELS GOODS-S images](https://archive.stsci.edu/hlsp/candels/goods-s-images) ·
+[ZFOURGE FourStar images](https://feniks.tamu.edu/data/).
+
+Changing the alignment, smoothing width or fit radius, and repeating
+the fit with separate five-epoch Hubble stacks, gave point-source
+fluxes between +116 and +196 nJy. Each was within 2.1 times its
+local scatter. These fits reuse the same FourStar pixels. The Hubble
+galaxy morphology can account for part of the FourStar aperture signal.
+An extra compact component remains unresolved, and wavelength-dependent
+galaxy structure adds uncertainty to the comparison. The analysis
+places no date on an earlier brightening.
+[Reconstructed epochs, fit variants and uncertainties](../results/jwst_cross_detector/module_b_001_fourstar_hst_scene.json).
+
+![Ten observed Hubble epochs combined for morphology, the observed FourStar Hs mosaic, and the residual with fixed-position point-source flux uncertainties.](../figures/jwst_cross_detector/module_b_001_fourstar_hst_scene.png)
+
 **VISTA VIDEO, November 2010 to August 2018.** ESO publishes
 568 individual pawprint images from 227 observing blocks with
 footprints covering the position in Z, Y, J, H and Ks. In H alone,

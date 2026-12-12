@@ -1,0 +1,158 @@
+{
+  "executed_utc": "2026-12-12T12:47:53.768710+00:00",
+  "script_sha256": "6e6a7549276d441e716e496057239f064d4081bc3d911cb5e7ebb320d0bc2d4d",
+  "target_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "input_receipts": {
+    "module_b_001_zfourge_history.json": "2359a28d5b2fcf0d8a05ddb40481924bd9c429fecc972163c53ec23bf5b5d9f3",
+    "module_b_001_hst_f160w_history.json": "beb95bc910099fc934285ea7740f87c9c6b54e1ef2939ace436f8a02c0148e8a"
+  },
+  "hst_epochs": [
+    "gsd01",
+    "gsd02",
+    "gsd04",
+    "gsd06",
+    "gsd08",
+    "gsd10",
+    "gsd11",
+    "gsd12",
+    "gsd14",
+    "gsd15"
+  ],
+  "hst_psf_assumed_fwhm_arcsec": 0.18,
+  "registration": {
+    "east_arcsec": 0.04999999999999993,
+    "north_arcsec": 0.04999999999999993,
+    "objective_njy2": 52.17112992847155,
+    "pixels": 1187,
+    "at_grid_edge": false
+  },
+  "fixed_morphology_tests": [
+    {
+      "label": "Local alignment",
+      "stack": "all",
+      "fwhm_arcsec": 0.53309,
+      "shift_arcsec": [
+        0.04999999999999993,
+        0.04999999999999993
+      ],
+      "radius_arcsec": 1.15,
+      "host_scale": 1.5675082143852335,
+      "additional_point_njy": 134.4857128345105,
+      "additional_point_error_njy": 90.85912366237712,
+      "controls": 554,
+      "orthogonal_psf_fraction": 0.5942571981561897,
+      "residual_rms_host_only_njy_per_pixel": 7.317484873698325,
+      "residual_rms_host_and_point_njy_per_pixel": 7.243584350185524
+    },
+    {
+      "label": "Header alignment",
+      "stack": "all",
+      "fwhm_arcsec": 0.53309,
+      "shift_arcsec": [
+        0,
+        0
+      ],
+      "radius_arcsec": 1.15,
+      "host_scale": 0.702775662385006,
+      "additional_point_njy": 173.00108113726256,
+      "additional_point_error_njy": 106.46447115694993,
+      "controls": 554,
+      "orthogonal_psf_fraction": 0.536137731361822,
+      "residual_rms_host_only_njy_per_pixel": 7.398398468673305,
+      "residual_rms_host_and_point_njy_per_pixel": 7.290516350470814
+    },
+    {
+      "label": "Narrower PSF",
+      "stack": "all",
+      "fwhm_arcsec": 0.47308999999999996,
+      "shift_arcsec": [
+        0.04999999999999993,
+        0.04999999999999993
+      ],
+      "radius_arcsec": 1.15,
+      "host_scale": 1.379072574856487,
+      "additional_point_njy": 116.23941894293833,
+      "additional_point_error_njy": 78.89390212575695,
+      "controls": 554,
+      "orthogonal_psf_fraction": 0.6566297468373106,
+      "residual_rms_host_only_njy_per_pixel": 7.355199950895444,
+      "residual_rms_host_and_point_njy_per_pixel": 7.272479091340187
+    },
+    {
+      "label": "Broader PSF",
+      "stack": "all",
+      "fwhm_arcsec": 0.5930899999999999,
+      "shift_arcsec": [
+        0.04999999999999993,
+        0.04999999999999993
+      ],
+      "radius_arcsec": 1.15,
+      "host_scale": 1.7806517241449438,
+      "additional_point_njy": 154.06331464518283,
+      "additional_point_error_njy": 113.98675085361539,
+      "controls": 554,
+      "orthogonal_psf_fraction": 0.5389455475583736,
+      "residual_rms_host_only_njy_per_pixel": 7.291993591758614,
+      "residual_rms_host_and_point_njy_per_pixel": 7.227658571617005
+    },
+    {
+      "label": "Smaller fit region",
+      "stack": "all",
+      "fwhm_arcsec": 0.53309,
+      "shift_arcsec": [
+        0.04999999999999993,
+        0.04999999999999993
+      ],
+      "radius_arcsec": 0.93,
+      "host_scale": 1.5720946631783952,
+      "additional_point_njy": 125.87329953650296,
+      "additional_point_error_njy": 104.78860878370773,
+      "controls": 554,
+      "orthogonal_psf_fraction": 0.5616973587949174,
+      "residual_rms_host_only_njy_per_pixel": 7.0803192980724345,
+      "residual_rms_host_and_point_njy_per_pixel": 6.987677123662388
+    },
+    {
+      "label": "Split A",
+      "stack": "A",
+      "fwhm_arcsec": 0.53309,
+      "shift_arcsec": [
+        0.04999999999999993,
+        0.04999999999999993
+      ],
+      "radius_arcsec": 1.15,
+      "host_scale": 0.45172959737672524,
+      "additional_point_njy": 196.1498948802075,
+      "additional_point_error_njy": 93.56723141328807,
+      "controls": 554,
+      "orthogonal_psf_fraction": 0.5951667745498639,
+      "residual_rms_host_only_njy_per_pixel": 7.452683543293693,
+      "residual_rms_host_and_point_njy_per_pixel": 7.294891892777477
+    },
+    {
+      "label": "Split B",
+      "stack": "B",
+      "fwhm_arcsec": 0.53309,
+      "shift_arcsec": [
+        0.04999999999999993,
+        0.04999999999999993
+      ],
+      "radius_arcsec": 1.15,
+      "host_scale": 1.922687913122969,
+      "additional_point_njy": 116.00509431069062,
+      "additional_point_error_njy": 90.21477496253816,
+      "controls": 554,
+      "orthogonal_psf_fraction": 0.6542433718712597,
+      "residual_rms_host_only_njy_per_pixel": 7.249512738029262,
+      "residual_rms_host_and_point_njy_per_pixel": 7.182132239419697
+    }
+  ],
+  "limits": "HST F160W is a model for the shape of Hs light, with independent normalization. This is a static scene comparison across passbands and overlapping historical periods.",
+  "figure": {
+    "path": "figures/jwst_cross_detector/module_b_001_fourstar_hst_scene.png",
+    "sha256": "2827071ded3c16e2fb254e91ae036070d966bebe09df70933a07a1db902e1467"
+  }
+}
