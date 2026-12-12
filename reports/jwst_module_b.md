@@ -2420,12 +2420,45 @@ pointing logs returned no pointing centers within 0.5 degrees in
 the original 1 October through 26 November date window. The separate RapidXMM positional query also
 returned zero pointed or slew observations overlapping this interval.
 The Swift master log also returns zero pointing centers within
-0.5 degrees for the same interval.
+0.5 degrees for the same interval. The wide-field BAT analysis below
+uses a separate instrument log and pointing geometry.
 [HST programme 18004](https://www.stsci.edu/hst-program-info/visits/?program=18004) ·
 [Chandra observation archive](https://heasarc.gsfc.nasa.gov/W3Browse/chandra/chanmaster.html) ·
 [XMM-Newton Science Archive](https://www.cosmos.esa.int/web/xmm-newton/xsa) ·
 [Swift log query](../results/jwst_cross_detector/module_b_001_swift_coverage.json) ·
 [Observation IDs, footprints and query receipts](../results/jwst_cross_detector/module_b_001_independent_2026_coverage.json).
+
+##### October Swift Burst Alert Telescope coverage
+
+The HEASARC BAT instrument log returned 115 records from half an hour
+before the first to half an hour after the last October F200W or F150W
+integration. Three survey pointings within 70° had detector-plane
+histograms. We converted their FITS good-time intervals from TT to UTC
+and compared them with the individual NIRCam integrations. Two snapshots
+overlap F150W for **1,265.3 s** in total. None overlaps the October F200W
+integrations. The November search returned zero BAT records. NASA ended
+Swift operations on 20 October, before the 24 November fade visit.
+[Swift operations announcement](https://science.nasa.gov/blogs/swift/2026/10/23/nasas-swift-mission-ends-ahead-of-re-entry/).
+
+| Swift observation | BAT good time on 10 October 2026 (UTC) | BAT exposure (s) | Overlap with JWST F150W (s) | Minimum Earth-limb clearance |
+| --- | --- | ---: | ---: | ---: |
+| 00035004004 | 00:13:41–00:24:58 | 677 | 0 | 60.0° |
+| 00074542030 | 01:30:05–01:44:58 | 893 | 893.0 | 23.3° |
+| 00035004004 | 01:48:35–01:55:58 | 443 | 372.3 | 61.8° |
+
+Using the one-second spacecraft position, pointing and roll samples,
+the JADES position lies between the BAT team's approximate 5% and 50%
+coding contours throughout all three intervals. The target clears the
+Earth limb throughout, using an equatorial-radius sphere with a 5 km
+atmospheric margin. The 16–49 keV figure sums the recorded detector
+counts by pixel over each full BAT snapshot. Calibrated coded-mask
+imaging and background fitting are needed to measure a signed
+source rate or flux bound at the candidate position.
+[NASA proposal coding contours](https://swift.gsfc.nasa.gov/proposals/bat_cal/index.html) ·
+[BAT Earth-occultation parameters](https://heasarc.gsfc.nasa.gov/docs/software/lheasoft/help/batoccultmap.html) ·
+[Timing, spacecraft geometry and FITS receipts](../results/jwst_cross_detector/module_b_001_swift_bat_coverage.json).
+
+![Observed Swift BAT detector-plane count rates at 16–49 keV in the three October snapshots, with the overlap with JWST marked above each image.](../figures/jwst_cross_detector/module_b_001_swift_bat_coverage.png)
 
 **Gemini through CADC.** No public Gemini footprint in the CADC
 collection covers the position from 1 October through 30 November 2026.

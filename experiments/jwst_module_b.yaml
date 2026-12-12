@@ -99,6 +99,7 @@ commands:
   - python scripts/measure_jades_103607_maxi.py
   - python scripts/download_jades_103607_fermi.py
   - python scripts/measure_jades_103607_fermi.py
+  - python scripts/measure_jades_103607_swift_bat_coverage.py
   - python -m pip install -e ".[rubin]"
   - python scripts/check_jades_103607_rubin_ppdb.py
   - python scripts/measure_jades_103607_wise_history.py
@@ -138,6 +139,7 @@ inputs:
   short_detectors: [NRCB1, NRCB2, NRCB3, NRCB4]
   long_detector: NRCBLONG
 limitations:
+  - The Swift BAT planning contours approximate partial coding. The 16–49 keV count images are in detector coordinates. Source photometry and calibrated flux sensitivity remain unmeasured.
   - The Fermi LAT bounds use a 1-degree aperture in the 1–100 GeV band and assign all accepted counts to the target. Flux conversion uses a constant source with a stated photon index during each selected window, plus azimuth-averaged effective areas and PSF containment. Energy dispersion and systematic response uncertainties are omitted.
   - The DASCH measurements use a selected sample of 13 cutouts spanning the archive decades. Four nineteenth-century plates could not be registered locally. Gaia BP recovery measures stellar aperture sensitivity in the selected scans and has no direct flux conversion to JWST bands.
   - The five distinct DSS plates give point-source recovery fractions for colour-selected Pan-STARRS1 stars. The scans lack a linear flux scale and cover discrete historical exposures. The two Palomar headers provide dates with nonstandard time strings.
@@ -330,6 +332,8 @@ outputs:
   - results/jwst_cross_detector/module_b_001_maxi_2026.json
   - results/jwst_cross_detector/module_b_001_fermi_products.json
   - results/jwst_cross_detector/module_b_001_fermi.json
+  - results/jwst_cross_detector/module_b_001_swift_bat_coverage.json
+  - figures/jwst_cross_detector/module_b_001_swift_bat_coverage.png
   - figures/jwst_cross_detector/module_b_001_fermi.png
   - figures/jwst_cross_detector/module_b_001_fermi.pdf
   - results/jwst_cross_detector/module_b_001_rubin_ppdb.json

@@ -1,0 +1,419 @@
+{
+  "executed_utc": "2026-12-12T06:18:01.539838+00:00",
+  "script_sha256": "c6683603ad731cd8ff1f0bc5dfb5dabaf112aa4e572dabb433dacd159a87ef84",
+  "position_source_sha256": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "windows": {
+    "oct": {
+      "log": {
+        "path": "data/raw/metadata/module_b_001_swift_bat_products_oct.vot",
+        "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+500+obsid%2Cra%2Cdec%2Cstart_time%2Cstop_time%2Cexposure%2Coperation_mode%2Cpointing_mode%2Cfilename%2Croll_angle%2Cname+FROM+swiftbalog+WHERE+stop_time%3E61322.9157118866+AND+start_time%3C61323.1129625231+ORDER+BY+start_time",
+        "sha256": "c38e89849141243682442fdab10a14f1de497b7f7b638c23aa69cc0f49ca59b2"
+      },
+      "log_rows": 115,
+      "jwst_exposures": [
+        {
+          "band": "F200W",
+          "receipt": {
+            "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw12577001001_02101_00001_nrcb4_cal.fits",
+            "path": "data/raw/cross_detector/jw12577001001_02101_00001_nrcb4_cal.fits",
+            "sha256": "532cf5dda4e0c8e7c87f84df9ed460218590bd93edfa6405a69614ed3d262ac8",
+            "file": "jw12577001001_02101_00001_nrcb4_cal.fits",
+            "expstart_mjd": 61322.938
+          },
+          "interval_utc": [
+            "2026-10-09T22:28:37.507",
+            "2026-10-09T22:51:31.814"
+          ]
+        },
+        {
+          "band": "F200W",
+          "receipt": {
+            "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw12577001001_02101_00002_nrcb4_cal.fits",
+            "path": "data/raw/cross_detector/jw12577001001_02101_00002_nrcb4_cal.fits",
+            "sha256": "65a2f1faba847f733c00ee76f3b50e92a80a4e600cb62e05c920507e098c3e9d",
+            "file": "jw12577001001_02101_00002_nrcb4_cal.fits",
+            "expstart_mjd": 61322.953
+          },
+          "interval_utc": [
+            "2026-10-09T22:52:57.729",
+            "2026-10-09T23:15:52.036"
+          ]
+        },
+        {
+          "band": "F200W",
+          "receipt": {
+            "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AJWST%2Fproduct%2Fjw12577001001_02101_00003_nrcb4_cal.fits",
+            "path": "data/raw/cross_detector/jw12577001001_02101_00003_nrcb4_cal.fits",
+            "sha256": "bfc528d63cbb8ec43232c5fef9e16490faf635f7e3db0f20e449a333175a4c1c",
+            "file": "jw12577001001_02101_00003_nrcb4_cal.fits",
+            "expstart_mjd": 61322.97
+          },
+          "interval_utc": [
+            "2026-10-09T23:17:17.888",
+            "2026-10-09T23:40:12.195"
+          ]
+        },
+        {
+          "band": "F150W",
+          "receipt": {
+            "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12577/jw12577001001/jw12577001001_02105_00001_nrcb4_cal.fits",
+            "path": "data/raw/cross_detector/jw12577001001_02105_00001_nrcb4_cal.fits",
+            "sha256": "fdd3b54093760f00d9f70ad7ad0962c49cd9f1a3d91ea5d21050f1d69279439f",
+            "file": "jw12577001001_02105_00001_nrcb4_cal.fits",
+            "expstart_mjd": 61323.043
+          },
+          "interval_utc": [
+            "2026-10-10T01:01:05.210",
+            "2026-10-10T01:23:59.517"
+          ]
+        },
+        {
+          "band": "F150W",
+          "receipt": {
+            "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12577/jw12577001001/jw12577001001_02105_00002_nrcb4_cal.fits",
+            "path": "data/raw/cross_detector/jw12577001001_02105_00002_nrcb4_cal.fits",
+            "sha256": "c134e4e70cb649d5e1648e62d9f9e2e18a15a011aa48e9494685ad7e155cb03b",
+            "file": "jw12577001001_02105_00002_nrcb4_cal.fits",
+            "expstart_mjd": 61323.06
+          },
+          "interval_utc": [
+            "2026-10-10T01:25:25.432",
+            "2026-10-10T01:48:19.739"
+          ]
+        },
+        {
+          "band": "F150W",
+          "receipt": {
+            "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12577/jw12577001001/jw12577001001_02105_00003_nrcb4_cal.fits",
+            "path": "data/raw/cross_detector/jw12577001001_02105_00003_nrcb4_cal.fits",
+            "sha256": "f0adbb714a1fd3e603fb049876a65650d8914e5eb0ad1b2a61a9c34b2667b716",
+            "file": "jw12577001001_02105_00003_nrcb4_cal.fits",
+            "expstart_mjd": 61323.08
+          },
+          "interval_utc": [
+            "2026-10-10T01:49:45.655",
+            "2026-10-10T02:12:39.962"
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "obsid": "00035004004",
+          "ra": 39.65088,
+          "dec": 16.60665,
+          "start_time": 61323.0095023148,
+          "stop_time": 61323.017337963,
+          "exposure": 677.0,
+          "operation_mode": "Survey",
+          "pointing_mode": "POINTING",
+          "filename": "sw00035004004bsvpbo0af0g0281e20.dph",
+          "roll_angle": 50.04889,
+          "name": "AO0235+164",
+          "pointing_offset_deg": 46.3153468278573,
+          "products": {
+            "dph": {
+              "path": "data/raw/swift_bat/sw00035004004bsvtoo0af0g0281e20.dph.gz",
+              "url": "https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2026_10/00035004004/bat/survey/sw00035004004bsvtoo0af0g0281e20.dph.gz",
+              "sha256": "125a0bb9384d76fe3b8f7d89925f98d501850f8920bb11d0db22b4d9a2712596"
+            },
+            "attitude": {
+              "path": "data/raw/swift_bat/sw00035004004pat.fits.gz",
+              "url": "https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2026_10/00035004004/auxil/sw00035004004pat.fits.gz",
+              "sha256": "fa12b8aa4deb364a07f26aa115a1b941ee5530bae864fdf6d421c0464e174e30"
+            },
+            "orbit": {
+              "path": "data/raw/swift_bat/sw00035004004sao.fits.gz",
+              "url": "https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2026_10/00035004004/auxil/sw00035004004sao.fits.gz",
+              "sha256": "26de3057512fdcfd4408bd65114c36adee93ff2b0e57130150889fda39d7a301"
+            },
+            "detector_enable": {
+              "path": "data/raw/swift_bat/sw00035004004bdecb.hk.gz",
+              "url": "https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2026_10/00035004004/bat/hk/sw00035004004bdecb.hk.gz",
+              "sha256": "0b1539095f471c34ed485a167209b7d16777a2b672f96a9832c0903ebecf91de"
+            }
+          },
+          "measurement": {
+            "observed_product": "data/raw/swift_bat/sw00035004004bsvtoo0af0g0281e20.dph.gz",
+            "gti_utc": [
+              [
+                "2026-10-10T00:13:41.000",
+                "2026-10-10T00:24:58.000"
+              ]
+            ],
+            "histogram_rows": 3,
+            "exposure_s": 677.0,
+            "orbit_samples": 677,
+            "earth_limb_clearance_deg": [
+              60.01460143765078,
+              66.24994619597734
+            ],
+            "inside_planning_contour_samples": {
+              "5": 677,
+              "50": 0,
+              "95": 0
+            },
+            "minimum_planning_coding_pct": 5,
+            "earth_clear_and_inside_5pct_all_samples": true,
+            "exact_jwst_overlap_s": {}
+          }
+        },
+        {
+          "obsid": "00074542030",
+          "ra": 23.66213,
+          "dec": -64.99715,
+          "start_time": 61323.0625578704,
+          "stop_time": 61323.0728935185,
+          "exposure": 893.0,
+          "operation_mode": "Survey",
+          "pointing_mode": "POINTING",
+          "filename": "sw00074542030bsvpbo0af1g0281e20.dph",
+          "roll_angle": 173.33092,
+          "name": "saa-cold-346-08",
+          "pointing_offset_deg": 41.57038457917472,
+          "products": {
+            "dph": {
+              "path": "data/raw/swift_bat/sw00074542030bsvtoo0af1g0281e20.dph.gz",
+              "url": "https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2026_10/00074542030/bat/survey/sw00074542030bsvtoo0af1g0281e20.dph.gz",
+              "sha256": "047cbb5b588d90372707911758b479a5d1ea27c5fdf53f5c58ff7e64123dc392"
+            },
+            "attitude": {
+              "path": "data/raw/swift_bat/sw00074542030pat.fits.gz",
+              "url": "https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2026_10/00074542030/auxil/sw00074542030pat.fits.gz",
+              "sha256": "9ddfc8f5daeb6aa4183d35698d2dd1f5b32f1ccff63a2bb2d147c7bf0dfc99d0"
+            },
+            "orbit": {
+              "path": "data/raw/swift_bat/sw00074542030sao.fits.gz",
+              "url": "https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2026_10/00074542030/auxil/sw00074542030sao.fits.gz",
+              "sha256": "c14414773be754f4bdfca9ddf78d118b304e0ba1bbc66615a8f1a7f1140ac153"
+            },
+            "detector_enable": {
+              "path": "data/raw/swift_bat/sw00074542030bdecb.hk.gz",
+              "url": "https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2026_10/00074542030/bat/hk/sw00074542030bdecb.hk.gz",
+              "sha256": "0cf0c03e9e6905ffc6fa9933fed0451e08cffac664a35a93ff21d18081f174cf"
+            }
+          },
+          "measurement": {
+            "observed_product": "data/raw/swift_bat/sw00074542030bsvtoo0af1g0281e20.dph.gz",
+            "gti_utc": [
+              [
+                "2026-10-10T01:30:05.000",
+                "2026-10-10T01:44:58.000"
+              ]
+            ],
+            "histogram_rows": 3,
+            "exposure_s": 893.0,
+            "orbit_samples": 893,
+            "earth_limb_clearance_deg": [
+              23.344379660595436,
+              61.276337828157295
+            ],
+            "inside_planning_contour_samples": {
+              "5": 893,
+              "50": 0,
+              "95": 0
+            },
+            "minimum_planning_coding_pct": 5,
+            "earth_clear_and_inside_5pct_all_samples": true,
+            "exact_jwst_overlap_s": {
+              "F150W": 893.0
+            }
+          }
+        },
+        {
+          "obsid": "00035004004",
+          "ra": 39.65088,
+          "dec": 16.60665,
+          "start_time": 61323.0754050926,
+          "stop_time": 61323.0805324074,
+          "exposure": 443.0,
+          "operation_mode": "Survey",
+          "pointing_mode": "POINTING",
+          "filename": "sw00035004004bsvpbo0af2g0281e20.dph",
+          "roll_angle": 53.21725,
+          "name": "AO0235+164",
+          "pointing_offset_deg": 46.3153468278573,
+          "products": {
+            "dph": {
+              "path": "data/raw/swift_bat/sw00035004004bsvtoo0af2g0281e20.dph.gz",
+              "url": "https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2026_10/00035004004/bat/survey/sw00035004004bsvtoo0af2g0281e20.dph.gz",
+              "sha256": "08cb68262cabec7a05c59c9966fe17eb0c3654939aaf240d1cfb816675612146"
+            },
+            "attitude": {
+              "path": "data/raw/swift_bat/sw00035004004pat.fits.gz",
+              "url": "https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2026_10/00035004004/auxil/sw00035004004pat.fits.gz",
+              "sha256": "fa12b8aa4deb364a07f26aa115a1b941ee5530bae864fdf6d421c0464e174e30"
+            },
+            "orbit": {
+              "path": "data/raw/swift_bat/sw00035004004sao.fits.gz",
+              "url": "https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2026_10/00035004004/auxil/sw00035004004sao.fits.gz",
+              "sha256": "26de3057512fdcfd4408bd65114c36adee93ff2b0e57130150889fda39d7a301"
+            },
+            "detector_enable": {
+              "path": "data/raw/swift_bat/sw00035004004bdecb.hk.gz",
+              "url": "https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2026_10/00035004004/bat/hk/sw00035004004bdecb.hk.gz",
+              "sha256": "0b1539095f471c34ed485a167209b7d16777a2b672f96a9832c0903ebecf91de"
+            }
+          },
+          "measurement": {
+            "observed_product": "data/raw/swift_bat/sw00035004004bsvtoo0af2g0281e20.dph.gz",
+            "gti_utc": [
+              [
+                "2026-10-10T01:48:35.000",
+                "2026-10-10T01:55:58.000"
+              ]
+            ],
+            "histogram_rows": 2,
+            "exposure_s": 443.0,
+            "orbit_samples": 443,
+            "earth_limb_clearance_deg": [
+              61.79210082646537,
+              66.10065553616911
+            ],
+            "inside_planning_contour_samples": {
+              "5": 443,
+              "50": 0,
+              "95": 0
+            },
+            "minimum_planning_coding_pct": 5,
+            "earth_clear_and_inside_5pct_all_samples": true,
+            "exact_jwst_overlap_s": {
+              "F150W": 372.34499990940094
+            }
+          }
+        }
+      ]
+    },
+    "nov": {
+      "log": {
+        "path": "data/raw/metadata/module_b_001_swift_bat_products_nov.vot",
+        "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+500+obsid%2Cra%2Cdec%2Cstart_time%2Cstop_time%2Cexposure%2Coperation_mode%2Cpointing_mode%2Cfilename%2Croll_angle%2Cname+FROM+swiftbalog+WHERE+stop_time%3E61368.7432025463+AND+start_time%3C61368.8880117477+ORDER+BY+start_time",
+        "sha256": "b34963e49b3c24b8cdaf316ff7bece55c5ff5d0c2407b620635132cf2849f0cf"
+      },
+      "log_rows": 0,
+      "jwst_exposures": [
+        {
+          "band": "F200W",
+          "receipt": {
+            "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12577/jw12577004001/jw12577004001_02101_00001_nrca1_cal.fits",
+            "path": "data/raw/cross_detector/jw12577004001_02101_00001_nrca1_cal.fits",
+            "sha256": "6c82f2991700d99d1b5d7927c63e634e9a5d9bcc81b534f0e080c1ab8cb70107",
+            "bytes": 117573120,
+            "file": "jw12577004001_02101_00001_nrca1_cal.fits",
+            "expstart_mjd": 61368.76403587963
+          },
+          "interval_utc": [
+            "2026-11-24T18:20:12.700",
+            "2026-11-24T18:43:07.007"
+          ]
+        },
+        {
+          "band": "F200W",
+          "receipt": {
+            "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12577/jw12577004001/jw12577004001_02101_00002_nrca1_cal.fits",
+            "path": "data/raw/cross_detector/jw12577004001_02101_00002_nrca1_cal.fits",
+            "sha256": "4807a01557016bbe6c27bd176717086ec48983f54b373553d6cdfbb0cafaa0e6",
+            "bytes": 117573120,
+            "file": "jw12577004001_02101_00002_nrca1_cal.fits",
+            "expstart_mjd": 61368.78106030093
+          },
+          "interval_utc": [
+            "2026-11-24T18:44:43.610",
+            "2026-11-24T19:07:37.917"
+          ]
+        },
+        {
+          "band": "F200W",
+          "receipt": {
+            "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12577/jw12577004001/jw12577004001_02101_00003_nrca1_cal.fits",
+            "path": "data/raw/cross_detector/jw12577004001_02101_00003_nrca1_cal.fits",
+            "sha256": "0d3f72c2c4c0b289fb2d6285b266f0989e4461ad560b431f43e1df337ed3ade3",
+            "bytes": 117573120,
+            "file": "jw12577004001_02101_00003_nrca1_cal.fits",
+            "expstart_mjd": 61368.79808547454
+          },
+          "interval_utc": [
+            "2026-11-24T19:09:14.585",
+            "2026-11-24T19:32:08.892"
+          ]
+        },
+        {
+          "band": "F150W",
+          "receipt": {
+            "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12577/jw12577004001/jw12577004001_04101_00001_nrca1_cal.fits",
+            "path": "data/raw/cross_detector/jw12577004001_04101_00001_nrca1_cal.fits",
+            "sha256": "aac9b486c6e9dea4fbcf2f59101458fef54d9485e2c021a6e0a014d28edce6bd",
+            "bytes": 117573120,
+            "file": "jw12577004001_04101_00001_nrca1_cal.fits",
+            "expstart_mjd": 61368.81747137731
+          },
+          "interval_utc": [
+            "2026-11-24T19:37:09.527",
+            "2026-11-24T20:00:03.834"
+          ]
+        },
+        {
+          "band": "F150W",
+          "receipt": {
+            "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12577/jw12577004001/jw12577004001_04101_00002_nrca1_cal.fits",
+            "path": "data/raw/cross_detector/jw12577004001_04101_00002_nrca1_cal.fits",
+            "sha256": "1f52a3c21193147bd0379a3acb0f8fe84dfb1669b25feaa8aef32a60cca92db5",
+            "bytes": 117573120,
+            "file": "jw12577004001_04101_00002_nrca1_cal.fits",
+            "expstart_mjd": 61368.83437136574
+          },
+          "interval_utc": [
+            "2026-11-24T20:01:29.686",
+            "2026-11-24T20:24:23.993"
+          ]
+        },
+        {
+          "band": "F150W",
+          "receipt": {
+            "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12577/jw12577004001/jw12577004001_04101_00003_nrca1_cal.fits",
+            "path": "data/raw/cross_detector/jw12577004001_04101_00003_nrca1_cal.fits",
+            "sha256": "7fb8fe039577c2bf1ce7f6bd26ed83eac21c2ee0378a8814e66407ef4ce2a16b",
+            "bytes": 117573120,
+            "file": "jw12577004001_04101_00003_nrca1_cal.fits",
+            "expstart_mjd": 61368.85127208333
+          },
+          "interval_utc": [
+            "2026-11-24T20:25:49.908",
+            "2026-11-24T20:48:44.215"
+          ]
+        }
+      ],
+      "candidates": []
+    }
+  },
+  "time_margin_hours": 0.5,
+  "geometrical_prescreen_deg": 70,
+  "planning_contours": {
+    "5": {
+      "path": "data/raw/swift_bat/calibration/pcode_contours_05.fits",
+      "url": "https://swift.gsfc.nasa.gov/proposals/bat_cal/pcode_contours_05.fits",
+      "sha256": "b769ec0e202feb78c6db1ee60331a0b06cabee2826519a120d69329c73b7730b"
+    },
+    "50": {
+      "path": "data/raw/swift_bat/calibration/pcode_contours_50.fits",
+      "url": "https://swift.gsfc.nasa.gov/proposals/bat_cal/pcode_contours_50.fits",
+      "sha256": "3e89787912fe869ead96b17729e1888deb2cd3ed670eafc2a1a5a2073bfac884"
+    },
+    "95": {
+      "path": "data/raw/swift_bat/calibration/pcode_contours_95.fits",
+      "url": "https://swift.gsfc.nasa.gov/proposals/bat_cal/pcode_contours_95.fits",
+      "sha256": "6a31459d8373faeacce57e88eff25d59c26fa2cb90211563921744b9598d7a8c"
+    }
+  },
+  "earth_screen_radius_km": 6383.1,
+  "detector_rate_energy_kev": [
+    16,
+    49
+  ],
+  "detector_figure": "figures/jwst_cross_detector/module_b_001_swift_bat_coverage.png",
+  "source_count_rate": null,
+  "source_flux_limit": null
+}
