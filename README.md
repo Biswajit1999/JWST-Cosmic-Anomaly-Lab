@@ -88,6 +88,7 @@ observing, catalogue and reduction teams for their data.
 [Observed Harvard photographic plates from 1902–1981](figures/jwst_cross_detector/module_b_001_dasch.png) ·
 [Observed Palomar and UK Schmidt plates from 1955–1999](figures/jwst_cross_detector/module_b_001_dss.png) ·
 [Spitzer images and dated 4.5-micron measurements from 2006](figures/jwst_cross_detector/module_b_001_spitzer_aors_2006.png) ·
+[Historical Spitzer images and separate 4.5-micron flux changes near JADES 103607](figures/jwst_cross_detector/module_b_001_spitzer_two_positions.png) ·
 [VISTA and Spitzer measurements and images from 11 February 2011](figures/jwst_cross_detector/module_b_001_vista_spitzer_20110211.png) ·
 [Spitzer detector images reconstructed for 13 February 2011](figures/jwst_cross_detector/module_b_001_spitzer_cbcd_40861696_ch2.png) ·
 [Spitzer detector images reconstructed for 20 February 2011](figures/jwst_cross_detector/module_b_001_spitzer_cbcd_40855552_ch2.png) ·

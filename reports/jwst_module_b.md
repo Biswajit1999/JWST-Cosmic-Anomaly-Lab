@@ -1366,6 +1366,45 @@ sensitivity leaves variability of the scale seen by JWST unresolved.
 
 ![Observed 2006 Spitzer cutouts and individual 4.5-micron visit differences with uncertainties](../figures/jwst_cross_detector/module_b_001_spitzer_aors_2006.png)
 
+**Separate positions in the February 2006 Spitzer differences.** We
+fit separate signed point-source amplitudes at the JWST position
+and JADES 103483, 1.56″ away, after aligning and matching the infrared
+images. The fits use Gaussian and Moffat profiles and nearby paired
+control positions. The two fitted fluxes in the combined-image
+comparisons have modest negative correlations across the controls.
+
+| 4.5-micron comparison | JWST position (nJy) | JADES 103483 (nJy) |
+| --- | ---: | ---: |
+| SIMPLE 2006 minus GOODS 2004 | +282 ± 165 | +143 ± 161 |
+| SIMPLE 2006 minus S-CANDELS 2011 | +325 ± 195 | +24 ± 208 |
+| Deeper individual visit on 11 February minus that on 10 February 2006 | +28 ± 279 | +350 ± 378 |
+
+The first two rows share the 2006 mosaic. The last compares two
+visits directly, with neither historical reference in the
+difference. Across the tested two-source settings the JWST position
+stays within 1.93 times the local scatter. We also fitted a third,
+brighter IRAC peak located 4.40″ away in the August 2004 reference
+image. In the direct visit difference that position has +1.05 ±
+0.36 µJy in the Gaussian fit and +1.60 ± 0.53 µJy in the Moffat fit.
+The corresponding JWST-position changes remain within their local
+scatter. This spatial difference identifies a separate place where
+the images disagree. It remains sensitive to matching and point
+response in this crowded scene.
+
+We reran image matching with artificial sources at each nominated
+position and used the measured response to test assignment in 132
+nearby control pairs. For an injected width of 1.93″, only 1–3
+controls per source and reference correctly recovered 25 nJy.
+At the JWST position, 1.0 µJy was the first tested input reaching
+90% correct recovery against either reference. These are same-band
+Spitzer sensitivity tests. The data leave the cause of the 2006
+residual and recurrence at the JWST flux scale unresolved.
+[SIMPLE survey](https://arxiv.org/abs/1011.2764) ·
+[S-CANDELS data release](https://irsa.ipac.caltech.edu/data/SPITZER/S-CANDELS/overview.html) ·
+[Signed fits, alignment variants and recovery records](../results/jwst_cross_detector/module_b_001_spitzer_two_positions.json).
+
+![Observed February 2006 Spitzer image, matched differences, and separate flux uncertainties at the JWST position and JADES 103483.](../figures/jwst_cross_detector/module_b_001_spitzer_two_positions.png)
+
 The 2011 IRAC queries returned zero products from 13 through
 30 January. The earliest observation-request mosaics returned after
 that interval start on 11 February. This leaves both the
