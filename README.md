@@ -1,6 +1,6 @@
 # JWST Cosmic Anomaly Lab
 
-**Biswajit Jana · Independent researcher**
+**[Biswajit Jana](https://github.com/Biswajit1999) · Independent researcher**
 
 **JADES 103607 in JWST GOODS-S** is the focus of Biswajit Jana’s analysis
 of an October–November 2026 near-infrared transient candidate. This
@@ -13,14 +13,16 @@ exoplanet transit searches.
 [Find a target by catalogue ID](#target-and-catalogue-id-index) ·
 [Review the JWST transient measurements](reports/jades103607_review_brief.md) ·
 [Research record](docs/research_record.md) ·
-[Cite this work](#cite-the-jades-103607-analysis)
+[Cite the JADES 103607 report](#cite-the-jades-103607-analysis) ·
+[BibTeX for individual target reports](CITATION.bib)
 
 ## JADES 103607 infrared transient candidate in JWST GOODS-S
 
 Biswajit Jana measured a compact infrared brightening in the Great
 Observatories Origins Deep Survey South field (GOODS-S) at
 **RA 53.18866983°, Dec −27.81253940° (ICRS)**, about 0.05″ from the
-catalogued galaxy JADES 103607. The October excess appears in five
+catalogued galaxy JADES 103607. The transient position in sexagesimal
+ICRS is `03:32:45.2808 −27:48:45.1418`. The October excess appears in five
 filters, in individual NIRCam exposures, and in two reductions of the
 same observations. The November fade appears on a different NIRCam
 module. The fitted positions of the rise and fade agree within 9–21 mas
@@ -72,18 +74,21 @@ data. [How to cite other targets](docs/research_record.md#citing-other-targets).
 
 ## Target and catalogue ID index
 
-| Target and catalogue identifiers | What Biswajit Jana analysed |
-| --- | --- |
-| **JADES 103607**, JWST GOODS-S, ICRS `53.18866983 -27.81253940` | [October 2026 near-infrared rise and November fade](reports/jwst_module_b.md) |
-| **GO 8060 transient 2510038**, JWST GOODS-S | [Multi-epoch infrared light curve of a known transient](reports/jwst_cross_detector.md#public-matches-and-interpretation) |
-| **ZFOURGE CDFS 18559**, near **GO 8060 transient 2510042** | [2025 F444W brightening](reports/jwst_epoch_search.md#six-epoch-follow-up-of-zfourge-cdfs-18559) and [November 2026 multi-band fade](reports/jwst_november_candidate_search.md) |
-| **GO 8060 transient 2510131**, JWST GOODS-S | [Three-filter infrared fade and native detector check](reports/jwst_module_a_pointing1.md#transient-2510131) |
-| **GOODS-N 58441**, **JADES DR5 1058441** | [Lyman-alpha candidate in G140M and PRISM and the foreground diffraction spike](reports/jades_reionization_58441.md) |
-| **GN-89464**, **GN-38432**, GOODS-N | [JWST NIRSpec Balmer-line fits and reduction sensitivity](reports/balmer_profiles.md) |
-| **GLIMPSE-17775** | [Independent reanalysis of the published black-hole-star candidate](reports/expanded_search.md#published-glimpse-17775-benchmark) |
-| **The Cliff**, **RUBIES-UDS-154183** | [Line-profile sensitivity in the published source](reports/expanded_search.md#rubies-154183--published_benchmark) |
-| **K08223.01**, **KIC 11446424** | [Multi-quarter Kepler transit measurements for a catalogue candidate](reports/transit_followup.md#k0822301-across-the-kepler-baseline) |
-| **Kepler-1850** | [Companion search and checks on a weak transit residual](reports/kepler_companions.md) |
+| Target and catalogue identifiers | What Biswajit Jana measured | Citation key |
+| --- | --- | --- |
+| **JADES 103607**, JWST GOODS-S, ICRS `53.18866983 -27.81253940` | [October 2026 near-infrared rise and November fade](reports/jwst_module_b.md) | `jana2026jades103607` |
+| **GO 8060 transient 2510038**, JWST GOODS-S | [Multi-epoch infrared light curve of a known transient](reports/jwst_cross_detector.md#public-matches-and-interpretation) | |
+| **ZFOURGE CDFS 18559**, near **GO 8060 transient 2510042** | [2025 F444W brightening](reports/jwst_epoch_search.md#six-epoch-follow-up-of-zfourge-cdfs-18559) and [November 2026 multi-band fade](reports/jwst_november_candidate_search.md) | |
+| **GO 8060 transient 2510131**, JWST GOODS-S | [Three-filter infrared fade and native detector check](reports/jwst_module_a_pointing1.md#transient-2510131) | |
+| **GOODS-N 58441**, **JADES DR5 1058441** | [Lyman-alpha candidate in G140M and PRISM and the foreground diffraction spike](reports/jades_reionization_58441.md) | `jana2026goodsn58441` |
+| **GN-89464**, **GN-38432**, GOODS-N | [JWST NIRSpec Balmer-line fits and reduction sensitivity](reports/balmer_profiles.md) | |
+| **GLIMPSE-17775** | [Reanalysis of the published black-hole-star candidate using the released spectrum](reports/expanded_search.md#published-glimpse-17775-benchmark) | `jana2026glimpse17775` |
+| **The Cliff**, **RUBIES-UDS-154183** | [Line-profile sensitivity in the published source](reports/expanded_search.md#rubies-154183--published_benchmark) | `jana2026rubies154183` |
+| **K08223.01**, **KIC 11446424** | [Multi-quarter Kepler transit measurements for a catalogue candidate](reports/transit_followup.md#k0822301-across-the-kepler-baseline) | `jana2026k0822301` |
+| **Kepler-1850**, **KIC 7879433** | [Companion search and checks on a weak transit residual](reports/kepler_companions.md#kepler-1850-residual) | `jana2026kepler1850` |
+
+For a target with a citation key, copy its entry from [CITATION.bib](CITATION.bib).
+For any report, use [the citation instructions for the exact version](docs/research_record.md#citing-other-targets).
 
 <details>
 <summary>Observed images, archive records, and measurement tables</summary>

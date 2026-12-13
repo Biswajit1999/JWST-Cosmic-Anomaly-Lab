@@ -25,14 +25,18 @@ its archive receipts. Credit the relevant observing programmes and
 catalogue and reduction teams for the source data. The galaxy near the
 transient candidate was already catalogued by JADES.
 [Target index](../README.md#target-and-catalogue-id-index) ·
-[AAS professional and ethical standards](https://aas.org/policies/ethics).
+[AAS Journals attribution and citation standards](https://journals.aas.org/professional-and-ethical-standards-for-the-aas-journals/).
 
 ## Citing other targets
 
-Use the target’s report as the reference for Jana’s analysis. Include
+Use the target’s report as the reference for Jana’s analysis. The
+[target index](../README.md#target-and-catalogue-id-index) lists citation
+keys for named results in [CITATION.bib](../CITATION.bib). Each of those
+entries points to the version that contains the cited analysis. Include
 Biswajit Jana, the report title, the date, and a link pinned to the commit
-you used. On GitHub, open the report and press `y` to get its permanent
-link. Cite the survey papers for the input observations and any earlier
+you used when citing a different version or a report without an entry.
+On GitHub, open the report and press `y` to get its permanent link.
+Cite the survey papers for the input observations and any earlier
 identification. For example, cite Jana’s **GLIMPSE-17775** section for the
 archival reanalysis and the paper cited in that section for the original
 black-hole-star interpretation. [Target reports](../README.md#target-and-catalogue-id-index) ·
