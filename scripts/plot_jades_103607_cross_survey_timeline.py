@@ -51,6 +51,7 @@ KEYS = (
     "wise_history",
     "wise_vista_2011",
     "maxi_vista_2011",
+    "fermi_vista_2011",
     "spherex_history",
     "miri_followup",
     "muse_eso",
@@ -156,6 +157,10 @@ def collect(data, hashes):
         ),
         "MAXI GSC event timing": day_list(
             row["begin_utc"] for row in data["maxi_vista_2011"]["stream_results"]["gsc_low"]["clusters"]
+        ),
+        "Fermi LAT measured": day_list(
+            start for start, _ in data["fermi_vista_2011"]["results_by_incidence_deg"]["60.0"]
+            ["summaries"]["full"]["utc_intervals"]
         ),
         "SPHEREx Level 2 measured": day_list(
             row["start_utc"]

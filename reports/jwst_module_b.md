@@ -1836,6 +1836,32 @@ no useful BAT flux limit for those intervals.
 
 ![Measured Swift BAT pointing offsets during the VISTA and WISE observations near JADES 103607.](../figures/jwst_cross_detector/module_b_001_swift_bat_vista_2011.png)
 
+**Fermi LAT gamma-ray limits during the January 2011 VISTA sequence.**
+The Fermi Science Support Center search covers 01:00–04:30 UTC
+within 8° of the JWST position. The 79 returned photons have
+zenith angles from 110.0° to 118.7° and fall outside the adopted
+90° photon cut. One-second spacecraft records and the photon
+file's good-time intervals establish nonzero exposure in both
+VISTA pawprints. Zero selected photons fall within the 1° aperture.
+
+| UTC window | Qualified LAT livetime (s) | 95% upper limit, 1–100 GeV (photons cm⁻² s⁻¹) |
+| --- | ---: | ---: |
+| 01:00–04:30 | 3,556.37 | 1.26 × 10⁻⁷ |
+| First VISTA pawprint | 70.51 | 8.64 × 10⁻⁶ |
+| Second VISTA pawprint | 491.01 | 9.00 × 10⁻⁷ |
+| WISE frameset | 0 | Unconstrained |
+
+The table uses a 60° incidence cut and an assumed photon index
+of 2.0. The JSON includes the 78° incidence check and a second
+spectrum with index 2.5. Each bound uses the aperture-corrected
+response and assumes constant emission over the sampled window.
+The bounds apply to gamma rays. Emission between the LAT visits
+and a brief counterpart at the WISE time remain unconstrained.
+[Fermi public data documentation](https://fermi.gsfc.nasa.gov/ssc/data/) ·
+[FSSC query and spacecraft receipts, exposures and flux limits](../results/jwst_cross_detector/module_b_001_fermi_vista_2011.json).
+
+![Fermi LAT aperture and measured spacecraft livetime around the January 2011 VISTA and WISE observations.](../figures/jwst_cross_detector/module_b_001_fermi_vista_2011.png)
+
 **VLT/HAWK-I Ks visits around 27 January 2011.** The ESO Phase 3
 footprint query for that UTC date returns two VISTA VIDEO H-band
 pawprints at the target and one VIDEO H-band tile derived by mosaicking
@@ -3333,7 +3359,8 @@ The DSS row marks five measured photographic exposures on four calendar dates.
 The DES z-band measurements, Swift XRT visits, Swift UVOT snapshot,
 Euclid H-band visits, ZTF public image dates, TESS cadence days,
 Las Cumbres r′ measurements, WISE visit metadata and the measured
-26–27 January 2011 WISE frames, the January 2011 MAXI event times, SPHEREx Level 2
+26–27 January 2011 WISE frames, the January 2011 MAXI event times
+and Fermi LAT exposure, SPHEREx Level 2
 measurements, nightly VISTA VIDEO H and VLT HAWK-I Ks images,
 NTT SOFI near-infrared imaging, VLT ISAAC nightly images,
 VLT VIMOS optical imaging,

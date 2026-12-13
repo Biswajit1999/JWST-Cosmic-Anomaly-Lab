@@ -141,7 +141,7 @@ def summarize(ranges, events, sc_spans, lt_fraction, response, target_events):
                 spectrum_models=spectra, aperture_exposure_cm2_s_by_energy=energy_exposure.tolist())
 
 
-def measure(selection, calibration, target, epoch, incidence_limit):
+def measure(selection, calibration, target, epoch, incidence_limit, *, custom_windows=None, roi_radius=None):
     observation = selection["products"]
     with (fits.open(verified_path(observation["EVENTS"]["record"])) as ft1,
           fits.open(verified_path(observation["SC_DATA"]["record"])) as ft2):
@@ -152,8 +152,13 @@ def measure(selection, calibration, target, epoch, incidence_limit):
         if h["TIMESYS"] != "TT" or h["TIMEZERO"] != 0 or h["PASS_VER"] != "P8R3":
             raise ValueError("Unexpected time reference or LAT event processing")
         ref = Time(h["MJDREFI"], h["MJDREFF"], format="mjd", scale="tt")
-        events = ft1["EVENTS"].data.copy()
+        raw_events = ft1["EVENTS"].data
         raw_sc = ft2["SC_DATA"].data
+        if custom_windows is not None:
+            lo, hi = (Time(selection["bounds_utc"], scale="utc").tt - ref).sec
+            raw_events = raw_events[(raw_events["TIME"] >= lo) & (raw_events["TIME"] < hi)]
+            raw_sc = raw_sc[(raw_sc["START"] < hi) & (raw_sc["STOP"] > lo)]
+        events = raw_events.copy()
         gstart, gstop = checked_bounds(ft1["GTI"].data["START"], ft1["GTI"].data["STOP"])
         zenith = SkyCoord(raw_sc["RA_ZENITH"], raw_sc["DEC_ZENITH"], unit="deg")
         boresight = SkyCoord(raw_sc["RA_SCZ"], raw_sc["DEC_SCZ"], unit="deg")
@@ -180,8 +185,10 @@ def measure(selection, calibration, target, epoch, incidence_limit):
         & (events["ENERGY"] >= ENERGY[0]) & (events["ENERGY"] <= ENERGY[-1])
         & contains(time, start, stop) & contains(time, gstart, gstop)
     )
+    if roi_radius is not None:
+        cut &= separations <= roi_radius
     in_aperture = cut & (separations <= APERTURE_DEG)
-    nircam = exact_jwst_windows(epoch)
+    nircam = exact_jwst_windows(epoch) if custom_windows is None else []
 
     def bounds(utc_pairs):
         utc = np.asarray(utc_pairs, dtype=str).tolist()
@@ -192,14 +199,15 @@ def measure(selection, calibration, target, epoch, incidence_limit):
                                    np.minimum(met[:, None, 1], gstop).ravel()))
         return clipped[clipped[:, 1] > clipped[:, 0]]
 
-    start_date, stop_date = np.asarray(selection["bounds_utc"], dtype="datetime64[D]")
-    daily_edges = np.arange(start_date, stop_date + np.timedelta64(1, "D"))
-    daily = [[str(first), str(last)] for first, last in zip(daily_edges[:-1], daily_edges[1:], strict=True)]
-    windows = dict(full=selection["bounds_utc"], jwst_utc_days=JWST_UTC_DAYS[epoch])
-    windows = {key: [value] for key, value in windows.items()}
-    windows["nircam_exposures"] = [row["interval_utc"] for row in nircam]
-    for d in daily:
-        windows[d[0]] = [d]
+    windows = custom_windows
+    if windows is None:
+        start_date, stop_date = np.asarray(selection["bounds_utc"], dtype="datetime64[D]")
+        daily_edges = np.arange(start_date, stop_date + np.timedelta64(1, "D"))
+        daily = [[str(first), str(last)] for first, last in zip(daily_edges[:-1], daily_edges[1:], strict=True)]
+        windows = dict(full=[selection["bounds_utc"]], jwst_utc_days=[JWST_UTC_DAYS[epoch]])
+        windows["nircam_exposures"] = [row["interval_utc"] for row in nircam]
+        for d in daily:
+            windows[d[0]] = [d]
     summaries = {}
     for label, pairs in windows.items():
         span = bounds(pairs)
