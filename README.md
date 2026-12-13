@@ -51,6 +51,10 @@ GOODS-S 21067** (0.222″ away) and **ZFOURGE CDFS 14409** (0.399″ away).
 They are positional matches. The host identification and its spectroscopic
 redshift remain open. [Catalogue positions and provenance](reports/jwst_module_b.md#earlier-records-of-variability-and-active-nuclei).
 
+The nearest JADES DR4 spectrum is for **JADES 103483**, a separate
+galaxy 1.559″ away at z = 5.2497. Its archival NIRSpec slitlets pass
+0.961″ from the transient position. [Observed JWST image and slitlet geometry](figures/jwst_cross_detector/module_b_001_jades_dr4_slitlets.png).
+
 <img src="figures/jwst_cross_detector/module_b_001_november_photometry.png" width="810" alt="Observed JWST GOODS-S images and signed photometry showing the October 2026 brightening and November fade near JADES 103607.">
 
 ### Cite the JADES 103607 analysis

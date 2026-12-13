@@ -28,6 +28,7 @@ commands:
   - python scripts/measure_jades_103607_muse_eso.py
   - python scripts/check_jades_103607_priority.py
   - python scripts/check_jades_103607_followup.py
+  - python scripts/check_jades_103607_dr4_slitlets.py
   - python scripts/audit_jades_103607_grism_host_coverage.py
   - python scripts/measure_jades_103607_grism_host_lines.py
   - python scripts/measure_jades_103607_hst_history.py
@@ -157,6 +158,7 @@ inputs:
   short_detectors: [NRCB1, NRCB2, NRCB3, NRCB4]
   long_detector: NRCBLONG
 limitations:
+  - The JADES DR4 slitlet check uses the catalogue position and released REGION polygons for the nearest listed NIRSpec target. It does not measure throughput at the transient position or audit unassigned shutters.
   - The 2011 Fermi LAT result uses one-second spacecraft records, a 1-degree aperture and assumed photon spectra. The gamma-ray upper limits assume constant emission over the sampled window. The WISE exposure has zero qualified LAT livetime and a null LAT flux limit.
   - The January 2011 Swift BAT comparison screens archive survey times using one-second spacecraft pointing samples and the mission's approximate 5 percent partial-coding contour. It measures pointing and leaves the source flux limit null.
   - The January 2011 MAXI audit uses astropy-healpix from the rubin optional dependencies and measures selected event positions and timing. The overlapping telemetry streams provide one timing check. The counts do not establish target live exposure, an aperture background model or a flux limit.
@@ -271,6 +273,9 @@ outputs:
   - results/jwst_cross_detector/module_b_001_muse_eso.json
   - results/jwst_cross_detector/module_b_001_priority_20261126.json
   - results/jwst_cross_detector/module_b_001_followup_20261126.json
+  - results/jwst_cross_detector/module_b_001_jades_dr4_slitlets.json
+  - figures/jwst_cross_detector/module_b_001_jades_dr4_slitlets.png
+  - figures/jwst_cross_detector/module_b_001_jades_dr4_slitlets.pdf
   - results/jwst_cross_detector/module_b_001_grism_host_coverage.json
   - results/jwst_cross_detector/module_b_001_grism_host_lines.json
   - results/jwst_cross_detector/module_b_001_hst_f160w_history.json

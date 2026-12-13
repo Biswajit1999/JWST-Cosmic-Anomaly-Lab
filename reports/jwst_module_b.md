@@ -801,6 +801,23 @@ away. The closest ACES entry has no measured redshift.
 [DAWN JWST Archive](https://dawn-cph.github.io/dja/) ·
 [Catalogue and observing-plan checks](../results/jwst_cross_detector/module_b_001_followup_20261126.json).
 
+The 13 December check of the JADES DR4 v1.2.1 catalogue searched
+3,387 GOODS-S rows with sky coordinates. Three entries lie within 10″
+and zero lie within 1″. The closest is JADES 103483 at 1.559″, with
+catalogue redshift **z = 5.249704** and quality flag A. Its released
+prism and G140M, G235M and G395M products from 2023 each give five
+slitlet polygons. In every mode, the closest polygon edge is 0.961″
+from the transient position. The four files match the catalogue
+target ID, tier and sky position. The catalogue PID is 1180 and the
+four FITS headers give PROPOSID 1286. The geometry check uses the
+polygons in the FITS files. The redshift belongs to JADES 103483.
+The 2026 transient still lacks a spectroscopic host redshift.
+[JADES DR4 data](https://jades-survey.github.io/scientists/data.html#jades-data-release-4-the-full-spectroscopic-sample) ·
+[DR4 spectroscopic catalogue paper](https://doi.org/10.1093/mnras/stag939) ·
+[Slitlet coordinates and FITS receipts](../results/jwst_cross_detector/module_b_001_jades_dr4_slitlets.json).
+
+![Observed NIRCam F150W archive image showing the 2026 transient position and the separate JADES 103483 prism slitlets](../figures/jwst_cross_detector/module_b_001_jades_dr4_slitlets.png)
+
 The 26 November GO 12577 archive and DAWN inventory showed no
 later covering exposure than the 24 November visit. The MIRAGE
 observations above were obtained under a separate programme. The

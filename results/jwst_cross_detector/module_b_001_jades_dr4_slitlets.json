@@ -1,0 +1,475 @@
+{
+  "executed_utc": "2026-12-13T17:38:50.094770+00:00",
+  "script_sha256": "f8bc5232ff29da79fc6a99faf8e12a02884d505ecf250bcd54ec3f7d99fd392d",
+  "position_source_sha256": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
+  "transient_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "catalogue": {
+    "url": "https://jades.herts.ac.uk/DR4/Combined_DR4_external_v1.2.1.fits",
+    "path": "data/raw/jades_dr4.fits",
+    "sha256": "4b4e7fd4306208ee801406c7ed73fdab895a2e67184af7f639a91e5f9c8ab7d4",
+    "goods_s_rows_with_coordinates": 3387,
+    "search_radius_arcsec": 10,
+    "row_count_within_1_arcsec": 0
+  },
+  "nearby_rows": [
+    {
+      "catalogue_id": "goods-s-mediumjwst_103483",
+      "nirspec_id": 103483,
+      "nircam_dr5_id": 103483,
+      "programme": 1180,
+      "date_utc": "2023-10-08",
+      "z_spec": 5.249704147326002,
+      "z_quality": "A",
+      "separation_arcsec": 1.5586949812882487,
+      "icrs_deg": [
+        53.18831068785238,
+        -27.812833611017737
+      ],
+      "exposure_seconds": {
+        "clear-prism": 2480.0,
+        "f070lp-g140m": 3063.0,
+        "f170lp-g235m": 3063.0,
+        "f290lp-g395m": 3063.0
+      }
+    },
+    {
+      "catalogue_id": "goods-s-mediumjwst_199216",
+      "nirspec_id": 199216,
+      "nircam_dr5_id": 199216,
+      "programme": 1180,
+      "date_utc": "2023-10-08",
+      "z_spec": 1.2249029991414395,
+      "z_quality": "A",
+      "separation_arcsec": 5.690367631234807,
+      "icrs_deg": [
+        53.18960680614442,
+        -27.81119341917333
+      ],
+      "exposure_seconds": {
+        "clear-prism": 6200.0,
+        "f070lp-g140m": 6127.0,
+        "f170lp-g235m": 6127.0,
+        "f290lp-g395m": 6127.0
+      }
+    },
+    {
+      "catalogue_id": "goods-s-mediumjwst_199210",
+      "nirspec_id": 199210,
+      "nircam_dr5_id": 199210,
+      "programme": 1180,
+      "date_utc": "2023-10-08",
+      "z_spec": 2.62515,
+      "z_quality": "C",
+      "separation_arcsec": 7.962800190062094,
+      "icrs_deg": [
+        53.18661873233903,
+        -27.811273995632053
+      ],
+      "exposure_seconds": {
+        "clear-prism": 6200.0
+      }
+    }
+  ],
+  "nearest_target_spectra": {
+    "clear-prism": {
+      "url": "https://jades.herts.ac.uk/DR4/goods-s/spectra/clear-prism/goods-s-mediumjwst/hlsp_jades_jwst_nirspec_goods-s-mediumjwst-00103483_clear-prism_v1.0_x1d.fits",
+      "path": "data/raw/independent/hlsp_jades_jwst_nirspec_goods-s-mediumjwst-00103483_clear-prism_v1.0_x1d.fits",
+      "sha256": "19374dde9308274225aca452df5afee0faeee065809c898f70c2bf8f85c33a02",
+      "catalogue_header_offset_arcsec": 2.289999370653732e-11,
+      "fits_header": {
+        "PROPOSID": 1286,
+        "DATE-BEG": "2023-10-08T05:34:30.192",
+        "DATE-END": "2023-10-08T06:39:40.002",
+        "XPOSURE": 3720.166949999999
+      },
+      "slitlets": [
+        {
+          "component": 1,
+          "ra_deg": [
+            53.1884309,
+            53.1882848,
+            53.1882888,
+            53.1884349
+          ],
+          "dec_deg": [
+            -27.8128186,
+            -27.8128259,
+            -27.8128812,
+            -27.8128739
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 1.2605750867501382
+        },
+        {
+          "component": 1,
+          "ra_deg": [
+            53.1882639,
+            53.1881178,
+            53.1881217,
+            53.1882678
+          ],
+          "dec_deg": [
+            -27.8128269,
+            -27.8128342,
+            -27.8128895,
+            -27.8128822
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 1.6558569019962055
+        },
+        {
+          "component": 1,
+          "ra_deg": [
+            53.188598,
+            53.1884519,
+            53.1884558,
+            53.1886019
+          ],
+          "dec_deg": [
+            -27.8128102,
+            -27.8128175,
+            -27.8128728,
+            -27.8128655
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 1.001342421767193
+        },
+        {
+          "component": 1,
+          "ra_deg": [
+            53.1880968,
+            53.1879508,
+            53.1879547,
+            53.1881008
+          ],
+          "dec_deg": [
+            -27.8128353,
+            -27.8128425,
+            -27.8128978,
+            -27.8128905
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 2.112794496874594
+        },
+        {
+          "component": 1,
+          "ra_deg": [
+            53.1887651,
+            53.188619,
+            53.1886229,
+            53.188769
+          ],
+          "dec_deg": [
+            -27.8128019,
+            -27.8128092,
+            -27.8128645,
+            -27.8128572
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 0.960594865694738
+        }
+      ]
+    },
+    "f070lp-g140m": {
+      "url": "https://jades.herts.ac.uk/DR4/goods-s/spectra/f070lp-g140m/goods-s-mediumjwst/hlsp_jades_jwst_nirspec_goods-s-mediumjwst-00103483_f070lp-g140m_v1.0_x1d.fits",
+      "path": "data/raw/independent/hlsp_jades_jwst_nirspec_goods-s-mediumjwst-00103483_f070lp-g140m_v1.0_x1d.fits",
+      "sha256": "6e7112275a956623c4809d811d65529a29d0450f09b4b6c8c9d244f007e37217",
+      "catalogue_header_offset_arcsec": 2.289999370653732e-11,
+      "fits_header": {
+        "PROPOSID": 1286,
+        "DATE-BEG": "2023-10-08T02:29:13.293",
+        "DATE-END": "2023-10-08T03:23:26.637",
+        "XPOSURE": 3063.666899999999
+      },
+      "slitlets": [
+        {
+          "component": 1,
+          "ra_deg": [
+            53.1884309,
+            53.1882848,
+            53.1882888,
+            53.1884349
+          ],
+          "dec_deg": [
+            -27.8128186,
+            -27.8128259,
+            -27.8128812,
+            -27.8128739
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 1.2605750867501382
+        },
+        {
+          "component": 1,
+          "ra_deg": [
+            53.1882639,
+            53.1881178,
+            53.1881217,
+            53.1882678
+          ],
+          "dec_deg": [
+            -27.8128269,
+            -27.8128342,
+            -27.8128895,
+            -27.8128822
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 1.6558569019962055
+        },
+        {
+          "component": 1,
+          "ra_deg": [
+            53.188598,
+            53.1884519,
+            53.1884558,
+            53.1886019
+          ],
+          "dec_deg": [
+            -27.8128102,
+            -27.8128175,
+            -27.8128728,
+            -27.8128655
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 1.001342421767193
+        },
+        {
+          "component": 1,
+          "ra_deg": [
+            53.1880968,
+            53.1879508,
+            53.1879547,
+            53.1881008
+          ],
+          "dec_deg": [
+            -27.8128353,
+            -27.8128425,
+            -27.8128978,
+            -27.8128905
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 2.112794496874594
+        },
+        {
+          "component": 1,
+          "ra_deg": [
+            53.1887651,
+            53.188619,
+            53.1886229,
+            53.188769
+          ],
+          "dec_deg": [
+            -27.8128019,
+            -27.8128092,
+            -27.8128645,
+            -27.8128572
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 0.960594865694738
+        }
+      ]
+    },
+    "f170lp-g235m": {
+      "url": "https://jades.herts.ac.uk/DR4/goods-s/spectra/f170lp-g235m/goods-s-mediumjwst/hlsp_jades_jwst_nirspec_goods-s-mediumjwst-00103483_f170lp-g235m_v1.0_x1d.fits",
+      "path": "data/raw/independent/hlsp_jades_jwst_nirspec_goods-s-mediumjwst-00103483_f170lp-g235m_v1.0_x1d.fits",
+      "sha256": "52c8b5bac63b00eb92e23b47895561d1d50293b33db3cf9e0a8782e12553e3b0",
+      "catalogue_header_offset_arcsec": 2.289999370653732e-11,
+      "fits_header": {
+        "PROPOSID": 1286,
+        "DATE-BEG": "2023-01-28T16:45:45.379",
+        "DATE-END": "2023-01-28T17:06:40.024",
+        "XPOSURE": 3720.166949999999
+      },
+      "slitlets": [
+        {
+          "component": 1,
+          "ra_deg": [
+            53.1884309,
+            53.1882848,
+            53.1882888,
+            53.1884349
+          ],
+          "dec_deg": [
+            -27.8128186,
+            -27.8128259,
+            -27.8128812,
+            -27.8128739
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 1.2605750867501382
+        },
+        {
+          "component": 1,
+          "ra_deg": [
+            53.1882639,
+            53.1881178,
+            53.1881217,
+            53.1882678
+          ],
+          "dec_deg": [
+            -27.8128269,
+            -27.8128342,
+            -27.8128895,
+            -27.8128822
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 1.6558569019962055
+        },
+        {
+          "component": 1,
+          "ra_deg": [
+            53.188598,
+            53.1884519,
+            53.1884558,
+            53.1886019
+          ],
+          "dec_deg": [
+            -27.8128102,
+            -27.8128175,
+            -27.8128728,
+            -27.8128655
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 1.001342421767193
+        },
+        {
+          "component": 1,
+          "ra_deg": [
+            53.1880968,
+            53.1879508,
+            53.1879547,
+            53.1881008
+          ],
+          "dec_deg": [
+            -27.8128353,
+            -27.8128425,
+            -27.8128978,
+            -27.8128905
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 2.112794496874594
+        },
+        {
+          "component": 1,
+          "ra_deg": [
+            53.1887651,
+            53.188619,
+            53.1886229,
+            53.188769
+          ],
+          "dec_deg": [
+            -27.8128019,
+            -27.8128092,
+            -27.8128645,
+            -27.8128572
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 0.960594865694738
+        }
+      ]
+    },
+    "f290lp-g395m": {
+      "url": "https://jades.herts.ac.uk/DR4/goods-s/spectra/f290lp-g395m/goods-s-mediumjwst/hlsp_jades_jwst_nirspec_goods-s-mediumjwst-00103483_f290lp-g395m_v1.0_x1d.fits",
+      "path": "data/raw/independent/hlsp_jades_jwst_nirspec_goods-s-mediumjwst-00103483_f290lp-g395m_v1.0_x1d.fits",
+      "sha256": "02dea9f8faa7c3340f8ae24ce8d14643a03989d20ed4d4403e93a3d4f8f18651",
+      "catalogue_header_offset_arcsec": 2.289999370653732e-11,
+      "fits_header": {
+        "PROPOSID": 1286,
+        "DATE-BEG": "2023-10-08T04:30:47.814",
+        "DATE-END": "2023-10-08T04:48:03.625",
+        "XPOSURE": 3063.666899999999
+      },
+      "slitlets": [
+        {
+          "component": 1,
+          "ra_deg": [
+            53.1884309,
+            53.1882848,
+            53.1882888,
+            53.1884349
+          ],
+          "dec_deg": [
+            -27.8128186,
+            -27.8128259,
+            -27.8128812,
+            -27.8128739
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 1.2605750867501382
+        },
+        {
+          "component": 1,
+          "ra_deg": [
+            53.1882639,
+            53.1881178,
+            53.1881217,
+            53.1882678
+          ],
+          "dec_deg": [
+            -27.8128269,
+            -27.8128342,
+            -27.8128895,
+            -27.8128822
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 1.6558569019962055
+        },
+        {
+          "component": 1,
+          "ra_deg": [
+            53.188598,
+            53.1884519,
+            53.1884558,
+            53.1886019
+          ],
+          "dec_deg": [
+            -27.8128102,
+            -27.8128175,
+            -27.8128728,
+            -27.8128655
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 1.001342421767193
+        },
+        {
+          "component": 1,
+          "ra_deg": [
+            53.1880968,
+            53.1879508,
+            53.1879547,
+            53.1881008
+          ],
+          "dec_deg": [
+            -27.8128353,
+            -27.8128425,
+            -27.8128978,
+            -27.8128905
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 2.112794496874594
+        },
+        {
+          "component": 1,
+          "ra_deg": [
+            53.1887651,
+            53.188619,
+            53.1886229,
+            53.188769
+          ],
+          "dec_deg": [
+            -27.8128019,
+            -27.8128092,
+            -27.8128645,
+            -27.8128572
+          ],
+          "contains_transient": false,
+          "nearest_edge_arcsec": 0.960594865694738
+        }
+      ]
+    }
+  },
+  "scope": "Pre-event DR4 catalogue and slitlet geometry for its nearest listed target. This search provides neither a host redshift nor a flux limit for the transient."
+}
