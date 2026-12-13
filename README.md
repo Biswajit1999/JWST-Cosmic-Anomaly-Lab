@@ -105,6 +105,7 @@ For any report, use [the citation instructions for the exact version](docs/resea
 [Five Hubble optical epochs from 2002–2003 with flux uncertainties](figures/jwst_cross_detector/module_b_001_hst_acs_f850lp_registered.png) ·
 [Host spectra and follow-up coverage](reports/jwst_module_b.md#additional-host-spectra-and-planned-coverage) ·
 [Measured JWST grism line sensitivity with injected profiles](reports/jwst_module_b.md#calibrated-emission-line-recovery-before-the-transient) ·
+[Observed FRESCO overlap from JADES 198839 near the expected Paschen beta line](reports/jwst_module_b.md#a-dispersed-source-overlaps-the-historical-paschen-beta-aperture) ·
 [Historical Hubble and ESO spectroscopy coverage](reports/jwst_module_b.md#historical-hubble-grism-and-eso-catalogue-coverage) ·
 [Observed 2011 Hubble grism pixels and line fits](figures/jwst_cross_detector/module_b_001_hst_g141_trace.png) ·
 [Nearby galaxy traces and line sensitivity](figures/jwst_cross_detector/module_b_001_hst_g141_blends.png) ·

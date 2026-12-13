@@ -930,6 +930,47 @@ level or a redshift to the host.
 
 ![Observed FRESCO detector cutout at the expected Paschen beta trace and the measured recovery of Gaussian lines injected into the archived exposures](../figures/jwst_cross_detector/module_b_001_grism_recovery.png)
 
+#### A dispersed source overlaps the historical Paschen beta aperture
+
+We searched 4,032 JADES DR2 photometry entries within 70″ of the
+transient for overlapping first-order FRESCO traces. Sixteen catalogued
+sources project within eight cross-dispersion pixels of the expected
+Paschen beta location at trial z = 2.47. The strongest match to the
+bright band is **JADES 198839** at ICRS 53.1793442°, −27.8125939°,
+29.695″ from the transient in direct imaging. Its predicted trace is
+within one detector pixel of the measured band centre in all eight
+exposures, with median absolute separation 0.50 pixels. The contaminant
+falls near 3.986 microns in its own spectrum where it crosses the
+transient's 4.449-micron line window. The next closest trace is within
+one pixel in six exposures and belongs to a source with a catalogue
+F444W flux of 6.8 nJy, compared with 11.65 µJy for JADES 198839.
+[JADES DR2 photometry](https://vizier.cfa.harvard.edu/viz-bin/VizieR-3?-source=V%2F159%2Fgskron) ·
+[FRESCO survey](https://doi.org/10.1093/mnras/stad2411) ·
+[Trace projections and frame-by-frame measurements](../results/jwst_cross_detector/module_b_001_fresco_overlap.json).
+
+Assuming a flat flux density in frequency, the F444W catalogue flux
+predicts a median 268 mDN/s per dispersion column when integrated
+across the JADES 198839 trace. The measured cross-trace Gaussian fits
+in the sidebands give a median 172 mDN/s per column, with individual
+values from 92 to 465 mDN/s. The catalogue position and brightness
+support JADES 198839 as the main contributor. The simplified continuum
+estimate leaves the source colour, morphology and other projected light
+unmodelled.
+
+We separately fitted a compact line at the transient trace and a line
+at the overlapping trace, allowing a smooth continuum for each.
+With the contaminant centred on the predicted trace, the signed
+transient Paβ flux was **−0.30 ± 0.24**. With the contaminant
+centred on the measured sideband ridge, it was **−0.22 ± 0.16**.
+Both values are in 10⁻¹⁸ erg cm⁻² s⁻¹ with errors from the scaled
+median absolute deviation of eight shifted dispersion windows. The
+two FRESCO sequences each give negative fitted amplitudes in both
+models. The same data enter both fits. These measurements leave Paβ
+undetected at the transient position and the transient's host redshift
+open.
+
+![Observed FRESCO spectral overlap, cross-dispersion sideband profiles, and the DAWN JWST F444W image of JADES 198839](../figures/jwst_cross_detector/module_b_001_fresco_overlap.png)
+
 #### Historical cross-survey comparison
 
 The aim is to test for activity at the transient position in observations

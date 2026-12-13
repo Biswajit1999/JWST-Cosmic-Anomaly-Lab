@@ -32,6 +32,7 @@ commands:
   - python scripts/audit_jades_103607_grism_host_coverage.py
   - python scripts/measure_jades_103607_grism_host_lines.py
   - python scripts/measure_jades_103607_grism_recovery.py
+  - python scripts/audit_jades_103607_fresco_overlap.py
   - python scripts/measure_jades_103607_hst_history.py
   - python scripts/measure_jades_103607_hst_history.py --band F125W
   - python scripts/measure_jades_103607_hst_recovery.py
@@ -183,6 +184,7 @@ limitations:
   - Light-curve aperture uncertainties exclude correlated calibration systematics.
   - The slitless line apertures use instrumental count rates and local controls. Source overlap limits the interpretation.
   - The calibrated grism injection tests use static first-order CRDS throughput, additive Gaussian line profiles and observed backgrounds. The sparse, correlated control apertures do not define a statistical completeness limit.
+  - The FRESCO overlap audit models catalogue first-order traces and flat-frequency continua. Joint Paschen beta fits use local cross-trace profiles, with errors estimated from shifted, correlated dispersion windows.
   - The held-out filters share the October 2026 visit and the reported aperture fluxes omit total-flux correction.
   - The two public APT snapshots carry identical embedded target catalogues.
   - The measured light-centroid offset uses Gaussian core matching and shares one bright epoch.
@@ -283,6 +285,9 @@ outputs:
   - results/jwst_cross_detector/module_b_001_grism_recovery.json
   - figures/jwst_cross_detector/module_b_001_grism_recovery.png
   - figures/jwst_cross_detector/module_b_001_grism_recovery.pdf
+  - results/jwst_cross_detector/module_b_001_fresco_overlap.json
+  - figures/jwst_cross_detector/module_b_001_fresco_overlap.png
+  - figures/jwst_cross_detector/module_b_001_fresco_overlap.pdf
   - results/jwst_cross_detector/module_b_001_hst_f160w_history.json
   - results/jwst_cross_detector/module_b_001_hst_f125w_history.json
   - results/jwst_cross_detector/module_b_001_hst_injection_recovery.json
