@@ -1822,6 +1822,20 @@ no contemporaneous X-ray flux limit.
 
 ![Observed MAXI/GSC events near JADES 103607 on 27 January 2011. The timing plot marks the VISTA and WISE windows. The sky plot shows observed positions in the intervening group.](../figures/jwst_cross_detector/module_b_001_maxi_vista_2011.png)
 
+**Swift BAT field of view during the January 2011 infrared sequence.**
+The HEASARC instrument log returns 47 product rows around the infrared
+observations. Three survey records overlap the VISTA or WISE windows.
+The one-second spacecraft records put the first VISTA pawprint and
+WISE exposure at least **121.2°** off the BAT boresight. During the
+second pawprint, the overlapping survey pointings put the position
+at least **94.9°** and **71.3°** off-axis, respectively. All sampled
+survey times that overlap the infrared observations are outside the
+mission's 5% partial-coding contour. The geometry therefore supplies
+no useful BAT flux limit for those intervals.
+[HEASARC instrument log and Swift attitude receipts](../results/jwst_cross_detector/module_b_001_swift_bat_vista_2011.json).
+
+![Measured Swift BAT pointing offsets during the VISTA and WISE observations near JADES 103607.](../figures/jwst_cross_detector/module_b_001_swift_bat_vista_2011.png)
+
 **VLT/HAWK-I Ks visits around 27 January 2011.** The ESO Phase 3
 footprint query for that UTC date returns two VISTA VIDEO H-band
 pawprints at the target and one VIDEO H-band tile derived by mosaicking

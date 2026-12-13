@@ -71,6 +71,7 @@ commands:
   - python scripts/check_jades_103607_video_tiles.py
   - python scripts/measure_jades_103607_wise_vista.py
   - python scripts/audit_jades_103607_maxi_vista.py
+  - python scripts/audit_jades_103607_swift_vista.py
   - python scripts/download_jades_103607_hawki_epochs.py
   - python scripts/measure_jades_103607_hawki_epochs.py
   - python scripts/download_jades_103607_wircam.py
@@ -155,6 +156,7 @@ inputs:
   short_detectors: [NRCB1, NRCB2, NRCB3, NRCB4]
   long_detector: NRCBLONG
 limitations:
+  - The January 2011 Swift BAT comparison screens archive survey times using one-second spacecraft pointing samples and the mission's approximate 5 percent partial-coding contour. It measures pointing and leaves the source flux limit null.
   - The January 2011 MAXI audit uses astropy-healpix from the rubin optional dependencies and measures selected event positions and timing. The overlapping telemetry streams provide one timing check. The counts do not establish target live exposure, an aperture background model or a flux limit.
   - The 2011 WISE W1 and W2 point-source fits blend nearby galaxies. The mean reference is sensitive to off-target single-frame outliers. The median-reference recovery tests use the linear response to each adopted profile and the observed spatial controls.
   - The released VIDEO tile and the pawprint check share event exposures. The CADC footprint query is limited to public ingested ObsCore products.
@@ -334,6 +336,9 @@ outputs:
   - results/jwst_cross_detector/module_b_001_maxi_vista_2011.json
   - figures/jwst_cross_detector/module_b_001_maxi_vista_2011.png
   - figures/jwst_cross_detector/module_b_001_maxi_vista_2011.pdf
+  - results/jwst_cross_detector/module_b_001_swift_bat_vista_2011.json
+  - figures/jwst_cross_detector/module_b_001_swift_bat_vista_2011.png
+  - figures/jwst_cross_detector/module_b_001_swift_bat_vista_2011.pdf
   - results/jwst_cross_detector/module_b_001_hawki_2011_products.json
   - results/jwst_cross_detector/module_b_001_hawki_2011.json
   - figures/jwst_cross_detector/module_b_001_hawki_2011.png

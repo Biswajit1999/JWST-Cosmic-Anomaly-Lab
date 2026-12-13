@@ -1,0 +1,762 @@
+{
+  "executed_utc": "2026-12-13T17:09:36.864197+00:00",
+  "script_sha256": "fc94c4fc09706ad391ff0158b71224365b8d2ea59887117e23e3f262e0cc840e",
+  "timing_source_sha256": "302f869f2b6b0cffbe4a9cce47ec9d4b83e4c15091f69ac89160ae1d0289cd01",
+  "utc_date": "2011-01-27",
+  "target_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "infrared_windows": [
+    {
+      "id": "ADP.2021-08-09T11:00:59.386",
+      "label": "First VISTA pawprint",
+      "begin_utc": "2011-01-27T02:01:42.504",
+      "end_utc": "2011-01-27T02:11:08.971",
+      "seconds_from_day_start": [
+        7302.5039999999935,
+        7868.9710000000005
+      ]
+    },
+    {
+      "id": "ADP.2021-08-09T11:00:59.390",
+      "label": "Second VISTA pawprint",
+      "begin_utc": "2011-01-27T02:21:33.194",
+      "end_utc": "2011-01-27T02:30:37.185",
+      "seconds_from_day_start": [
+        8493.193999999998,
+        9037.184999999998
+      ]
+    },
+    {
+      "id": "12353a054",
+      "label": "WISE frameset",
+      "begin_utc": "2011-01-27T02:07:15.852",
+      "end_utc": "2011-01-27T02:07:23.552",
+      "seconds_from_day_start": [
+        7635.851999999995,
+        7643.551999999993
+      ]
+    }
+  ],
+  "archive_query": {
+    "path": "data/raw/metadata/module_b_001_swift_bat_products_20110127.vot",
+    "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+500+obsid%2Cra%2Cdec%2Cstart_time%2Cstop_time%2Cexposure%2Coperation_mode%2Cpointing_mode%2Cfilename%2Croll_angle%2Cname+FROM+swiftbalog+WHERE+stop_time%3E55588.0636863889+AND+start_time%3C55588.1254303819+ORDER+BY+start_time",
+    "sha256": "95f4af19b025265b499fa35bde5aaf519050331c3d679da5f8d5904c380348a0"
+  },
+  "log_rows": [
+    {
+      "obsid": "00031202070",
+      "ra": 166.082007,
+      "dec": 38.202334,
+      "start_time": 55588.0631712963,
+      "stop_time": 55588.0749884259,
+      "exposure": 1021.0,
+      "operation_mode": "Rates_Arr_1s",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031202070brt1s.lc",
+      "roll_angle": 55.71995,
+      "name": "Mkn421"
+    },
+    {
+      "obsid": "00031202070",
+      "ra": 166.082007,
+      "dec": 38.202334,
+      "start_time": 55588.0633449074,
+      "stop_time": 55588.0644212963,
+      "exposure": 93.201,
+      "operation_mode": "Event",
+      "pointing_mode": "SLEW",
+      "filename": "sw00031202070bevshsl_uf.evt",
+      "roll_angle": 55.71995,
+      "name": "Mkn421"
+    },
+    {
+      "obsid": "00031202070",
+      "ra": 166.082007,
+      "dec": 38.202334,
+      "start_time": 55588.0636574074,
+      "stop_time": 55588.0751388889,
+      "exposure": 992.0,
+      "operation_mode": "Pulsar_Bins",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031202070bpl00000000.fits",
+      "roll_angle": 55.71995,
+      "name": "Mkn421"
+    },
+    {
+      "obsid": "00031202070",
+      "ra": 166.082007,
+      "dec": 38.202334,
+      "start_time": 55588.0643171296,
+      "stop_time": 55588.0750115741,
+      "exposure": 924.0,
+      "operation_mode": "Survey",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031202070bsvpbo154dg07e2.dph",
+      "roll_angle": 55.71995,
+      "name": "Mkn421"
+    },
+    {
+      "obsid": "00031202070",
+      "ra": 166.082007,
+      "dec": 38.202334,
+      "start_time": 55588.0644212963,
+      "stop_time": 55588.0647337963,
+      "exposure": 26.869,
+      "operation_mode": "Event",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031202070bevshpo_uf.evt",
+      "roll_angle": 55.71995,
+      "name": "Mkn421"
+    },
+    {
+      "obsid": "00031202070",
+      "ra": 166.082007,
+      "dec": 38.202334,
+      "start_time": 55588.0644444444,
+      "stop_time": 55588.0749537037,
+      "exposure": 908.8,
+      "operation_mode": "MASKTAGRATE",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031202070bmt00022539_rw.lc",
+      "roll_angle": 55.71995,
+      "name": "Mkn421"
+    },
+    {
+      "obsid": "00041425003",
+      "ra": 257.471,
+      "dec": -20.383343,
+      "start_time": 55588.0749884259,
+      "stop_time": 55588.0826388889,
+      "exposure": 661.0,
+      "operation_mode": "Rates_Arr_1s",
+      "pointing_mode": "POINTING",
+      "filename": "sw00041425003brt1s.lc",
+      "roll_angle": 110.09749,
+      "name": "1FGLJ1709.8-2026"
+    },
+    {
+      "obsid": "00041425003",
+      "ra": 257.471,
+      "dec": -20.383343,
+      "start_time": 55588.0750810185,
+      "stop_time": 55588.0764699074,
+      "exposure": 120.067,
+      "operation_mode": "Event",
+      "pointing_mode": "SLEW",
+      "filename": "sw00041425003bevshsl_uf.evt",
+      "roll_angle": 110.09749,
+      "name": "1FGLJ1709.8-2026"
+    },
+    {
+      "obsid": "00041425003",
+      "ra": 257.471,
+      "dec": -20.383343,
+      "start_time": 55588.0751388889,
+      "stop_time": 55588.0830324074,
+      "exposure": 682.0,
+      "operation_mode": "Pulsar_Bins",
+      "pointing_mode": "POINTING",
+      "filename": "sw00041425003bpl00000000.fits",
+      "roll_angle": 110.09749,
+      "name": "1FGLJ1709.8-2026"
+    },
+    {
+      "obsid": "00041425003",
+      "ra": 257.471,
+      "dec": -20.383343,
+      "start_time": 55588.076724537,
+      "stop_time": 55588.082650463,
+      "exposure": 512.0,
+      "operation_mode": "Survey",
+      "pointing_mode": "POINTING",
+      "filename": "sw00041425003bsvpbo154dg07e2.dph",
+      "roll_angle": 110.09749,
+      "name": "1FGLJ1709.8-2026"
+    },
+    {
+      "obsid": "00041425003",
+      "ra": 257.471,
+      "dec": -20.383343,
+      "start_time": 55588.0768518519,
+      "stop_time": 55588.0826388889,
+      "exposure": 500.8,
+      "operation_mode": "MASKTAGRATE",
+      "pointing_mode": "POINTING",
+      "filename": "sw00041425003bmt00010003_rw.lc",
+      "roll_angle": 110.09749,
+      "name": "1FGLJ1709.8-2026"
+    },
+    {
+      "obsid": "00041425003",
+      "ra": 257.471,
+      "dec": -20.383343,
+      "start_time": 55588.0768518519,
+      "stop_time": 55588.0826388889,
+      "exposure": 500.8,
+      "operation_mode": "MASKTAGRATE",
+      "pointing_mode": "POINTING",
+      "filename": "sw00041425003bmt00010004_rw.lc",
+      "roll_angle": 110.09749,
+      "name": "1FGLJ1709.8-2026"
+    },
+    {
+      "obsid": "00041425003",
+      "ra": 257.471,
+      "dec": -20.383343,
+      "start_time": 55588.0768518519,
+      "stop_time": 55588.0826388889,
+      "exposure": 500.8,
+      "operation_mode": "MASKTAGRATE",
+      "pointing_mode": "POINTING",
+      "filename": "sw00041425003bmt00010201_rw.lc",
+      "roll_angle": 110.09749,
+      "name": "1FGLJ1709.8-2026"
+    },
+    {
+      "obsid": "00041185006",
+      "ra": 302.208203,
+      "dec": 32.46124,
+      "start_time": 55588.0826388889,
+      "stop_time": 55588.0909722222,
+      "exposure": 720.0,
+      "operation_mode": "Rates_Arr_1s",
+      "pointing_mode": "POINTING",
+      "filename": "sw00041185006brt1s.lc",
+      "roll_angle": 160.1239,
+      "name": "SWIFTJ2008.8+3225"
+    },
+    {
+      "obsid": "00041185006",
+      "ra": 302.208203,
+      "dec": 32.46124,
+      "start_time": 55588.0828819444,
+      "stop_time": 55588.0840046296,
+      "exposure": 97.001,
+      "operation_mode": "Event",
+      "pointing_mode": "SLEW",
+      "filename": "sw00041185006bevshsl_uf.evt",
+      "roll_angle": 160.1239,
+      "name": "SWIFTJ2008.8+3225"
+    },
+    {
+      "obsid": "00041185006",
+      "ra": 302.208203,
+      "dec": 32.46124,
+      "start_time": 55588.0830324074,
+      "stop_time": 55588.0916435185,
+      "exposure": 744.0,
+      "operation_mode": "Pulsar_Bins",
+      "pointing_mode": "POINTING",
+      "filename": "sw00041185006bpl00000000.fits",
+      "roll_angle": 160.1239,
+      "name": "SWIFTJ2008.8+3225"
+    },
+    {
+      "obsid": "00041185006",
+      "ra": 302.208203,
+      "dec": 32.46124,
+      "start_time": 55588.0838773148,
+      "stop_time": 55588.0909837963,
+      "exposure": 614.0,
+      "operation_mode": "Survey",
+      "pointing_mode": "POINTING",
+      "filename": "sw00041185006bsvpbo154dg07e2.dph",
+      "roll_angle": 160.1239,
+      "name": "SWIFTJ2008.8+3225"
+    },
+    {
+      "obsid": "00041185006",
+      "ra": 302.208203,
+      "dec": 32.46124,
+      "start_time": 55588.0840046296,
+      "stop_time": 55588.0842708333,
+      "exposure": 23.067,
+      "operation_mode": "Event",
+      "pointing_mode": "POINTING",
+      "filename": "sw00041185006bevshpo_uf.evt",
+      "roll_angle": 160.1239,
+      "name": "SWIFTJ2008.8+3225"
+    },
+    {
+      "obsid": "00041185006",
+      "ra": 302.208203,
+      "dec": 32.46124,
+      "start_time": 55588.0840162037,
+      "stop_time": 55588.0909606482,
+      "exposure": 600.0,
+      "operation_mode": "MASKTAGRATE",
+      "pointing_mode": "POINTING",
+      "filename": "sw00041185006bmt00010002_rw.lc",
+      "roll_angle": 160.1239,
+      "name": "SWIFTJ2008.8+3225"
+    },
+    {
+      "obsid": "00041185006",
+      "ra": 302.208203,
+      "dec": 32.46124,
+      "start_time": 55588.0840162037,
+      "stop_time": 55588.0909606482,
+      "exposure": 600.0,
+      "operation_mode": "MASKTAGRATE",
+      "pointing_mode": "POINTING",
+      "filename": "sw00041185006bmt00010004_rw.lc",
+      "roll_angle": 160.1239,
+      "name": "SWIFTJ2008.8+3225"
+    },
+    {
+      "obsid": "00041185006",
+      "ra": 302.208203,
+      "dec": 32.46124,
+      "start_time": 55588.0840162037,
+      "stop_time": 55588.0909606482,
+      "exposure": 600.0,
+      "operation_mode": "MASKTAGRATE",
+      "pointing_mode": "POINTING",
+      "filename": "sw00041185006bmt00022978_rw.lc",
+      "roll_angle": 160.1239,
+      "name": "SWIFTJ2008.8+3225"
+    },
+    {
+      "obsid": "00035061006",
+      "ra": 8.965671,
+      "dec": 59.871578,
+      "start_time": 55588.0909722222,
+      "stop_time": 55588.1006944444,
+      "exposure": 840.0,
+      "operation_mode": "Rates_Arr_1s",
+      "pointing_mode": "POINTING",
+      "filename": "sw00035061006brt1s.lc",
+      "roll_angle": 240.22387,
+      "name": "1ES0033+595"
+    },
+    {
+      "obsid": "00035061006",
+      "ra": 8.965671,
+      "dec": 59.871578,
+      "start_time": 55588.0911226852,
+      "stop_time": 55588.0920486111,
+      "exposure": 80.201,
+      "operation_mode": "Event",
+      "pointing_mode": "SLEW",
+      "filename": "sw00035061006bevshsl_uf.evt",
+      "roll_angle": 240.22387,
+      "name": "1ES0033+595"
+    },
+    {
+      "obsid": "00035061006",
+      "ra": 8.965671,
+      "dec": 59.871578,
+      "start_time": 55588.0916435185,
+      "stop_time": 55588.1009722222,
+      "exposure": 806.0,
+      "operation_mode": "Pulsar_Bins",
+      "pointing_mode": "POINTING",
+      "filename": "sw00035061006bpl00000000.fits",
+      "roll_angle": 240.22387,
+      "name": "1ES0033+595"
+    },
+    {
+      "obsid": "00035061006",
+      "ra": 8.965671,
+      "dec": 59.871578,
+      "start_time": 55588.0919328704,
+      "stop_time": 55588.1007060185,
+      "exposure": 758.0,
+      "operation_mode": "Survey",
+      "pointing_mode": "POINTING",
+      "filename": "sw00035061006bsvpbo154dg07e2.dph",
+      "roll_angle": 240.22387,
+      "name": "1ES0033+595"
+    },
+    {
+      "obsid": "00035061006",
+      "ra": 8.965671,
+      "dec": 59.871578,
+      "start_time": 55588.0920486111,
+      "stop_time": 55588.0925115741,
+      "exposure": 39.863,
+      "operation_mode": "Event",
+      "pointing_mode": "POINTING",
+      "filename": "sw00035061006bevshpo_uf.evt",
+      "roll_angle": 240.22387,
+      "name": "1ES0033+595"
+    },
+    {
+      "obsid": "00035061006",
+      "ra": 8.965671,
+      "dec": 59.871578,
+      "start_time": 55588.0920717593,
+      "stop_time": 55588.1006828704,
+      "exposure": 744.0,
+      "operation_mode": "MASKTAGRATE",
+      "pointing_mode": "POINTING",
+      "filename": "sw00035061006bmt00010002_rw.lc",
+      "roll_angle": 240.22387,
+      "name": "1ES0033+595"
+    },
+    {
+      "obsid": "00035061006",
+      "ra": 8.965671,
+      "dec": 59.871578,
+      "start_time": 55588.0920717593,
+      "stop_time": 55588.1006828704,
+      "exposure": 744.0,
+      "operation_mode": "MASKTAGRATE",
+      "pointing_mode": "POINTING",
+      "filename": "sw00035061006bmt00010500_rw.lc",
+      "roll_angle": 240.22387,
+      "name": "1ES0033+595"
+    },
+    {
+      "obsid": "00031304024",
+      "ra": 36.353495,
+      "dec": 41.822609,
+      "start_time": 55588.1006944444,
+      "stop_time": 55588.1104166667,
+      "exposure": 840.0,
+      "operation_mode": "Rates_Arr_1s",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031304024brt1s.lc",
+      "roll_angle": 260.98203,
+      "name": "NGC910"
+    },
+    {
+      "obsid": "00031304024",
+      "ra": 36.353495,
+      "dec": 41.822609,
+      "start_time": 55588.1008449074,
+      "stop_time": 55588.1013657407,
+      "exposure": 45.001,
+      "operation_mode": "Event",
+      "pointing_mode": "SLEW",
+      "filename": "sw00031304024bevshsl_uf.evt",
+      "roll_angle": 260.98203,
+      "name": "NGC910"
+    },
+    {
+      "obsid": "00031304024",
+      "ra": 36.353495,
+      "dec": 41.822609,
+      "start_time": 55588.1009722222,
+      "stop_time": 55588.1110185185,
+      "exposure": 868.0,
+      "operation_mode": "Pulsar_Bins",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031304024bpl00000000.fits",
+      "roll_angle": 260.98203,
+      "name": "NGC910"
+    },
+    {
+      "obsid": "00031304024",
+      "ra": 36.353495,
+      "dec": 41.822609,
+      "start_time": 55588.10125,
+      "stop_time": 55588.1103472222,
+      "exposure": 786.0,
+      "operation_mode": "Survey",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031304024bsvpbo154dg07e2.dph",
+      "roll_angle": 260.98203,
+      "name": "NGC910"
+    },
+    {
+      "obsid": "00031304024",
+      "ra": 36.353495,
+      "dec": 41.822609,
+      "start_time": 55588.1013657407,
+      "stop_time": 55588.1022337963,
+      "exposure": 75.033,
+      "operation_mode": "Event",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031304024bevshpo_uf.evt",
+      "roll_angle": 260.98203,
+      "name": "NGC910"
+    },
+    {
+      "obsid": "00031304024",
+      "ra": 36.353495,
+      "dec": 41.822609,
+      "start_time": 55588.1013888889,
+      "stop_time": 55588.1104050926,
+      "exposure": 779.2,
+      "operation_mode": "MASKTAGRATE",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031304024bmt00010009_rw.lc",
+      "roll_angle": 260.98203,
+      "name": "NGC910"
+    },
+    {
+      "obsid": "00031304024",
+      "ra": 36.353495,
+      "dec": 41.822609,
+      "start_time": 55588.1013888889,
+      "stop_time": 55588.1104050926,
+      "exposure": 779.2,
+      "operation_mode": "MASKTAGRATE",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031304024bmt00010500_rw.lc",
+      "roll_angle": 260.98203,
+      "name": "NGC910"
+    },
+    {
+      "obsid": "00074668003",
+      "ra": 52.311761,
+      "dec": -54.984133,
+      "start_time": 55588.1104166667,
+      "stop_time": 55588.1166550926,
+      "exposure": 539.0,
+      "operation_mode": "Rates_Arr_1s",
+      "pointing_mode": "POINTING",
+      "filename": "sw00074668003brt1s.lc",
+      "roll_angle": 248.66168,
+      "name": "saa-cold-24-08"
+    },
+    {
+      "obsid": "00074668003",
+      "ra": 52.311761,
+      "dec": -54.984133,
+      "start_time": 55588.1110185185,
+      "stop_time": 55588.1167592593,
+      "exposure": 496.0,
+      "operation_mode": "Pulsar_Bins",
+      "pointing_mode": "POINTING",
+      "filename": "sw00074668003bpl00000000.fits",
+      "roll_angle": 248.66168,
+      "name": "saa-cold-24-08"
+    },
+    {
+      "obsid": "00074668003",
+      "ra": 52.311761,
+      "dec": -54.984133,
+      "start_time": 55588.1121759259,
+      "stop_time": 55588.1166203704,
+      "exposure": 384.0,
+      "operation_mode": "MASKTAGRATE",
+      "pointing_mode": "POINTING",
+      "filename": "sw00074668003bmt00010005_rw.lc",
+      "roll_angle": 248.66168,
+      "name": "saa-cold-24-08"
+    },
+    {
+      "obsid": "00074668003",
+      "ra": 52.311761,
+      "dec": -54.984133,
+      "start_time": 55588.1121759259,
+      "stop_time": 55588.1166203704,
+      "exposure": 384.0,
+      "operation_mode": "MASKTAGRATE",
+      "pointing_mode": "POINTING",
+      "filename": "sw00074668003bmt00010051_rw.lc",
+      "roll_angle": 248.66168,
+      "name": "saa-cold-24-08"
+    },
+    {
+      "obsid": "00074668003",
+      "ra": 52.311761,
+      "dec": -54.984133,
+      "start_time": 55588.1121759259,
+      "stop_time": 55588.1166203704,
+      "exposure": 384.0,
+      "operation_mode": "MASKTAGRATE",
+      "pointing_mode": "POINTING",
+      "filename": "sw00074668003bmt00022771_rw.lc",
+      "roll_angle": 248.66168,
+      "name": "saa-cold-24-08"
+    },
+    {
+      "obsid": "00031916002",
+      "ra": 75.177036,
+      "dec": 62.199742,
+      "start_time": 55588.1166550926,
+      "stop_time": 55588.13125,
+      "exposure": 1261.0,
+      "operation_mode": "Rates_Arr_1s",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031916002brt1s.lc",
+      "roll_angle": 304.40609,
+      "name": "SN2011M"
+    },
+    {
+      "obsid": "00031916002",
+      "ra": 75.177036,
+      "dec": 62.199742,
+      "start_time": 55588.1167592593,
+      "stop_time": 55588.1318287037,
+      "exposure": 1302.0,
+      "operation_mode": "Pulsar_Bins",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031916002bpl00000000.fits",
+      "roll_angle": 304.40609,
+      "name": "SN2011M"
+    },
+    {
+      "obsid": "00031916002",
+      "ra": 75.177036,
+      "dec": 62.199742,
+      "start_time": 55588.1186226852,
+      "stop_time": 55588.1220949074,
+      "exposure": 300.0,
+      "operation_mode": "Survey",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031916002bsvpbo154dg07e3.dph",
+      "roll_angle": 304.40609,
+      "name": "SN2011M"
+    },
+    {
+      "obsid": "00031916002",
+      "ra": 75.177036,
+      "dec": 62.199742,
+      "start_time": 55588.1187384259,
+      "stop_time": 55588.1312384259,
+      "exposure": 1080.0,
+      "operation_mode": "MASKTAGRATE",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031916002bmt00010009_rw.lc",
+      "roll_angle": 304.40609,
+      "name": "SN2011M"
+    },
+    {
+      "obsid": "00031916002",
+      "ra": 75.177036,
+      "dec": 62.199742,
+      "start_time": 55588.1187384259,
+      "stop_time": 55588.1312384259,
+      "exposure": 1080.0,
+      "operation_mode": "MASKTAGRATE",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031916002bmt00010500_rw.lc",
+      "roll_angle": 304.40609,
+      "name": "SN2011M"
+    },
+    {
+      "obsid": "00031916002",
+      "ra": 75.177036,
+      "dec": 62.199742,
+      "start_time": 55588.1187384259,
+      "stop_time": 55588.1312384259,
+      "exposure": 1080.0,
+      "operation_mode": "MASKTAGRATE",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031916002bmt00022539_rw.lc",
+      "roll_angle": 304.40609,
+      "name": "SN2011M"
+    },
+    {
+      "obsid": "00031916002",
+      "ra": 75.177036,
+      "dec": 62.199742,
+      "start_time": 55588.1220949074,
+      "stop_time": 55588.1312615741,
+      "exposure": 792.0,
+      "operation_mode": "Survey",
+      "pointing_mode": "POINTING",
+      "filename": "sw00031916002bsvpbo154eg07e3.dph",
+      "roll_angle": 304.40609,
+      "name": "SN2011M"
+    }
+  ],
+  "planning_contours": {
+    "5": {
+      "path": "data/raw/swift_bat/calibration/pcode_contours_05.fits",
+      "url": "https://swift.gsfc.nasa.gov/proposals/bat_cal/pcode_contours_05.fits",
+      "sha256": "b769ec0e202feb78c6db1ee60331a0b06cabee2826519a120d69329c73b7730b"
+    },
+    "50": {
+      "path": "data/raw/swift_bat/calibration/pcode_contours_50.fits",
+      "url": "https://swift.gsfc.nasa.gov/proposals/bat_cal/pcode_contours_50.fits",
+      "sha256": "3e89787912fe869ead96b17729e1888deb2cd3ed670eafc2a1a5a2073bfac884"
+    },
+    "95": {
+      "path": "data/raw/swift_bat/calibration/pcode_contours_95.fits",
+      "url": "https://swift.gsfc.nasa.gov/proposals/bat_cal/pcode_contours_95.fits",
+      "sha256": "6a31459d8373faeacce57e88eff25d59c26fa2cb90211563921744b9598d7a8c"
+    }
+  },
+  "survey_pointings": [
+    {
+      "obsid": "00041185006",
+      "dph_name": "sw00041185006bsvpbo154dg07e2.dph",
+      "orbit": {
+        "path": "data/raw/swift_bat/sw00041185006sao.fits.gz",
+        "url": "https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2011_01/00041185006/auxil/sw00041185006sao.fits.gz",
+        "sha256": "5567b85d35ce91fb3514ee4b5f447eaf2e18920a929eb2e5fa101993fe610672"
+      },
+      "logged_interval_utc": [
+        "2011-01-27T02:00:47.000",
+        "2011-01-27T02:11:01.000"
+      ],
+      "overlaps": [
+        {
+          "id": "ADP.2021-08-09T11:00:59.386",
+          "log_overlap_s": 558.4960001111031,
+          "valid_pointing_sample_s": 558.4960004091263,
+          "unverified_pointing_s": 0.0,
+          "at_least_5pct_planning_coding_s": 0.0,
+          "minimum_boresight_offset_deg": 121.22522915642519
+        },
+        {
+          "id": "12353a054",
+          "log_overlap_s": 7.699999988079071,
+          "valid_pointing_sample_s": 7.699999988079071,
+          "unverified_pointing_s": 0.0,
+          "at_least_5pct_planning_coding_s": 0.0,
+          "minimum_boresight_offset_deg": 121.22549286779109
+        }
+      ]
+    },
+    {
+      "obsid": "00035061006",
+      "dph_name": "sw00035061006bsvpbo154dg07e2.dph",
+      "orbit": {
+        "path": "data/raw/swift_bat/sw00035061006sao.fits.gz",
+        "url": "https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2011_01/00035061006/auxil/sw00035061006sao.fits.gz",
+        "sha256": "e42d6c91a1fc12ce634b8e2b398330f81bee0bd53ff482490c632ceca73b063b"
+      },
+      "logged_interval_utc": [
+        "2011-01-27T02:12:23.000",
+        "2011-01-27T02:25:01.000"
+      ],
+      "overlaps": [
+        {
+          "id": "ADP.2021-08-09T11:00:59.390",
+          "log_overlap_s": 207.8059984445572,
+          "valid_pointing_sample_s": 207.8059984445572,
+          "unverified_pointing_s": 0.0,
+          "at_least_5pct_planning_coding_s": 0.0,
+          "minimum_boresight_offset_deg": 94.89846672473865
+        }
+      ]
+    },
+    {
+      "obsid": "00031304024",
+      "dph_name": "sw00031304024bsvpbo154dg07e2.dph",
+      "orbit": {
+        "path": "data/raw/swift_bat/sw00031304024sao.fits.gz",
+        "url": "https://heasarc.gsfc.nasa.gov/FTP/swift/data/obs/2011_01/00031304024/auxil/sw00031304024sao.fits.gz",
+        "sha256": "850fe6c4e8d4be727a8a934c267383808581adc7b3a15358b565cbc55d941d2f"
+      },
+      "logged_interval_utc": [
+        "2011-01-27T02:25:48.000",
+        "2011-01-27T02:38:54.000"
+      ],
+      "overlaps": [
+        {
+          "id": "ADP.2021-08-09T11:00:59.390",
+          "log_overlap_s": 289.1850000023842,
+          "valid_pointing_sample_s": 289.1850001215935,
+          "unverified_pointing_s": 0.0,
+          "at_least_5pct_planning_coding_s": 0.0,
+          "minimum_boresight_offset_deg": 71.25431710409075
+        }
+      ]
+    }
+  ],
+  "figure": {
+    "path": "figures/jwst_cross_detector/module_b_001_swift_bat_vista_2011.png",
+    "sha256": "9288eeea8b1fbbeba1010cb59809a2a865f67c9cd21d557ad7f22cb539c185f9"
+  },
+  "source_flux_limit": null,
+  "scope": "Temporal intersections use the BAT survey log. Spacecraft PREFILTER samples are held fixed for one second and checked against the standard planning contour. This measures geometry and does not infer a source count rate or live exposure."
+}
