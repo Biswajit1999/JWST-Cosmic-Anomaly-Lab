@@ -112,6 +112,7 @@ data. [How to cite other targets](docs/research_record.md#citing-other-targets).
 [Observed VISTA H-band images and nightly differences](figures/jwst_cross_detector/module_b_001_video_h_history.png) ·
 [Published VISTA H-band tile and difference on 27 January 2011](figures/jwst_cross_detector/module_b_001_video_h_tiles.png) ·
 [Observed WISE W1/W2 frames during the 27 January 2011 VISTA sequence](figures/jwst_cross_detector/module_b_001_wise_vista_2011.png) ·
+[Observed MAXI X-ray events and timing around the January 2011 infrared windows](figures/jwst_cross_detector/module_b_001_maxi_vista_2011.png) ·
 [Observed VLT/HAWK-I Ks images and 15 nights of photometry around January 2011](figures/jwst_cross_detector/module_b_001_hawki_2011.png) ·
 [Hubble exposure split around the 2011 VISTA residual](figures/jwst_cross_detector/module_b_001_jan2011_hst_optical_splits.png) ·
 [Observed January and March 2011 Hubble infrared frames and flux differences](figures/jwst_cross_detector/module_b_001_hst_native_ir_2011.png) ·

@@ -1798,6 +1798,30 @@ The image panels use individual display scales.
 
 ![Observed WISE W1 and W2 frames during the first VISTA observing sequence, the observed median reference, and the differences from both mean and median references. The circles show the target aperture and the difference annotations give Gaussian fits.](../figures/jwst_cross_detector/module_b_001_wise_vista_2011.png)
 
+**MAXI X-ray event timing on 27 January 2011.** The HEASARC MAXI/GSC
+archive supplies both telemetry streams for the two sky tiles covering
+the 3° region around the JWST position. We converted the detector
+timestamps from TT to UTC and selected pulse-invariant channels
+40–399, nominally 2–20 keV, with the documented camera exclusions.
+The low-rate stream contains 2,704 nearby
+events in 16 groups that day. The two telemetry streams share 2,702
+event keys, so they provide largely the same timing evidence.
+
+The closest recorded group spans **02:18:02.743–02:19:34.870 UTC**.
+It starts 6 min 54 s after the first VISTA pawprint ends and finishes
+1 min 58 s before the second starts. Neither stream has selected
+events within 3° during either VISTA pawprint or during the nominal
+WISE frameset exposure. For the intervening group, the low-rate stream
+records 57 events within 1.5° and 114 in the 1.6°–3° annulus.
+These are recorded counts. Source-specific live exposure, background
+and response are unverified for these windows, so the audit provides
+no contemporaneous X-ray flux limit.
+[HEASARC MAXI archive](https://heasarc.gsfc.nasa.gov/docs/maxi/archive/) ·
+[MAXI energy-channel and scan-processing guide](https://darts.isas.jaxa.jp/en/analysis-playbooks/maxi-stddata-quickguide) ·
+[Event counts, timestamps and FITS receipts](../results/jwst_cross_detector/module_b_001_maxi_vista_2011.json).
+
+![Observed MAXI/GSC events near JADES 103607 on 27 January 2011. The timing plot marks the VISTA and WISE windows. The sky plot shows observed positions in the intervening group.](../figures/jwst_cross_detector/module_b_001_maxi_vista_2011.png)
+
 **VLT/HAWK-I Ks visits around 27 January 2011.** The ESO Phase 3
 footprint query for that UTC date returns two VISTA VIDEO H-band
 pawprints at the target and one VIDEO H-band tile derived by mosaicking
@@ -3295,7 +3319,7 @@ The DSS row marks five measured photographic exposures on four calendar dates.
 The DES z-band measurements, Swift XRT visits, Swift UVOT snapshot,
 Euclid H-band visits, ZTF public image dates, TESS cadence days,
 Las Cumbres r′ measurements, WISE visit metadata and the measured
-26–27 January 2011 WISE frames, SPHEREx Level 2
+26–27 January 2011 WISE frames, the January 2011 MAXI event times, SPHEREx Level 2
 measurements, nightly VISTA VIDEO H and VLT HAWK-I Ks images,
 NTT SOFI near-infrared imaging, VLT ISAAC nightly images,
 VLT VIMOS optical imaging,

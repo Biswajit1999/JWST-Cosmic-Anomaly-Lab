@@ -50,6 +50,7 @@ KEYS = (
     "rubin_ppdb",
     "wise_history",
     "wise_vista_2011",
+    "maxi_vista_2011",
     "spherex_history",
     "miri_followup",
     "muse_eso",
@@ -152,6 +153,9 @@ def collect(data, hashes):
         "WISE W1/W2 measured": day_list(
             row["midpoint_utc"] for row in data["wise_vista_2011"]["frame_audits"]
             if row["status"] == "usable target pixel"
+        ),
+        "MAXI GSC event timing": day_list(
+            row["begin_utc"] for row in data["maxi_vista_2011"]["stream_results"]["gsc_low"]["clusters"]
         ),
         "SPHEREx Level 2 measured": day_list(
             row["start_utc"]

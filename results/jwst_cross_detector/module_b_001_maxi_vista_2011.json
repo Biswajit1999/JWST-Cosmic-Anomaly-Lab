@@ -1,0 +1,1055 @@
+{
+  "executed_utc": "2026-12-13T16:46:50.610348+00:00",
+  "script_sha256": "4aafc759d15e91667a88b5ca009727e3ae1d5e1b37f9e43cdfca4ef82af3300a",
+  "input_sha256": {
+    "module_b_001_video_h_products.json": "ecf2b5a6673edd7d0eabfc94a757027f3a4fad0d8f64c10b2f91753a71adfaf6",
+    "module_b_001_wise_vista_2011.json": "4ea6a3baeec971b63e6e459bcb3ce402712240d123aec87cd531fd056e1b331f"
+  },
+  "utc_date": "2011-01-27",
+  "target_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "healpix_nside": 8,
+  "healpix_order": "ring",
+  "tiles": [
+    533,
+    564
+  ],
+  "source_radius_deg": 1.5,
+  "annulus_radii_deg": [
+    1.6,
+    3.0
+  ],
+  "excluded_cameras": [
+    3,
+    6,
+    9,
+    10,
+    11
+  ],
+  "pi_channels_half_open": {
+    "40\u2013119": [
+      40,
+      120
+    ],
+    "120\u2013399": [
+      120,
+      400
+    ]
+  },
+  "infrared_windows": [
+    {
+      "id": "ADP.2021-08-09T11:00:59.386",
+      "label": "First VISTA pawprint",
+      "begin_utc": "2011-01-27T02:01:42.504",
+      "end_utc": "2011-01-27T02:11:08.971",
+      "seconds_from_day_start": [
+        7302.5039999999935,
+        7868.9710000000005
+      ]
+    },
+    {
+      "id": "ADP.2021-08-09T11:00:59.390",
+      "label": "Second VISTA pawprint",
+      "begin_utc": "2011-01-27T02:21:33.194",
+      "end_utc": "2011-01-27T02:30:37.185",
+      "seconds_from_day_start": [
+        8493.193999999998,
+        9037.184999999998
+      ]
+    },
+    {
+      "id": "12353a054",
+      "label": "WISE frameset",
+      "begin_utc": "2011-01-27T02:07:15.852",
+      "end_utc": "2011-01-27T02:07:23.552",
+      "seconds_from_day_start": [
+        7635.851999999995,
+        7643.551999999993
+      ]
+    }
+  ],
+  "stream_results": {
+    "gsc_low": {
+      "receipts": [
+        {
+          "product": {
+            "path": "data/raw/maxi_2011/mx_mjd55588_gsc_low_533.evt.gz",
+            "url": "https://heasarc.gsfc.nasa.gov/FTP/maxi/data/obs/MJD55000/MJD55588/events/gsc_low/mx_mjd55588_gsc_low_533.evt.gz",
+            "sha256": "d8ed56a1eeff79f3a54dcd43da792e07cbdafa4caf0bbf741eb2cd8067e7a845"
+          },
+          "tile": 533,
+          "rows": 7670,
+          "accepted_rows": 1069,
+          "creator": "mxextract_hpx_3.3",
+          "quality_event_codes": [
+            2
+          ]
+        },
+        {
+          "product": {
+            "path": "data/raw/maxi_2011/mx_mjd55588_gsc_low_564.evt.gz",
+            "url": "https://heasarc.gsfc.nasa.gov/FTP/maxi/data/obs/MJD55000/MJD55588/events/gsc_low/mx_mjd55588_gsc_low_564.evt.gz",
+            "sha256": "5e6ede93ea38c33ef45517c76e44eaade64b393fff635f34840f5899eff3734d"
+          },
+          "tile": 564,
+          "rows": 7178,
+          "accepted_rows": 1635,
+          "creator": "mxextract_hpx_3.3",
+          "quality_event_codes": [
+            2
+          ]
+        }
+      ],
+      "events": 2704,
+      "clusters": [
+        {
+          "begin_utc": "2011-01-27T00:46:31.378",
+          "end_utc": "2011-01-27T00:48:07.658",
+          "first_to_last_event_s": 96.28002893924713,
+          "seconds_from_day_start": [
+            2791.3778860569,
+            2887.657914996147
+          ],
+          "nearby_events": 175,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 11,
+              "annulus": 23
+            },
+            "120\u2013399": {
+              "source": 30,
+              "annulus": 102
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T02:18:02.743",
+          "end_utc": "2011-01-27T02:19:34.870",
+          "first_to_last_event_s": 92.1261248588562,
+          "seconds_from_day_start": [
+            8282.743406176567,
+            8374.869531035423
+          ],
+          "nearby_events": 175,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 13,
+              "annulus": 13
+            },
+            "120\u2013399": {
+              "source": 44,
+              "annulus": 101
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T03:49:36.738",
+          "end_utc": "2011-01-27T03:51:15.568",
+          "first_to_last_event_s": 98.82987093925476,
+          "seconds_from_day_start": [
+            13776.738237023354,
+            13875.568107962608
+          ],
+          "nearby_events": 179,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 10,
+              "annulus": 23
+            },
+            "120\u2013399": {
+              "source": 32,
+              "annulus": 107
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T05:21:16.630",
+          "end_utc": "2011-01-27T05:22:49.163",
+          "first_to_last_event_s": 92.53312003612518,
+          "seconds_from_day_start": [
+            19276.629660010338,
+            19369.162780046463
+          ],
+          "nearby_events": 143,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 6,
+              "annulus": 13
+            },
+            "120\u2013399": {
+              "source": 31,
+              "annulus": 85
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T06:52:50.573",
+          "end_utc": "2011-01-27T06:54:27.364",
+          "first_to_last_event_s": 96.79142010211945,
+          "seconds_from_day_start": [
+            24770.572794914246,
+            24867.364215016365
+          ],
+          "nearby_events": 137,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 4,
+              "annulus": 16
+            },
+            "120\u2013399": {
+              "source": 27,
+              "annulus": 85
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T08:24:30.473",
+          "end_utc": "2011-01-27T08:26:00.954",
+          "first_to_last_event_s": 90.48122012615204,
+          "seconds_from_day_start": [
+            30270.472639918327,
+            30360.95386004448
+          ],
+          "nearby_events": 156,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 10,
+              "annulus": 26
+            },
+            "120\u2013399": {
+              "source": 26,
+              "annulus": 86
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T09:55:35.239",
+          "end_utc": "2011-01-27T09:57:09.954",
+          "first_to_last_event_s": 94.7152259349823,
+          "seconds_from_day_start": [
+            35735.239256978035,
+            35829.95448291302
+          ],
+          "nearby_events": 164,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 8,
+              "annulus": 16
+            },
+            "120\u2013399": {
+              "source": 33,
+              "annulus": 100
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T11:27:13.818",
+          "end_utc": "2011-01-27T11:28:48.613",
+          "first_to_last_event_s": 94.79502391815186,
+          "seconds_from_day_start": [
+            41233.81808102131,
+            41328.61310493946
+          ],
+          "nearby_events": 166,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 9,
+              "annulus": 16
+            },
+            "120\u2013399": {
+              "source": 24,
+              "annulus": 110
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T12:59:56.090",
+          "end_utc": "2011-01-27T13:01:31.201",
+          "first_to_last_event_s": 95.11132752895355,
+          "seconds_from_day_start": [
+            46796.09014797211,
+            46891.20147550106
+          ],
+          "nearby_events": 185,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 7,
+              "annulus": 27
+            },
+            "120\u2013399": {
+              "source": 44,
+              "annulus": 97
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T14:31:39.180",
+          "end_utc": "2011-01-27T14:33:17.779",
+          "first_to_last_event_s": 98.59863412380219,
+          "seconds_from_day_start": [
+            52299.180160045624,
+            52397.778794169426
+          ],
+          "nearby_events": 169,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 8,
+              "annulus": 16
+            },
+            "120\u2013399": {
+              "source": 34,
+              "annulus": 104
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T16:03:13.131",
+          "end_utc": "2011-01-27T16:04:46.882",
+          "first_to_last_event_s": 93.75092804431915,
+          "seconds_from_day_start": [
+            57793.130777955055,
+            57886.881705999374
+          ],
+          "nearby_events": 184,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 12,
+              "annulus": 22
+            },
+            "120\u2013399": {
+              "source": 27,
+              "annulus": 116
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T17:34:47.865",
+          "end_utc": "2011-01-27T17:36:24.144",
+          "first_to_last_event_s": 96.27907943725586,
+          "seconds_from_day_start": [
+            63287.864794015884,
+            63384.14387345314
+          ],
+          "nearby_events": 161,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 5,
+              "annulus": 23
+            },
+            "120\u2013399": {
+              "source": 44,
+              "annulus": 85
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T19:06:25.975",
+          "end_utc": "2011-01-27T19:07:57.583",
+          "first_to_last_event_s": 91.60837602615356,
+          "seconds_from_day_start": [
+            68785.97462499142,
+            68877.58300101757
+          ],
+          "nearby_events": 193,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 2,
+              "annulus": 17
+            },
+            "120\u2013399": {
+              "source": 45,
+              "annulus": 119
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T20:38:01.104",
+          "end_utc": "2011-01-27T20:39:33.655",
+          "first_to_last_event_s": 92.55037713050842,
+          "seconds_from_day_start": [
+            74281.10448396206,
+            74373.65486109257
+          ],
+          "nearby_events": 185,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 8,
+              "annulus": 22
+            },
+            "120\u2013399": {
+              "source": 37,
+              "annulus": 116
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T22:09:37.379",
+          "end_utc": "2011-01-27T22:11:10.544",
+          "first_to_last_event_s": 93.16472697257996,
+          "seconds_from_day_start": [
+            79777.37934195995,
+            79870.54406893253
+          ],
+          "nearby_events": 174,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 7,
+              "annulus": 25
+            },
+            "120\u2013399": {
+              "source": 36,
+              "annulus": 99
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T23:41:16.279",
+          "end_utc": "2011-01-27T23:42:56.482",
+          "first_to_last_event_s": 100.20277392864227,
+          "seconds_from_day_start": [
+            85276.2794649601,
+            85376.48223888874
+          ],
+          "nearby_events": 158,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 4,
+              "annulus": 14
+            },
+            "120\u2013399": {
+              "source": 42,
+              "annulus": 91
+            }
+          }
+        }
+      ],
+      "event_counts_in_infrared_windows": [
+        {
+          "id": "ADP.2021-08-09T11:00:59.386",
+          "nearby_events": 0,
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 0,
+              "annulus": 0
+            },
+            "120\u2013399": {
+              "source": 0,
+              "annulus": 0
+            }
+          },
+          "seconds_since_previous_recorded_nearby_event": 4414.846085003846,
+          "seconds_to_next_recorded_nearby_event": 413.7724061765666
+        },
+        {
+          "id": "ADP.2021-08-09T11:00:59.390",
+          "nearby_events": 0,
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 0,
+              "annulus": 0
+            },
+            "120\u2013399": {
+              "source": 0,
+              "annulus": 0
+            }
+          },
+          "seconds_since_previous_recorded_nearby_event": 118.32446896457441,
+          "seconds_to_next_recorded_nearby_event": 4739.553237023356
+        },
+        {
+          "id": "12353a054",
+          "nearby_events": 0,
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 0,
+              "annulus": 0
+            },
+            "120\u2013399": {
+              "source": 0,
+              "annulus": 0
+            }
+          },
+          "seconds_since_previous_recorded_nearby_event": 4748.194085003848,
+          "seconds_to_next_recorded_nearby_event": 639.1914061765738
+        }
+      ]
+    },
+    "gsc_med": {
+      "receipts": [
+        {
+          "product": {
+            "path": "data/raw/maxi_2011/mx_mjd55588_gsc_med_533.evt.gz",
+            "url": "https://heasarc.gsfc.nasa.gov/FTP/maxi/data/obs/MJD55000/MJD55588/events/gsc_med/mx_mjd55588_gsc_med_533.evt.gz",
+            "sha256": "fce9745efd8d698c27e01172b13854f40c936a05ee5a33435aaea754ea94ebdc"
+          },
+          "tile": 533,
+          "rows": 14814,
+          "accepted_rows": 1077,
+          "creator": "mxextract_hpx_3.3",
+          "quality_event_codes": [
+            2
+          ]
+        },
+        {
+          "product": {
+            "path": "data/raw/maxi_2011/mx_mjd55588_gsc_med_564.evt.gz",
+            "url": "https://heasarc.gsfc.nasa.gov/FTP/maxi/data/obs/MJD55000/MJD55588/events/gsc_med/mx_mjd55588_gsc_med_564.evt.gz",
+            "sha256": "0fbe9566d1111444eb2723a1d6576c05ff86a1248f6a919a43d550a3a71850b6"
+          },
+          "tile": 564,
+          "rows": 14230,
+          "accepted_rows": 1641,
+          "creator": "mxextract_hpx_3.3",
+          "quality_event_codes": [
+            2
+          ]
+        }
+      ],
+      "events": 2718,
+      "clusters": [
+        {
+          "begin_utc": "2011-01-27T00:46:31.378",
+          "end_utc": "2011-01-27T00:48:07.658",
+          "first_to_last_event_s": 96.28002893924713,
+          "seconds_from_day_start": [
+            2791.3778860569,
+            2887.657914996147
+          ],
+          "nearby_events": 175,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 11,
+              "annulus": 23
+            },
+            "120\u2013399": {
+              "source": 30,
+              "annulus": 102
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T02:18:02.743",
+          "end_utc": "2011-01-27T02:19:34.870",
+          "first_to_last_event_s": 92.1261248588562,
+          "seconds_from_day_start": [
+            8282.743406176567,
+            8374.869531035423
+          ],
+          "nearby_events": 175,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 13,
+              "annulus": 13
+            },
+            "120\u2013399": {
+              "source": 44,
+              "annulus": 101
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T03:49:36.738",
+          "end_utc": "2011-01-27T03:51:15.568",
+          "first_to_last_event_s": 98.82987093925476,
+          "seconds_from_day_start": [
+            13776.738237023354,
+            13875.568107962608
+          ],
+          "nearby_events": 179,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 10,
+              "annulus": 24
+            },
+            "120\u2013399": {
+              "source": 32,
+              "annulus": 106
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T05:21:16.630",
+          "end_utc": "2011-01-27T05:22:49.163",
+          "first_to_last_event_s": 92.53312003612518,
+          "seconds_from_day_start": [
+            19276.629660010338,
+            19369.162780046463
+          ],
+          "nearby_events": 146,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 8,
+              "annulus": 14
+            },
+            "120\u2013399": {
+              "source": 31,
+              "annulus": 85
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T06:52:50.573",
+          "end_utc": "2011-01-27T06:54:27.364",
+          "first_to_last_event_s": 96.79142010211945,
+          "seconds_from_day_start": [
+            24770.572794914246,
+            24867.364215016365
+          ],
+          "nearby_events": 137,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 4,
+              "annulus": 16
+            },
+            "120\u2013399": {
+              "source": 27,
+              "annulus": 85
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T08:24:30.473",
+          "end_utc": "2011-01-27T08:26:00.954",
+          "first_to_last_event_s": 90.48122012615204,
+          "seconds_from_day_start": [
+            30270.472639918327,
+            30360.95386004448
+          ],
+          "nearby_events": 156,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 10,
+              "annulus": 26
+            },
+            "120\u2013399": {
+              "source": 26,
+              "annulus": 86
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T09:55:35.239",
+          "end_utc": "2011-01-27T09:57:09.954",
+          "first_to_last_event_s": 94.7152259349823,
+          "seconds_from_day_start": [
+            35735.239256978035,
+            35829.95448291302
+          ],
+          "nearby_events": 165,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 8,
+              "annulus": 17
+            },
+            "120\u2013399": {
+              "source": 33,
+              "annulus": 100
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T11:27:13.818",
+          "end_utc": "2011-01-27T11:28:48.613",
+          "first_to_last_event_s": 94.79502391815186,
+          "seconds_from_day_start": [
+            41233.81808102131,
+            41328.61310493946
+          ],
+          "nearby_events": 168,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 9,
+              "annulus": 18
+            },
+            "120\u2013399": {
+              "source": 24,
+              "annulus": 110
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T12:59:56.090",
+          "end_utc": "2011-01-27T13:01:31.201",
+          "first_to_last_event_s": 95.11132752895355,
+          "seconds_from_day_start": [
+            46796.09014797211,
+            46891.20147550106
+          ],
+          "nearby_events": 185,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 7,
+              "annulus": 27
+            },
+            "120\u2013399": {
+              "source": 44,
+              "annulus": 97
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T14:31:39.180",
+          "end_utc": "2011-01-27T14:33:17.779",
+          "first_to_last_event_s": 98.59863412380219,
+          "seconds_from_day_start": [
+            52299.180160045624,
+            52397.778794169426
+          ],
+          "nearby_events": 170,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 8,
+              "annulus": 17
+            },
+            "120\u2013399": {
+              "source": 34,
+              "annulus": 104
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T16:03:13.131",
+          "end_utc": "2011-01-27T16:04:46.882",
+          "first_to_last_event_s": 93.75092804431915,
+          "seconds_from_day_start": [
+            57793.130777955055,
+            57886.881705999374
+          ],
+          "nearby_events": 185,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 12,
+              "annulus": 23
+            },
+            "120\u2013399": {
+              "source": 27,
+              "annulus": 116
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T17:34:47.865",
+          "end_utc": "2011-01-27T17:36:24.144",
+          "first_to_last_event_s": 96.27907943725586,
+          "seconds_from_day_start": [
+            63287.864794015884,
+            63384.14387345314
+          ],
+          "nearby_events": 161,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 5,
+              "annulus": 23
+            },
+            "120\u2013399": {
+              "source": 44,
+              "annulus": 85
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T19:06:25.975",
+          "end_utc": "2011-01-27T19:07:57.583",
+          "first_to_last_event_s": 91.60837602615356,
+          "seconds_from_day_start": [
+            68785.97462499142,
+            68877.58300101757
+          ],
+          "nearby_events": 194,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 2,
+              "annulus": 18
+            },
+            "120\u2013399": {
+              "source": 45,
+              "annulus": 119
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T20:37:59.512",
+          "end_utc": "2011-01-27T20:39:33.655",
+          "first_to_last_event_s": 94.14317715167999,
+          "seconds_from_day_start": [
+            74279.51168394089,
+            74373.65486109257
+          ],
+          "nearby_events": 187,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 9,
+              "annulus": 23
+            },
+            "120\u2013399": {
+              "source": 37,
+              "annulus": 116
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T22:09:36.541",
+          "end_utc": "2011-01-27T22:11:10.544",
+          "first_to_last_event_s": 94.00342690944672,
+          "seconds_from_day_start": [
+            79776.54064202309,
+            79870.54406893253
+          ],
+          "nearby_events": 177,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 7,
+              "annulus": 28
+            },
+            "120\u2013399": {
+              "source": 36,
+              "annulus": 99
+            }
+          }
+        },
+        {
+          "begin_utc": "2011-01-27T23:41:16.279",
+          "end_utc": "2011-01-27T23:42:56.482",
+          "first_to_last_event_s": 100.20277392864227,
+          "seconds_from_day_start": [
+            85276.2794649601,
+            85376.48223888874
+          ],
+          "nearby_events": 158,
+          "cameras": [
+            0,
+            1,
+            7
+          ],
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 4,
+              "annulus": 14
+            },
+            "120\u2013399": {
+              "source": 42,
+              "annulus": 91
+            }
+          }
+        }
+      ],
+      "event_counts_in_infrared_windows": [
+        {
+          "id": "ADP.2021-08-09T11:00:59.386",
+          "nearby_events": 0,
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 0,
+              "annulus": 0
+            },
+            "120\u2013399": {
+              "source": 0,
+              "annulus": 0
+            }
+          },
+          "seconds_since_previous_recorded_nearby_event": 4414.846085003846,
+          "seconds_to_next_recorded_nearby_event": 413.7724061765666
+        },
+        {
+          "id": "ADP.2021-08-09T11:00:59.390",
+          "nearby_events": 0,
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 0,
+              "annulus": 0
+            },
+            "120\u2013399": {
+              "source": 0,
+              "annulus": 0
+            }
+          },
+          "seconds_since_previous_recorded_nearby_event": 118.32446896457441,
+          "seconds_to_next_recorded_nearby_event": 4739.553237023356
+        },
+        {
+          "id": "12353a054",
+          "nearby_events": 0,
+          "counts_by_pi": {
+            "40\u2013119": {
+              "source": 0,
+              "annulus": 0
+            },
+            "120\u2013399": {
+              "source": 0,
+              "annulus": 0
+            }
+          },
+          "seconds_since_previous_recorded_nearby_event": 4748.194085003848,
+          "seconds_to_next_recorded_nearby_event": 639.1914061765738
+        }
+      ]
+    }
+  },
+  "telemetry_overlap": {
+    "shared_event_keys": 2702,
+    "low_keys": 2704,
+    "medium_keys": 2718
+  },
+  "figure": {
+    "path": "figures/jwst_cross_detector/module_b_001_maxi_vista_2011.png",
+    "sha256": "5d29d9189671f41982a3d1b23108e565690e0ea99217d4bb5eaa3d9a9817bbde"
+  },
+  "scope": "Counts and timestamps from archived GSC event lists. Groups contain recorded events within three degrees and consecutive gaps of at most ten minutes. The first and last recorded counts do not define live exposure at the target. The low and medium streams overlap. No source-specific exposure or count-to-flux conversion is inferred here."
+}
