@@ -879,12 +879,56 @@ shows a bright band parallel to the expected trace, displaced by
 several cross-dispersion pixels. The line measurement is affected
 by the structured local background. The Paschen gamma aperture at
 z = 2.2459 also has a large negative residual. Neither supports
-a secure host redshift. These tests cover fixed emission-line
-hypotheses. They leave flux calibration, source overlap and
-completeness to a contamination model and injection-recovery
-analysis.
+a secure host redshift. The calibrated injection test below measures
+sensitivity in the presence of the observed background and overlapping
+spectral traces.
 
 ![Measured spectral apertures with empirical error bars and native FRESCO detector pixels around the predicted Paschen beta wavelength](../figures/jwst_cross_detector/module_b_001_grism_host_lines.png)
+
+#### Calibrated emission-line recovery before the transient
+
+We inserted pixel-integrated Gaussian emission lines into the flat-fielded
+detector data at the 2026 transient position, at the JADES 103607
+catalogue position, and in eight apertures offset across each trace.
+The compact profile uses Gaussian standard deviations of 1.15 pixels
+along dispersion and 1.0 pixel across it. The broader profile uses
+2.0 and 1.45 pixels. Each injection uses the archived first-order
+CRDS photometric response for its filter and detector. The line integral
+uses the narrow-line approximation and the nominal pixel area. That
+area matches the value inferred from the archived flux density,
+surface brightness and extraction pixel count in each exposure. The data are from
+FRESCO in November 2022 and GO 4549 in September and October 2025.
+[JWST pipeline photometric calibration](https://jwst-pipeline.readthedocs.io/en/3.0.0/jwst/photom/main.html) ·
+[Response tables, aperture measurements and coverage gaps](../results/jwst_cross_detector/module_b_001_grism_recovery.json).
+
+We required at least two usable exposures in each of two groups. An injected
+line had to exceed three times the local scaled median absolute deviation in
+the combined measurement and 1.5 times that scatter in each group. The
+threshold below is the smallest tested injected flux that passes at the target
+position and at seven or more of the eight offset apertures, with recovery
+maintained at all larger tested fluxes. Each offset aperture was assessed
+against the other seven. These correlated controls give conditional
+sensitivity for the tested profiles and local backgrounds.
+
+| Trial z = 2.47, transient position | Signed line excess ± local scatter | First stable recovery, compact | First stable recovery, broader |
+| --- | ---: | ---: | ---: |
+| He I 10830 | −0.22 ± 0.18 | 2.0 | 3.0 |
+| Paschen beta | −0.44 ± 0.16 | 1.5 | 2.0 |
+| Paschen gamma | +0.48 ± 0.34 | 3.0 | 3.0 |
+
+Fluxes in the table are in units of 10⁻¹⁸ erg cm⁻² s⁻¹. None of the
+27 line, redshift and position combinations with sufficient data passed
+the detection rule at zero injected flux. At the galaxy position, [S III]
+9531 at z = 2.47 first recovered at 3.0 in these units for both profiles.
+The same line at the transient position had four usable exposures in
+one group and one in the other, short of the two-per-group requirement.
+The observed FRESCO image shows a bright
+parallel band next to the predicted Paschen beta trace. Its contribution
+is present in the real and injected measurements. The injections quantify
+the sensitivity under these conditions without assigning a confidence
+level or a redshift to the host.
+
+![Observed FRESCO detector cutout at the expected Paschen beta trace and the measured recovery of Gaussian lines injected into the archived exposures](../figures/jwst_cross_detector/module_b_001_grism_recovery.png)
 
 #### Historical cross-survey comparison
 
