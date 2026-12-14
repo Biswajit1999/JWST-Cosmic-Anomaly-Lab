@@ -1,0 +1,4723 @@
+{
+  "executed_utc": "2026-12-14T18:49:40.233688+00:00",
+  "script_sha256": "0d09e35b85eba407f83c12a201367eaac1ebf83bf9abc6180fc7488fb873b26d",
+  "position_source_sha256": "9cabdb606464e935e467d912db508a7a1f4f10a8b57f59c28bb9ae417f3f245c",
+  "chandra_reference_sha256": "9f482ee585e7453a2aaca63cc200208b2e1b13bd2f471b6a7807907e4b55cb31",
+  "chandra_agn": {
+    "id": 818,
+    "separation_arcsec": 13.052897438950856,
+    "ra_deg": 53.185805,
+    "dec_deg": -27.809946,
+    "catalog_type": "AGN",
+    "catalog_redshift": 2.5929999351501465,
+    "catalog_supplement_nearest_arcsec": 78.68446420669312
+  },
+  "utc_search_window": [
+    "2026-10-01",
+    "2026-12-16"
+  ],
+  "search_radius_deg": 0.75,
+  "missions": {
+    "numaster": {
+      "target_cone": {
+        "query": "SELECT TOP 100 obsid,time,ra,dec,name FROM numaster WHERE time >= 61314.0 AND time < 61390.0 AND CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',53.188669832987,-27.812539402768,0.75))=1 ORDER BY time",
+        "product": {
+          "path": "data/raw/metadata/module_b_001_nustar_history_numaster_field.vot",
+          "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+100+obsid%2Ctime%2Cra%2Cdec%2Cname+FROM+numaster+WHERE+time+%3E%3D+61314.0+AND+time+%3C+61390.0+AND+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C53.188669832987%2C-27.812539402768%2C0.75%29%29%3D1+ORDER+BY+time",
+          "sha256": "ea87045db801fb7c3fd97ff23546760074b030542377d9a8b8a9e75c8a078e36"
+        },
+        "rows": []
+      },
+      "all_sky_latest": {
+        "query": "SELECT TOP 3 obsid,time,ra,dec,name FROM numaster WHERE time < 61390.0 ORDER BY time DESC",
+        "product": {
+          "path": "data/raw/metadata/module_b_001_nustar_history_numaster_latest.vot",
+          "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+3+obsid%2Ctime%2Cra%2Cdec%2Cname+FROM+numaster+WHERE+time+%3C+61390.0+ORDER+BY+time+DESC",
+          "sha256": "b12c7ca0aad5b239789787470fcfa159d0df86e8536e2c0d5ee87b8f80533f62"
+        },
+        "rows": [
+          {
+            "obsid": "60160041002",
+            "time": 61379.8827,
+            "ra": 16.9029,
+            "dec": -11.7076,
+            "name": "2MASXJ01073963m1139117"
+          },
+          {
+            "obsid": "60160041001",
+            "time": 61379.855,
+            "ra": null,
+            "dec": null,
+            "name": "2MASXJ01073963m1139117"
+          },
+          {
+            "obsid": "91202341010",
+            "time": 61379.6397,
+            "ra": 162.6077,
+            "dec": -59.8591,
+            "name": "1E1048d1m5937"
+          }
+        ]
+      }
+    },
+    "xrismmastr": {
+      "target_cone": {
+        "query": "SELECT TOP 100 obsid,time,ra,dec,name FROM xrismmastr WHERE time >= 61314.0 AND time < 61390.0 AND CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',53.188669832987,-27.812539402768,0.75))=1 ORDER BY time",
+        "product": {
+          "path": "data/raw/metadata/module_b_001_nustar_history_xrismmastr_field.vot",
+          "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+100+obsid%2Ctime%2Cra%2Cdec%2Cname+FROM+xrismmastr+WHERE+time+%3E%3D+61314.0+AND+time+%3C+61390.0+AND+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C53.188669832987%2C-27.812539402768%2C0.75%29%29%3D1+ORDER+BY+time",
+          "sha256": "1a9267d7ee4e388afbd4fc5c5b4133c58b8bd44565eb7e9806d1981d286fdf8f"
+        },
+        "rows": []
+      },
+      "all_sky_latest": {
+        "query": "SELECT TOP 3 obsid,time,ra,dec,name FROM xrismmastr WHERE time < 61390.0 ORDER BY time DESC",
+        "product": {
+          "path": "data/raw/metadata/module_b_001_nustar_history_xrismmastr_latest.vot",
+          "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+3+obsid%2Ctime%2Cra%2Cdec%2Cname+FROM+xrismmastr+WHERE+time+%3C+61390.0+ORDER+BY+time+DESC",
+          "sha256": "4262501c4f5272e633b472b610d2d300fff39b0ba5e0b6de6ddce4634e914a87"
+        },
+        "rows": [
+          {
+            "obsid": "203142010",
+            "time": 61376.7896296296,
+            "ra": 161.2633696561,
+            "dec": -59.68526558,
+            "name": "ETA_CARINAE"
+          },
+          {
+            "obsid": "203015010",
+            "time": 61370.3736574074,
+            "ra": 184.6100576636,
+            "dec": 29.8141407586,
+            "name": "MRK766"
+          },
+          {
+            "obsid": "203005010",
+            "time": 61363.1764351852,
+            "ra": 96.9072661226,
+            "dec": -54.4470385616,
+            "name": "ABELL3395_NORTH"
+          }
+        ]
+      }
+    },
+    "ixmaster": {
+      "target_cone": {
+        "query": "SELECT TOP 100 obsid,time,ra,dec,name FROM ixmaster WHERE time >= 61314.0 AND time < 61390.0 AND CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',53.188669832987,-27.812539402768,0.75))=1 ORDER BY time",
+        "product": {
+          "path": "data/raw/metadata/module_b_001_nustar_history_ixmaster_field.vot",
+          "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+100+obsid%2Ctime%2Cra%2Cdec%2Cname+FROM+ixmaster+WHERE+time+%3E%3D+61314.0+AND+time+%3C+61390.0+AND+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C53.188669832987%2C-27.812539402768%2C0.75%29%29%3D1+ORDER+BY+time",
+          "sha256": "54375df0af353025ea9038cc6ffb2720de73b7bd9ceedc8852f7ce52d526294d"
+        },
+        "rows": []
+      },
+      "all_sky_latest": {
+        "query": "SELECT TOP 3 obsid,time,ra,dec,name FROM ixmaster WHERE time < 61390.0 ORDER BY time DESC",
+        "product": {
+          "path": "data/raw/metadata/module_b_001_nustar_history_ixmaster_latest.vot",
+          "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+3+obsid%2Ctime%2Cra%2Cdec%2Cname+FROM+ixmaster+WHERE+time+%3C+61390.0+ORDER+BY+time+DESC",
+          "sha256": "d49e385c24d5f8ddecd71b570a6903421f47e330d4d2eabd324568e115bfbad7"
+        },
+        "rows": [
+          {
+            "obsid": "06000101",
+            "time": 61379.5033161806,
+            "ra": 332.3175,
+            "dec": -47.1667,
+            "name": "NGC 7213"
+          },
+          {
+            "obsid": "05003101",
+            "time": 61360.5117026852,
+            "ra": 132.24,
+            "dec": -45.65,
+            "name": "VELA JR. NW"
+          },
+          {
+            "obsid": "04012801",
+            "time": 61350.3190225694,
+            "ra": 287.9565,
+            "dec": 4.9827,
+            "name": "SS 433"
+          }
+        ]
+      }
+    },
+    "nicermastr": {
+      "target_cone": {
+        "query": "SELECT TOP 100 obsid,time,ra,dec,name FROM nicermastr WHERE time >= 61314.0 AND time < 61390.0 AND CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',53.188669832987,-27.812539402768,0.75))=1 ORDER BY time",
+        "product": {
+          "path": "data/raw/metadata/module_b_001_nustar_history_nicermastr_field.vot",
+          "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+100+obsid%2Ctime%2Cra%2Cdec%2Cname+FROM+nicermastr+WHERE+time+%3E%3D+61314.0+AND+time+%3C+61390.0+AND+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C53.188669832987%2C-27.812539402768%2C0.75%29%29%3D1+ORDER+BY+time",
+          "sha256": "85531ca452661cbd46a3b6570bf08a87aa447db0549dbfd65c101da92526b961"
+        },
+        "rows": []
+      },
+      "all_sky_latest": {
+        "query": "SELECT TOP 3 obsid,time,ra,dec,name FROM nicermastr WHERE time < 61390.0 ORDER BY time DESC",
+        "product": {
+          "path": "data/raw/metadata/module_b_001_nustar_history_nicermastr_latest.vot",
+          "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+3+obsid%2Ctime%2Cra%2Cdec%2Cname+FROM+nicermastr+WHERE+time+%3C+61390.0+ORDER+BY+time+DESC",
+          "sha256": "1e958e22dc9e0dce95925377faf661b799ef9649330beacfe9ab36be2b90eea1"
+        },
+        "rows": [
+          {
+            "obsid": "8001011613",
+            "time": 60860.0,
+            "ra": 0.0,
+            "dec": 0.0,
+            "name": "Safe_mode"
+          },
+          {
+            "obsid": "8001011612",
+            "time": 60859.0,
+            "ra": 0.0,
+            "dec": 0.0,
+            "name": "Safe_mode"
+          },
+          {
+            "obsid": "8001011611",
+            "time": 60858.0,
+            "ra": 0.0,
+            "dec": 0.0,
+            "name": "Safe_mode"
+          }
+        ]
+      }
+    }
+  },
+  "historical_log": {
+    "query": "SELECT TOP 100 obsid,time,ra,dec,name,exposure_a,exposure_b,public_date FROM numaster WHERE CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',53.188669832987,-27.812539402768,0.2))=1 ORDER BY time",
+    "product": {
+      "path": "data/raw/metadata/module_b_001_nustar_history_numaster_history.vot",
+      "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+100+obsid%2Ctime%2Cra%2Cdec%2Cname%2Cexposure_a%2Cexposure_b%2Cpublic_date+FROM+numaster+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C53.188669832987%2C-27.812539402768%2C0.2%29%29%3D1+ORDER+BY+time",
+      "sha256": "36f1358c60201bfc4c733185e2b13a55fc0d47b7f342c6158cec93a85086a07f"
+    },
+    "rows": [
+      {
+        "obsid": "60022003001",
+        "time": 56200.6292,
+        "ra": 53.1606,
+        "dec": -27.9773,
+        "name": "ECDFS_MOS003",
+        "exposure_a": 47122.5165,
+        "exposure_b": 47066.6336,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 9.99707069907275
+      },
+      {
+        "obsid": "60022004001",
+        "time": 56201.7716,
+        "ra": 53.288,
+        "dec": -27.9776,
+        "name": "ECDFS_MOS004",
+        "exposure_a": 46962.5299,
+        "exposure_b": 46901.3098,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 11.217244556418526
+      },
+      {
+        "obsid": "60022006001",
+        "time": 56204.0633,
+        "ra": 53.0437,
+        "dec": -27.867,
+        "name": "ECDFS_MOS006",
+        "exposure_a": 45413.0347,
+        "exposure_b": 45351.0647,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 8.356770431437516
+      },
+      {
+        "obsid": "60022007002",
+        "time": 56261.7508,
+        "ra": 53.1709,
+        "dec": -27.8652,
+        "name": "ECDFS_MOS007",
+        "exposure_a": 47947.5192,
+        "exposure_b": 47917.2603,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 3.2972956587720836
+      },
+      {
+        "obsid": "60022008001",
+        "time": 56262.8827,
+        "ra": 53.2943,
+        "dec": -27.8599,
+        "name": "ECDFS_MOS008",
+        "exposure_a": 47980.5486,
+        "exposure_b": 47941.3078,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 6.283677054242883
+      },
+      {
+        "obsid": "60022010001",
+        "time": 56265.1049,
+        "ra": 53.0447,
+        "dec": -27.7503,
+        "name": "ECDFS_MOS010",
+        "exposure_a": 47680.7828,
+        "exposure_b": 47644.5317,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 8.506058377187824
+      },
+      {
+        "obsid": "60022011001",
+        "time": 56266.1813,
+        "ra": 53.1693,
+        "dec": -27.7543,
+        "name": "ECDFS_MOS011",
+        "exposure_a": 48037.0236,
+        "exposure_b": 48005.9265,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 3.642498092664112
+      },
+      {
+        "obsid": "60022012001",
+        "time": 56267.2647,
+        "ra": 53.294,
+        "dec": -27.7451,
+        "name": "ECDFS_MOS012",
+        "exposure_a": 48445.3371,
+        "exposure_b": 48409.8254,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 6.9020014304805
+      },
+      {
+        "obsid": "60022015001",
+        "time": 56270.4973,
+        "ra": 53.1726,
+        "dec": -27.647,
+        "name": "ECDFS_MOS015",
+        "exposure_a": 49371.0478,
+        "exposure_b": 49349.3663,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 9.968963932032864
+      },
+      {
+        "obsid": "60022016001",
+        "time": 56271.5702,
+        "ra": 53.2976,
+        "dec": -27.6456,
+        "name": "ECDFS_MOS016",
+        "exposure_a": 46463.7567,
+        "exposure_b": 46440.8254,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 11.567035202709437
+      },
+      {
+        "obsid": "60022015003",
+        "time": 56368.4591,
+        "ra": 53.1795,
+        "dec": -27.6221,
+        "name": "ECDFS_MOS015",
+        "exposure_a": 48938.1179,
+        "exposure_b": 48925.32,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 11.436740030964037
+      },
+      {
+        "obsid": "60022012002",
+        "time": 56371.6188,
+        "ra": 53.3002,
+        "dec": -27.7373,
+        "name": "ECDFS_MOS012",
+        "exposure_a": 46410.0128,
+        "exposure_b": 46398.3872,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 7.445502250404071
+      },
+      {
+        "obsid": "60022011002",
+        "time": 56372.6327,
+        "ra": 53.175,
+        "dec": -27.7384,
+        "name": "ECDFS_MOS011",
+        "exposure_a": 46109.4724,
+        "exposure_b": 46107.8442,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 4.507168392760506
+      },
+      {
+        "obsid": "60022010002",
+        "time": 56373.6397,
+        "ra": 53.0527,
+        "dec": -27.7335,
+        "name": "ECDFS_MOS010",
+        "exposure_a": 31033.556,
+        "exposure_b": 31013.0637,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 8.636832215772868
+      },
+      {
+        "obsid": "60022010004",
+        "time": 56374.7924,
+        "ra": 53.0578,
+        "dec": -27.7336,
+        "name": "ECDFS_MOS010",
+        "exposure_a": 15170.3234,
+        "exposure_b": 15157.2491,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 8.408479551422438
+      },
+      {
+        "obsid": "60022008002",
+        "time": 56376.3966,
+        "ra": 53.3007,
+        "dec": -27.8479,
+        "name": "ECDFS_MOS008",
+        "exposure_a": 45985.5554,
+        "exposure_b": 45978.4051,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 6.311608715445066
+      },
+      {
+        "obsid": "60022007003",
+        "time": 56377.4105,
+        "ra": 53.1772,
+        "dec": -27.8472,
+        "name": "ECDFS_MOS007",
+        "exposure_a": 45945.1767,
+        "exposure_b": 45923.3185,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 2.1668571329875586
+      },
+      {
+        "obsid": "60022006002",
+        "time": 56378.4174,
+        "ra": 53.0603,
+        "dec": -27.8391,
+        "name": "ECDFS_MOS006",
+        "exposure_a": 45366.8368,
+        "exposure_b": 45338.3752,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 6.995530339973712
+      },
+      {
+        "obsid": "60022004002",
+        "time": 56380.4417,
+        "ra": 53.307,
+        "dec": -27.952,
+        "name": "ECDFS_MOS004",
+        "exposure_a": 45271.0299,
+        "exposure_b": 45235.5366,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 10.459464316352319
+      },
+      {
+        "obsid": "60022003002",
+        "time": 56381.4556,
+        "ra": 53.1791,
+        "dec": -27.9534,
+        "name": "ECDFS_MOS003",
+        "exposure_a": 45182.8253,
+        "exposure_b": 45149.206,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 8.466860925239606
+      },
+      {
+        "obsid": "60022002002",
+        "time": 56382.4661,
+        "ra": 53.0491,
+        "dec": -27.9557,
+        "name": "ECDFS_MOS002",
+        "exposure_a": 45209.8778,
+        "exposure_b": 45177.0958,
+        "public_date": 57112,
+        "pointing_distance_arcmin": 11.338871800771562
+      }
+    ]
+  },
+  "nustar_source_catalogue": {
+    "query": "SELECT TOP 100 source_number,name,ra,dec,sb_flux,hb_flux,fb_flux FROM nuecdfscat WHERE CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',53.188669832987,-27.812539402768,0.5))=1",
+    "product": {
+      "path": "data/raw/metadata/module_b_001_nustar_history_ecdfs_sources.vot",
+      "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&QUERY=SELECT+TOP+100+source_number%2Cname%2Cra%2Cdec%2Csb_flux%2Chb_flux%2Cfb_flux+FROM+nuecdfscat+WHERE+CONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C53.188669832987%2C-27.812539402768%2C0.5%29%29%3D1",
+      "sha256": "75f02c1dad0af9eee3b00e7ea899a87f2b71ecf272ba50a810479caf994651ec"
+    },
+    "rows": [
+      {
+        "source_number": 34,
+        "name": "NuSTAR J033229-2745.4",
+        "ra": 53.122697,
+        "dec": -27.757176,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 289.6098177602168
+      },
+      {
+        "source_number": 34,
+        "name": "NuSTAR J033229-2745.4",
+        "ra": 53.122697,
+        "dec": -27.757176,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 289.6098177602168
+      },
+      {
+        "source_number": 44,
+        "name": "NuSTAR J033248-2742.5",
+        "ra": 53.20128,
+        "dec": -27.709934,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 371.55741061092135
+      },
+      {
+        "source_number": 48,
+        "name": "NuSTAR J033312-2752.4",
+        "ra": 53.301328,
+        "dec": -27.873575,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 420.5786335939261
+      },
+      {
+        "source_number": 27,
+        "name": "NuSTAR J033218-2752.5",
+        "ra": 53.074242,
+        "dec": -27.876042,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 430.04329029439685
+      },
+      {
+        "source_number": 30,
+        "name": "NuSTAR J033228-2741.7",
+        "ra": 53.115649,
+        "dec": -27.696417,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 478.40922936287114
+      },
+      {
+        "source_number": 36,
+        "name": "NuSTAR J033230-2741.3",
+        "ra": 53.125662,
+        "dec": -27.689576,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 486.0565564609652
+      },
+      {
+        "source_number": 24,
+        "name": "NuSTAR J033212-2752.3",
+        "ra": 53.050294,
+        "dec": -27.873333,
+        "sb_flux": -0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 491.856776035471
+      },
+      {
+        "source_number": 24,
+        "name": "NuSTAR J033212-2752.3",
+        "ra": 53.050294,
+        "dec": -27.873333,
+        "sb_flux": -0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 491.856776035471
+      },
+      {
+        "source_number": 21,
+        "name": "NuSTAR J033208-2747.5",
+        "ra": 53.034769,
+        "dec": -27.792774,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 495.22248050113086
+      },
+      {
+        "source_number": 42,
+        "name": "NuSTAR J033239-2757.0",
+        "ra": 53.162458,
+        "dec": -27.950349,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 503.0771855987206
+      },
+      {
+        "source_number": 29,
+        "name": "NuSTAR J033227-2741.0",
+        "ra": 53.111774,
+        "dec": -27.684815,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 521.0020666533446
+      },
+      {
+        "source_number": 41,
+        "name": "NuSTAR J033238-2739.8",
+        "ra": 53.157997,
+        "dec": -27.664947,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 540.2462339858475
+      },
+      {
+        "source_number": 41,
+        "name": "NuSTAR J033238-2739.8",
+        "ra": 53.157997,
+        "dec": -27.664947,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 540.2462339858475
+      },
+      {
+        "source_number": 46,
+        "name": "NuSTAR J033310-2755.8",
+        "ra": 53.293023,
+        "dec": -27.930952,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 540.3742185286683
+      },
+      {
+        "source_number": 28,
+        "name": "NuSTAR J033226-2740.3",
+        "ra": 53.109442,
+        "dec": -27.67321,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 561.5252938717182
+      },
+      {
+        "source_number": 28,
+        "name": "NuSTAR J033226-2740.3",
+        "ra": 53.109442,
+        "dec": -27.67321,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 561.5252938717182
+      },
+      {
+        "source_number": 26,
+        "name": "NuSTAR J033214-2742.3",
+        "ra": 53.058594,
+        "dec": -27.705357,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 566.2132885059161
+      },
+      {
+        "source_number": 26,
+        "name": "NuSTAR J033214-2742.3",
+        "ra": 53.058594,
+        "dec": -27.705357,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 566.2132885059161
+      },
+      {
+        "source_number": 39,
+        "name": "NuSTAR J033234-2739.4",
+        "ra": 53.143335,
+        "dec": -27.657459,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 576.6751533688888
+      },
+      {
+        "source_number": 39,
+        "name": "NuSTAR J033234-2739.4",
+        "ra": 53.143335,
+        "dec": -27.657459,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 576.6751533688888
+      },
+      {
+        "source_number": 17,
+        "name": "NuSTAR J033203-2745.9",
+        "ra": 53.013138,
+        "dec": -27.766159,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 583.436527609772
+      },
+      {
+        "source_number": 17,
+        "name": "NuSTAR J033203-2745.9",
+        "ra": 53.013138,
+        "dec": -27.766159,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 583.436527609772
+      },
+      {
+        "source_number": 15,
+        "name": "NuSTAR J033202-2746.7",
+        "ra": 53.006974,
+        "dec": -27.779819,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 590.4972031728803
+      },
+      {
+        "source_number": 35,
+        "name": "NuSTAR J033230-2758.2",
+        "ra": 53.123073,
+        "dec": -27.970893,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 607.0794679641481
+      },
+      {
+        "source_number": 45,
+        "name": "NuSTAR J033301-2758.4",
+        "ra": 53.252965,
+        "dec": -27.974067,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 616.4340022464131
+      },
+      {
+        "source_number": 52,
+        "name": "NuSTAR J033332-2749.0",
+        "ra": 53.382967,
+        "dec": -27.817345,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 618.8943625527816
+      },
+      {
+        "source_number": 52,
+        "name": "NuSTAR J033332-2749.0",
+        "ra": 53.382967,
+        "dec": -27.817345,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 618.8943625527816
+      },
+      {
+        "source_number": 43,
+        "name": "NuSTAR J033243-2738.3",
+        "ra": 53.181067,
+        "dec": -27.639645,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 622.8911988180961
+      },
+      {
+        "source_number": 47,
+        "name": "NuSTAR J033310-2758.0",
+        "ra": 53.293144,
+        "dec": -27.96714,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 648.2788338800299
+      },
+      {
+        "source_number": 14,
+        "name": "NuSTAR J033201-2743.4",
+        "ra": 53.004621,
+        "dec": -27.723831,
+        "sb_flux": 0.0,
+        "hb_flux": 1.74e-16,
+        "fb_flux": 0.0,
+        "separation_arcsec": 667.6083760713238
+      },
+      {
+        "source_number": 14,
+        "name": "NuSTAR J033201-2743.4",
+        "ra": 53.004621,
+        "dec": -27.723831,
+        "sb_flux": 0.0,
+        "hb_flux": 1.74e-16,
+        "fb_flux": 0.0,
+        "separation_arcsec": 667.6083760713238
+      },
+      {
+        "source_number": 53,
+        "name": "NuSTAR J033332-2754.4",
+        "ra": 53.384886,
+        "dec": -27.906784,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 710.716507664602
+      },
+      {
+        "source_number": 37,
+        "name": "NuSTAR J033231-2737.3",
+        "ra": 53.130165,
+        "dec": -27.621974,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 710.9206072005743
+      },
+      {
+        "source_number": 51,
+        "name": "NuSTAR J033329-2756.7",
+        "ra": 53.370361,
+        "dec": -27.945068,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 749.6078319989871
+      },
+      {
+        "source_number": 33,
+        "name": "NuSTAR J033229-2736.4",
+        "ra": 53.122433,
+        "dec": -27.606963,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 769.5950504217594
+      },
+      {
+        "source_number": 13,
+        "name": "NuSTAR J033154-2754.9",
+        "ra": 52.975386,
+        "dec": -27.915027,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 772.5924966394315
+      },
+      {
+        "source_number": 54,
+        "name": "NuSTAR J033335-2742.0",
+        "ra": 53.396365,
+        "dec": -27.701227,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 773.5511795048549
+      },
+      {
+        "source_number": 40,
+        "name": "NuSTAR J033237-2735.8",
+        "ra": 53.154003,
+        "dec": -27.596675,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 784.9277046951979
+      },
+      {
+        "source_number": 22,
+        "name": "NuSTAR J033209-2738.1",
+        "ra": 53.039245,
+        "dec": -27.635729,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 794.9186637159686
+      },
+      {
+        "source_number": 32,
+        "name": "NuSTAR J033229-2735.8",
+        "ra": 53.120106,
+        "dec": -27.59809,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 802.351049088353
+      },
+      {
+        "source_number": 23,
+        "name": "NuSTAR J033212-2737.5",
+        "ra": 53.049254,
+        "dec": -27.625479,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 806.7789659027917
+      },
+      {
+        "source_number": 9,
+        "name": "NuSTAR J033145-2745.2",
+        "ra": 52.936744,
+        "dec": -27.754575,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 829.0672559919597
+      },
+      {
+        "source_number": 20,
+        "name": "NuSTAR J033208-2737.6",
+        "ra": 53.032301,
+        "dec": -27.626858,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 833.7592896615822
+      },
+      {
+        "source_number": 50,
+        "name": "NuSTAR J033319-2736.6",
+        "ra": 53.328944,
+        "dec": -27.611309,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 851.2715916332854
+      },
+      {
+        "source_number": 18,
+        "name": "NuSTAR J033204-2737.4",
+        "ra": 53.017656,
+        "dec": -27.624136,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 870.0870273552553
+      },
+      {
+        "source_number": 10,
+        "name": "NuSTAR J033145-2754.6",
+        "ra": 52.939068,
+        "dec": -27.91162,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 870.8038364904238
+      },
+      {
+        "source_number": 38,
+        "name": "NuSTAR J033233-2803.1",
+        "ra": 53.135597,
+        "dec": -28.052812,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 881.2985734207607
+      },
+      {
+        "source_number": 38,
+        "name": "NuSTAR J033233-2803.1",
+        "ra": 53.135597,
+        "dec": -28.052812,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 881.2985734207607
+      },
+      {
+        "source_number": 12,
+        "name": "NuSTAR J033152-2739.5",
+        "ra": 52.967575,
+        "dec": -27.65898,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 895.4938187323962
+      },
+      {
+        "source_number": 7,
+        "name": "NuSTAR J033144-2742.6",
+        "ra": 52.931343,
+        "dec": -27.711559,
+        "sb_flux": -8.04e-16,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 896.7321705459646
+      },
+      {
+        "source_number": 31,
+        "name": "NuSTAR J033228-2803.5",
+        "ra": 53.117814,
+        "dec": -28.059665,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 917.7507195623913
+      },
+      {
+        "source_number": 11,
+        "name": "NuSTAR J033147-2757.2",
+        "ra": 52.945254,
+        "dec": -27.953953,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 926.8848912128548
+      },
+      {
+        "source_number": 19,
+        "name": "NuSTAR J033207-2735.6",
+        "ra": 53.029189,
+        "dec": -27.594769,
+        "sb_flux": 0.0,
+        "hb_flux": -8.72e-16,
+        "fb_flux": 0.0,
+        "separation_arcsec": 934.3435171511968
+      },
+      {
+        "source_number": 6,
+        "name": "NuSTAR J033140-2741.9",
+        "ra": 52.915148,
+        "dec": -27.699951,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 961.0319727985033
+      },
+      {
+        "source_number": 49,
+        "name": "NuSTAR J033317-2733.9",
+        "ra": 53.318764,
+        "dec": -27.565592,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 980.9793175742368
+      },
+      {
+        "source_number": 25,
+        "name": "NuSTAR J033213-2733.7",
+        "ra": 53.053807,
+        "dec": -27.562659,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 997.0204455149856
+      },
+      {
+        "source_number": 16,
+        "name": "NuSTAR J033202-2803.3",
+        "ra": 53.007165,
+        "dec": -28.055672,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 1048.5076424477459
+      },
+      {
+        "source_number": 3,
+        "name": "NuSTAR J033122-2743.9",
+        "ra": 52.840316,
+        "dec": -27.732695,
+        "sb_flux": -0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 1146.2343172900305
+      },
+      {
+        "source_number": 8,
+        "name": "NuSTAR J033144-2803.0",
+        "ra": 52.934434,
+        "dec": -28.05023,
+        "sb_flux": -2.35e-16,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 1177.3193047951704
+      },
+      {
+        "source_number": 8,
+        "name": "NuSTAR J033144-2803.0",
+        "ra": 52.934434,
+        "dec": -28.05023,
+        "sb_flux": -2.35e-16,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 1177.3193047951704
+      },
+      {
+        "source_number": 5,
+        "name": "NuSTAR J033136-2801.5",
+        "ra": 52.901946,
+        "dec": -28.025645,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 1191.8177161213848
+      },
+      {
+        "source_number": 5,
+        "name": "NuSTAR J033136-2801.5",
+        "ra": 52.901946,
+        "dec": -28.025645,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 1191.8177161213848
+      },
+      {
+        "source_number": 2,
+        "name": "NuSTAR J033121-2757.8",
+        "ra": 52.838572,
+        "dec": -27.964164,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 1240.5202990672174
+      },
+      {
+        "source_number": 1,
+        "name": "NuSTAR J033114-2755.1",
+        "ra": 52.81002,
+        "dec": -27.918394,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 1263.8968215928428
+      },
+      {
+        "source_number": 4,
+        "name": "NuSTAR J033125-2800.1",
+        "ra": 52.852459,
+        "dec": -28.001727,
+        "sb_flux": 0.0,
+        "hb_flux": 0.0,
+        "fb_flux": 0.0,
+        "separation_arcsec": 1268.034671181819
+      }
+    ]
+  },
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "aperture_radius_arcsec": 25,
+  "control_coordinates_icrs_deg": [
+    [
+      53.18866983298658,
+      -27.784761624989777
+    ],
+    [
+      53.20436926277315,
+      -27.788482253966546
+    ],
+    [
+      53.21586458681861,
+      -27.79864785057658
+    ],
+    [
+      53.220075644577946,
+      -27.812535850700037
+    ],
+    [
+      53.21587154273517,
+      -27.826425626856906
+    ],
+    [
+      53.20437621869098,
+      -27.83659477553446
+    ],
+    [
+      53.18866983298658,
+      -27.840317180545334
+    ],
+    [
+      53.172963447282164,
+      -27.83659477553446
+    ],
+    [
+      53.161468123237974,
+      -27.826425626856906
+    ],
+    [
+      53.1572640213952,
+      -27.812535850700037
+    ],
+    [
+      53.16147507915454,
+      -27.79864785057658
+    ],
+    [
+      53.1729704032,
+      -27.788482253966546
+    ]
+  ],
+  "historical_apertures": [
+    {
+      "obsid": "60022007003",
+      "first_gti_utc": "2013-03-26T10:21:30.750",
+      "bands": {
+        "3-8": {
+          "aperture_counts": 26,
+          "control_counts": [
+            29,
+            18,
+            21,
+            34,
+            33,
+            32,
+            22,
+            26,
+            19,
+            36,
+            25,
+            15
+          ],
+          "background_median_counts": 25.5,
+          "signed_counts": 0.5,
+          "aperture_count_scatter": 9.636899999999999,
+          "signed_detected_counts_per_ks": 0.005442562205809397,
+          "scatter_detected_counts_per_ks": 0.10489885544232914,
+          "all_events_poisson_cap95_counts": 36.076608083511545
+        },
+        "8-24": {
+          "aperture_counts": 38,
+          "control_counts": [
+            26,
+            26,
+            42,
+            40,
+            30,
+            33,
+            35,
+            23,
+            32,
+            34,
+            27,
+            40
+          ],
+          "background_median_counts": 32.5,
+          "signed_counts": 5.5,
+          "aperture_count_scatter": 8.8956,
+          "signed_detected_counts_per_ks": 0.05986818426390337,
+          "scatter_detected_counts_per_ks": 0.09682971271599615,
+          "all_events_poisson_cap95_counts": 49.808463662141925
+        }
+      },
+      "modules": [
+        {
+          "obsid": "60022007003",
+          "module": "A",
+          "product": {
+            "path": "data/raw/nustar/nu60022007003A01_cl.evt.gz",
+            "url": "https://heasarc.gsfc.nasa.gov/FTP/nustar/data/obs/00/6/60022007003/event_cl/nu60022007003A01_cl.evt.gz",
+            "sha256": "a63085c94b524aa48f444bb7d4754bc7333c8d92a548e7c8cd9e7409790651a5"
+          },
+          "valid_sky_rows": 44371,
+          "mode01_livetime_s": 45945.1766869323,
+          "mode01_gti_utc": [
+            [
+              "2013-03-26T10:21:30.750",
+              "2013-03-26T10:21:31.025"
+            ],
+            [
+              "2013-03-26T10:21:34.750",
+              "2013-03-26T11:17:11.025"
+            ],
+            [
+              "2013-03-26T11:17:11.250",
+              "2013-03-26T11:17:11.425"
+            ],
+            [
+              "2013-03-26T11:17:11.500",
+              "2013-03-26T11:17:11.625"
+            ],
+            [
+              "2013-03-26T11:17:22.500",
+              "2013-03-26T11:17:22.625"
+            ],
+            [
+              "2013-03-26T11:17:24.500",
+              "2013-03-26T11:17:24.625"
+            ],
+            [
+              "2013-03-26T12:01:48.000",
+              "2013-03-26T12:54:11.025"
+            ],
+            [
+              "2013-03-26T12:54:22.250",
+              "2013-03-26T12:54:22.425"
+            ],
+            [
+              "2013-03-26T12:54:23.250",
+              "2013-03-26T12:54:23.425"
+            ],
+            [
+              "2013-03-26T13:35:22.500",
+              "2013-03-26T13:35:22.625"
+            ],
+            [
+              "2013-03-26T13:35:24.250",
+              "2013-03-26T14:31:12.025"
+            ],
+            [
+              "2013-03-26T14:31:12.250",
+              "2013-03-26T14:31:12.425"
+            ],
+            [
+              "2013-03-26T14:31:13.000",
+              "2013-03-26T14:31:13.025"
+            ],
+            [
+              "2013-03-26T14:31:13.250",
+              "2013-03-26T14:31:13.425"
+            ],
+            [
+              "2013-03-26T14:31:13.500",
+              "2013-03-26T14:31:13.625"
+            ],
+            [
+              "2013-03-26T14:31:14.500",
+              "2013-03-26T14:31:17.025"
+            ],
+            [
+              "2013-03-26T14:31:17.250",
+              "2013-03-26T14:31:17.425"
+            ],
+            [
+              "2013-03-26T14:31:18.500",
+              "2013-03-26T14:31:20.025"
+            ],
+            [
+              "2013-03-26T14:31:20.500",
+              "2013-03-26T14:31:20.625"
+            ],
+            [
+              "2013-03-26T14:31:21.000",
+              "2013-03-26T14:31:21.025"
+            ],
+            [
+              "2013-03-26T14:31:21.500",
+              "2013-03-26T14:31:21.625"
+            ],
+            [
+              "2013-03-26T14:31:22.000",
+              "2013-03-26T14:31:30.025"
+            ],
+            [
+              "2013-03-26T15:12:30.500",
+              "2013-03-26T16:08:12.025"
+            ],
+            [
+              "2013-03-26T16:08:12.250",
+              "2013-03-26T16:08:12.425"
+            ],
+            [
+              "2013-03-26T16:08:12.500",
+              "2013-03-26T16:08:12.625"
+            ],
+            [
+              "2013-03-26T16:08:13.000",
+              "2013-03-26T16:08:15.025"
+            ],
+            [
+              "2013-03-26T16:08:16.250",
+              "2013-03-26T16:08:17.025"
+            ],
+            [
+              "2013-03-26T16:08:17.250",
+              "2013-03-26T16:08:17.425"
+            ],
+            [
+              "2013-03-26T16:08:18.250",
+              "2013-03-26T16:08:21.025"
+            ],
+            [
+              "2013-03-26T16:08:21.250",
+              "2013-03-26T16:08:21.425"
+            ],
+            [
+              "2013-03-26T16:08:22.250",
+              "2013-03-26T16:08:22.425"
+            ],
+            [
+              "2013-03-26T16:08:22.500",
+              "2013-03-26T16:08:22.625"
+            ],
+            [
+              "2013-03-26T16:08:23.500",
+              "2013-03-26T16:08:24.025"
+            ],
+            [
+              "2013-03-26T16:08:25.750",
+              "2013-03-26T16:08:26.025"
+            ],
+            [
+              "2013-03-26T16:08:26.250",
+              "2013-03-26T16:08:26.425"
+            ],
+            [
+              "2013-03-26T16:08:27.500",
+              "2013-03-26T16:08:30.025"
+            ],
+            [
+              "2013-03-26T16:49:41.500",
+              "2013-03-26T16:49:41.625"
+            ],
+            [
+              "2013-03-26T16:49:44.000",
+              "2013-03-26T17:45:42.025"
+            ],
+            [
+              "2013-03-26T18:26:48.000",
+              "2013-03-26T18:26:48.025"
+            ],
+            [
+              "2013-03-26T18:26:49.250",
+              "2013-03-26T19:22:21.025"
+            ],
+            [
+              "2013-03-26T19:22:22.250",
+              "2013-03-26T19:22:22.425"
+            ],
+            [
+              "2013-03-26T19:22:24.250",
+              "2013-03-26T19:22:24.425"
+            ],
+            [
+              "2013-03-26T19:22:32.000",
+              "2013-03-26T19:22:32.025"
+            ],
+            [
+              "2013-03-26T20:03:07.250",
+              "2013-03-26T20:03:07.425"
+            ],
+            [
+              "2013-03-26T20:03:07.500",
+              "2013-03-26T20:03:07.625"
+            ],
+            [
+              "2013-03-26T20:03:09.500",
+              "2013-03-26T20:59:16.025"
+            ],
+            [
+              "2013-03-26T20:59:17.000",
+              "2013-03-26T20:59:17.025"
+            ],
+            [
+              "2013-03-26T20:59:17.250",
+              "2013-03-26T20:59:17.425"
+            ],
+            [
+              "2013-03-26T20:59:18.000",
+              "2013-03-26T20:59:19.025"
+            ],
+            [
+              "2013-03-26T20:59:21.250",
+              "2013-03-26T20:59:21.425"
+            ],
+            [
+              "2013-03-26T21:40:43.250",
+              "2013-03-26T21:40:43.425"
+            ],
+            [
+              "2013-03-26T21:40:45.250",
+              "2013-03-26T22:27:54.025"
+            ],
+            [
+              "2013-03-26T22:27:56.250",
+              "2013-03-26T22:36:43.025"
+            ],
+            [
+              "2013-03-26T22:36:43.250",
+              "2013-03-26T22:36:43.425"
+            ],
+            [
+              "2013-03-26T22:36:43.750",
+              "2013-03-26T22:36:43.825"
+            ],
+            [
+              "2013-03-26T23:17:54.500",
+              "2013-03-26T23:17:54.625"
+            ],
+            [
+              "2013-03-26T23:17:55.250",
+              "2013-03-27T00:04:19.000"
+            ],
+            [
+              "2013-03-27T00:13:27.000",
+              "2013-03-27T00:13:27.025"
+            ],
+            [
+              "2013-03-27T00:54:22.750",
+              "2013-03-27T01:45:47.000"
+            ],
+            [
+              "2013-03-27T02:31:23.000",
+              "2013-03-27T02:31:23.025"
+            ],
+            [
+              "2013-03-27T02:31:24.250",
+              "2013-03-27T03:27:37.025"
+            ],
+            [
+              "2013-03-27T03:27:43.250",
+              "2013-03-27T03:27:43.425"
+            ],
+            [
+              "2013-03-27T04:08:42.500",
+              "2013-03-27T04:08:42.625"
+            ],
+            [
+              "2013-03-27T04:08:46.750",
+              "2013-03-27T04:08:47.025"
+            ],
+            [
+              "2013-03-27T04:08:47.250",
+              "2013-03-27T04:08:47.425"
+            ],
+            [
+              "2013-03-27T04:08:48.000",
+              "2013-03-27T04:08:49.025"
+            ],
+            [
+              "2013-03-27T04:08:49.250",
+              "2013-03-27T04:08:49.425"
+            ],
+            [
+              "2013-03-27T04:08:49.500",
+              "2013-03-27T04:08:49.625"
+            ],
+            [
+              "2013-03-27T04:08:50.250",
+              "2013-03-27T05:04:44.025"
+            ],
+            [
+              "2013-03-27T05:04:44.250",
+              "2013-03-27T05:04:44.425"
+            ],
+            [
+              "2013-03-27T05:04:44.750",
+              "2013-03-27T05:04:44.825"
+            ],
+            [
+              "2013-03-27T05:45:14.000",
+              "2013-03-27T06:41:17.025"
+            ],
+            [
+              "2013-03-27T06:41:17.250",
+              "2013-03-27T06:41:17.425"
+            ],
+            [
+              "2013-03-27T06:41:17.500",
+              "2013-03-27T06:41:17.625"
+            ],
+            [
+              "2013-03-27T06:41:18.250",
+              "2013-03-27T06:41:21.025"
+            ],
+            [
+              "2013-03-27T06:41:21.250",
+              "2013-03-27T06:41:21.425"
+            ],
+            [
+              "2013-03-27T06:41:22.000",
+              "2013-03-27T06:41:22.025"
+            ],
+            [
+              "2013-03-27T06:41:23.500",
+              "2013-03-27T06:41:23.625"
+            ],
+            [
+              "2013-03-27T06:41:25.250",
+              "2013-03-27T06:41:25.425"
+            ],
+            [
+              "2013-03-27T06:41:31.750",
+              "2013-03-27T06:41:32.025"
+            ],
+            [
+              "2013-03-27T07:22:39.750",
+              "2013-03-27T08:18:36.025"
+            ],
+            [
+              "2013-03-27T08:18:36.250",
+              "2013-03-27T08:18:36.425"
+            ],
+            [
+              "2013-03-27T08:18:36.500",
+              "2013-03-27T08:18:36.625"
+            ],
+            [
+              "2013-03-27T08:18:36.750",
+              "2013-03-27T08:18:36.825"
+            ],
+            [
+              "2013-03-27T08:18:37.250",
+              "2013-03-27T08:18:39.025"
+            ],
+            [
+              "2013-03-27T08:18:45.000",
+              "2013-03-27T08:18:45.025"
+            ],
+            [
+              "2013-03-27T08:59:43.000",
+              "2013-03-27T09:55:46.025"
+            ]
+          ],
+          "first_gti_utc": "2013-03-26T10:21:30.750",
+          "last_gti_utc": "2013-03-27T09:55:46.025",
+          "optical_axis_keyword_degrees": [
+            53.1772,
+            -27.8472
+          ],
+          "central_7arcsec_cells_with_events": 95,
+          "central_7arcsec_cells_total": 100,
+          "bands": {
+            "3-8": {
+              "aperture_counts": 9,
+              "control_counts": [
+                9,
+                8,
+                4,
+                9,
+                7,
+                9,
+                9,
+                8,
+                8,
+                11,
+                14,
+                3
+              ],
+              "control_median_counts": 8.5,
+              "signed_counts": 0.5,
+              "count_scatter": 4.183300132670378
+            },
+            "8-24": {
+              "aperture_counts": 15,
+              "control_counts": [
+                13,
+                8,
+                17,
+                15,
+                13,
+                12,
+                16,
+                11,
+                14,
+                11,
+                15,
+                21
+              ],
+              "control_median_counts": 13.5,
+              "signed_counts": 1.5,
+              "count_scatter": 5.338539126015656
+            }
+          }
+        },
+        {
+          "obsid": "60022007003",
+          "module": "B",
+          "product": {
+            "path": "data/raw/nustar/nu60022007003B01_cl.evt.gz",
+            "url": "https://heasarc.gsfc.nasa.gov/FTP/nustar/data/obs/00/6/60022007003/event_cl/nu60022007003B01_cl.evt.gz",
+            "sha256": "7d8132232c21935f9352199e3141425c9e37445a78bf05f322d06e9c6682f3fa"
+          },
+          "valid_sky_rows": 41858,
+          "mode01_livetime_s": 45923.3185350974,
+          "mode01_gti_utc": [
+            [
+              "2013-03-26T10:21:30.750",
+              "2013-03-26T10:21:31.025"
+            ],
+            [
+              "2013-03-26T10:21:34.750",
+              "2013-03-26T11:17:11.025"
+            ],
+            [
+              "2013-03-26T11:17:11.250",
+              "2013-03-26T11:17:11.425"
+            ],
+            [
+              "2013-03-26T11:17:11.500",
+              "2013-03-26T11:17:11.625"
+            ],
+            [
+              "2013-03-26T11:17:22.500",
+              "2013-03-26T11:17:22.625"
+            ],
+            [
+              "2013-03-26T11:17:24.500",
+              "2013-03-26T11:17:24.625"
+            ],
+            [
+              "2013-03-26T12:01:48.000",
+              "2013-03-26T12:54:11.025"
+            ],
+            [
+              "2013-03-26T12:54:22.250",
+              "2013-03-26T12:54:22.425"
+            ],
+            [
+              "2013-03-26T12:54:23.250",
+              "2013-03-26T12:54:23.425"
+            ],
+            [
+              "2013-03-26T13:35:22.500",
+              "2013-03-26T13:35:22.625"
+            ],
+            [
+              "2013-03-26T13:35:24.250",
+              "2013-03-26T14:31:12.025"
+            ],
+            [
+              "2013-03-26T14:31:12.250",
+              "2013-03-26T14:31:12.425"
+            ],
+            [
+              "2013-03-26T14:31:13.000",
+              "2013-03-26T14:31:13.025"
+            ],
+            [
+              "2013-03-26T14:31:13.250",
+              "2013-03-26T14:31:13.425"
+            ],
+            [
+              "2013-03-26T14:31:13.500",
+              "2013-03-26T14:31:13.625"
+            ],
+            [
+              "2013-03-26T14:31:14.500",
+              "2013-03-26T14:31:17.025"
+            ],
+            [
+              "2013-03-26T14:31:17.250",
+              "2013-03-26T14:31:17.425"
+            ],
+            [
+              "2013-03-26T14:31:18.500",
+              "2013-03-26T14:31:20.025"
+            ],
+            [
+              "2013-03-26T14:31:20.500",
+              "2013-03-26T14:31:20.625"
+            ],
+            [
+              "2013-03-26T14:31:21.000",
+              "2013-03-26T14:31:21.025"
+            ],
+            [
+              "2013-03-26T14:31:21.500",
+              "2013-03-26T14:31:21.625"
+            ],
+            [
+              "2013-03-26T14:31:22.000",
+              "2013-03-26T14:31:30.025"
+            ],
+            [
+              "2013-03-26T15:12:30.500",
+              "2013-03-26T16:08:12.025"
+            ],
+            [
+              "2013-03-26T16:08:12.250",
+              "2013-03-26T16:08:12.425"
+            ],
+            [
+              "2013-03-26T16:08:12.500",
+              "2013-03-26T16:08:12.625"
+            ],
+            [
+              "2013-03-26T16:08:13.000",
+              "2013-03-26T16:08:15.025"
+            ],
+            [
+              "2013-03-26T16:08:16.250",
+              "2013-03-26T16:08:17.025"
+            ],
+            [
+              "2013-03-26T16:08:17.250",
+              "2013-03-26T16:08:17.425"
+            ],
+            [
+              "2013-03-26T16:08:18.250",
+              "2013-03-26T16:08:21.025"
+            ],
+            [
+              "2013-03-26T16:08:21.250",
+              "2013-03-26T16:08:21.425"
+            ],
+            [
+              "2013-03-26T16:08:22.250",
+              "2013-03-26T16:08:22.425"
+            ],
+            [
+              "2013-03-26T16:08:22.500",
+              "2013-03-26T16:08:22.625"
+            ],
+            [
+              "2013-03-26T16:08:23.500",
+              "2013-03-26T16:08:24.025"
+            ],
+            [
+              "2013-03-26T16:08:25.750",
+              "2013-03-26T16:08:26.025"
+            ],
+            [
+              "2013-03-26T16:08:26.250",
+              "2013-03-26T16:08:26.425"
+            ],
+            [
+              "2013-03-26T16:08:27.500",
+              "2013-03-26T16:08:30.025"
+            ],
+            [
+              "2013-03-26T16:49:41.500",
+              "2013-03-26T16:49:41.625"
+            ],
+            [
+              "2013-03-26T16:49:44.000",
+              "2013-03-26T17:45:42.025"
+            ],
+            [
+              "2013-03-26T18:26:48.000",
+              "2013-03-26T18:26:48.025"
+            ],
+            [
+              "2013-03-26T18:26:49.250",
+              "2013-03-26T19:22:21.025"
+            ],
+            [
+              "2013-03-26T19:22:22.250",
+              "2013-03-26T19:22:22.425"
+            ],
+            [
+              "2013-03-26T19:22:24.250",
+              "2013-03-26T19:22:24.425"
+            ],
+            [
+              "2013-03-26T19:22:32.000",
+              "2013-03-26T19:22:32.025"
+            ],
+            [
+              "2013-03-26T20:03:07.250",
+              "2013-03-26T20:03:07.425"
+            ],
+            [
+              "2013-03-26T20:03:07.500",
+              "2013-03-26T20:03:07.625"
+            ],
+            [
+              "2013-03-26T20:03:09.500",
+              "2013-03-26T20:59:16.025"
+            ],
+            [
+              "2013-03-26T20:59:17.000",
+              "2013-03-26T20:59:17.025"
+            ],
+            [
+              "2013-03-26T20:59:17.250",
+              "2013-03-26T20:59:17.425"
+            ],
+            [
+              "2013-03-26T20:59:18.000",
+              "2013-03-26T20:59:19.025"
+            ],
+            [
+              "2013-03-26T20:59:21.250",
+              "2013-03-26T20:59:21.425"
+            ],
+            [
+              "2013-03-26T21:40:43.250",
+              "2013-03-26T21:40:43.425"
+            ],
+            [
+              "2013-03-26T21:40:45.250",
+              "2013-03-26T22:27:54.025"
+            ],
+            [
+              "2013-03-26T22:27:56.250",
+              "2013-03-26T22:36:43.025"
+            ],
+            [
+              "2013-03-26T22:36:43.250",
+              "2013-03-26T22:36:43.425"
+            ],
+            [
+              "2013-03-26T22:36:43.750",
+              "2013-03-26T22:36:43.825"
+            ],
+            [
+              "2013-03-26T23:17:54.500",
+              "2013-03-26T23:17:54.625"
+            ],
+            [
+              "2013-03-26T23:17:55.250",
+              "2013-03-27T00:04:24.000"
+            ],
+            [
+              "2013-03-27T00:13:27.000",
+              "2013-03-27T00:13:27.025"
+            ],
+            [
+              "2013-03-27T00:54:22.750",
+              "2013-03-27T01:45:52.000"
+            ],
+            [
+              "2013-03-27T02:31:23.000",
+              "2013-03-27T02:31:23.025"
+            ],
+            [
+              "2013-03-27T02:31:24.250",
+              "2013-03-27T03:27:37.025"
+            ],
+            [
+              "2013-03-27T03:27:43.250",
+              "2013-03-27T03:27:43.425"
+            ],
+            [
+              "2013-03-27T04:08:42.500",
+              "2013-03-27T04:08:42.625"
+            ],
+            [
+              "2013-03-27T04:08:46.750",
+              "2013-03-27T04:08:47.025"
+            ],
+            [
+              "2013-03-27T04:08:47.250",
+              "2013-03-27T04:08:47.425"
+            ],
+            [
+              "2013-03-27T04:08:48.000",
+              "2013-03-27T04:08:49.025"
+            ],
+            [
+              "2013-03-27T04:08:49.250",
+              "2013-03-27T04:08:49.425"
+            ],
+            [
+              "2013-03-27T04:08:49.500",
+              "2013-03-27T04:08:49.625"
+            ],
+            [
+              "2013-03-27T04:08:50.250",
+              "2013-03-27T05:04:44.025"
+            ],
+            [
+              "2013-03-27T05:04:44.250",
+              "2013-03-27T05:04:44.425"
+            ],
+            [
+              "2013-03-27T05:04:44.750",
+              "2013-03-27T05:04:44.825"
+            ],
+            [
+              "2013-03-27T05:45:14.000",
+              "2013-03-27T06:41:17.025"
+            ],
+            [
+              "2013-03-27T06:41:17.250",
+              "2013-03-27T06:41:17.425"
+            ],
+            [
+              "2013-03-27T06:41:17.500",
+              "2013-03-27T06:41:17.625"
+            ],
+            [
+              "2013-03-27T06:41:18.250",
+              "2013-03-27T06:41:21.025"
+            ],
+            [
+              "2013-03-27T06:41:21.250",
+              "2013-03-27T06:41:21.425"
+            ],
+            [
+              "2013-03-27T06:41:22.000",
+              "2013-03-27T06:41:22.025"
+            ],
+            [
+              "2013-03-27T06:41:23.500",
+              "2013-03-27T06:41:23.625"
+            ],
+            [
+              "2013-03-27T06:41:25.250",
+              "2013-03-27T06:41:25.425"
+            ],
+            [
+              "2013-03-27T06:41:31.750",
+              "2013-03-27T06:41:32.025"
+            ],
+            [
+              "2013-03-27T07:22:39.750",
+              "2013-03-27T08:18:36.025"
+            ],
+            [
+              "2013-03-27T08:18:36.250",
+              "2013-03-27T08:18:36.425"
+            ],
+            [
+              "2013-03-27T08:18:36.500",
+              "2013-03-27T08:18:36.625"
+            ],
+            [
+              "2013-03-27T08:18:36.750",
+              "2013-03-27T08:18:36.825"
+            ],
+            [
+              "2013-03-27T08:18:37.250",
+              "2013-03-27T08:18:39.025"
+            ],
+            [
+              "2013-03-27T08:18:45.000",
+              "2013-03-27T08:18:45.025"
+            ],
+            [
+              "2013-03-27T08:59:43.000",
+              "2013-03-27T09:55:46.025"
+            ]
+          ],
+          "first_gti_utc": "2013-03-26T10:21:30.750",
+          "last_gti_utc": "2013-03-27T09:55:46.025",
+          "optical_axis_keyword_degrees": [
+            53.1772,
+            -27.8472
+          ],
+          "central_7arcsec_cells_with_events": 95,
+          "central_7arcsec_cells_total": 100,
+          "bands": {
+            "3-8": {
+              "aperture_counts": 17,
+              "control_counts": [
+                20,
+                10,
+                17,
+                25,
+                26,
+                23,
+                13,
+                18,
+                11,
+                25,
+                11,
+                12
+              ],
+              "control_median_counts": 17.5,
+              "signed_counts": -0.5,
+              "count_scatter": 8.8956
+            },
+            "8-24": {
+              "aperture_counts": 23,
+              "control_counts": [
+                13,
+                18,
+                25,
+                25,
+                17,
+                21,
+                19,
+                12,
+                18,
+                23,
+                12,
+                19
+              ],
+              "control_median_counts": 18.5,
+              "signed_counts": 4.5,
+              "count_scatter": 6.442049363362563
+            }
+          }
+        }
+      ]
+    },
+    {
+      "obsid": "60022007002",
+      "first_gti_utc": "2012-11-30T18:15:32.000",
+      "bands": {
+        "3-8": {
+          "aperture_counts": 43,
+          "control_counts": [
+            26,
+            34,
+            31,
+            40,
+            29,
+            38,
+            35,
+            25,
+            37,
+            39,
+            44,
+            34
+          ],
+          "background_median_counts": 34.5,
+          "signed_counts": 8.5,
+          "aperture_count_scatter": 8.803408430829505,
+          "signed_detected_counts_per_ks": 0.08866655770597724,
+          "scatter_detected_counts_per_ks": 0.09183152019310951,
+          "all_events_poisson_cap95_counts": 55.44900141134224
+        },
+        "8-24": {
+          "aperture_counts": 30,
+          "control_counts": [
+            38,
+            52,
+            54,
+            50,
+            49,
+            40,
+            51,
+            36,
+            35,
+            35,
+            40,
+            44
+          ],
+          "background_median_counts": 42.0,
+          "signed_counts": -12.0,
+          "aperture_count_scatter": 10.3782,
+          "signed_detected_counts_per_ks": -0.12517631676137964,
+          "scatter_detected_counts_per_ks": 0.10825873755107918,
+          "all_events_poisson_cap95_counts": 40.69050759444955
+        }
+      },
+      "modules": [
+        {
+          "obsid": "60022007002",
+          "module": "A",
+          "product": {
+            "path": "data/raw/nustar/nu60022007002A01_cl.evt.gz",
+            "url": "https://heasarc.gsfc.nasa.gov/FTP/nustar/data/obs/00/6/60022007002/event_cl/nu60022007002A01_cl.evt.gz",
+            "sha256": "d42ba33b18afee314f451e83daa3d71af4376e3ad9360f0bb50f71df9bef236c"
+          },
+          "valid_sky_rows": 47167,
+          "mode01_livetime_s": 47947.5192025414,
+          "mode01_gti_utc": [
+            [
+              "2012-11-30T18:15:32.000",
+              "2012-11-30T18:21:14.380"
+            ],
+            [
+              "2012-11-30T18:21:14.440",
+              "2012-11-30T18:21:22.380"
+            ],
+            [
+              "2012-11-30T18:21:22.510",
+              "2012-11-30T18:21:24.630"
+            ],
+            [
+              "2012-11-30T18:21:24.760",
+              "2012-11-30T18:21:25.760"
+            ],
+            [
+              "2012-11-30T18:21:25.820",
+              "2012-11-30T18:21:26.760"
+            ],
+            [
+              "2012-11-30T18:21:26.880",
+              "2012-11-30T18:21:27.510"
+            ],
+            [
+              "2012-11-30T18:21:27.570",
+              "2012-11-30T18:21:27.760"
+            ],
+            [
+              "2012-11-30T18:21:28.010",
+              "2012-11-30T18:21:28.260"
+            ],
+            [
+              "2012-11-30T18:21:28.320",
+              "2012-11-30T18:21:28.510"
+            ],
+            [
+              "2012-11-30T18:21:28.690",
+              "2012-11-30T18:21:28.820"
+            ],
+            [
+              "2012-11-30T18:21:28.940",
+              "2012-11-30T18:21:29.190"
+            ],
+            [
+              "2012-11-30T18:21:29.380",
+              "2012-11-30T18:21:29.760"
+            ],
+            [
+              "2012-11-30T18:21:30.190",
+              "2012-11-30T18:21:30.510"
+            ],
+            [
+              "2012-11-30T18:21:30.820",
+              "2012-11-30T18:21:30.940"
+            ],
+            [
+              "2012-11-30T18:21:31.010",
+              "2012-11-30T18:21:31.260"
+            ],
+            [
+              "2012-11-30T18:21:31.570",
+              "2012-11-30T18:21:32.380"
+            ],
+            [
+              "2012-11-30T18:21:32.570",
+              "2012-11-30T18:21:34.260"
+            ],
+            [
+              "2012-11-30T18:21:34.320",
+              "2012-11-30T18:21:34.510"
+            ],
+            [
+              "2012-11-30T18:21:34.690",
+              "2012-11-30T18:21:35.190"
+            ],
+            [
+              "2012-11-30T18:21:35.260",
+              "2012-11-30T18:21:36.010"
+            ],
+            [
+              "2012-11-30T18:21:36.440",
+              "2012-11-30T18:21:36.510"
+            ],
+            [
+              "2012-11-30T18:21:37.010",
+              "2012-11-30T18:21:37.260"
+            ],
+            [
+              "2012-11-30T18:21:37.510",
+              "2012-11-30T18:21:38.010"
+            ],
+            [
+              "2012-11-30T18:21:38.510",
+              "2012-11-30T18:21:38.760"
+            ],
+            [
+              "2012-11-30T18:21:39.760",
+              "2012-11-30T18:21:40.010"
+            ],
+            [
+              "2012-11-30T18:21:40.380",
+              "2012-11-30T18:21:40.440"
+            ],
+            [
+              "2012-11-30T18:21:41.010",
+              "2012-11-30T18:21:41.260"
+            ],
+            [
+              "2012-11-30T18:21:41.380",
+              "2012-11-30T18:21:41.440"
+            ],
+            [
+              "2012-11-30T18:21:41.510",
+              "2012-11-30T18:21:42.570"
+            ],
+            [
+              "2012-11-30T18:21:42.630",
+              "2012-11-30T18:21:42.940"
+            ],
+            [
+              "2012-11-30T18:21:43.010",
+              "2012-11-30T18:21:43.260"
+            ],
+            [
+              "2012-11-30T18:21:43.510",
+              "2012-11-30T18:21:43.940"
+            ],
+            [
+              "2012-11-30T18:21:44.010",
+              "2012-11-30T18:21:44.260"
+            ],
+            [
+              "2012-11-30T18:21:44.510",
+              "2012-11-30T18:21:44.690"
+            ],
+            [
+              "2012-11-30T18:21:45.510",
+              "2012-11-30T18:21:45.630"
+            ],
+            [
+              "2012-11-30T18:21:45.760",
+              "2012-11-30T18:21:46.010"
+            ],
+            [
+              "2012-11-30T18:21:46.130",
+              "2012-11-30T18:21:46.260"
+            ],
+            [
+              "2012-11-30T18:21:46.510",
+              "2012-11-30T18:21:46.760"
+            ],
+            [
+              "2012-11-30T18:21:46.820",
+              "2012-11-30T18:21:47.010"
+            ],
+            [
+              "2012-11-30T18:21:47.260",
+              "2012-11-30T18:21:47.510"
+            ],
+            [
+              "2012-11-30T18:21:48.320",
+              "2012-11-30T18:21:48.510"
+            ],
+            [
+              "2012-11-30T18:21:48.760",
+              "2012-11-30T18:21:48.880"
+            ],
+            [
+              "2012-11-30T18:21:49.010",
+              "2012-11-30T18:21:49.260"
+            ],
+            [
+              "2012-11-30T18:21:49.380",
+              "2012-11-30T18:21:49.510"
+            ],
+            [
+              "2012-11-30T18:21:50.070",
+              "2012-11-30T18:21:50.260"
+            ],
+            [
+              "2012-11-30T18:21:50.510",
+              "2012-11-30T18:21:50.570"
+            ],
+            [
+              "2012-11-30T18:21:50.760",
+              "2012-11-30T18:21:50.940"
+            ],
+            [
+              "2012-11-30T18:21:51.130",
+              "2012-11-30T18:21:51.320"
+            ],
+            [
+              "2012-11-30T18:21:51.820",
+              "2012-11-30T18:21:51.940"
+            ],
+            [
+              "2012-11-30T18:21:52.130",
+              "2012-11-30T18:21:52.320"
+            ],
+            [
+              "2012-11-30T18:21:53.190",
+              "2012-11-30T18:21:53.260"
+            ],
+            [
+              "2012-11-30T18:21:53.510",
+              "2012-11-30T18:21:53.690"
+            ],
+            [
+              "2012-11-30T18:21:54.010",
+              "2012-11-30T18:21:54.070"
+            ],
+            [
+              "2012-11-30T18:21:54.260",
+              "2012-11-30T18:21:54.380"
+            ],
+            [
+              "2012-11-30T18:21:54.880",
+              "2012-11-30T18:21:55.010"
+            ],
+            [
+              "2012-11-30T18:21:55.260",
+              "2012-11-30T18:21:55.440"
+            ],
+            [
+              "2012-11-30T18:21:58.380",
+              "2012-11-30T18:21:58.510"
+            ],
+            [
+              "2012-11-30T18:21:59.380",
+              "2012-11-30T18:21:59.510"
+            ],
+            [
+              "2012-11-30T18:21:59.760",
+              "2012-11-30T18:21:59.880"
+            ],
+            [
+              "2012-11-30T18:22:00.130",
+              "2012-11-30T18:22:00.190"
+            ],
+            [
+              "2012-11-30T18:22:03.320",
+              "2012-11-30T18:22:03.440"
+            ],
+            [
+              "2012-11-30T18:22:03.690",
+              "2012-11-30T18:22:03.760"
+            ],
+            [
+              "2012-11-30T18:22:05.070",
+              "2012-11-30T18:22:05.130"
+            ],
+            [
+              "2012-11-30T18:22:06.070",
+              "2012-11-30T18:22:06.130"
+            ],
+            [
+              "2012-11-30T18:22:08.190",
+              "2012-11-30T18:22:08.260"
+            ],
+            [
+              "2012-11-30T18:22:09.570",
+              "2012-11-30T18:22:09.630"
+            ],
+            [
+              "2012-11-30T18:27:35.820",
+              "2012-11-30T18:27:35.880"
+            ],
+            [
+              "2012-11-30T18:27:36.510",
+              "2012-11-30T18:27:36.570"
+            ],
+            [
+              "2012-11-30T18:27:36.820",
+              "2012-11-30T18:27:36.940"
+            ],
+            [
+              "2012-11-30T18:27:37.130",
+              "2012-11-30T18:27:37.320"
+            ],
+            [
+              "2012-11-30T18:27:37.510",
+              "2012-11-30T18:27:37.690"
+            ],
+            [
+              "2012-11-30T18:27:37.820",
+              "2012-11-30T18:27:38.010"
+            ],
+            [
+              "2012-11-30T18:27:38.190",
+              "2012-11-30T18:27:38.380"
+            ],
+            [
+              "2012-11-30T18:27:38.510",
+              "2012-11-30T18:27:38.690"
+            ],
+            [
+              "2012-11-30T18:27:38.880",
+              "2012-11-30T18:27:39.070"
+            ],
+            [
+              "2012-11-30T18:27:39.190",
+              "2012-11-30T18:27:39.440"
+            ],
+            [
+              "2012-11-30T18:27:39.510",
+              "2012-11-30T19:08:55.025"
+            ],
+            [
+              "2012-11-30T19:59:36.000",
+              "2012-11-30T19:59:36.070"
+            ],
+            [
+              "2012-11-30T19:59:36.260",
+              "2012-11-30T19:59:36.440"
+            ],
+            [
+              "2012-11-30T19:59:36.630",
+              "2012-11-30T19:59:36.820"
+            ],
+            [
+              "2012-11-30T19:59:37.010",
+              "2012-11-30T19:59:37.130"
+            ],
+            [
+              "2012-11-30T19:59:38.010",
+              "2012-11-30T19:59:38.190"
+            ],
+            [
+              "2012-11-30T19:59:38.760",
+              "2012-11-30T19:59:38.940"
+            ],
+            [
+              "2012-11-30T19:59:39.070",
+              "2012-11-30T19:59:39.260"
+            ],
+            [
+              "2012-11-30T19:59:39.440",
+              "2012-11-30T19:59:39.510"
+            ],
+            [
+              "2012-11-30T19:59:39.760",
+              "2012-11-30T19:59:39.940"
+            ],
+            [
+              "2012-11-30T19:59:40.130",
+              "2012-11-30T19:59:40.260"
+            ],
+            [
+              "2012-11-30T19:59:40.510",
+              "2012-11-30T19:59:40.630"
+            ],
+            [
+              "2012-11-30T19:59:40.880",
+              "2012-11-30T19:59:41.010"
+            ],
+            [
+              "2012-11-30T19:59:41.260",
+              "2012-11-30T19:59:41.320"
+            ],
+            [
+              "2012-11-30T19:59:41.630",
+              "2012-11-30T19:59:41.690"
+            ],
+            [
+              "2012-11-30T19:59:42.260",
+              "2012-11-30T19:59:42.440"
+            ],
+            [
+              "2012-11-30T19:59:42.630",
+              "2012-11-30T19:59:42.760"
+            ],
+            [
+              "2012-11-30T19:59:43.010",
+              "2012-11-30T19:59:43.130"
+            ],
+            [
+              "2012-11-30T19:59:43.380",
+              "2012-11-30T19:59:43.440"
+            ],
+            [
+              "2012-11-30T19:59:43.690",
+              "2012-11-30T19:59:43.820"
+            ],
+            [
+              "2012-11-30T19:59:44.380",
+              "2012-11-30T19:59:44.510"
+            ],
+            [
+              "2012-11-30T19:59:45.130",
+              "2012-11-30T19:59:45.190"
+            ],
+            [
+              "2012-11-30T19:59:45.380",
+              "2012-11-30T19:59:45.570"
+            ],
+            [
+              "2012-11-30T19:59:45.820",
+              "2012-11-30T19:59:45.940"
+            ],
+            [
+              "2012-11-30T19:59:46.130",
+              "2012-11-30T19:59:46.260"
+            ],
+            [
+              "2012-11-30T19:59:46.440",
+              "2012-11-30T19:59:46.510"
+            ],
+            [
+              "2012-11-30T19:59:46.570",
+              "2012-11-30T19:59:46.630"
+            ],
+            [
+              "2012-11-30T19:59:46.820",
+              "2012-11-30T19:59:47.010"
+            ],
+            [
+              "2012-11-30T19:59:47.130",
+              "2012-11-30T19:59:47.440"
+            ],
+            [
+              "2012-11-30T19:59:47.510",
+              "2012-11-30T19:59:47.760"
+            ],
+            [
+              "2012-11-30T19:59:47.820",
+              "2012-11-30T19:59:48.510"
+            ],
+            [
+              "2012-11-30T19:59:48.880",
+              "2012-11-30T19:59:49.010"
+            ],
+            [
+              "2012-11-30T19:59:49.260",
+              "2012-11-30T19:59:49.510"
+            ],
+            [
+              "2012-11-30T19:59:49.570",
+              "2012-11-30T19:59:49.760"
+            ],
+            [
+              "2012-11-30T19:59:49.820",
+              "2012-11-30T19:59:49.880"
+            ],
+            [
+              "2012-11-30T19:59:49.940",
+              "2012-11-30T19:59:50.010"
+            ],
+            [
+              "2012-11-30T19:59:50.320",
+              "2012-11-30T19:59:50.510"
+            ],
+            [
+              "2012-11-30T19:59:50.630",
+              "2012-11-30T19:59:50.820"
+            ],
+            [
+              "2012-11-30T19:59:51.010",
+              "2012-11-30T19:59:51.190"
+            ],
+            [
+              "2012-11-30T19:59:51.690",
+              "2012-11-30T19:59:51.880"
+            ],
+            [
+              "2012-11-30T19:59:52.380",
+              "2012-11-30T19:59:52.510"
+            ],
+            [
+              "2012-11-30T19:59:52.690",
+              "2012-11-30T19:59:52.880"
+            ],
+            [
+              "2012-11-30T19:59:53.070",
+              "2012-11-30T19:59:53.190"
+            ],
+            [
+              "2012-11-30T19:59:53.820",
+              "2012-11-30T19:59:53.880"
+            ],
+            [
+              "2012-11-30T19:59:54.130",
+              "2012-11-30T19:59:54.190"
+            ],
+            [
+              "2012-11-30T19:59:54.440",
+              "2012-11-30T19:59:54.510"
+            ],
+            [
+              "2012-11-30T19:59:56.570",
+              "2012-11-30T19:59:56.630"
+            ],
+            [
+              "2012-11-30T19:59:57.320",
+              "2012-11-30T19:59:57.380"
+            ],
+            [
+              "2012-11-30T19:59:57.940",
+              "2012-11-30T19:59:58.010"
+            ],
+            [
+              "2012-11-30T19:59:58.320",
+              "2012-11-30T19:59:58.440"
+            ],
+            [
+              "2012-11-30T19:59:58.570",
+              "2012-11-30T19:59:58.760"
+            ],
+            [
+              "2012-11-30T19:59:59.010",
+              "2012-11-30T19:59:59.130"
+            ],
+            [
+              "2012-11-30T19:59:59.320",
+              "2012-11-30T19:59:59.440"
+            ],
+            [
+              "2012-11-30T19:59:59.940",
+              "2012-11-30T20:00:00.070"
+            ],
+            [
+              "2012-11-30T20:00:00.260",
+              "2012-11-30T20:00:00.380"
+            ],
+            [
+              "2012-11-30T20:00:00.570",
+              "2012-11-30T20:00:00.760"
+            ],
+            [
+              "2012-11-30T20:00:05.320",
+              "2012-11-30T20:00:05.380"
+            ],
+            [
+              "2012-11-30T20:00:06.010",
+              "2012-11-30T20:00:06.070"
+            ],
+            [
+              "2012-11-30T20:00:07.380",
+              "2012-11-30T20:00:07.440"
+            ],
+            [
+              "2012-11-30T20:00:07.760",
+              "2012-11-30T20:00:07.820"
+            ],
+            [
+              "2012-11-30T20:00:08.760",
+              "2012-11-30T20:00:08.820"
+            ],
+            [
+              "2012-11-30T20:00:10.130",
+              "2012-11-30T20:00:10.190"
+            ],
+            [
+              "2012-11-30T20:00:11.190",
+              "2012-11-30T20:00:11.260"
+            ],
+            [
+              "2012-11-30T20:00:11.440",
+              "2012-11-30T20:00:11.510"
+            ],
+            [
+              "2012-11-30T20:00:11.820",
+              "2012-11-30T20:00:11.880"
+            ],
+            [
+              "2012-11-30T20:00:12.130",
+              "2012-11-30T20:00:12.260"
+            ],
+            [
+              "2012-11-30T20:00:12.440",
+              "2012-11-30T20:00:12.510"
+            ],
+            [
+              "2012-11-30T20:00:12.760",
+              "2012-11-30T20:00:12.940"
+            ],
+            [
+              "2012-11-30T20:00:13.440",
+              "2012-11-30T20:00:13.570"
+            ],
+            [
+              "2012-11-30T20:00:14.130",
+              "2012-11-30T20:00:14.260"
+            ],
+            [
+              "2012-11-30T20:00:14.440",
+              "2012-11-30T20:00:14.630"
+            ],
+            [
+              "2012-11-30T20:00:14.820",
+              "2012-11-30T20:00:14.880"
+            ],
+            [
+              "2012-11-30T20:00:15.190",
+              "2012-11-30T20:00:15.260"
+            ],
+            [
+              "2012-11-30T20:00:15.510",
+              "2012-11-30T20:00:15.570"
+            ],
+            [
+              "2012-11-30T20:00:15.820",
+              "2012-11-30T20:00:15.880"
+            ],
+            [
+              "2012-11-30T20:00:16.820",
+              "2012-11-30T20:00:16.880"
+            ],
+            [
+              "2012-11-30T20:00:17.130",
+              "2012-11-30T20:00:17.260"
+            ],
+            [
+              "2012-11-30T20:00:18.130",
+              "2012-11-30T20:00:18.260"
+            ],
+            [
+              "2012-11-30T20:00:18.820",
+              "2012-11-30T20:00:18.940"
+            ],
+            [
+              "2012-11-30T20:00:19.190",
+              "2012-11-30T20:00:19.260"
+            ],
+            [
+              "2012-11-30T20:00:19.510",
+              "2012-11-30T20:00:19.630"
+            ],
+            [
+              "2012-11-30T20:00:20.190",
+              "2012-11-30T20:00:20.260"
+            ],
+            [
+              "2012-11-30T20:00:20.820",
+              "2012-11-30T20:00:20.940"
+            ],
+            [
+              "2012-11-30T20:00:21.190",
+              "2012-11-30T20:00:21.260"
+            ],
+            [
+              "2012-11-30T20:00:21.880",
+              "2012-11-30T20:00:21.940"
+            ],
+            [
+              "2012-11-30T20:00:22.190",
+              "2012-11-30T20:00:22.260"
+            ],
+            [
+              "2012-11-30T20:00:22.570",
+              "2012-11-30T20:00:22.630"
+            ],
+            [
+              "2012-11-30T20:00:24.260",
+              "2012-11-30T20:00:24.320"
+            ],
+            [
+              "2012-11-30T20:00:24.630",
+              "2012-11-30T20:00:24.690"
+            ],
+            [
+              "2012-11-30T20:00:24.940",
+              "2012-11-30T20:00:25.010"
+            ],
+            [
+              "2012-11-30T20:00:25.630",
+              "2012-11-30T20:00:25.690"
+            ],
+            [
+              "2012-11-30T20:00:26.940",
+              "2012-11-30T20:00:27.010"
+            ],
+            [
+              "2012-11-30T20:00:27.570",
+              "2012-11-30T20:00:27.630"
+            ],
+            [
+              "2012-11-30T20:00:27.880",
+              "2012-11-30T20:00:28.010"
+            ],
+            [
+              "2012-11-30T20:00:28.260",
+              "2012-11-30T20:00:28.320"
+            ],
+            [
+              "2012-11-30T20:00:28.880",
+              "2012-11-30T20:00:29.010"
+            ],
+            [
+              "2012-11-30T20:00:29.260",
+              "2012-11-30T20:00:29.380"
+            ],
+            [
+              "2012-11-30T20:00:29.570",
+              "2012-11-30T20:00:29.690"
+            ],
+            [
+              "2012-11-30T20:00:29.880",
+              "2012-11-30T20:00:30.010"
+            ],
+            [
+              "2012-11-30T20:00:30.260",
+              "2012-11-30T20:00:30.380"
+            ],
+            [
+              "2012-11-30T20:00:30.570",
+              "2012-11-30T20:00:30.690"
+            ],
+            [
+              "2012-11-30T20:00:30.940",
+              "2012-11-30T20:00:31.010"
+            ],
+            [
+              "2012-11-30T20:00:31.320",
+              "2012-11-30T20:00:31.380"
+            ],
+            [
+              "2012-11-30T20:00:31.630",
+              "2012-11-30T20:00:31.760"
+            ],
+            [
+              "2012-11-30T20:00:38.320",
+              "2012-11-30T20:00:38.380"
+            ],
+            [
+              "2012-11-30T20:00:42.880",
+              "2012-11-30T20:00:42.940"
+            ],
+            [
+              "2012-11-30T20:00:43.190",
+              "2012-11-30T20:00:43.260"
+            ],
+            [
+              "2012-11-30T20:00:43.570",
+              "2012-11-30T20:00:43.630"
+            ],
+            [
+              "2012-11-30T20:00:43.880",
+              "2012-11-30T20:00:44.010"
+            ],
+            [
+              "2012-11-30T20:00:44.260",
+              "2012-11-30T20:00:44.320"
+            ],
+            [
+              "2012-11-30T20:00:44.940",
+              "2012-11-30T20:00:45.010"
+            ],
+            [
+              "2012-11-30T20:00:45.940",
+              "2012-11-30T20:00:46.010"
+            ],
+            [
+              "2012-11-30T20:01:29.260",
+              "2012-11-30T20:01:29.320"
+            ],
+            [
+              "2012-11-30T20:04:16.130",
+              "2012-11-30T20:04:16.190"
+            ],
+            [
+              "2012-11-30T20:04:16.820",
+              "2012-11-30T20:04:16.880"
+            ],
+            [
+              "2012-11-30T20:04:17.440",
+              "2012-11-30T20:04:17.570"
+            ],
+            [
+              "2012-11-30T20:04:17.760",
+              "2012-11-30T20:04:17.880"
+            ],
+            [
+              "2012-11-30T20:04:18.130",
+              "2012-11-30T20:04:18.190"
+            ],
+            [
+              "2012-11-30T20:04:18.760",
+              "2012-11-30T20:04:18.880"
+            ],
+            [
+              "2012-11-30T20:04:19.130",
+              "2012-11-30T20:04:19.260"
+            ],
+            [
+              "2012-11-30T20:04:19.440",
+              "2012-11-30T20:04:19.570"
+            ],
+            [
+              "2012-11-30T20:04:19.760",
+              "2012-11-30T20:04:19.880"
+            ],
+            [
+              "2012-11-30T20:04:20.070",
+              "2012-11-30T20:04:20.260"
+            ],
+            [
+              "2012-11-30T20:04:20.380",
+              "2012-11-30T20:04:20.570"
+            ],
+            [
+              "2012-11-30T20:04:20.760",
+              "2012-11-30T20:04:20.940"
+            ],
+            [
+              "2012-11-30T20:04:21.070",
+              "2012-11-30T20:04:21.260"
+            ],
+            [
+              "2012-11-30T20:04:21.380",
+              "2012-11-30T20:04:21.570"
+            ],
+            [
+              "2012-11-30T20:04:21.760",
+              "2012-11-30T20:04:21.940"
+            ],
+            [
+              "2012-11-30T20:04:22.070",
+              "2012-11-30T20:04:22.260"
+            ],
+            [
+              "2012-11-30T20:04:22.380",
+              "2012-11-30T20:04:22.570"
+            ],
+            [
+              "2012-11-30T20:04:22.760",
+              "2012-11-30T20:04:22.940"
+            ],
+            [
+              "2012-11-30T20:04:23.070",
+              "2012-11-30T20:04:23.260"
+            ],
+            [
+              "2012-11-30T20:04:23.380",
+              "2012-11-30T20:04:23.630"
+            ],
+            [
+              "2012-11-30T20:04:23.690",
+              "2012-11-30T20:04:23.940"
+            ],
+            [
+              "2012-11-30T20:04:24.010",
+              "2012-11-30T20:04:24.320"
+            ],
+            [
+              "2012-11-30T20:04:24.380",
+              "2012-11-30T20:04:24.630"
+            ],
+            [
+              "2012-11-30T20:04:24.690",
+              "2012-11-30T20:45:57.025"
+            ],
+            [
+              "2012-11-30T21:27:25.000",
+              "2012-11-30T21:27:25.025"
+            ],
+            [
+              "2012-11-30T21:27:25.500",
+              "2012-11-30T21:27:25.625"
+            ],
+            [
+              "2012-11-30T21:27:26.000",
+              "2012-11-30T21:28:31.000"
+            ],
+            [
+              "2012-11-30T21:43:24.000",
+              "2012-11-30T22:23:00.025"
+            ],
+            [
+              "2012-11-30T23:04:25.250",
+              "2012-11-30T23:04:25.425"
+            ],
+            [
+              "2012-11-30T23:04:26.000",
+              "2012-11-30T23:12:12.000"
+            ],
+            [
+              "2012-11-30T23:27:00.000",
+              "2012-12-01T00:00:01.025"
+            ],
+            [
+              "2012-12-01T00:00:02.250",
+              "2012-12-01T00:00:02.425"
+            ],
+            [
+              "2012-12-01T00:41:26.250",
+              "2012-12-01T00:56:50.000"
+            ],
+            [
+              "2012-12-01T01:10:08.000",
+              "2012-12-01T01:36:59.025"
+            ],
+            [
+              "2012-12-01T02:18:27.750",
+              "2012-12-01T02:43:27.000"
+            ],
+            [
+              "2012-12-01T02:52:48.000",
+              "2012-12-01T03:14:00.025"
+            ],
+            [
+              "2012-12-01T03:14:01.000",
+              "2012-12-01T03:14:01.025"
+            ],
+            [
+              "2012-12-01T03:14:02.000",
+              "2012-12-01T03:14:02.025"
+            ],
+            [
+              "2012-12-01T03:55:28.000",
+              "2012-12-01T03:55:28.025"
+            ],
+            [
+              "2012-12-01T03:55:28.500",
+              "2012-12-01T03:55:28.625"
+            ],
+            [
+              "2012-12-01T03:55:29.250",
+              "2012-12-01T04:50:55.025"
+            ],
+            [
+              "2012-12-01T04:50:55.250",
+              "2012-12-01T04:50:55.425"
+            ],
+            [
+              "2012-12-01T05:32:28.750",
+              "2012-12-01T06:27:59.025"
+            ],
+            [
+              "2012-12-01T06:27:59.250",
+              "2012-12-01T06:27:59.425"
+            ],
+            [
+              "2012-12-01T07:09:31.000",
+              "2012-12-01T08:05:06.025"
+            ],
+            [
+              "2012-12-01T08:05:06.250",
+              "2012-12-01T08:05:06.425"
+            ],
+            [
+              "2012-12-01T08:05:06.500",
+              "2012-12-01T08:05:06.625"
+            ],
+            [
+              "2012-12-01T08:46:32.250",
+              "2012-12-01T09:42:10.025"
+            ],
+            [
+              "2012-12-01T09:42:10.250",
+              "2012-12-01T09:42:10.425"
+            ],
+            [
+              "2012-12-01T10:23:33.000",
+              "2012-12-01T11:19:10.025"
+            ],
+            [
+              "2012-12-01T12:00:34.000",
+              "2012-12-01T12:56:07.025"
+            ],
+            [
+              "2012-12-01T13:37:35.000",
+              "2012-12-01T14:33:13.025"
+            ],
+            [
+              "2012-12-01T15:14:36.250",
+              "2012-12-01T16:10:15.025"
+            ],
+            [
+              "2012-12-01T16:10:15.500",
+              "2012-12-01T16:10:15.625"
+            ],
+            [
+              "2012-12-01T16:10:16.000",
+              "2012-12-01T16:10:16.025"
+            ],
+            [
+              "2012-12-01T16:51:37.000",
+              "2012-12-01T17:47:18.025"
+            ],
+            [
+              "2012-12-01T18:32:12.000",
+              "2012-12-01T19:24:19.025"
+            ],
+            [
+              "2012-12-01T20:16:12.000",
+              "2012-12-01T21:01:20.025"
+            ],
+            [
+              "2012-12-01T21:01:20.250",
+              "2012-12-01T21:01:20.425"
+            ],
+            [
+              "2012-12-01T21:01:20.500",
+              "2012-12-01T21:01:20.625"
+            ]
+          ],
+          "first_gti_utc": "2012-11-30T18:15:32.000",
+          "last_gti_utc": "2012-12-01T21:01:20.625",
+          "optical_axis_keyword_degrees": [
+            53.1709,
+            -27.8652
+          ],
+          "central_7arcsec_cells_with_events": 95,
+          "central_7arcsec_cells_total": 100,
+          "bands": {
+            "3-8": {
+              "aperture_counts": 19,
+              "control_counts": [
+                16,
+                12,
+                15,
+                17,
+                16,
+                15,
+                11,
+                8,
+                15,
+                13,
+                19,
+                13
+              ],
+              "control_median_counts": 15.0,
+              "signed_counts": 4.0,
+              "count_scatter": 5.830951894845301
+            },
+            "8-24": {
+              "aperture_counts": 11,
+              "control_counts": [
+                16,
+                30,
+                32,
+                21,
+                29,
+                21,
+                22,
+                21,
+                12,
+                13,
+                17,
+                20
+              ],
+              "control_median_counts": 21.0,
+              "signed_counts": -10.0,
+              "count_scatter": 6.6716999999999995
+            }
+          }
+        },
+        {
+          "obsid": "60022007002",
+          "module": "B",
+          "product": {
+            "path": "data/raw/nustar/nu60022007002B01_cl.evt.gz",
+            "url": "https://heasarc.gsfc.nasa.gov/FTP/nustar/data/obs/00/6/60022007002/event_cl/nu60022007002B01_cl.evt.gz",
+            "sha256": "5ff5705657b50cf6eaff6c1b2079636f785ba84a8416e5b10357e29b1b222392"
+          },
+          "valid_sky_rows": 45392,
+          "mode01_livetime_s": 47917.2602578999,
+          "mode01_gti_utc": [
+            [
+              "2012-11-30T18:15:32.000",
+              "2012-11-30T18:21:14.380"
+            ],
+            [
+              "2012-11-30T18:21:14.440",
+              "2012-11-30T18:21:22.380"
+            ],
+            [
+              "2012-11-30T18:21:22.510",
+              "2012-11-30T18:21:24.630"
+            ],
+            [
+              "2012-11-30T18:21:24.760",
+              "2012-11-30T18:21:25.760"
+            ],
+            [
+              "2012-11-30T18:21:25.820",
+              "2012-11-30T18:21:26.760"
+            ],
+            [
+              "2012-11-30T18:21:26.880",
+              "2012-11-30T18:21:27.510"
+            ],
+            [
+              "2012-11-30T18:21:27.570",
+              "2012-11-30T18:21:27.760"
+            ],
+            [
+              "2012-11-30T18:21:28.010",
+              "2012-11-30T18:21:28.260"
+            ],
+            [
+              "2012-11-30T18:21:28.320",
+              "2012-11-30T18:21:28.510"
+            ],
+            [
+              "2012-11-30T18:21:28.690",
+              "2012-11-30T18:21:28.820"
+            ],
+            [
+              "2012-11-30T18:21:28.940",
+              "2012-11-30T18:21:29.190"
+            ],
+            [
+              "2012-11-30T18:21:29.380",
+              "2012-11-30T18:21:29.760"
+            ],
+            [
+              "2012-11-30T18:21:30.190",
+              "2012-11-30T18:21:30.510"
+            ],
+            [
+              "2012-11-30T18:21:30.820",
+              "2012-11-30T18:21:30.940"
+            ],
+            [
+              "2012-11-30T18:21:31.010",
+              "2012-11-30T18:21:31.260"
+            ],
+            [
+              "2012-11-30T18:21:31.570",
+              "2012-11-30T18:21:32.380"
+            ],
+            [
+              "2012-11-30T18:21:32.570",
+              "2012-11-30T18:21:34.260"
+            ],
+            [
+              "2012-11-30T18:21:34.320",
+              "2012-11-30T18:21:34.510"
+            ],
+            [
+              "2012-11-30T18:21:34.690",
+              "2012-11-30T18:21:35.190"
+            ],
+            [
+              "2012-11-30T18:21:35.260",
+              "2012-11-30T18:21:36.010"
+            ],
+            [
+              "2012-11-30T18:21:36.440",
+              "2012-11-30T18:21:36.510"
+            ],
+            [
+              "2012-11-30T18:21:37.010",
+              "2012-11-30T18:21:37.260"
+            ],
+            [
+              "2012-11-30T18:21:37.510",
+              "2012-11-30T18:21:38.010"
+            ],
+            [
+              "2012-11-30T18:21:38.510",
+              "2012-11-30T18:21:38.760"
+            ],
+            [
+              "2012-11-30T18:21:39.760",
+              "2012-11-30T18:21:40.010"
+            ],
+            [
+              "2012-11-30T18:21:40.380",
+              "2012-11-30T18:21:40.440"
+            ],
+            [
+              "2012-11-30T18:21:41.010",
+              "2012-11-30T18:21:41.260"
+            ],
+            [
+              "2012-11-30T18:21:41.380",
+              "2012-11-30T18:21:41.440"
+            ],
+            [
+              "2012-11-30T18:21:41.510",
+              "2012-11-30T18:21:42.570"
+            ],
+            [
+              "2012-11-30T18:21:42.630",
+              "2012-11-30T18:21:42.940"
+            ],
+            [
+              "2012-11-30T18:21:43.010",
+              "2012-11-30T18:21:43.260"
+            ],
+            [
+              "2012-11-30T18:21:43.510",
+              "2012-11-30T18:21:43.940"
+            ],
+            [
+              "2012-11-30T18:21:44.010",
+              "2012-11-30T18:21:44.260"
+            ],
+            [
+              "2012-11-30T18:21:44.510",
+              "2012-11-30T18:21:44.690"
+            ],
+            [
+              "2012-11-30T18:21:45.510",
+              "2012-11-30T18:21:45.630"
+            ],
+            [
+              "2012-11-30T18:21:45.760",
+              "2012-11-30T18:21:46.010"
+            ],
+            [
+              "2012-11-30T18:21:46.130",
+              "2012-11-30T18:21:46.260"
+            ],
+            [
+              "2012-11-30T18:21:46.510",
+              "2012-11-30T18:21:46.760"
+            ],
+            [
+              "2012-11-30T18:21:46.820",
+              "2012-11-30T18:21:47.010"
+            ],
+            [
+              "2012-11-30T18:21:47.260",
+              "2012-11-30T18:21:47.510"
+            ],
+            [
+              "2012-11-30T18:21:48.320",
+              "2012-11-30T18:21:48.510"
+            ],
+            [
+              "2012-11-30T18:21:48.760",
+              "2012-11-30T18:21:48.880"
+            ],
+            [
+              "2012-11-30T18:21:49.010",
+              "2012-11-30T18:21:49.260"
+            ],
+            [
+              "2012-11-30T18:21:49.380",
+              "2012-11-30T18:21:49.510"
+            ],
+            [
+              "2012-11-30T18:21:50.070",
+              "2012-11-30T18:21:50.260"
+            ],
+            [
+              "2012-11-30T18:21:50.510",
+              "2012-11-30T18:21:50.570"
+            ],
+            [
+              "2012-11-30T18:21:50.760",
+              "2012-11-30T18:21:50.940"
+            ],
+            [
+              "2012-11-30T18:21:51.130",
+              "2012-11-30T18:21:51.320"
+            ],
+            [
+              "2012-11-30T18:21:51.820",
+              "2012-11-30T18:21:51.940"
+            ],
+            [
+              "2012-11-30T18:21:52.130",
+              "2012-11-30T18:21:52.320"
+            ],
+            [
+              "2012-11-30T18:21:53.190",
+              "2012-11-30T18:21:53.260"
+            ],
+            [
+              "2012-11-30T18:21:53.510",
+              "2012-11-30T18:21:53.690"
+            ],
+            [
+              "2012-11-30T18:21:54.010",
+              "2012-11-30T18:21:54.070"
+            ],
+            [
+              "2012-11-30T18:21:54.260",
+              "2012-11-30T18:21:54.380"
+            ],
+            [
+              "2012-11-30T18:21:54.880",
+              "2012-11-30T18:21:55.010"
+            ],
+            [
+              "2012-11-30T18:21:55.260",
+              "2012-11-30T18:21:55.440"
+            ],
+            [
+              "2012-11-30T18:21:58.380",
+              "2012-11-30T18:21:58.510"
+            ],
+            [
+              "2012-11-30T18:21:59.380",
+              "2012-11-30T18:21:59.510"
+            ],
+            [
+              "2012-11-30T18:21:59.760",
+              "2012-11-30T18:21:59.880"
+            ],
+            [
+              "2012-11-30T18:22:00.130",
+              "2012-11-30T18:22:00.190"
+            ],
+            [
+              "2012-11-30T18:22:03.320",
+              "2012-11-30T18:22:03.440"
+            ],
+            [
+              "2012-11-30T18:22:03.690",
+              "2012-11-30T18:22:03.760"
+            ],
+            [
+              "2012-11-30T18:22:05.070",
+              "2012-11-30T18:22:05.130"
+            ],
+            [
+              "2012-11-30T18:22:06.070",
+              "2012-11-30T18:22:06.130"
+            ],
+            [
+              "2012-11-30T18:22:08.190",
+              "2012-11-30T18:22:08.260"
+            ],
+            [
+              "2012-11-30T18:22:09.570",
+              "2012-11-30T18:22:09.630"
+            ],
+            [
+              "2012-11-30T18:27:35.820",
+              "2012-11-30T18:27:35.880"
+            ],
+            [
+              "2012-11-30T18:27:36.510",
+              "2012-11-30T18:27:36.570"
+            ],
+            [
+              "2012-11-30T18:27:36.820",
+              "2012-11-30T18:27:36.940"
+            ],
+            [
+              "2012-11-30T18:27:37.130",
+              "2012-11-30T18:27:37.320"
+            ],
+            [
+              "2012-11-30T18:27:37.510",
+              "2012-11-30T18:27:37.690"
+            ],
+            [
+              "2012-11-30T18:27:37.820",
+              "2012-11-30T18:27:38.010"
+            ],
+            [
+              "2012-11-30T18:27:38.190",
+              "2012-11-30T18:27:38.380"
+            ],
+            [
+              "2012-11-30T18:27:38.510",
+              "2012-11-30T18:27:38.690"
+            ],
+            [
+              "2012-11-30T18:27:38.880",
+              "2012-11-30T18:27:39.070"
+            ],
+            [
+              "2012-11-30T18:27:39.190",
+              "2012-11-30T18:27:39.440"
+            ],
+            [
+              "2012-11-30T18:27:39.510",
+              "2012-11-30T19:08:55.025"
+            ],
+            [
+              "2012-11-30T19:59:36.000",
+              "2012-11-30T19:59:36.070"
+            ],
+            [
+              "2012-11-30T19:59:36.260",
+              "2012-11-30T19:59:36.440"
+            ],
+            [
+              "2012-11-30T19:59:36.630",
+              "2012-11-30T19:59:36.820"
+            ],
+            [
+              "2012-11-30T19:59:37.010",
+              "2012-11-30T19:59:37.130"
+            ],
+            [
+              "2012-11-30T19:59:38.010",
+              "2012-11-30T19:59:38.190"
+            ],
+            [
+              "2012-11-30T19:59:38.760",
+              "2012-11-30T19:59:38.940"
+            ],
+            [
+              "2012-11-30T19:59:39.070",
+              "2012-11-30T19:59:39.260"
+            ],
+            [
+              "2012-11-30T19:59:39.440",
+              "2012-11-30T19:59:39.510"
+            ],
+            [
+              "2012-11-30T19:59:39.760",
+              "2012-11-30T19:59:39.940"
+            ],
+            [
+              "2012-11-30T19:59:40.130",
+              "2012-11-30T19:59:40.260"
+            ],
+            [
+              "2012-11-30T19:59:40.510",
+              "2012-11-30T19:59:40.630"
+            ],
+            [
+              "2012-11-30T19:59:40.880",
+              "2012-11-30T19:59:41.010"
+            ],
+            [
+              "2012-11-30T19:59:41.260",
+              "2012-11-30T19:59:41.320"
+            ],
+            [
+              "2012-11-30T19:59:41.630",
+              "2012-11-30T19:59:41.690"
+            ],
+            [
+              "2012-11-30T19:59:42.260",
+              "2012-11-30T19:59:42.440"
+            ],
+            [
+              "2012-11-30T19:59:42.630",
+              "2012-11-30T19:59:42.760"
+            ],
+            [
+              "2012-11-30T19:59:43.010",
+              "2012-11-30T19:59:43.130"
+            ],
+            [
+              "2012-11-30T19:59:43.380",
+              "2012-11-30T19:59:43.440"
+            ],
+            [
+              "2012-11-30T19:59:43.690",
+              "2012-11-30T19:59:43.820"
+            ],
+            [
+              "2012-11-30T19:59:44.380",
+              "2012-11-30T19:59:44.510"
+            ],
+            [
+              "2012-11-30T19:59:45.130",
+              "2012-11-30T19:59:45.190"
+            ],
+            [
+              "2012-11-30T19:59:45.380",
+              "2012-11-30T19:59:45.570"
+            ],
+            [
+              "2012-11-30T19:59:45.820",
+              "2012-11-30T19:59:45.940"
+            ],
+            [
+              "2012-11-30T19:59:46.130",
+              "2012-11-30T19:59:46.260"
+            ],
+            [
+              "2012-11-30T19:59:46.440",
+              "2012-11-30T19:59:46.510"
+            ],
+            [
+              "2012-11-30T19:59:46.570",
+              "2012-11-30T19:59:46.630"
+            ],
+            [
+              "2012-11-30T19:59:46.820",
+              "2012-11-30T19:59:47.010"
+            ],
+            [
+              "2012-11-30T19:59:47.130",
+              "2012-11-30T19:59:47.440"
+            ],
+            [
+              "2012-11-30T19:59:47.510",
+              "2012-11-30T19:59:47.760"
+            ],
+            [
+              "2012-11-30T19:59:47.820",
+              "2012-11-30T19:59:48.510"
+            ],
+            [
+              "2012-11-30T19:59:48.880",
+              "2012-11-30T19:59:49.010"
+            ],
+            [
+              "2012-11-30T19:59:49.260",
+              "2012-11-30T19:59:49.510"
+            ],
+            [
+              "2012-11-30T19:59:49.570",
+              "2012-11-30T19:59:49.760"
+            ],
+            [
+              "2012-11-30T19:59:49.820",
+              "2012-11-30T19:59:49.880"
+            ],
+            [
+              "2012-11-30T19:59:49.940",
+              "2012-11-30T19:59:50.010"
+            ],
+            [
+              "2012-11-30T19:59:50.320",
+              "2012-11-30T19:59:50.510"
+            ],
+            [
+              "2012-11-30T19:59:50.630",
+              "2012-11-30T19:59:50.820"
+            ],
+            [
+              "2012-11-30T19:59:51.010",
+              "2012-11-30T19:59:51.190"
+            ],
+            [
+              "2012-11-30T19:59:51.690",
+              "2012-11-30T19:59:51.880"
+            ],
+            [
+              "2012-11-30T19:59:52.380",
+              "2012-11-30T19:59:52.510"
+            ],
+            [
+              "2012-11-30T19:59:52.690",
+              "2012-11-30T19:59:52.880"
+            ],
+            [
+              "2012-11-30T19:59:53.070",
+              "2012-11-30T19:59:53.190"
+            ],
+            [
+              "2012-11-30T19:59:53.820",
+              "2012-11-30T19:59:53.880"
+            ],
+            [
+              "2012-11-30T19:59:54.130",
+              "2012-11-30T19:59:54.190"
+            ],
+            [
+              "2012-11-30T19:59:54.440",
+              "2012-11-30T19:59:54.510"
+            ],
+            [
+              "2012-11-30T19:59:56.570",
+              "2012-11-30T19:59:56.630"
+            ],
+            [
+              "2012-11-30T19:59:57.320",
+              "2012-11-30T19:59:57.380"
+            ],
+            [
+              "2012-11-30T19:59:57.940",
+              "2012-11-30T19:59:58.010"
+            ],
+            [
+              "2012-11-30T19:59:58.320",
+              "2012-11-30T19:59:58.440"
+            ],
+            [
+              "2012-11-30T19:59:58.570",
+              "2012-11-30T19:59:58.760"
+            ],
+            [
+              "2012-11-30T19:59:59.010",
+              "2012-11-30T19:59:59.130"
+            ],
+            [
+              "2012-11-30T19:59:59.320",
+              "2012-11-30T19:59:59.440"
+            ],
+            [
+              "2012-11-30T19:59:59.940",
+              "2012-11-30T20:00:00.070"
+            ],
+            [
+              "2012-11-30T20:00:00.260",
+              "2012-11-30T20:00:00.380"
+            ],
+            [
+              "2012-11-30T20:00:00.570",
+              "2012-11-30T20:00:00.760"
+            ],
+            [
+              "2012-11-30T20:00:05.320",
+              "2012-11-30T20:00:05.380"
+            ],
+            [
+              "2012-11-30T20:00:06.010",
+              "2012-11-30T20:00:06.070"
+            ],
+            [
+              "2012-11-30T20:00:07.380",
+              "2012-11-30T20:00:07.440"
+            ],
+            [
+              "2012-11-30T20:00:07.760",
+              "2012-11-30T20:00:07.820"
+            ],
+            [
+              "2012-11-30T20:00:08.760",
+              "2012-11-30T20:00:08.820"
+            ],
+            [
+              "2012-11-30T20:00:10.130",
+              "2012-11-30T20:00:10.190"
+            ],
+            [
+              "2012-11-30T20:00:11.190",
+              "2012-11-30T20:00:11.260"
+            ],
+            [
+              "2012-11-30T20:00:11.440",
+              "2012-11-30T20:00:11.510"
+            ],
+            [
+              "2012-11-30T20:00:11.820",
+              "2012-11-30T20:00:11.880"
+            ],
+            [
+              "2012-11-30T20:00:12.130",
+              "2012-11-30T20:00:12.260"
+            ],
+            [
+              "2012-11-30T20:00:12.440",
+              "2012-11-30T20:00:12.510"
+            ],
+            [
+              "2012-11-30T20:00:12.760",
+              "2012-11-30T20:00:12.940"
+            ],
+            [
+              "2012-11-30T20:00:13.440",
+              "2012-11-30T20:00:13.570"
+            ],
+            [
+              "2012-11-30T20:00:14.130",
+              "2012-11-30T20:00:14.260"
+            ],
+            [
+              "2012-11-30T20:00:14.440",
+              "2012-11-30T20:00:14.630"
+            ],
+            [
+              "2012-11-30T20:00:14.820",
+              "2012-11-30T20:00:14.880"
+            ],
+            [
+              "2012-11-30T20:00:15.190",
+              "2012-11-30T20:00:15.260"
+            ],
+            [
+              "2012-11-30T20:00:15.510",
+              "2012-11-30T20:00:15.570"
+            ],
+            [
+              "2012-11-30T20:00:15.820",
+              "2012-11-30T20:00:15.880"
+            ],
+            [
+              "2012-11-30T20:00:16.820",
+              "2012-11-30T20:00:16.880"
+            ],
+            [
+              "2012-11-30T20:00:17.130",
+              "2012-11-30T20:00:17.260"
+            ],
+            [
+              "2012-11-30T20:00:18.130",
+              "2012-11-30T20:00:18.260"
+            ],
+            [
+              "2012-11-30T20:00:18.820",
+              "2012-11-30T20:00:18.940"
+            ],
+            [
+              "2012-11-30T20:00:19.190",
+              "2012-11-30T20:00:19.260"
+            ],
+            [
+              "2012-11-30T20:00:19.510",
+              "2012-11-30T20:00:19.630"
+            ],
+            [
+              "2012-11-30T20:00:20.190",
+              "2012-11-30T20:00:20.260"
+            ],
+            [
+              "2012-11-30T20:00:20.820",
+              "2012-11-30T20:00:20.940"
+            ],
+            [
+              "2012-11-30T20:00:21.190",
+              "2012-11-30T20:00:21.260"
+            ],
+            [
+              "2012-11-30T20:00:21.880",
+              "2012-11-30T20:00:21.940"
+            ],
+            [
+              "2012-11-30T20:00:22.190",
+              "2012-11-30T20:00:22.260"
+            ],
+            [
+              "2012-11-30T20:00:22.570",
+              "2012-11-30T20:00:22.630"
+            ],
+            [
+              "2012-11-30T20:00:24.260",
+              "2012-11-30T20:00:24.320"
+            ],
+            [
+              "2012-11-30T20:00:24.630",
+              "2012-11-30T20:00:24.690"
+            ],
+            [
+              "2012-11-30T20:00:24.940",
+              "2012-11-30T20:00:25.010"
+            ],
+            [
+              "2012-11-30T20:00:25.630",
+              "2012-11-30T20:00:25.690"
+            ],
+            [
+              "2012-11-30T20:00:26.940",
+              "2012-11-30T20:00:27.010"
+            ],
+            [
+              "2012-11-30T20:00:27.570",
+              "2012-11-30T20:00:27.630"
+            ],
+            [
+              "2012-11-30T20:00:27.880",
+              "2012-11-30T20:00:28.010"
+            ],
+            [
+              "2012-11-30T20:00:28.260",
+              "2012-11-30T20:00:28.320"
+            ],
+            [
+              "2012-11-30T20:00:28.880",
+              "2012-11-30T20:00:29.010"
+            ],
+            [
+              "2012-11-30T20:00:29.260",
+              "2012-11-30T20:00:29.380"
+            ],
+            [
+              "2012-11-30T20:00:29.570",
+              "2012-11-30T20:00:29.690"
+            ],
+            [
+              "2012-11-30T20:00:29.880",
+              "2012-11-30T20:00:30.010"
+            ],
+            [
+              "2012-11-30T20:00:30.260",
+              "2012-11-30T20:00:30.380"
+            ],
+            [
+              "2012-11-30T20:00:30.570",
+              "2012-11-30T20:00:30.690"
+            ],
+            [
+              "2012-11-30T20:00:30.940",
+              "2012-11-30T20:00:31.010"
+            ],
+            [
+              "2012-11-30T20:00:31.320",
+              "2012-11-30T20:00:31.380"
+            ],
+            [
+              "2012-11-30T20:00:31.630",
+              "2012-11-30T20:00:31.760"
+            ],
+            [
+              "2012-11-30T20:00:38.320",
+              "2012-11-30T20:00:38.380"
+            ],
+            [
+              "2012-11-30T20:00:42.880",
+              "2012-11-30T20:00:42.940"
+            ],
+            [
+              "2012-11-30T20:00:43.190",
+              "2012-11-30T20:00:43.260"
+            ],
+            [
+              "2012-11-30T20:00:43.570",
+              "2012-11-30T20:00:43.630"
+            ],
+            [
+              "2012-11-30T20:00:43.880",
+              "2012-11-30T20:00:44.010"
+            ],
+            [
+              "2012-11-30T20:00:44.260",
+              "2012-11-30T20:00:44.320"
+            ],
+            [
+              "2012-11-30T20:00:44.940",
+              "2012-11-30T20:00:45.010"
+            ],
+            [
+              "2012-11-30T20:00:45.940",
+              "2012-11-30T20:00:46.010"
+            ],
+            [
+              "2012-11-30T20:01:29.260",
+              "2012-11-30T20:01:29.320"
+            ],
+            [
+              "2012-11-30T20:04:16.130",
+              "2012-11-30T20:04:16.190"
+            ],
+            [
+              "2012-11-30T20:04:16.820",
+              "2012-11-30T20:04:16.880"
+            ],
+            [
+              "2012-11-30T20:04:17.440",
+              "2012-11-30T20:04:17.570"
+            ],
+            [
+              "2012-11-30T20:04:17.760",
+              "2012-11-30T20:04:17.880"
+            ],
+            [
+              "2012-11-30T20:04:18.130",
+              "2012-11-30T20:04:18.190"
+            ],
+            [
+              "2012-11-30T20:04:18.760",
+              "2012-11-30T20:04:18.880"
+            ],
+            [
+              "2012-11-30T20:04:19.130",
+              "2012-11-30T20:04:19.260"
+            ],
+            [
+              "2012-11-30T20:04:19.440",
+              "2012-11-30T20:04:19.570"
+            ],
+            [
+              "2012-11-30T20:04:19.760",
+              "2012-11-30T20:04:19.880"
+            ],
+            [
+              "2012-11-30T20:04:20.070",
+              "2012-11-30T20:04:20.260"
+            ],
+            [
+              "2012-11-30T20:04:20.380",
+              "2012-11-30T20:04:20.570"
+            ],
+            [
+              "2012-11-30T20:04:20.760",
+              "2012-11-30T20:04:20.940"
+            ],
+            [
+              "2012-11-30T20:04:21.070",
+              "2012-11-30T20:04:21.260"
+            ],
+            [
+              "2012-11-30T20:04:21.380",
+              "2012-11-30T20:04:21.570"
+            ],
+            [
+              "2012-11-30T20:04:21.760",
+              "2012-11-30T20:04:21.940"
+            ],
+            [
+              "2012-11-30T20:04:22.070",
+              "2012-11-30T20:04:22.260"
+            ],
+            [
+              "2012-11-30T20:04:22.380",
+              "2012-11-30T20:04:22.570"
+            ],
+            [
+              "2012-11-30T20:04:22.760",
+              "2012-11-30T20:04:22.940"
+            ],
+            [
+              "2012-11-30T20:04:23.070",
+              "2012-11-30T20:04:23.260"
+            ],
+            [
+              "2012-11-30T20:04:23.380",
+              "2012-11-30T20:04:23.630"
+            ],
+            [
+              "2012-11-30T20:04:23.690",
+              "2012-11-30T20:04:23.940"
+            ],
+            [
+              "2012-11-30T20:04:24.010",
+              "2012-11-30T20:04:24.320"
+            ],
+            [
+              "2012-11-30T20:04:24.380",
+              "2012-11-30T20:04:24.630"
+            ],
+            [
+              "2012-11-30T20:04:24.690",
+              "2012-11-30T20:45:57.025"
+            ],
+            [
+              "2012-11-30T21:27:25.000",
+              "2012-11-30T21:27:25.025"
+            ],
+            [
+              "2012-11-30T21:27:25.500",
+              "2012-11-30T21:27:25.625"
+            ],
+            [
+              "2012-11-30T21:27:26.000",
+              "2012-11-30T21:28:36.000"
+            ],
+            [
+              "2012-11-30T21:43:24.000",
+              "2012-11-30T22:23:00.025"
+            ],
+            [
+              "2012-11-30T23:04:25.250",
+              "2012-11-30T23:04:25.425"
+            ],
+            [
+              "2012-11-30T23:04:26.000",
+              "2012-11-30T23:12:16.000"
+            ],
+            [
+              "2012-11-30T23:27:00.000",
+              "2012-12-01T00:00:01.025"
+            ],
+            [
+              "2012-12-01T00:00:02.250",
+              "2012-12-01T00:00:02.425"
+            ],
+            [
+              "2012-12-01T00:41:26.250",
+              "2012-12-01T00:56:50.000"
+            ],
+            [
+              "2012-12-01T01:10:08.000",
+              "2012-12-01T01:36:59.025"
+            ],
+            [
+              "2012-12-01T02:18:27.750",
+              "2012-12-01T02:43:30.000"
+            ],
+            [
+              "2012-12-01T02:52:48.000",
+              "2012-12-01T03:14:00.025"
+            ],
+            [
+              "2012-12-01T03:14:01.000",
+              "2012-12-01T03:14:01.025"
+            ],
+            [
+              "2012-12-01T03:14:02.000",
+              "2012-12-01T03:14:02.025"
+            ],
+            [
+              "2012-12-01T03:55:28.000",
+              "2012-12-01T03:55:28.025"
+            ],
+            [
+              "2012-12-01T03:55:28.500",
+              "2012-12-01T03:55:28.625"
+            ],
+            [
+              "2012-12-01T03:55:29.250",
+              "2012-12-01T04:50:55.025"
+            ],
+            [
+              "2012-12-01T04:50:55.250",
+              "2012-12-01T04:50:55.425"
+            ],
+            [
+              "2012-12-01T05:32:28.750",
+              "2012-12-01T06:27:59.025"
+            ],
+            [
+              "2012-12-01T06:27:59.250",
+              "2012-12-01T06:27:59.425"
+            ],
+            [
+              "2012-12-01T07:09:31.000",
+              "2012-12-01T08:05:06.025"
+            ],
+            [
+              "2012-12-01T08:05:06.250",
+              "2012-12-01T08:05:06.425"
+            ],
+            [
+              "2012-12-01T08:05:06.500",
+              "2012-12-01T08:05:06.625"
+            ],
+            [
+              "2012-12-01T08:46:32.250",
+              "2012-12-01T09:42:10.025"
+            ],
+            [
+              "2012-12-01T09:42:10.250",
+              "2012-12-01T09:42:10.425"
+            ],
+            [
+              "2012-12-01T10:23:33.000",
+              "2012-12-01T11:19:10.025"
+            ],
+            [
+              "2012-12-01T12:00:34.000",
+              "2012-12-01T12:56:07.025"
+            ],
+            [
+              "2012-12-01T13:37:35.000",
+              "2012-12-01T14:33:13.025"
+            ],
+            [
+              "2012-12-01T15:14:36.250",
+              "2012-12-01T16:10:15.025"
+            ],
+            [
+              "2012-12-01T16:10:15.500",
+              "2012-12-01T16:10:15.625"
+            ],
+            [
+              "2012-12-01T16:10:16.000",
+              "2012-12-01T16:10:16.025"
+            ],
+            [
+              "2012-12-01T16:51:37.000",
+              "2012-12-01T17:47:18.025"
+            ],
+            [
+              "2012-12-01T18:32:12.000",
+              "2012-12-01T19:24:19.025"
+            ],
+            [
+              "2012-12-01T20:16:12.000",
+              "2012-12-01T21:01:20.025"
+            ],
+            [
+              "2012-12-01T21:01:20.250",
+              "2012-12-01T21:01:20.425"
+            ],
+            [
+              "2012-12-01T21:01:20.500",
+              "2012-12-01T21:01:20.625"
+            ]
+          ],
+          "first_gti_utc": "2012-11-30T18:15:32.000",
+          "last_gti_utc": "2012-12-01T21:01:20.625",
+          "optical_axis_keyword_degrees": [
+            53.1709,
+            -27.8652
+          ],
+          "central_7arcsec_cells_with_events": 99,
+          "central_7arcsec_cells_total": 100,
+          "bands": {
+            "3-8": {
+              "aperture_counts": 24,
+              "control_counts": [
+                10,
+                22,
+                16,
+                23,
+                13,
+                23,
+                24,
+                17,
+                22,
+                26,
+                25,
+                21
+              ],
+              "control_median_counts": 22.0,
+              "signed_counts": 2.0,
+              "count_scatter": 6.782329983125268
+            },
+            "8-24": {
+              "aperture_counts": 19,
+              "control_counts": [
+                22,
+                22,
+                22,
+                29,
+                20,
+                19,
+                29,
+                15,
+                23,
+                22,
+                23,
+                24
+              ],
+              "control_median_counts": 22.0,
+              "signed_counts": -3.0,
+              "count_scatter": 6.4031242374328485
+            }
+          }
+        }
+      ]
+    },
+    {
+      "obsid": "60022011001",
+      "first_gti_utc": "2012-12-05T04:56:33.750",
+      "bands": {
+        "3-8": {
+          "aperture_counts": 25,
+          "control_counts": [
+            28,
+            40,
+            26,
+            15,
+            26,
+            19,
+            31,
+            20,
+            22,
+            31,
+            33,
+            32
+          ],
+          "background_median_counts": 27.0,
+          "signed_counts": -2.0,
+          "aperture_count_scatter": 7.412999999999999,
+          "signed_detected_counts_per_ks": -0.02082401673565306,
+          "scatter_detected_counts_per_ks": 0.07718421803069805,
+          "all_events_poisson_cap95_counts": 34.916080169924065
+        },
+        "8-24": {
+          "aperture_counts": 36,
+          "control_counts": [
+            33,
+            40,
+            42,
+            40,
+            41,
+            43,
+            25,
+            20,
+            32,
+            37,
+            23,
+            34
+          ],
+          "background_median_counts": 35.5,
+          "signed_counts": 0.5,
+          "aperture_count_scatter": 8.455767262643882,
+          "signed_detected_counts_per_ks": 0.005206004183913265,
+          "scatter_detected_counts_per_ks": 0.08804151949504173,
+          "all_events_poisson_cap95_counts": 47.54073333462162
+        }
+      },
+      "modules": [
+        {
+          "obsid": "60022011001",
+          "module": "A",
+          "product": {
+            "path": "data/raw/nustar/nu60022011001A01_cl.evt.gz",
+            "url": "https://heasarc.gsfc.nasa.gov/FTP/nustar/data/obs/00/6/60022011001/event_cl/nu60022011001A01_cl.evt.gz",
+            "sha256": "cad5ddc4422338bd2d1c0f553a4e01a5fcddc3c0e534e436fa2ad39b6ce585c9"
+          },
+          "valid_sky_rows": 46126,
+          "mode01_livetime_s": 48037.0236060867,
+          "mode01_gti_utc": [
+            [
+              "2012-12-05T04:56:33.750",
+              "2012-12-05T05:52:34.025"
+            ],
+            [
+              "2012-12-05T06:33:33.250",
+              "2012-12-05T07:29:35.025"
+            ],
+            [
+              "2012-12-05T07:29:35.250",
+              "2012-12-05T07:29:35.425"
+            ],
+            [
+              "2012-12-05T08:10:35.000",
+              "2012-12-05T09:06:39.025"
+            ],
+            [
+              "2012-12-05T09:06:39.250",
+              "2012-12-05T09:06:39.425"
+            ],
+            [
+              "2012-12-05T09:47:36.000",
+              "2012-12-05T10:43:39.025"
+            ],
+            [
+              "2012-12-05T11:24:38.000",
+              "2012-12-05T12:20:41.025"
+            ],
+            [
+              "2012-12-05T12:20:41.250",
+              "2012-12-05T12:20:41.425"
+            ],
+            [
+              "2012-12-05T12:20:41.500",
+              "2012-12-05T12:20:41.625"
+            ],
+            [
+              "2012-12-05T13:01:38.750",
+              "2012-12-05T13:57:42.025"
+            ],
+            [
+              "2012-12-05T13:57:42.250",
+              "2012-12-05T13:57:42.425"
+            ],
+            [
+              "2012-12-05T14:38:40.750",
+              "2012-12-05T15:34:45.025"
+            ],
+            [
+              "2012-12-05T15:34:45.250",
+              "2012-12-05T15:34:45.425"
+            ],
+            [
+              "2012-12-05T15:34:45.500",
+              "2012-12-05T15:34:45.625"
+            ],
+            [
+              "2012-12-05T16:15:40.000",
+              "2012-12-05T17:11:48.025"
+            ],
+            [
+              "2012-12-05T17:11:48.250",
+              "2012-12-05T17:11:48.425"
+            ],
+            [
+              "2012-12-05T17:11:48.500",
+              "2012-12-05T17:11:48.625"
+            ],
+            [
+              "2012-12-05T17:54:52.000",
+              "2012-12-05T18:48:49.025"
+            ],
+            [
+              "2012-12-05T18:48:49.250",
+              "2012-12-05T18:48:49.425"
+            ],
+            [
+              "2012-12-05T18:48:49.500",
+              "2012-12-05T18:48:49.625"
+            ],
+            [
+              "2012-12-05T18:48:50.000",
+              "2012-12-05T18:48:50.025"
+            ],
+            [
+              "2012-12-05T19:38:24.000",
+              "2012-12-05T20:25:52.025"
+            ],
+            [
+              "2012-12-05T21:06:45.500",
+              "2012-12-05T21:06:45.625"
+            ],
+            [
+              "2012-12-05T21:06:46.250",
+              "2012-12-05T21:07:29.000"
+            ],
+            [
+              "2012-12-05T21:21:40.000",
+              "2012-12-05T22:02:54.025"
+            ],
+            [
+              "2012-12-05T22:43:47.000",
+              "2012-12-05T22:53:04.000"
+            ],
+            [
+              "2012-12-05T23:04:36.000",
+              "2012-12-05T23:39:57.025"
+            ],
+            [
+              "2012-12-06T00:20:47.000",
+              "2012-12-06T00:42:08.000"
+            ],
+            [
+              "2012-12-06T00:46:08.000",
+              "2012-12-06T01:16:58.025"
+            ],
+            [
+              "2012-12-06T01:16:58.250",
+              "2012-12-06T01:16:58.425"
+            ],
+            [
+              "2012-12-06T01:16:58.500",
+              "2012-12-06T01:16:58.625"
+            ],
+            [
+              "2012-12-06T01:57:47.500",
+              "2012-12-06T01:57:47.625"
+            ],
+            [
+              "2012-12-06T01:57:48.000",
+              "2012-12-06T02:53:56.025"
+            ],
+            [
+              "2012-12-06T02:53:56.250",
+              "2012-12-06T02:53:56.425"
+            ],
+            [
+              "2012-12-06T03:34:50.250",
+              "2012-12-06T04:30:58.025"
+            ],
+            [
+              "2012-12-06T04:30:58.250",
+              "2012-12-06T04:30:58.425"
+            ],
+            [
+              "2012-12-06T04:30:58.500",
+              "2012-12-06T04:30:58.625"
+            ],
+            [
+              "2012-12-06T04:30:59.250",
+              "2012-12-06T04:30:59.425"
+            ],
+            [
+              "2012-12-06T05:11:50.250",
+              "2012-12-06T05:11:50.425"
+            ],
+            [
+              "2012-12-06T05:11:51.250",
+              "2012-12-06T06:07:57.025"
+            ],
+            [
+              "2012-12-06T06:07:57.250",
+              "2012-12-06T06:07:57.425"
+            ],
+            [
+              "2012-12-06T06:07:57.500",
+              "2012-12-06T06:07:57.625"
+            ]
+          ],
+          "first_gti_utc": "2012-12-05T04:56:33.750",
+          "last_gti_utc": "2012-12-06T06:07:57.625",
+          "optical_axis_keyword_degrees": [
+            53.1693,
+            -27.7543
+          ],
+          "central_7arcsec_cells_with_events": 96,
+          "central_7arcsec_cells_total": 100,
+          "bands": {
+            "3-8": {
+              "aperture_counts": 15,
+              "control_counts": [
+                14,
+                26,
+                14,
+                12,
+                20,
+                11,
+                18,
+                15,
+                12,
+                17,
+                14,
+                15
+              ],
+              "control_median_counts": 14.5,
+              "signed_counts": 0.5,
+              "count_scatter": 5.431390245600108
+            },
+            "8-24": {
+              "aperture_counts": 21,
+              "control_counts": [
+                10,
+                22,
+                23,
+                19,
+                21,
+                25,
+                16,
+                9,
+                22,
+                18,
+                11,
+                17
+              ],
+              "control_median_counts": 18.5,
+              "signed_counts": 2.5,
+              "count_scatter": 6.284902544988268
+            }
+          }
+        },
+        {
+          "obsid": "60022011001",
+          "module": "B",
+          "product": {
+            "path": "data/raw/nustar/nu60022011001B01_cl.evt.gz",
+            "url": "https://heasarc.gsfc.nasa.gov/FTP/nustar/data/obs/00/6/60022011001/event_cl/nu60022011001B01_cl.evt.gz",
+            "sha256": "4c5a02e2cb22a12b4030aab21e3a91d7c74a9cbc1f40848543d48e66462f47c0"
+          },
+          "valid_sky_rows": 44591,
+          "mode01_livetime_s": 48005.9264831617,
+          "mode01_gti_utc": [
+            [
+              "2012-12-05T04:56:33.750",
+              "2012-12-05T05:52:34.025"
+            ],
+            [
+              "2012-12-05T06:33:33.250",
+              "2012-12-05T07:29:35.025"
+            ],
+            [
+              "2012-12-05T07:29:35.250",
+              "2012-12-05T07:29:35.425"
+            ],
+            [
+              "2012-12-05T08:10:35.000",
+              "2012-12-05T09:06:39.025"
+            ],
+            [
+              "2012-12-05T09:06:39.250",
+              "2012-12-05T09:06:39.425"
+            ],
+            [
+              "2012-12-05T09:47:36.000",
+              "2012-12-05T10:43:39.025"
+            ],
+            [
+              "2012-12-05T11:24:38.000",
+              "2012-12-05T12:20:41.025"
+            ],
+            [
+              "2012-12-05T12:20:41.250",
+              "2012-12-05T12:20:41.425"
+            ],
+            [
+              "2012-12-05T12:20:41.500",
+              "2012-12-05T12:20:41.625"
+            ],
+            [
+              "2012-12-05T13:01:38.750",
+              "2012-12-05T13:57:42.025"
+            ],
+            [
+              "2012-12-05T13:57:42.250",
+              "2012-12-05T13:57:42.425"
+            ],
+            [
+              "2012-12-05T14:38:40.750",
+              "2012-12-05T15:34:45.025"
+            ],
+            [
+              "2012-12-05T15:34:45.250",
+              "2012-12-05T15:34:45.425"
+            ],
+            [
+              "2012-12-05T15:34:45.500",
+              "2012-12-05T15:34:45.625"
+            ],
+            [
+              "2012-12-05T16:15:40.000",
+              "2012-12-05T17:11:48.025"
+            ],
+            [
+              "2012-12-05T17:11:48.250",
+              "2012-12-05T17:11:48.425"
+            ],
+            [
+              "2012-12-05T17:11:48.500",
+              "2012-12-05T17:11:48.625"
+            ],
+            [
+              "2012-12-05T17:54:52.000",
+              "2012-12-05T18:48:49.025"
+            ],
+            [
+              "2012-12-05T18:48:49.250",
+              "2012-12-05T18:48:49.425"
+            ],
+            [
+              "2012-12-05T18:48:49.500",
+              "2012-12-05T18:48:49.625"
+            ],
+            [
+              "2012-12-05T18:48:50.000",
+              "2012-12-05T18:48:50.025"
+            ],
+            [
+              "2012-12-05T19:38:24.000",
+              "2012-12-05T20:25:52.025"
+            ],
+            [
+              "2012-12-05T21:06:45.500",
+              "2012-12-05T21:06:45.625"
+            ],
+            [
+              "2012-12-05T21:06:46.250",
+              "2012-12-05T21:07:32.000"
+            ],
+            [
+              "2012-12-05T21:21:40.000",
+              "2012-12-05T22:02:54.025"
+            ],
+            [
+              "2012-12-05T22:43:47.000",
+              "2012-12-05T22:53:05.000"
+            ],
+            [
+              "2012-12-05T23:04:36.000",
+              "2012-12-05T23:39:57.025"
+            ],
+            [
+              "2012-12-06T00:20:47.000",
+              "2012-12-06T00:42:12.000"
+            ],
+            [
+              "2012-12-06T00:46:08.000",
+              "2012-12-06T01:16:58.025"
+            ],
+            [
+              "2012-12-06T01:16:58.250",
+              "2012-12-06T01:16:58.425"
+            ],
+            [
+              "2012-12-06T01:16:58.500",
+              "2012-12-06T01:16:58.625"
+            ],
+            [
+              "2012-12-06T01:57:47.500",
+              "2012-12-06T01:57:47.625"
+            ],
+            [
+              "2012-12-06T01:57:48.000",
+              "2012-12-06T02:53:56.025"
+            ],
+            [
+              "2012-12-06T02:53:56.250",
+              "2012-12-06T02:53:56.425"
+            ],
+            [
+              "2012-12-06T03:34:50.250",
+              "2012-12-06T04:30:58.025"
+            ],
+            [
+              "2012-12-06T04:30:58.250",
+              "2012-12-06T04:30:58.425"
+            ],
+            [
+              "2012-12-06T04:30:58.500",
+              "2012-12-06T04:30:58.625"
+            ],
+            [
+              "2012-12-06T04:30:59.250",
+              "2012-12-06T04:30:59.425"
+            ],
+            [
+              "2012-12-06T05:11:50.250",
+              "2012-12-06T05:11:50.425"
+            ],
+            [
+              "2012-12-06T05:11:51.250",
+              "2012-12-06T06:07:57.025"
+            ],
+            [
+              "2012-12-06T06:07:57.250",
+              "2012-12-06T06:07:57.425"
+            ],
+            [
+              "2012-12-06T06:07:57.500",
+              "2012-12-06T06:07:57.625"
+            ]
+          ],
+          "first_gti_utc": "2012-12-05T04:56:33.750",
+          "last_gti_utc": "2012-12-06T06:07:57.625",
+          "optical_axis_keyword_degrees": [
+            53.1693,
+            -27.7543
+          ],
+          "central_7arcsec_cells_with_events": 92,
+          "central_7arcsec_cells_total": 100,
+          "bands": {
+            "3-8": {
+              "aperture_counts": 10,
+              "control_counts": [
+                14,
+                14,
+                12,
+                3,
+                6,
+                8,
+                13,
+                5,
+                10,
+                14,
+                19,
+                17
+              ],
+              "control_median_counts": 12.5,
+              "signed_counts": -2.5,
+              "count_scatter": 5.1891
+            },
+            "8-24": {
+              "aperture_counts": 15,
+              "control_counts": [
+                23,
+                18,
+                19,
+                21,
+                20,
+                18,
+                9,
+                11,
+                10,
+                19,
+                12,
+                17
+              ],
+              "control_median_counts": 18.0,
+              "signed_counts": -3.0,
+              "count_scatter": 5.744562646538029
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "scope": "Time-resolved detected counts in a blended aperture using cleaned archival mode 01 events. The rate denominator is module livetime. The aperture and controls do not incorporate a target-specific exposure map, PSF throughput, or energy response. The conservative Poisson cap bounds detected counts in the aperture and cannot be converted here to a bound on source energy flux."
+}

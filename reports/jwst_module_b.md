@@ -2847,6 +2847,37 @@ open.
 
 ![Chandra full-pointing and 10 ks aperture photon counts in 2015 at the transient position](../figures/jwst_cross_detector/module_b_001_chandra_2015_events.png)
 
+**NuSTAR, November 2012 to March 2013.** The HEASARC log lists
+21 historical pointing centres within 12′. We measured the three
+public observations with the smallest separations, using the cleaned
+science-mode event lists from FPMA and FPMB. In each band we counted
+events in a 25″ aperture and compared them with the median of twelve
+25″ control apertures on a 100″ ring. The Chandra AGN 818 centroid
+falls 13.05″ from the JWST position, inside the NuSTAR aperture.
+The NuSTAR data therefore sample light from the neighbourhood,
+including any emission from AGN 818. The closest position in the
+published NuSTAR ECDFS source catalogue is 289.61″ away.
+
+| First usable date (UTC) | ObsID | Signed 3–8 keV counts ± scatter | Signed 8–24 keV counts ± scatter | 95% aperture-count caps, soft / hard |
+| --- | --- | ---: | ---: | ---: |
+| 30 November 2012 | `60022007002` | +8.5 ± 8.8 | −12.0 ± 10.4 | 55.45 / 40.69 |
+| 5 December 2012 | `60022011001` | −2.0 ± 7.4 | +0.5 ± 8.5 | 34.92 / 47.54 |
+| 26 March 2013 | `60022007003` | +0.5 ± 9.6 | +5.5 ± 8.9 | 36.08 / 49.81 |
+
+The scatter is the larger of the nominal Poisson difference
+uncertainty and the scaled median absolute deviation of the control
+counts. All measurements are within 1.2 times that scatter of zero.
+The one-sided Poisson caps retain every aperture count, including
+background and unrelated sources. They bound detected counts over
+the sampled good times. An incident flux limit would require local
+vignetting, detector coverage and point-spread-function corrections.
+[NuSTAR ECDFS survey](https://arxiv.org/abs/1511.04186) ·
+[Cleaned event files and PI calibration](https://heasarc.gsfc.nasa.gov/w3browse/all/numaster.html) ·
+[NuSTAR channel definitions](https://heasarc.gsfc.nasa.gov/docs/nustar/nustar_faq.html) ·
+[Apertures, good-time intervals, catalogue and archive receipts](../results/jwst_cross_detector/module_b_001_nustar_history.json).
+
+![Observed NuSTAR 3–8 and 8–24 keV count images. Cyan circles mark the 25 arcsec aperture and blue crosses mark Chandra AGN 818.](../figures/jwst_cross_detector/module_b_001_nustar_history.png)
+
 **XMM-Newton, July 2001 to August 2025.** The ESA RapidXMM query
 returns 34 distinct pointed observations through August 2019 and
 seven slews between August 2005 and August 2025. It provides 96
@@ -2984,6 +3015,21 @@ uses a separate instrument log and pointing geometry.
 [XMM-Newton Science Archive](https://www.cosmos.esa.int/web/xmm-newton/xsa) ·
 [Swift log query](../results/jwst_cross_detector/module_b_001_swift_coverage.json) ·
 [Observation IDs, footprints and query receipts](../results/jwst_cross_detector/module_b_001_independent_2026_coverage.json).
+
+The 14 December UTC HEASARC snapshot also returned zero starts within
+0.75° in the NuSTAR, XRISM, IXPE and NICER master logs for the
+October–November window, using a 1 October to 16 December UTC query
+bound. The all-sky control queries returned NuSTAR and IXPE starts
+through 5 December and XRISM starts through 2 December. NICER's
+latest listed record is a 4 July 2025 safe-mode entry, consistent with
+NASA's August 2026 report that science observations remained suspended.
+These pointing logs provide no 2026 event flux bound. The historical
+NuSTAR event files are analysed separately below.
+[NuSTAR archive](https://heasarc.gsfc.nasa.gov/w3browse/all/numaster.html) ·
+[XRISM archive](https://heasarc.gsfc.nasa.gov/docs/xrism/archive/) ·
+[IXPE archive](https://heasarc.gsfc.nasa.gov/w3browse/all/ixmaster.html) ·
+[NICER operations](https://heasarc.gsfc.nasa.gov/docs/nicer/) ·
+[Queried mission records](../results/jwst_cross_detector/module_b_001_nustar_history.json).
 
 ##### October Swift Burst Alert Telescope coverage
 
