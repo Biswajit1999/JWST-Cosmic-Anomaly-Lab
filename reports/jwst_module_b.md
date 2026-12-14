@@ -3448,6 +3448,54 @@ coverage from images pending release remain unmeasured.
 [Fink ZTF cone-search documentation](https://doc.ztf.fink-broker.org/services/search/conesearch/) ·
 [Footprint and broker query receipts](../results/jwst_cross_detector/module_b_001_ztf_coverage.json).
 
+The 14 December UTC refresh of IRSA's rolling image release found
+12 public exposures covering the position from 1 to 9 October,
+with no later covering images yet public in the October–November
+event window. The closest exposure is a 30-second Palomar i-band
+image that started at **09:13:14 UTC on 9 October**, about **13.25 hours**
+before the first bright JWST integration, measured from the end of
+the ZTF exposure. The product became public on 8 December.
+[IRSA image and cutout API](https://irsa.ipac.caltech.edu/docs/program_interface/ztf_api.html) ·
+[Exposure timestamp definitions](https://irsa.ipac.caltech.edu/data/ZTF/docs/ztf_extended_cautionary_notes.pdf) ·
+[Refreshed queries, FITS receipts and signed fluxes](../results/jwst_cross_detector/module_b_001_ztf_october.json).
+
+The closest image gives **−0.97 ± 6.05 µJy** for the Moffat
+profile and **−0.34 ± 4.63 µJy** for the Gaussian profile. Both fits
+use the archived bad-pixel mask and a local sky plane. The error
+bars are the scaled median absolute deviation of fits at 81 nearby
+blank positions. At the five-scatter detection threshold, 90% of
+those positions recover simulated optical point sources with flux
+densities of **30–39 µJy** (approximately **i = 20.2–19.9 AB**),
+depending on the injected and fitted profiles. This empirical
+sensitivity assumes the header seeing and zero colour term. It
+constrains bright optical emission at that earlier time. The
+simultaneous optical flux during the JWST integrations remains
+unmeasured.
+[ZTF mask and photometric calibration](https://irsa.ipac.caltech.edu/data/ZTF/docs/ztf_pipelines_deliverables.pdf).
+
+![Observed Palomar ZTF i-band pixels around JADES 103607 and signed g, r and i photometry preceding the first bright JWST integration](../figures/jwst_cross_detector/module_b_001_ztf_october.png)
+
+The **3 October** images show positive fitted flux in all three
+filters. In the Moffat fits the signed fluxes are **+9.1 ± 9.4 µJy**
+in g, **+13.3 ± 6.6 µJy** in r and **+20.1 ± 9.4 µJy** in i.
+The exposures span about two hours. We summed each night's
+standardized fluxes and divided by the square root of the number
+of exposures. The 3 October score is **2.95** with Moffat profiles
+and **2.81** with Gaussian profiles. Both score maps peak at the
+JWST coordinate on a 0.5″ grid within 3″.
+
+Across the three nights with multiple filters, one of the 74
+common control positions reaches a nightly maximum as high as the
+target's, for either profile. The common control positions agree
+across exposures to within 0.064″. The same pixels inform both
+profile fits. The controls sample local systematics and the
+comparison was performed after inspecting the photometry, so
+the rank is descriptive. The 3 October excess is a weak optical
+lead whose association with the later infrared brightening remains
+unverified. [Joint scores and positional raster](../results/jwst_cross_detector/module_b_001_ztf_october.json).
+
+![Observed ZTF g, r and i images on 3 October with the joint point-source score near the JWST coordinate](../figures/jwst_cross_detector/module_b_001_ztf_october_joint.png)
+
 **TESS.** We extracted full-frame pixels at the fixed JWST position
 from all six sectors returned by the public MAST TESSCut service
 on 27 November 2026. The six sectors span October–November 2018,
