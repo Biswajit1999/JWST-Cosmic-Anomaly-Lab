@@ -47,6 +47,15 @@ Credit in a follow-up paper can take the form of a citation or
 acknowledgment. Coauthorship depends on contributions to that paper and
 accountability for its contents. [AAS Code of Ethics](https://aas.org/policies/ethics).
 
+The dated release and commit links establish what analysis Jana made
+public at each version. The MIT license requires retention of its
+copyright and permission notice with copies or substantial portions of
+the software. Researchers can analyse the public telescope data
+independently. When a follow-up relies on this project's published
+analysis, it should cite the relevant version and credit the original
+survey. [Project license](../LICENSE) ·
+[AAS Journals publication standards](https://journals.aas.org/professional-and-ethical-standards-for-the-aas-journals/).
+
 ## Data and measurements
 
 The [download manifest](../data/manifests/downloads.json) identifies
