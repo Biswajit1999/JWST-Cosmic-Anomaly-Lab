@@ -113,6 +113,7 @@ For any report, use [the citation instructions for the exact version](docs/resea
 [Observed NuSTAR hard X-ray images from 2012–2013](figures/jwst_cross_detector/module_b_001_nustar_history.png) ·
 [Observed ZTF optical images and photometry before the October 2026 JWST visit](figures/jwst_cross_detector/module_b_001_ztf_october.png) ·
 [ZTF images of the weak 3 October optical excess and its positional test](figures/jwst_cross_detector/module_b_001_ztf_october_joint.png) ·
+[Historical Hubble scene and simultaneous TESS check of the 3 October optical excess](figures/jwst_cross_detector/module_b_001_ztf_october3_checks.png) ·
 [Observed Harvard photographic plates from 1902–1981](figures/jwst_cross_detector/module_b_001_dasch.png) ·
 [Observed Palomar and UK Schmidt plates from 1955–1999](figures/jwst_cross_detector/module_b_001_dss.png) ·
 [Spitzer images and dated 4.5-micron measurements from 2006](figures/jwst_cross_detector/module_b_001_spitzer_aors_2006.png) ·

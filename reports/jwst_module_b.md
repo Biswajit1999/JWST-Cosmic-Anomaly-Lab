@@ -3496,6 +3496,40 @@ unverified. [Joint scores and positional raster](../results/jwst_cross_detector/
 
 ![Observed ZTF g, r and i images on 3 October with the joint point-source score near the JWST coordinate](../figures/jwst_cross_detector/module_b_001_ztf_october_joint.png)
 
+The 3 October excess stays positive after subtracting the
+same-band mean of the other available October images. The Moffat
+differences are **+17.1 ± 10.8 µJy** in g, **+17.4 ± 7.6 µJy** in r
+and **+21.2 ± 10.0 µJy** in i. The reference uses two exposures each
+in g and r and five in i. Each comparison uses at least 77 matching
+blank apertures. The deepest historical image used here, the
+Hubble ACS F606W mosaic, contains about **0.09 µJy** of integrated
+light in a 3″ aperture around the JWST position. The five historical
+Hubble Legacy Fields sources inside that aperture sum to **0.38 µJy**
+in F814W. Those broad-band measurements make a bright persistent
+blend unlikely. The passbands differ from ZTF and the Hubble data
+do not measure the flux on 3 October.
+[Hubble Legacy Field photometric catalogue](https://doi.org/10.3847/1538-4365/ab3853) ·
+[Hubble Legacy Fields mosaics](https://archive.stsci.edu/prepds/hlf/) ·
+[Same-band ZTF comparisons and historical Hubble fluxes](../results/jwst_cross_detector/module_b_001_ztf_october3_checks.json).
+
+The sector 108 TESS cutout contains good nominal 200-second
+cadences overlapping all three ZTF exposures. We fitted the
+archived pixel-response function on 37 usable cadences with
+midpoints inside **09:31:16–11:34:15 UTC**. The window yields
+**+0.34 ± 0.78 e⁻/s** with a spatial background and **+0.56 ± 0.95
+e⁻/s** with independent column offsets to absorb detector
+striping. Twenty comparison days in the same sector set the
+empirical scatter. The compact-source 90% recovery amplitudes
+for a five-scatter threshold are **4.83–5.81 e⁻/s**
+(approximately **T = 18.73–18.53**). These amplitudes assume
+extra light sustained through the window. The TESS data constrain
+a substantially brighter, sustained event in the TESS band.
+They leave a signal of the scale measured by ZTF unresolved.
+[TESS sector 108 and cadence](https://tess.mit.edu/observations/sector-108/) ·
+[TESS pixel response, timing and comparison windows](../results/jwst_cross_detector/module_b_001_ztf_october3_checks.json).
+
+![Historical Hubble F606W pixels, contemporaneous TESS residual, and ZTF fluxes on 3 October 2026](../figures/jwst_cross_detector/module_b_001_ztf_october3_checks.png)
+
 **TESS.** We extracted full-frame pixels at the fixed JWST position
 from all six sectors returned by the public MAST TESSCut service
 on 27 November 2026. The six sectors span October–November 2018,
