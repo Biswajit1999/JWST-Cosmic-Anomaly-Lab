@@ -2,7 +2,7 @@
 
 **Biswajit Jana** · Independent research
 
-Updated 12 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
+Updated 15 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
 and independent archives
 
 [Citable research release](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/releases/tag/jades-103607-2026-12-12) ·
@@ -3529,6 +3529,39 @@ They leave a signal of the scale measured by ZTF unresolved.
 [TESS pixel response, timing and comparison windows](../results/jwst_cross_detector/module_b_001_ztf_october3_checks.json).
 
 ![Historical Hubble F606W pixels, contemporaneous TESS residual, and ZTF fluxes on 3 October 2026](../figures/jwst_cross_detector/module_b_001_ztf_october3_checks.png)
+
+##### Native ZTF detector and asteroid checks for 3 October
+
+The three October images used field 252, CCD 2, quadrant 3.
+WCS solutions from the full calibrated quadrants put the same
+JWST sky coordinate at detector positions separated by **16.08 pixels**
+between g and r, **11.17 pixels** between g and i, and **5.36 pixels**
+between r and i. The separations exceed the 2.35–2.98-pixel seeing
+FWHM. The nearest pixel at each position has a zero archive mask
+word. This geometry disfavors one fixed suspect pixel causing
+all three fitted excesses. Broader calibration errors and random
+sky fluctuations remain possible.
+
+At the three exposure midpoints, JPL's two-pass ephemeris
+calculation from Palomar (MPC code I41) returned **zero catalogued
+asteroids** with predicted visual magnitude V ≤ 22 in a box
+extending 0.025° from the target along each coordinate. The search
+used the nearest UTC second. Its scope is limited to catalogued
+asteroids with usable magnitude predictions. [JPL Small-Body Identification API](https://ssd-api.jpl.nasa.gov/doc/sb_ident.html).
+
+The historical IRSA inventory contains **1,027 quadrant exposures**
+from 2 September 2018 to 30 September 2026. Of the **786** entries
+with zero quadrant quality flags, only **four** are in i band.
+The 541 zero-flag exposures on the same field, CCD and quadrant
+include only three in i. Across all quadrants, no UTC date has
+good exposures in all three bands. The archive contains no same-day
+historical triplet comparable to the 3 October sequence. This
+inventory measures sampling. The comparison of local control
+positions and other October nights above tests the observed
+three-band fluctuation.
+[Native FITS, JPL ephemeris and IRSA query receipts](../results/jwst_cross_detector/module_b_001_ztf_detector.json).
+
+![Observed ZTF quadrant pixels in g, r and i with the JWST sky coordinate mapped into each exposure](../figures/jwst_cross_detector/module_b_001_ztf_detector.png)
 
 **TESS.** We extracted full-frame pixels at the fixed JWST position
 from all six sectors returned by the public MAST TESSCut service

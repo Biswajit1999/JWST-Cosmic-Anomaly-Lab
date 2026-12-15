@@ -102,6 +102,7 @@ commands:
   - python scripts/check_jades_103607_ztf.py
   - python scripts/measure_jades_103607_ztf_october.py
   - python scripts/check_jades_103607_ztf_october3.py
+  - python scripts/check_jades_103607_ztf_detector.py
   - python scripts/check_jades_103607_swift.py
   - python scripts/download_jades_103607_swift_history.py
   - python scripts/measure_jades_103607_swift_xrt_history.py
@@ -165,6 +166,7 @@ inputs:
 limitations:
   - The October ZTF fits use science images, the seeing of each quadrant, fixed-position point-source templates and nominal AB-scale fluxes at zero colour. The last public exposure in the refresh ends 13.25 hours before the first bright JWST exposure.
   - The 3 October comparison estimates ZTF differences from other October science frames and uses noncontemporaneous Hubble reference images. TESS overlaps the ZTF visits and tests a much brighter sustained source in its broader passband.
+  - The native ZTF quadrant comparison evaluates recurrence at one detector location. The historical archive query tests cadence only. JPL ephemerides cover catalogued asteroids with predicted V magnitude through 22 at the three exposure midpoints.
   - The NuSTAR historical comparison measures a blended aperture in three paired mode 01 visits. It reports detected counts and module-livetime-normalized rates without a point-source aperture correction, sky exposure map or effective area.
   - The JADES DR4 slitlet check uses the catalogue position and released REGION polygons for the nearest listed NIRSpec target. It does not measure throughput at the transient position or audit unassigned shutters.
   - The 2011 Fermi LAT result uses one-second spacecraft records, a 1-degree aperture and assumed photon spectra. The gamma-ray upper limits assume constant emission over the sampled window. The WISE exposure has zero qualified LAT livetime and a null LAT flux limit.
@@ -418,6 +420,9 @@ outputs:
   - results/jwst_cross_detector/module_b_001_ztf_october3_checks.json
   - figures/jwst_cross_detector/module_b_001_ztf_october3_checks.png
   - figures/jwst_cross_detector/module_b_001_ztf_october3_checks.pdf
+  - results/jwst_cross_detector/module_b_001_ztf_detector.json
+  - figures/jwst_cross_detector/module_b_001_ztf_detector.png
+  - figures/jwst_cross_detector/module_b_001_ztf_detector.pdf
   - results/jwst_cross_detector/module_b_001_swift_coverage.json
   - results/jwst_cross_detector/module_b_001_swift_xrt_products.json
   - results/jwst_cross_detector/module_b_001_swift_xrt_history.json

@@ -1,0 +1,190 @@
+{
+  "executed_utc": "2026-12-14T19:23:43.263450+00:00",
+  "script_sha256": "1d79b32a98681deeeda510d5949c7465ea6138e0a7533e4e9192fb77627ae163",
+  "source_sha256": "34e759564f35d74e26540c0905cb566836797a0eafa94baaa12a48a705854410",
+  "position_icrs_deg": [
+    53.18866983298658,
+    -27.812539402767552
+  ],
+  "field_ccd_quadrant": [
+    252,
+    2,
+    3
+  ],
+  "exposures": [
+    {
+      "expid": "356239671",
+      "band": "zg",
+      "midpoint_utc": "2026-10-03T09:31:31.003",
+      "x_y_native_zero_based": [
+        2528.003304153904,
+        2489.6219585873446
+      ],
+      "cutout_origin_shift_pixels": [
+        2424.0,
+        2386.0
+      ],
+      "nearest_native_pixel": [
+        2528,
+        2490
+      ],
+      "seeing_arcsec": 3.007,
+      "pixel_scale_arcsec": 1.012871941035121,
+      "nearest_cutout_mask_word": 0,
+      "native_science": {
+        "path": "data/raw/ztf/near_event/native/ztf_20261003396701_000252_zg_c02_o_q3_sciimg.fits",
+        "sha256": "e34db709c836a49047a0949ca2d54a834d28b346cfd3d9344f5b9c4f3fec1719",
+        "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2026/1003/396701/ztf_20261003396701_000252_zg_c02_o_q3_sciimg.fits"
+      }
+    },
+    {
+      "expid": "356246030",
+      "band": "zr",
+      "midpoint_utc": "2026-10-03T11:03:04.998",
+      "x_y_native_zero_based": [
+        2512.0186563245024,
+        2491.3257190600993
+      ],
+      "cutout_origin_shift_pixels": [
+        2408.0,
+        2388.0
+      ],
+      "nearest_native_pixel": [
+        2512,
+        2491
+      ],
+      "seeing_arcsec": 2.371,
+      "pixel_scale_arcsec": 1.0128384070805896,
+      "nearest_cutout_mask_word": 0,
+      "native_science": {
+        "path": "data/raw/ztf/near_event/native/ztf_20261003460289_000252_zr_c02_o_q3_sciimg.fits",
+        "sha256": "79f5cdfa5c77f7393bbff1f314e1bb8e387133c67dabbe8d9ea364e1075b6331",
+        "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2026/1003/460289/ztf_20261003460289_000252_zr_c02_o_q3_sciimg.fits"
+      }
+    },
+    {
+      "expid": "356248177",
+      "band": "zi",
+      "midpoint_utc": "2026-10-03T11:33:59.997",
+      "x_y_native_zero_based": [
+        2517.2280674168896,
+        2492.5665841804093
+      ],
+      "cutout_origin_shift_pixels": [
+        2413.0,
+        2389.0
+      ],
+      "nearest_native_pixel": [
+        2517,
+        2493
+      ],
+      "seeing_arcsec": 2.548,
+      "pixel_scale_arcsec": 1.0128196702830288,
+      "nearest_cutout_mask_word": 0,
+      "native_science": {
+        "path": "data/raw/ztf/near_event/native/ztf_20261003481771_000252_zi_c02_o_q3_sciimg.fits",
+        "sha256": "efddfc94d0ec690a61172ce1ea74dada3f674c0e53fca8a307108b61ac8c5cc3",
+        "url": "https://irsa.ipac.caltech.edu/ibe/data/ztf/products/sci/2026/1003/481771/ztf_20261003481771_000252_zi_c02_o_q3_sciimg.fits"
+      }
+    }
+  ],
+  "detector_separations": [
+    {
+      "bands": [
+        "zg",
+        "zr"
+      ],
+      "separation_pixels": 16.075191009083408
+    },
+    {
+      "bands": [
+        "zg",
+        "zi"
+      ],
+      "separation_pixels": 11.170342278642922
+    },
+    {
+      "bands": [
+        "zr",
+        "zi"
+      ],
+      "separation_pixels": 5.355157343747122
+    }
+  ],
+  "historical_sampling": {
+    "archive": {
+      "path": "data/raw/metadata/module_b_001_ztf_detector_history.csv",
+      "sha256": "4ae3312218059cde958981f2f0f6034e05ddbc62bf4306368ddb16712cc0aab7",
+      "url": "https://irsa.ipac.caltech.edu/ibe/search/ztf/products/sci?POS=53.18866983298658%2C-27.812539402767552&INTERSECT=CENTER&CT=csv&COLUMNS=pid%2Cexpid%2Cobsjd%2Cobsdate%2Cipac_pub_date%2Cfiltercode%2Cmaglimit%2Cinfobits%2Cfield%2Cccdid%2Cqid%2Cfilefracday%2Cimgtypecode%2Cseeing%2Cexptime&WHERE=obsjd+%3C+2461314.5"
+    },
+    "observed_start_range_utc": [
+      "2018-09-02 11:30:56.02+00",
+      "2026-09-30 11:55:21.277+00"
+    ],
+    "comparison": {
+      "all_detectors": {
+        "archive_exposures": 1027,
+        "zero_infobits_exposures": 786,
+        "zero_infobits_per_band": {
+          "zg": 409,
+          "zr": 373,
+          "zi": 4
+        },
+        "utc_dates_with_good_data": 387,
+        "utc_dates_with_all_three_bands_min_span_hours": {},
+        "utc_dates_with_three_bands_within_three_hours": []
+      },
+      "same_field_ccd_quadrant": {
+        "archive_exposures": 706,
+        "zero_infobits_exposures": 541,
+        "zero_infobits_per_band": {
+          "zg": 281,
+          "zr": 257,
+          "zi": 3
+        },
+        "utc_dates_with_good_data": 343,
+        "utc_dates_with_all_three_bands_min_span_hours": {},
+        "utc_dates_with_three_bands_within_three_hours": []
+      }
+    }
+  },
+  "asteroid_searches": [
+    {
+      "band": "zg",
+      "topocentric_midpoint_utc": "2026-10-03T09:31:31",
+      "n_asteroids": 0,
+      "fields": null,
+      "integrated_matches": [],
+      "archive": {
+        "path": "data/raw/metadata/module_b_001_ztf_detector_asteroids_zg.json",
+        "sha256": "d48e465fd6c361e6fc099336075d8655569417f7204259530a12bfad51f4a88b",
+        "url": "https://ssd-api.jpl.nasa.gov/sb_ident.api?mpc-code=I41&obs-time=2026-10-03T09%3A31%3A31&fov-ra-center=03-32-45.2808&fov-dec-center=M27-48-45.1418&fov-ra-hwidth=0.025&fov-dec-hwidth=0.025&two-pass=true&mag-required=true&vmag-lim=22&suppress-first-pass=true&sb-kind=a"
+      }
+    },
+    {
+      "band": "zr",
+      "topocentric_midpoint_utc": "2026-10-03T11:03:05",
+      "n_asteroids": 0,
+      "fields": null,
+      "integrated_matches": [],
+      "archive": {
+        "path": "data/raw/metadata/module_b_001_ztf_detector_asteroids_zr.json",
+        "sha256": "df85701cc74513cbe928df79f8dffa9c7d6b410a0b4ecd423ce4ce65d05ee553",
+        "url": "https://ssd-api.jpl.nasa.gov/sb_ident.api?mpc-code=I41&obs-time=2026-10-03T11%3A03%3A05&fov-ra-center=03-32-45.2808&fov-dec-center=M27-48-45.1418&fov-ra-hwidth=0.025&fov-dec-hwidth=0.025&two-pass=true&mag-required=true&vmag-lim=22&suppress-first-pass=true&sb-kind=a"
+      }
+    },
+    {
+      "band": "zi",
+      "topocentric_midpoint_utc": "2026-10-03T11:34:00",
+      "n_asteroids": 0,
+      "fields": null,
+      "integrated_matches": [],
+      "archive": {
+        "path": "data/raw/metadata/module_b_001_ztf_detector_asteroids_zi.json",
+        "sha256": "625bf6edd2f8b2b8aeb51fda9d148649da919808ece0ea8187a5453f7e54c35c",
+        "url": "https://ssd-api.jpl.nasa.gov/sb_ident.api?mpc-code=I41&obs-time=2026-10-03T11%3A34%3A00&fov-ra-center=03-32-45.2808&fov-dec-center=M27-48-45.1418&fov-ra-hwidth=0.025&fov-dec-hwidth=0.025&two-pass=true&mag-required=true&vmag-lim=22&suppress-first-pass=true&sb-kind=a"
+      }
+    }
+  ],
+  "scope": "Native coordinates test a fixed-pixel explanation for the three fitted excesses. Historical metadata tests sampling before October, with no inference about flux or recurrence. JPL searches catalogued asteroids with predicted V magnitude through 22 at the three exposure midpoints. These tests do not assign a physical counterpart to the optical lead."
+}

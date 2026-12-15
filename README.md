@@ -1,4 +1,4 @@
-# JWST Cosmic Anomaly Lab | JADES 103607 transient candidate by Biswajit Jana
+# JWST Cosmic Anomaly Lab | Biswajit Jana’s analysis of JADES 103607
 
 **Biswajit Jana · Independent researcher** · [Research portfolio](https://biswajit1999.github.io/) · [GitHub profile](https://github.com/Biswajit1999)
 
@@ -119,6 +119,7 @@ explains how to cite a subsequent measurement.
 [Observed ZTF optical images and photometry before the October 2026 JWST visit](figures/jwst_cross_detector/module_b_001_ztf_october.png) ·
 [ZTF images of the weak 3 October optical excess and its positional test](figures/jwst_cross_detector/module_b_001_ztf_october_joint.png) ·
 [Historical Hubble scene and simultaneous TESS check of the 3 October optical excess](figures/jwst_cross_detector/module_b_001_ztf_october3_checks.png) ·
+[Observed ZTF detector positions and asteroid check for 3 October 2026](reports/jwst_module_b.md#native-ztf-detector-and-asteroid-checks-for-3-october) ·
 [Observed Harvard photographic plates from 1902–1981](figures/jwst_cross_detector/module_b_001_dasch.png) ·
 [Observed Palomar and UK Schmidt plates from 1955–1999](figures/jwst_cross_detector/module_b_001_dss.png) ·
 [Spitzer images and dated 4.5-micron measurements from 2006](figures/jwst_cross_detector/module_b_001_spitzer_aors_2006.png) ·
