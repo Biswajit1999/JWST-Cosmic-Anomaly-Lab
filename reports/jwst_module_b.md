@@ -1279,6 +1279,51 @@ redshift and the possibility of superposed sources open.
 
 ![Observed archival Hubble optical images, the 2025 JWST F200W image and the October 2026 F200W excess at the same position.](../figures/jwst_cross_detector/module_b_001_hst_optical_scene.png)
 
+##### Hubble ultraviolet visits in 2015
+
+Four Hubble Deep Ultraviolet Legacy Survey (HDUV) visits from
+programme 13872 cover the pinned coordinate. We measured the
+public WFC3/UVIS single-visit drizzled images in F275W and F336W
+in February and November 2015. The science and weight images
+give valid-pixel coverage at the target. We converted the count
+rates using each image's inverse sensitivity and pivot wavelength.
+The local background comes from a 0.55–0.87 arcsec annulus.
+The visit-to-visit comparison differences the same sky apertures
+in each filter and estimates its uncertainty from those paired
+control differences. All four visits have 132 usable local
+control apertures at radius 0.18 arcsec.
+[HDUV observations](https://doi.org/10.5270/esa-l58iizo) ·
+[STScI Hubble image calibration](https://hst-docs.stsci.edu/hstdhb/4-hst-data-analysis/4-6-analyzing-hst-images).
+
+| HST visit | Filter | Signed flux in 0.18″ (nJy) |
+| --- | --- | ---: |
+| 17 February 2015 | F275W | −9.0 ± 9.0 |
+| 20 February 2015 | F336W | +5.9 ± 8.1 |
+| 14 November 2015 | F275W | −18.2 ± 11.0 |
+| 16 November 2015 | F336W | +1.3 ± 6.9 |
+
+November minus February is **−9.9 ± 15.3 nJy in F275W** and
+**−5.3 ± 12.4 nJy in F336W**. The five-scatter sensitivities
+to a change are **76.6 nJy** and **62.0 nJy**, respectively.
+The signed differences stay within one local scatter at all four
+tested radii from 0.12 to 0.36 arcsec. Moving the target aperture
+by up to 0.10 arcsec per sky axis gives no positive visit flux
+larger than 1.4 times its nominal scatter. The offsets test
+sensitivity to modest registration errors around the archive
+astrometry. There is no total-flux aperture correction.
+
+The DAWN JWST Archive F336W stack combines the same eight
+Hubble exposures in a separate reduction. It gives
+**+1.2 ± 3.0 nJy** inside 0.12 arcsec, where the older
+F606W mosaic gives **+32.2 ± 0.9 nJy**. These noncontemporaneous
+measurements constrain a persistent ultraviolet counterpart
+at the pinned coordinate. The four visits sample only their
+2015 observing windows and leave the timing and physical cause
+of the 2026 infrared event open.
+[Signed fluxes, paired controls and FITS byte-range receipts](../results/jwst_cross_detector/module_b_001_hst_ultraviolet.json).
+
+![Observed 2015 Hubble ultraviolet visit images with the JWST coordinate marked and signed aperture photometry with error bars](../figures/jwst_cross_detector/module_b_001_hst_ultraviolet.png)
+
 **HST F850LP, August 2002 to February 2003.** Five public GOODS-S
 ACS epoch tiles cover the transient position. We paired science and
 weight arrays at native pixel indices, then measured 0.25–0.33 arcsec

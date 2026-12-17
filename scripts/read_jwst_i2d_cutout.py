@@ -22,6 +22,7 @@ class MastImageSections:
 
     range_survey = "MAST JWST public S3"
     range_cache_prefix = "cross_detector/mast_stripes"
+    max_header_blocks = 3
 
     def __init__(self, cache, filename):
         pattern = re.fullmatch(r"(jw\d{5})-(o\d{3}|c\d{4})_t\d+_nircam_clear-f\d+w_i2d\.fits", filename)
@@ -72,7 +73,7 @@ class MastImageSections:
 
     def header(self, start):
         data = b""
-        for block in range(3):
+        for block in range(self.max_header_blocks):
             offset = start+block*8*FITS_BLOCK
             data += self.read(offset, offset+8*FITS_BLOCK).read_bytes()
             for i in range(len(data)-8*FITS_BLOCK, len(data), 80):

@@ -107,6 +107,7 @@ explains how to cite a subsequent measurement.
 [Native detector images across three visits](figures/jwst_cross_detector/module_b_001_native_november_fade.png) ·
 [Position of the extra light](figures/jwst_cross_detector/module_b_001_excess_position.png) ·
 [Observed Hubble and JWST images of the optical counterpart](figures/jwst_cross_detector/module_b_001_hst_optical_scene.png) ·
+[Observed 2015 Hubble ultraviolet visits and limits on earlier variability](reports/jwst_module_b.md#hubble-ultraviolet-visits-in-2015) ·
 [Five Hubble optical epochs from 2002–2003 with flux uncertainties](figures/jwst_cross_detector/module_b_001_hst_acs_f850lp_registered.png) ·
 [Host spectra and follow-up coverage](reports/jwst_module_b.md#additional-host-spectra-and-planned-coverage) ·
 [Measured JWST grism line sensitivity with injected profiles](reports/jwst_module_b.md#calibrated-emission-line-recovery-before-the-transient) ·
