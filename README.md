@@ -13,6 +13,7 @@ criteria, and the limitations of the available data.
 
 [Read the manuscript PDF](output/pdf/jwst_cosmic_anomaly_lab.pdf) ·
 [Editable LaTeX and figures](output/jwst_cosmic_anomaly_lab_latex_source.zip) ·
+[Version 2.0 research release](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/releases/tag/manuscript-v2.0) ·
 [Research website](https://biswajit1999.github.io/JWST-Cosmic-Anomaly-Lab/) ·
 [Source and build instructions](paper/README.md)
 
@@ -58,6 +59,12 @@ includes Hubble (HST), Spitzer, Chandra, VISTA, and archival optical plates.
 The [October ZTF and simultaneous TESS check](figures/jwst_cross_detector/module_b_001_ztf_october3_checks.png)
 documents a weak optical excess about six days before the bright JWST
 visit. Its association with the JWST transient is unverified.
+
+The 20 December follow-up extends public ZTF optical photometry to
+20 October. The four post-bright i-band exposures yield **+7.47 ± 3.61 µJy**
+with Moffat profiles and **+5.12 ± 2.77 µJy** with Gaussian profiles.
+The pre/post contrast remains below 1.6 times its reported uncertainty.
+[Observed images and follow-up measurements](reports/jwst_module_b.md#additional-ztf-imaging-on-19-and-20-october).
 
 [Full research report](reports/jwst_module_b.md) ·
 [Technical review brief with public JWST visit IDs](reports/jades103607_review_brief.md) ·
@@ -136,6 +143,7 @@ explains how to cite a subsequent measurement.
 [Historical Hubble scene and simultaneous TESS check of the 3 October optical excess](figures/jwst_cross_detector/module_b_001_ztf_october3_checks.png) ·
 [Observed ZTF detector positions and asteroid check for 3 October 2026](reports/jwst_module_b.md#native-ztf-detector-and-asteroid-checks-for-3-october) ·
 [Observed ZTF imaging between the bright and faded JWST visits](reports/jwst_module_b.md#first-public-ztf-images-after-the-bright-jwst-visit) ·
+[20 December ZTF refresh and pre/post-bright i-band comparison](reports/jwst_module_b.md#additional-ztf-imaging-on-19-and-20-october) ·
 [Observed Harvard photographic plates from 1902–1981](figures/jwst_cross_detector/module_b_001_dasch.png) ·
 [Observed Palomar and UK Schmidt plates from 1955–1999](figures/jwst_cross_detector/module_b_001_dss.png) ·
 [Spitzer images and dated 4.5-micron measurements from 2006](figures/jwst_cross_detector/module_b_001_spitzer_aors_2006.png) ·

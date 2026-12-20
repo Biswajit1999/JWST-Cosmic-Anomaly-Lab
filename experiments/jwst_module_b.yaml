@@ -1,7 +1,7 @@
 experiment: goods-s-nircam-module-b-epoch-search
 status: executed
 date: 2026-11-23
-last_execution: 2026-12-18
+last_execution: 2026-12-20
 prior_snapshot: 2c83389
 commands:
   - python scripts/search_jwst_module_b.py
@@ -105,6 +105,7 @@ commands:
   - python scripts/check_jades_103607_ztf_october3.py
   - python scripts/check_jades_103607_ztf_detector.py
   - python scripts/measure_jades_103607_ztf_post_bright.py
+  - python scripts/measure_jades_103607_ztf_october19_20.py
   - python scripts/check_jades_103607_swift.py
   - python scripts/download_jades_103607_swift_history.py
   - python scripts/measure_jades_103607_swift_xrt_history.py
@@ -167,6 +168,7 @@ inputs:
   long_detector: NRCBLONG
 limitations:
   - The ZTF post-bright comparison samples released optical exposures between the two JWST visits. Its point-source sensitivities apply to the ZTF passbands and sampled times. The paired SPHEREx query measures public product coverage only.
+  - The 20 December ZTF refresh compares inverse-local-scatter-squared i-band averages in six pre-bright and four post-bright images. The local control ranks are descriptive and the average applies to the sampled dates.
   - The 2015 Hubble ultraviolet comparison uses separate visit mosaics and matched local control apertures. The measured limits apply to flux inside the aperture, with no correction to total point-source flux.
   - The October ZTF fits use science images, the seeing of each quadrant, fixed-position point-source templates and nominal AB-scale fluxes at zero colour. The last public exposure in the refresh ends 13.25 hours before the first bright JWST exposure.
   - The 3 October comparison estimates ZTF differences from other October science frames and uses noncontemporaneous Hubble reference images. TESS overlaps the ZTF visits and tests a much brighter sustained source in its broader passband.
@@ -433,6 +435,9 @@ outputs:
   - results/jwst_cross_detector/module_b_001_ztf_post_bright.json
   - figures/jwst_cross_detector/module_b_001_ztf_post_bright.png
   - figures/jwst_cross_detector/module_b_001_ztf_post_bright.pdf
+  - results/jwst_cross_detector/module_b_001_ztf_october19_20.json
+  - figures/jwst_cross_detector/module_b_001_ztf_october19_20.png
+  - figures/jwst_cross_detector/module_b_001_ztf_october19_20.pdf
   - results/jwst_cross_detector/module_b_001_swift_coverage.json
   - results/jwst_cross_detector/module_b_001_swift_xrt_products.json
   - results/jwst_cross_detector/module_b_001_swift_xrt_history.json

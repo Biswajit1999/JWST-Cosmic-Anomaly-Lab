@@ -18,6 +18,9 @@ FIGURES = (
     "jades_cosmic_evolution_observed.png",
     "jades_reionization_58441_trace.png",
     "kepler_followup/k08223_event_audit.png",
+    "jwst_cross_detector/module_b_001_ztf_october19_20.png",
+    "jwst_cross_detector/module_b_001_euclid_3025.png",
+    "jwst_cross_detector/module_b_001_spitzer_two_positions.png",
 )
 
 

@@ -2,7 +2,7 @@
 
 **Biswajit Jana** · Independent research
 
-Updated 18 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
+Updated 20 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
 and independent archives
 
 [Citable research release](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/releases/tag/jades-103607-2026-12-12) ·
@@ -3642,6 +3642,53 @@ products in October–November. [Archive receipts, fluxes
 and empirical recovery levels](../results/jwst_cross_detector/module_b_001_ztf_post_bright.json).
 
 ![Observed ZTF g, r and i optical images and signed fluxes before and after the bright JWST visit](../figures/jwst_cross_detector/module_b_001_ztf_post_bright.png)
+
+##### Additional ZTF imaging on 19 and 20 October
+
+The 20 December 2026 UTC snapshot contains 20 released science
+quadrants, including four new images from 19 and 20 October. All
+four use field 252, CCD 2, quadrant 3 and have zero quadrant
+quality flags. The fixed-position measurements are
+
+| UTC observation | Band | Signed Moffat flux (µJy) | 90% recovery at five scatter (µJy) |
+| --- | --- | ---: | ---: |
+| 19 Oct 08:31 | r | +2.26 ± 3.19 | 15.09–19.12 |
+| 19 Oct 10:04 | g | +0.12 ± 4.22 | 19.96–25.81 |
+| 19 Oct 11:07 | i | +10.23 ± 6.49 | 31.95–40.42 |
+| 20 Oct 08:33 | i | +9.90 ± 5.50 | 26.21–33.08 |
+
+These are now observations 9.26–10.27 days after the last bright
+JWST exposure. The 19 October multi-band score is 1.34 with the
+Moffat profiles and 1.58 with Gaussian profiles. Across five
+multi-band nights, the highest target statistic remains the
+3 October lead. One of 73 matched controls reaches that statistic
+or higher.
+
+I also compared the six i-band images before the JWST bright
+visit with all four i-band images measured afterwards. The
+inverse-local-scatter-squared averages use the same 74 sky
+controls. Their maximum registration drift is 0.058″. The table
+reports the larger of the empirical control scatter and the
+diagonal propagated uncertainty in each contrast.
+
+| Profile | Before bright visit (µJy) | After bright visit (µJy) | After − before (µJy) |
+| --- | ---: | ---: | ---: |
+| Gaussian | −0.46 ± 2.35 | +5.12 ± 2.77 | +5.32 ± 3.61 |
+| Moffat | +0.35 ± 3.15 | +7.47 ± 3.61 | +7.25 ± 4.79 |
+
+The Moffat post-visit average is greater than all 74 sampled
+control averages, and the Gaussian average is exceeded by or
+equal to two. The before-to-after change is within 1.6 times
+the reported uncertainty for both profiles. The
+rank of the post-visit mean is a descriptive result for the
+tested positions and choices. The positive i-band average is
+of interest, with sensitivity to the assumed PSF and no secure
+optical association with the JWST event. These averages describe
+the sampled dates. The much fainter F200W excess is in a
+different passband. [Released image receipts and local control
+comparisons](../results/jwst_cross_detector/module_b_001_ztf_october19_20.json).
+
+![Observed ZTF 19 and 20 October images and optical photometry including both newly released and earlier exposures](../figures/jwst_cross_detector/module_b_001_ztf_october19_20.png)
 
 **TESS.** We extracted full-frame pixels at the fixed JWST position
 from all six sectors returned by the public MAST TESSCut service

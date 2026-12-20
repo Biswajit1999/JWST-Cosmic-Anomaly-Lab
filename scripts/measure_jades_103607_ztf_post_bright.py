@@ -35,7 +35,7 @@ PRIOR = OUT / "module_b_001_ztf_october.json"
 BRIGHT_VISIT, FADED_VISIT = "jw12577001001", "jw12577004001"
 
 
-def public_rows(cache, sky):
+def public_rows(cache, sky, *, stem=TAG, version="2026-12-17 IBE calibrated science quadrants"):
     lo, hi = Time(WINDOW, scale="utc").jd
     query = dict(
         POS=f"{sky.ra.deg},{sky.dec.deg}", COLUMNS=",".join(COLUMNS), INTERSECT="CENTER",
@@ -43,8 +43,8 @@ def public_rows(cache, sky):
     )
     url = f"{IBE}?{urlencode(query)}"
     path = cache.fetch(
-        url, f"metadata/{TAG}_center.csv", survey="ZTF / IRSA",
-        version="2026-12-17 IBE calibrated science quadrants",
+        url, f"metadata/{stem}_center.csv", survey="ZTF / IRSA",
+        version=version,
         kind="observed_detector_footprint_metadata",
     )
     archive = receipt(path, url)
@@ -87,7 +87,7 @@ def mid_ir_coverage(cache, sky):
     return dict(archive=receipt(path, url), window_utc=["2026-10-01", "2026-12-01"], covering_rows=rows)
 
 
-def plot(rows, images, previous, first):
+def plot(rows, images, previous, first, *, figure_path=FIGURES / TAG):
     figure = Figure(figsize=(11, 6), layout="constrained")
     grid = figure.add_gridspec(2, len(images), height_ratios=(1., 1.15))
     for col, (row, (pixels, flags, (x, y), scale)) in enumerate(zip(rows, images, strict=True)):
@@ -120,7 +120,7 @@ def plot(rows, images, previous, first):
     ax.set(xlabel="2026 date (UTC)", ylabel="Signed point-source flux (µJy)")
     ax.legend(ncol=4)
     figure.suptitle("ZTF coverage of the JADES 103607 position before and after the bright JWST visit")
-    save_figure(figure, FIGURES / TAG)
+    save_figure(figure, figure_path)
 
 
 def exposure_window(jwst, visit):
