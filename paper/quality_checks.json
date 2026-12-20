@@ -1,19 +1,23 @@
 {
-  "executed_utc": "2026-11-25T23:31:15.806241+00:00",
-  "pdf_sha256": "86886426da65c58a9e63ad7c152a052f873ee1ddb67976243b501d5c93be6e6a",
-  "pages": 14,
-  "figure_count": 7,
-  "references": 18,
+  "executed_utc": "2026-12-20T14:48:30.289292+00:00",
+  "pdf_sha256": "5b54dad7458e5b2542df2aa2836245c057423931753cb8a22f2d839d8e7fd106",
+  "pages": 26,
+  "figure_count": 22,
+  "references": 23,
   "latex_compilation": "PASS",
-  "source_bundle_standalone_compilation": "PASS",
-  "visual_review": "Compared all 14 rendered pages to the previous PDF. Inspected changed pages 12 and 13.",
+  "source_bundle_standalone_compilation": "PASS; compiled from exact packaged input files",
+  "visual_review": "Rendered every page; inspected all 26 page thumbnails and selected figure content.",
   "unresolved_references": false,
   "overfull_boxes": false,
-  "local_tests_passed": 75,
+  "local_tests_passed": 79,
   "ruff": "PASS",
-  "scientific_verification": "results/multiwavelength/verification.json",
+  "verified_archive_receipts_for_new_ZTF_work": 10,
+  "website_layout_verified_px": [
+    390,
+    1440
+  ],
+  "website_local_links": "PASS",
   "known_nonblocking_tool_messages": [
-    "Tectonic Fontconfig configuration warning; embedded Latin Modern fonts render successfully",
-    "Bundled pypdf lacks optional fontTools for full math-font text decoding; equations visually inspected"
+    "Tectonic Fontconfig configuration warning; embedded fonts render successfully."
   ]
 }

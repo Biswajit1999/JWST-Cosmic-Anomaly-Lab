@@ -1,40 +1,48 @@
-# Research paper, snapshot 16 November 2026
+# Consolidated research manuscript
 
-This is a research preprint/project methods report, **not peer reviewed**. It
-consolidates the executed project, including the new cross-reduction and
-Hubble/Spitzer/Chandra catalogue checks. It does not announce a newly discovered
-black-hole star.
+**Biswajit Jana | Independent researcher | 18 December 2026 | Version 2.0**
 
-The editable source is `jwst_cosmic_anomaly_lab.tex`. References are embedded in
-the LaTeX source; no separate BibTeX installation is required. Figures are real
-observations, derived measurements or explicitly identified synthetic controls.
+The manuscript brings together the executed JWST spectral investigation,
+early galaxy evolution and reionization studies, time-domain search and
+multi-survey follow-up of JADES 103607, and the Kepler/TESS exoplanet
+investigation. It is prepared for external scientific review.
+
+- [Read the manuscript PDF](../output/pdf/jwst_cosmic_anomaly_lab.pdf)
+- [Editable LaTeX manuscript](jwst_cosmic_anomaly_lab.tex) and [multi-epoch results](multi_epoch_results.tex)
+- [Portable LaTeX source bundle](../output/jwst_cosmic_anomaly_lab_latex_source.zip)
+- [Input and output checksums](build_manifest.json)
+- [Target-specific research reports](../README.md#target-and-catalogue-id-index)
 
 ## Build
 
-From this directory with Tectonic 0.17.0 available:
+From the repository root with the virtual environment activated and Tectonic
+installed in `.tools/tectonic/`:
 
 ```powershell
-tectonic --keep-logs --outdir ../output/pdf jwst_cosmic_anomaly_lab.tex
+python scripts/build_jwst_manuscript.py
 ```
 
-Alternatively, run `pdflatex` twice from this directory with a standard TeX Live
-installation. The first Tectonic run downloads its TeX resources; later runs can
-reuse the cache. The downloaded executable in `.tools/` is intentionally not
-version controlled. Its official release is:
-https://github.com/tectonic-typesetting/tectonic/releases/tag/tectonic%400.17.0
+The script compiles the manuscript from a staging directory containing the
+exact source and included figures, checks for undefined references and
+overfull boxes, and archives the same input files. For the portable source,
+extract the ZIP, enter `paper/`, and run
+`tectonic --keep-logs jwst_cosmic_anomaly_lab.tex` or compile twice with
+PDFLaTeX and standard TeX Live packages. Figures use the relative
+`../figures/` paths. The build manifest identifies the compiler and checksums.
+Tectonic's official distribution is available from
+[its releases page](https://github.com/tectonic-typesetting/tectonic/releases).
 
-The source bundle preserves the `paper/` and `figures/` relative paths. Extract
-the ZIP, enter `paper/`, and use the command above after creating `output/pdf/`.
-The bundled build manifest records the exact input/output hashes.
+## Scientific scope and citation
 
-## Scientific scope
+The principal result is the October-November 2026 near-infrared
+transient candidate near JADES 103607. The report distinguishes
+detector confirmation within JWST, separate observing coverage,
+historical activity, and physical classification. The broader spectral,
+cosmic evolution and planetary investigations retain their distinct
+samples, empirical errors, and validation limits. The raw data belong to
+the corresponding archive teams.
 
-Prior programme results are pinned by commit `6c9a714`. New execution records
-are in `experiments/multiwavelength_validation.yaml`; raw retrieval provenance
-is in `data/manifests/downloads.json`. The paper reports both successful and
-unsuccessful checks. A local test-suite pass does not constitute external
-scientific review.
-
-For LinkedIn, attach the PDF and use or edit `linkedin_draft.md`. No social-media
-post has been sent automatically. Historical conference posters describe their
-dated results; the current paper supersedes their shortlist interpretation.
+Version 2.0 extends the 16 November manuscript; previous versions remain
+available in Git history. Cite Biswajit Jana and the relevant dated release
+or exact version. The 12 December [citable JADES 103607 release](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/releases/tag/jades-103607-2026-12-12)
+provides the original public event record.

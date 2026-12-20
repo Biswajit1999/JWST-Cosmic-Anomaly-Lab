@@ -2,7 +2,7 @@
 
 **Biswajit Jana** · Independent research
 
-Updated 15 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
+Updated 18 December 2026 · DAWN JWST Archive mosaics, MAST calibrated exposures
 and independent archives
 
 [Citable research release](https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/releases/tag/jades-103607-2026-12-12) ·
@@ -3607,6 +3607,41 @@ three-band fluctuation.
 [Native FITS, JPL ephemeris and IRSA query receipts](../results/jwst_cross_detector/module_b_001_ztf_detector.json).
 
 ![Observed ZTF quadrant pixels in g, r and i with the JWST sky coordinate mapped into each exposure](../figures/jwst_cross_detector/module_b_001_ztf_detector.png)
+
+##### First public ZTF images after the bright JWST visit
+
+The 17 December 2026 UTC archive refresh returned four additional
+science quadrants at the target. They were recorded in i on
+16 October and in g, r and i on 18 October. All use field 252,
+CCD 2, quadrant 3. The data became public on 15 and 17 December.
+We fitted the same fixed-position Gaussian and Moffat profiles as
+in the earlier ZTF analysis and measured the scatter at nearby
+blank-sky positions. Each measurement uses its own science image
+and quality mask. [ZTF release schedule](https://www.ztf.caltech.edu/ztf-public-releases.html).
+
+| UTC observation | Band | Signed Moffat flux (µJy) | 90% recovery at five scatter (µJy) |
+| --- | --- | ---: | ---: |
+| 16 Oct 08:30 | i | +13.43 ± 14.49 | 71.88–93.43 |
+| 18 Oct 08:31 | g | −5.59 ± 5.51 | 25.81–33.55 |
+| 18 Oct 10:03 | r | +2.54 ± 6.71 | 33.73–43.64 |
+| 18 Oct 10:35 | i | +1.38 ± 8.14 | 38.26–49.25 |
+
+The first image begins 6.263 days after the last bright JWST
+exposure. All four measurements fall within 1.1 local scatter
+of zero. The expanded multi-band comparison uses 74 matched sky
+controls, with a maximum control registration drift of 0.071″.
+The 18 October score is −0.27 in the Moffat fits. The earlier
+3 October score remains 2.95, with one control reaching at least
+that score across the four tested multi-band nights. The optical
+lead remains tentative. The new images constrain brighter optical
+emission on 16 and 18 October. The bright JWST epoch itself
+remains without an independent optical measurement at this depth.
+The paired SPHEREx public footprint query, archived on 18 December
+UTC, yielded zero covering
+products in October–November. [Archive receipts, fluxes
+and empirical recovery levels](../results/jwst_cross_detector/module_b_001_ztf_post_bright.json).
+
+![Observed ZTF g, r and i optical images and signed fluxes before and after the bright JWST visit](../figures/jwst_cross_detector/module_b_001_ztf_post_bright.png)
 
 **TESS.** We extracted full-frame pixels at the fixed JWST position
 from all six sectors returned by the public MAST TESSCut service

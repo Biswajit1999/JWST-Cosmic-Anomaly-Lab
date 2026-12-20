@@ -1,0 +1,40 @@
+name: Research website
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - 'reports/**'
+      - 'figures/**'
+      - 'output/pdf/jwst_cosmic_anomaly_lab.pdf'
+      - 'output/jwst_cosmic_anomaly_lab_latex_source.zip'
+      - 'scripts/build_research_site.py'
+      - '.github/workflows/research-pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: research-pages
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Stage manuscript and observed figures
+        run: python3 scripts/build_research_site.py --output site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

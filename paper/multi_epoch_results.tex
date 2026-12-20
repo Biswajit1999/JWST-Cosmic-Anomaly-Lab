@@ -1,0 +1,350 @@
+\section{Early galaxy evolution and reionization}
+\label{sec:evolution}
+The JADES DR4 sample was deduplicated by GOODS field and a positive DR5
+counterpart identifier after checks on repeated positions and redshifts.
+For a comparison in which instrumental settings are held fixed, I used
+five-pixel G235M/F170LP extractions with both [O\,III] $\lambda5007$ and
+H$\beta$ measured at catalogue and flux/error signal-to-noise ratios
+of at least five. The denominator for the detection fraction consists
+of secure unique sources with G235M exposure. The intervals in
+Table~\ref{tab:evolution} come from 4,000 within-bin bootstrap resamples.
+Cosmic ages use Planck18 \cite{planck,astropy}.
+
+\begin{table}[!htbp]\centering\small
+\caption{Observed two-line sample. Uncertainties on the median logarithmic
+flux ratio are 95\% bootstrap intervals.}
+\label{tab:evolution}
+\begin{tabular}{@{}l r r l@{}}\toprule
+$z$ & Age (Gyr) & Detections/exposed & Median $\log_{10}([\mathrm{O\,III}]/\mathrm{H}\beta)$ \\ \midrule
+2.8--3.5 & 1.80--2.31 & 254/525 & $0.722\ [0.699,0.743]$ \\
+3.5--4.3 & 1.41--1.80 & 203/357 & $0.743\ [0.727,0.758]$ \\
+4.3--5.2 & 1.11--1.41 & 52/224 & $0.763\ [0.726,0.796]$ \\ \bottomrule
+\end{tabular}
+\end{table}
+
+The high-minus-low redshift contrast is $+0.041$ dex with a 95\%
+interval $[-0.003,+0.080]$. A follow-up in 96 public spectra injected
+artificial H$\beta$ lines at fixed luminosity $10^{41}$ erg s$^{-1}$.
+Recovery declined from 36\% to 5\% across the lowest and highest
+redshift bins. The detected sample changes with depth, and variations
+in excitation, metallicity, dust and selection remain entangled.
+The full sample and injection recipes are in
+\report{jades_cosmic_evolution}{the evolution report} and
+\report{jades_evolution_line_recovery}{the line-recovery report}.
+\fig{jades_cosmic_evolution_observed.pdf}{0.98}{Actual NIRCam source
+images and released NIRSpec spectra drawn from the galaxy-evolution
+sample. The measurements above use the defined G235M sample.}{fig:evol}
+
+The reionization study examined 204 targets on the eligible JADES G140M
+roster between $z=5.5$ and 9.0. Of 187 usable spectra, 38 reached the
+line screen, and 34 match the published Jones et al. emitter table
+\cite{jones}. One other lead, GOODS-N 38147, has a published MMT
+detection. All 16 additional hits in the expansion matched published
+emitters. Four CEERS targets with distinct G140M and PRISM spectra
+passed the positional and redshift checks. A sensitivity-qualified
+emitter fraction would require modelling line recovery and the
+selection function; the present sample yields descriptive counts.
+
+GOODS-N 58441 (JADES DR5 1058441), at systemic $z=5.966401$,
+has a line response at $0.84787\,\mu$m consistent with Ly$\alpha$
+near $+350$ km s$^{-1}$. Nine exposure identifiers per observing mode
+show no overlap between G140M and PRISM. The released G140M line fit
+gives $(4.91\pm0.58)\times10^{-18}$ erg s$^{-1}$ cm$^{-2}$.
+Flux estimates vary with reduction and slitlet selection. The
+January 2025 F090W bright feature follows a foreground diffraction
+spike, while separate 2023 exposures give approximately 29--34 nJy
+at the compact source. Source attribution and line calibration remain
+open. See \report{jades_reionization_58441}{the exposure audit}
+and \report{jades_reionization_full}{the complete roster}.
+\fig{jades_reionization_58441_trace.pdf}{0.94}{Observed two-dimensional
+spectral traces in the GOODS-N 58441 investigation. The measurement
+models use the same fixed line wavelength across the observing modes.}{fig:lya}
+\FloatBarrier
+
+\section{Time-domain search and the JADES 103607 event}
+\label{sec:transient}
+\subsection{Search and measurement design}
+The GOODS-S search compares public epochs of JWST programmes 8060
+and 12577 \cite{go8060,go12577}. It pairs signed F200W and F444W peaks
+within $0.14$ arcsec and applies an 18\% fractional aperture-change
+cut, followed by F356W testing and held-out F150W and F277W checks.
+The search is a targeted archival experiment with incomplete
+selection-function calibration. A fading source rediscovered at
+ICRS $(53.162036^\circ,-27.746384^\circ)$ is identified in the public
+observing plan as transient 2510038. Its F200W flux declined from
+415 to 49 nJy between October 2025 and October 2026. The separate
+ZFOURGE CDFS 18559 lead has a known earlier possible transient.
+A different apparent brightening followed a fixed detector pixel.
+These recovered and rejected objects provide checks on the search.
+\fig{jwst_cross_detector/field_b_transient_epochs.pdf}{0.98}{Observed
+multi-epoch F200W images and light curve of the independently
+recovered observing-plan transient 2510038.}{fig:rediscovery}
+
+The principal candidate lies at ICRS $(53.18866983^\circ,
+-27.81253940^\circ)$, approximately $0.05$ arcsec from the previously
+catalogued JADES 103607. I compare 6 October 2025, 9--10 October
+2026 and 24 November 2026 in the common footprint. The calibrated
+STScI images have science and weight arrays. I mask nonpositive
+weights and register the images on local sources. Approximate
+point-spread-function matching precedes aperture photometry. The
+forcibly measured signed flux contrasts use a fixed 0.24-arcsec
+aperture and local background. Nearby control apertures give
+Gaussian-equivalent scatter $1.4826\,\mathrm{MAD}$ of differences.
+The pair-specific matching yields Table~\ref{tab:transient};
+a separate common three-epoch matching uses 168--174 paired
+control apertures per filter and retains the shared-epoch covariance.
+
+\begin{table}[!htbp]\centering\small
+\caption{Pair-specific JWST/NIRCam contrasts, in nJy, with empirical
+local-aperture scatter. Each column shares an epoch with another.}
+\label{tab:transient}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Filter & Oct 2026 $-$ Oct 2025 & Nov 2026 $-$ Oct 2025 & Nov 2026 $-$ Oct 2026 \\ \midrule
+F150W & $+30.3\pm5.3$ & $+11.0\pm5.3$ & $-18.3\pm6.1$ \\
+F200W & $+35.9\pm4.3$ & $+1.3\pm4.0$ & $-33.1\pm4.2$ \\
+F277W & $+27.8\pm3.6$ & $+4.1\pm3.8$ & $-21.7\pm3.7$ \\
+F356W & $+24.4\pm3.5$ & $+1.0\pm3.7$ & $-24.5\pm3.7$ \\ \bottomrule
+\end{tabular}
+\end{table}
+
+The joint matching gives an F200W rise of $37.8\pm3.8$ nJy and
+decline of $36.0\pm3.7$ nJy. Both estimates share the October
+epoch. Across six aperture and smoothing choices the signs are
+stable. Absolute calibration and the full PSF are additional
+uncertainties, especially for a compact component embedded in
+unresolved persistent light.
+\fig{jwst_cross_detector/module_b_001_preprint_f200w.pdf}{0.98}{Observed
+F200W images on the common grid and signed image differences. The
+circle denotes the fixed measurement aperture.}{fig:images}
+\fig{jwst_cross_detector/module_b_001_joint_epoch_errors.pdf}{0.82}{Joint
+three-epoch signed flux differences with empirical scatter. The
+contrasts are correlated through their shared images.}{fig:contrasts}
+
+\subsection{Detector and astrometric checks}
+The October excess occurs in five bands, including F444W.
+Native-pixel photometry from 24 October and 12 November exposures
+recovers a decline in each of the four retested filters. November
+placement on Module A differs from the October Module B placement,
+and the roll differs by about $65^\circ$. The native F200W decline
+is $29.2\pm5.6$ nJy. Every usable October--November dither pair
+declines in all four filters, with shared exposures between pairs.
+The fitted rise and fade centers agree to 9, 11 and 21 mas in F150W,
+F200W and F277W. The observed event is therefore robust to the
+tested detector, reduction and pointing changes.
+
+\subsection{Host and foreground environment}
+HDUV/3D-HST 21067 and ZFOURGE CDFS 14409 have positional separations
+of 0.222 and 0.399 arcsec and photometric redshift estimates near
+2.26 and 2.49. A secure spectroscopic host redshift remains
+unmeasured. JADES 103483, at 1.559 arcsec separation, has a released
+redshift of 5.2497, and its NIRSpec slitlets miss the transient
+position by at least 0.961 arcsec. Its spectrum belongs to that
+separate galaxy. The archived 18 direct-image grism footprints
+were checked against the released first-order products. A compact
+Pa$\beta$ line at $z=2.47$ is recoverable at tested injected fluxes,
+but the residual in this window is consistent with dispersed
+continuum from JADES 198839. The earlier Hubble G141 and MUSE
+spectra likewise yield no secure line-pair redshift for the event
+location. Figures and exact aperture geometries are provided in
+\report{jwst_module_b}{the transient research record}.
+
+Gaia DR3's nearest source in the 60-arcsec query lies about
+26 arcsec away. The tested catalogued small-body ephemerides
+give no positional association at the bright observation times.
+The 10 December 2026 public Transient Name Server snapshot has
+zero entries within 5 arcsec \cite{tns}. JADES 103607 is a
+catalogued galaxy and the latest registry search delimits the
+evidence for the event's publication priority. A supernova or
+accretion variation remains plausible, along with other physical
+interpretations requiring spectra and independent observations.
+\FloatBarrier
+
+\section{Independent and historical measurements at the event position}
+\label{sec:history}
+I queried and examined images, time-series data, spectra and
+coverage records from the optical through gamma rays. Recurrence
+requires sensitivity at the particular historical time and
+passband. Independent confirmation requires a separate observation
+of the 2026 event. A catalogue absence or a geometric footprint
+alone supplies neither a measured flux nor a flux limit.
+
+\fig{jwst_cross_detector/module_b_001_cross_survey_timeline.pdf}{0.98}{
+Dated archive records near JADES 103607. This earlier timeline
+summarizes the measured observations and coverage-only entries
+in its snapshot; subsequent ultraviolet and ZTF checks are
+reported separately below.}{fig:timeline}
+
+\subsection{Archival optical and infrared light}
+The Harvard DASCH inventory gives dated imaging as early as 1889
+and measured historical plate samples from 1902--1981. DSS,
+NTT/SOFI, NTT/SUSI, VLT/ISAAC and other ground-based data extend
+the observed baseline across the twentieth century and early
+2000s. Their point-source recovery tests set depth-qualified
+limits on brighter predecessors. Hubble registers the static
+F606W and F814W light near the event centroid. The radius
+0.12-arcsec F606W aperture contains $32.22\pm0.93$ nJy.
+Two F275W visits and two F336W visits in February and November
+2015 (HST GO 13872) give no significant signed change
+\cite{hduv}. In 0.18-arcsec apertures, the November-minus-February
+changes are $-9.9\pm15.3$ nJy (F275W) and $-5.3\pm12.4$ nJy
+(F336W). The five-local-scatter sensitivities to a change are
+76.6 and 62.0 nJy, conditional on the stated aperture and dates.
+The separate F336W stack of the same photons gives
+$+1.2\pm3.0$ nJy within 0.12 arcsec.
+\fig{jwst_cross_detector/module_b_001_hst_ultraviolet.pdf}{0.98}{
+Observed Hubble ultraviolet visit images and signed aperture
+photometry for the same sky position.}{fig:uv}
+
+Historical Spitzer IRAC comparisons include single visits and
+reconstructed individual frames. The February 2006 residual is
+spatially separated from the JWST coordinate by a blend analysis.
+An isolated February 2011 Hubble optical residual loses 97\%
+of its measured signal when archive-flagged cosmic-ray or artifact
+pixels are masked. VISTA and Spitzer comparisons at the same
+coordinate include 11 February 2011; the deepest of four
+4.5-$\mu$m visits has 110 nJy local scatter. These checks leave
+variability at the scale of the 2026 brightening unresolved in
+those broader infrared images. Euclid visit 3025 on 6 August
+2024 gives $+351\pm132$ nJy in H relative to a nearby visit
+reference; native H exposures give $+376\pm283$ and
+$+286\pm278$ nJy. The third has masked target pixels. Unequal
+PSFs, overlapping photons and unresolved light limit interpretation.
+\fig{jwst_cross_detector/module_b_001_spitzer_two_positions.pdf}{0.94}{
+Observed Spitzer infrared differences and separate position fits.
+The neighbour JADES 103483 is kept distinct from the target.}{fig:irac}
+\fig{jwst_cross_detector/module_b_001_euclid_3025.pdf}{0.98}{
+Observed Euclid images and signed Y, J and H differences on 6
+August 2024, plus reconstructed native-H exposure comparisons.
+The apparent H residual remains ambiguous.}{fig:euclid}
+
+\subsection{Historical high-energy and radio activity}
+Chandra CDF-S counts, exposure maps and empirically calibrated
+aperture fractions constrain the 1999--2016 persistent emission
+under the adopted spectral model. The largest conditional
+95\% full-band flux bound is
+$1.43\times10^{-16}$ erg cm$^{-2}$ s$^{-1}$ in 0.5--7 keV.
+The nominal aperture contains 43 counts with 32.18 expected from
+the masked local annulus. Its local excess is sensitive to the
+background and nearby AGN 818. Separate Poisson components fitted
+at JADES 103607 and JADES 103483 improve the deviance by at most
+1.4 over the tested variants. Earlier Swift XRT and NuSTAR
+pointings offer additional count and rate constraints. The broad
+radio comparison uses archival MeerKAT, VLA and ASKAP continuum
+images, ALMA images and ATCA coverage/catalogue entries. The
+broader beams and unsampled dates limit the association tests.
+\fig{jwst_cross_detector/module_b_001_chandra_source_blend.pdf}{0.98}{
+Historical Chandra counts and fitted residuals with separate
+fixed component positions. Limits depend on the local background
+and empirical instrumental response.}{fig:chandra}
+
+\subsection{Observations during the October--November 2026 event}
+\label{sec:event}
+Hubble footprint searches through 10 December yield no covering
+product on the event dates. The Chandra, XMM-Newton and Swift
+pointing logs have no nearby starts in the checked interval.
+Wide-field MAXI scans, Swift BAT and Fermi LAT do provide sampled
+high-energy coverage. No significant coincident source is found
+in the qualified intervals. The Fermi LAT analysis uses the
+calibrated effective area, livetime and an assumed photon index
+of 2, with Poisson count bounds for zero-event windows. The
+optical TESS cadence coverage ends before the bright JWST epoch.
+Las Cumbres r-prime photometry on 11 November gives
+$+10.66\pm11.94\,\mu$Jy. The released ASKAP restored-image
+footprints give observing opportunities on 21 and 24 October
+and 14 November, while access to their pixels remains unresolved.
+The 11 December DECam inventory has 108 geometrically covering
+exposures with scheduled releases in 2028. Rubin's released
+alert and forced-photometry products measure neighbouring
+sources without a forced measurement within 5 arcsec of this
+position in the queried snapshot. SPHEREx public images supply
+a historical infrared baseline, with no covering 2026 event
+product returned in the checked October--November interval.
+
+On 3 October 2026, ZTF science images give weak positive
+g, r and i fluxes. The common-control comparison has a
+three-band statistic of 2.95 for the Moffat fits. Its rank
+is descriptive after selection. Simultaneous TESS permits a
+substantially brighter sustained optical event to be tested,
+at 90\% recovery around $T=18.53$--18.73 AB. The three
+ZTF target positions differ by 5.36--16.08 native pixels,
+disfavoring one fixed detector defect. A JPL asteroid search
+returns no matches in the coordinate box to $V=22$ at the
+exposure midpoints. These observations leave the optical lead
+tentative. Figure~\ref{fig:ztf} shows the optical and simultaneous
+TESS comparison.
+\fig{jwst_cross_detector/module_b_001_ztf_october3_checks.pdf}{0.98}{
+Historical Hubble optical image, ZTF flux differences and
+simultaneous TESS residual and uncertainties for the 3 October
+lead.}{fig:ztf}
+
+The 17 December archive refresh adds four calibrated images after
+the bright visit. The 16 October i-band exposure, 6.263 days
+after the last October JWST integration, gives $13.43\pm14.49$
+$\mu$Jy. On 18 October, the g, r and i Moffat fits give
+$-5.59\pm5.51$, $+2.54\pm6.71$ and $+1.38\pm8.14$ $\mu$Jy,
+respectively. The 90\% recovery levels for the tested profiles
+and five-scatter threshold are 25.8--49.3 $\mu$Jy on 18 October.
+The four-night comparison retains 74 common sky controls.
+The 18 October multiband statistic is $-0.27$. Optical activity
+at the tested depths six to nine days after the bright visit
+remains unsupported. The refreshed SPHEREx public query returns
+zero covering records over October--November.
+\fig{jwst_cross_detector/module_b_001_ztf_post_bright.pdf}{0.98}{
+Newly released post-bright ZTF images and forced fluxes (filled
+markers) with earlier October measurements (open markers).
+The dashed line is the first bright JWST exposure.}{fig:ztfpost}
+
+All details of the observational dates, exposure weights,
+signed fluxes, mask checks, local sensitivity, and unsuccessful
+archive requests are available in
+\report{jwst_module_b}{the multi-survey event report}. The
+available evidence leaves contemporaneous independent confirmation,
+historical recurrence at the measured near-infrared amplitude,
+and physical classification unresolved.
+\FloatBarrier
+
+\section{Independent exoplanet investigation}
+The project also investigates additional planetary transits using
+public calibrated Kepler and TESS light curves. Quality-zero
+finite cadences are detrended within continuous segments. Signed
+box amplitudes are fit at candidate ephemerides, and search
+peaks are evaluated in later observing quarters or sectors.
+Known transit ephemerides are masked in the companion search.
+The selection, finite cadence integration, quality flags,
+phase tests and withheld control signals are recorded so that
+candidate ranking remains reproducible.
+
+K08223.01 (KIC 11446424) was measured across 13 available
+Kepler quarters. Two discovery and 12 later events are usable
+at period 66.716453 days. Later depths are $636\pm86$ ppm in
+PDCSAP and $634\pm87$ ppm in SAP. Their photons overlap, and the
+ephemeris was already published. A 205-light-curve search in
+the 20--150 day interval recovered Kepler-10 c. The 32.79-day
+signal on another star follows every third transit of the
+known Kepler-1437 b. In the 236-light-curve companion search,
+both withheld known planets were recovered. None of 36 peaks
+from 12 search systems passed replication. Kepler-1850's
+weak 13.17111-day residual is not replicated at candidate
+strength. TESS tests with independent sectors also favour
+smooth variability for the two repeating signals tested.
+The validated additional planet count is zero in these samples.
+\fig{kepler_followup/k08223_event_audit.pdf}{0.94}{Signed event
+depths and shifted-phase comparisons for the existing Kepler
+candidate K08223.01. The two photometry products share observations.}{fig:kepler}
+\fig{kepler_long_period/kepler1437_pixels.pdf}{0.88}{Observed
+Kepler target pixels and out-minus-in transit image for the
+known planet associated with the period alias.}{fig:alias}
+
+A published JWST WASP-39 b spectrum is used as an atmospheric
+benchmark. Its literature-derived parameters accompany the
+observed spectrum; independent retrieval of new atmospheric
+abundances from the unvalidated transit candidates remains
+outside the executed study. The results and full input ledgers
+are linked in
+\report{exoplanet_pilot}{the first exoplanet pilot},
+\report{transit_followup}{the Kepler and TESS follow-up},
+\report{transit_discovery_search}{the long-period search}, and
+\report{kepler_companions}{the companion search}.
+\fig{exoplanet_pilot/wasp39_atmosphere.pdf}{0.90}{Public JWST
+WASP-39 b atmospheric benchmark spectrum used in the pilot.}{fig:wasp39}
+\FloatBarrier

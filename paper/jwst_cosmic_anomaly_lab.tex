@@ -6,8 +6,9 @@
 \usepackage{caption,placeins,fancyhdr,enumitem}
 \usepackage[hyphens]{url}
 \usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
-\hypersetup{pdftitle={JWST Cosmic Anomaly Lab: Archival spectral screening and validation},pdfauthor={Biswajit Jana},pdfsubject={Research preprint; not peer reviewed}}
+\hypersetup{pdftitle={JWST Cosmic Anomaly Lab: Archival spectroscopy, transients and planetary searches},pdfauthor={Biswajit Jana},pdfsubject={Research preprint; not peer reviewed}}
 \graphicspath{{../figures/}}
+\newcommand{\report}[2]{\href{https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab/blob/main/reports/#1.md}{#2}}
 \setlength{\parskip}{4pt}
 \setlength{\parindent}{0pt}
 \setlength{\emergencystretch}{2em}
@@ -17,23 +18,45 @@
 \fancyhf{}
 \fancyhead[L]{\small JWST Cosmic Anomaly Lab}
 \fancyhead[R]{\small Jana | Research preprint}
-\fancyfoot[L]{\footnotesize 16 November 2026 | Not peer reviewed}
+\fancyfoot[L]{\footnotesize 18 December 2026 | Research manuscript}
 \fancyfoot[R]{\thepage}
 \newcommand{\ha}{H$\alpha$}
 \newcommand{\hb}{H$\beta$}
 \newcommand{\hg}{H$\gamma$}
 \newcommand{\kms}{\ensuremath{\mathrm{km\,s^{-1}}}}
 \newcommand{\fig}[4]{\begin{figure}[!htbp]\centering\includegraphics[width=#2\linewidth]{#1}\caption{#3}\label{#4}\end{figure}}
-\title{\textbf{JWST Cosmic Anomaly Lab}\\[5pt]\Large Archival spectral screening and validation\\in the search for gas-enshrouded accretion}
+\title{\textbf{JWST Cosmic Anomaly Lab}\\[5pt]\Large Multi-survey spectroscopy, infrared transients,\\galaxy evolution and exoplanet searches}
 \author{Biswajit Jana\\\small Independent research project\\\small\href{https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab}{github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab}}
-\date{Research snapshot: 16 November 2026\\\small Version 1.0 --- research preprint and project methods report; not peer reviewed}
+\date{18 December 2026\\\small Version 2.0 --- Research manuscript, prepared for external review}
 \begin{document}
 \maketitle
 \thispagestyle{fancy}
 \begin{abstract}
-We present an executed, reproducible archival investigation of unusual JWST spectra, motivated by gas-enshrouded accretion and the broader question of how to distinguish astrophysical anomalies from extraction and model failures. A pinned four-survey catalogue contains 20,144 upstream source records and 44,619 spectral products. We analyse 4,731 selected PRISM source records and independently audit all 5,190 target records in JADES DR4; these overlapping samples are not summed. Continuum and empirical blend screening produces 11 joint follow-up priorities, while a separate spectral-shape search supplies 12 additional priorities. Higher-resolution tests expose both inadequate line models and sensitivity to the instrumental response. A dual-aperture Balmer census yields a further twelve-record diagnostic queue. New comparisons of six DJA grating spectra for four targets show that the extreme DR4 ratios of GN-66336 and GS-10009106 are not reproduced at the same values; GN-89464 retains elevated \hg/\hb\ cores across the tested reductions. Hubble/Spitzer catalogue searches yield eight positional candidates for the twelve targets; none has a Chandra main-catalogue neighbour within 2 arcsec. These checks provide neither source-specific X-ray upper limits nor a new black-hole-star identification. The contribution is an auditable measurement and validation workflow, including negative results, observed image products and a constrained follow-up agenda.
+I investigate astrophysical anomalies in public astronomical data through
+spectral validation, signed multi-epoch photometry and replication tests.
+The fixed four-survey JWST catalogue contains 20,144 upstream source
+records, with 4,731 analysed PRISM records and a separate 5,190-target
+JADES DR4 audit. Cross-reduction measurements demote extreme Balmer
+ratios in two objects, while GN-89464 retains elevated core-ratio
+estimates. A three-epoch JWST comparison reveals an infrared transient
+candidate near JADES 103607 in GOODS-South: the F200W aperture excess
+is $35.9\pm4.3$ nJy on 9 October 2026 and $1.3\pm4.0$ nJy on
+24 November relative to October 2025. A separate NIRCam module and
+native detector measurements recover the fade. Historical imaging,
+spectroscopy and high-energy observations constrain prior activity,
+including ultraviolet visits in 2015 and optical coverage on 16 and
+18 October 2026. The transient's physical cause and independent
+confirmation remain open. A galaxy-evolution comparison of 509 dual-line
+detections finds a $+0.041$ dex high-minus-low redshift [O III]/H$\beta$
+median contrast with a 95\% interval of $[-0.003,+0.080]$. A reionization
+search examines 204 eligible targets and recovers a line response in
+GOODS-N 58441 across distinct observing modes. Independent Kepler and
+TESS investigations recover known transits and test residuals, yielding
+zero newly validated planets. Observed figures, calibration records,
+control measurements and the full experiment ledger support the
+results. No new black-hole-star classification is established.
 \end{abstract}
-\textbf{Keywords:} JWST; archival spectroscopy; anomaly detection; little red dots; data validation; gas-enshrouded accretion
+\textbf{Keywords:} JWST; spectroscopy; time-domain astronomy; galaxy evolution; little red dots; reionization; exoplanet transits
 
 \section{Scientific motivation and the claim behind the headlines}
 The purpose of this project is to find unusual, reproducible observations and evaluate competing explanations. It does not assume that an anomaly must be a black hole, a new stellar class or evidence against standard cosmology. The working hypothesis registry includes galaxies dominated by stars, ordinary and obscured active galactic nuclei (AGN), dense accretion envelopes, supermassive stars, composite sources, foreground contaminants and unresolved cases. A catalogue label is retained as provenance rather than adopted as a physical conclusion.
@@ -69,7 +92,7 @@ Chandra context & 12 & Neighbour search in 1,691 main-catalogue rows\\\bottomrul
 \end{table}
 
 \subsection{Provenance, missingness and selection bias}
-Every retrieved product has its URL, access time, byte count and SHA256 fingerprint recorded. Publisher checksums are used where supplied; a locally computed hash alone establishes reproducibility, not independent upstream authenticity. Downloads are atomic and bounded by a 4 GiB raw-data budget. An unavailable product, invalid error or failed association remains missing. No neighbouring object is substituted merely because it is easier to retrieve.
+Every retrieved product has its URL, access time, byte count and SHA256 fingerprint recorded. Publisher checksums are used where supplied; a locally computed hash alone establishes reproducibility, not independent upstream authenticity. Downloads are atomic and use finite execution-specific cache budgets. An unavailable product, invalid error or failed association remains missing. No neighbouring object is substituted merely because it is easier to retrieve.
 
 These data are targeted spectroscopy, not a flux-complete survey of the Universe. Target selection, exposure, release history, redshift success, S/N, wavelength coverage and extraction quality all affect inclusion. Reliable-redshift selection may preferentially omit the most unfamiliar spectra. We therefore do not infer population abundance, discovery rate, physical duty cycle or a null bound on all black-hole stars.
 
@@ -193,7 +216,9 @@ Both plotted low-redshift candidates have \texttt{contam\_flag=1} and extraction
 For X-ray context we searched the 683-record CDF-N and 1,008-record CDF-S main catalogues \cite{xue,luo}. CDS retrieval timed out; NASA HEASARC's TAP mirror supplied validated tables. An initial unsupported CSV-format response was rejected, then VOTable retrieval succeeded. None of the twelve target positions has a main-catalogue neighbour within 2 arcsec. The nearest entries are 4.85--24.68 arcsec away. This is a catalogue-search result, not a measured non-detection at a uniform depth. Event data, local backgrounds, point-spread functions, exposure and sensitivity maps were not analysed, so no object-specific X-ray luminosity limit or AGN exclusion follows.
 \FloatBarrier
 
-\section{Physical interpretation, evolution and next tests}
+\input{multi_epoch_results.tex}
+
+\section{Discussion: physical interpretation and limitations}
 \subsection{What the present evidence establishes}
 The project establishes that a large fixed archive subset can be processed reproducibly, that unusual spectral shapes can be recovered without requiring a prior LRD label, and that appealing diagnostics can fail under targeted validation. It does not establish a newly discovered black-hole star, a new physical population, an abundance of gas envelopes or a violation of cosmology. The new cross-reduction results specifically demote two internally stable DR4 ratio anomalies as immediate physical evidence. They do not prove that those objects are ordinary or determine which reduction is correct.
 
@@ -209,27 +234,48 @@ t_e=\frac{c\sigma_T}{4\pi Gm_p}\frac{\epsilon}{(1-\epsilon)\lambda f_{\rm duty}}
 \end{equation}
 Seed formation at $z=20$ and a target mass of $10^8 M_\odot$ are scenario inputs. Three seed masses, three efficiencies, two duty fractions, two Eddington ratios and five redshifts are explored. These are not measured masses or predicted futures for our queued objects. Cosmic expansion supplies a time--redshift relation; it does not establish their energy source. An envelope phase could be relevant to rapid growth, but its lifetime and eventual dispersal require a physical evolution model constrained by data.
 
-\subsection{Falsifiable next steps}
-The next useful experiments are targeted rather than an indefinite search until a desired answer appears:
-\begin{enumerate}
-\item Trace GN-66336 and GS-10009106 to exposure-level slit placement, backgrounds, path-loss corrections and wavelength-dependent throughput. Identify why absolute Balmer fluxes disagree before interpreting their ratios.
-\item For GN-89464, compare resolved \hb\ and \hg\ emission/absorption with models that include stellar absorption, velocity structure and a calibrated instrumental response. Use independent observations where available.
-\item Validate positional candidates on registered images and segmentation maps; perform aperture-aware photometry and explicit deblending before joint SED inference.
-\item Derive position-dependent X-ray limits from the actual counts, background and exposure products. Catalogue absence alone cannot constrain an obscured accretor.
-\item Fit competing stellar, AGN and dense-envelope predictions to the same accepted pixels, with appropriate calibration nuisance terms and predictive checks. Add helium, oxygen and iron diagnostics only where the data support them.
-\item Extend selection to fainter, uncertain-redshift and previously unscorable spectra with predeclared coverage and stopping rules. Calibrate the resulting selection function before population claims.
-\end{enumerate}
+\subsection{Falsifiable follow-up}
+Exposure-level audits after the original spectral screen identified
+partial-coverage inputs affecting GS-10009106, and the G395H H$\beta$
+continuum window in GN-89464 is incomplete. A two-sided coverage
+requirement removes eight previously accepted GN-25734 measurements.
+These are explicit quality corrections documented in
+\report{exposure_audit}{the exposure audit},
+\report{gn89464_continuum}{the continuum check}, and
+\report{balmer_profiles}{the profile sensitivity study}.
+Further work requires calibrated instrumental line profiles and
+joint likelihoods comparing physically distinct stellar and accretion
+models. The transient remains a priority for independent measurement
+of the October exposures, secure host spectroscopy and denser
+multiwavelength timing. Future evolution and planet searches require
+a calibrated completeness function and independent follow-up to
+support abundance or demographic interpretations.
 
 \section{Conclusions}
-This work combines a 4,731-record PRISM search, a complete 5,190-record DR4 catalogue audit, observed-image inspection and targeted higher-resolution controls. Its most consequential new result is that two extreme Balmer ratios stable within DR4 are not reproduced in another released reduction. A third target retains an elevated core ratio but remains physically unresolved. Hubble/Spitzer and Chandra catalogue searches add useful context while exposing association, contamination and coverage limitations. The published MoM-BH*-1 and GLIMPSE-17775 studies motivate the investigation; the present results do not independently establish a new black-hole star. The reproducible measurements, rejected interpretations and explicit next tests are the scientific output of this project snapshot.
+This archival programme yields four principal scientific results.
+First, the broad spectral screening and validation show that attractive
+Balmer anomalies can depend on coverage and reduction. Second, a compact
+near-infrared transient candidate near JADES 103607 rose in five bands
+and declined in four reobserved bands, with an F200W decline of
+$33.1\pm4.2$ nJy using pair-specific matching. Historical data and
+independent survey measurements constrain past and nearby activity at
+their sampled depths. Third, the galaxy-evolution and reionization
+experiments quantify sensitivity and recover known emitters while
+retaining the GOODS-N 58441 line for further validation. Fourth, the
+exoplanet searches recover controlled known signals and expose aliases
+and variability. Their newly validated planet count is zero.
+Independent confirmation, physical classification and calibrated
+population inference remain open research questions. Every reported
+measurement is linked to the observation, analysis and scope of its
+uncertainty.
 
 \section*{Data, code and reproducibility}
-Code, configurations, result tables, figure generators, experiment ledgers and retrieval manifests are available in the \href{https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab}{project repository}. Raw archive products are excluded from Git and remain attributable to their original providers. Earlier programme results are pinned by commit \texttt{6c9a714}; the new analysis is described by \texttt{experiments/multiwavelength\_validation.yaml} and its input hashes. The paper's own build manifest records source, included figure and output checksums. Historical reports and conference posters retain their original dates; this paper updates their interpretation rather than silently rewriting earlier measurements.
+Code, configurations, result tables, figure generators, experiment ledgers and retrieval manifests are available in the \href{https://github.com/Biswajit1999/JWST-Cosmic-Anomaly-Lab}{project repository}. Raw archive products are excluded from Git and remain attributable to their original providers. Earlier programme results are pinned by commit \texttt{6c9a714}. The complete experiment directory and per-target reports record the expanded archive analyses, measurements and input hashes. The paper's own build manifest records source, included figure and output checksums. Historical reports and conference posters retain their original dates; this paper updates their interpretation rather than silently rewriting earlier measurements.
 
 The archive products are released calibrations; this project has not rerun all telescope exposure calibration pipelines. Local tests exercise numerical and data-integrity behaviour, not scientific certification. Literature review is targeted rather than exhaustive. Published identities do not establish novelty, and an unsuccessful identifier search is not evidence of an unpublished source.
 
 \section*{Acknowledgements}
-This project uses public NASA/ESA/CSA JWST data and community products from DJA, JADES, CEERS, RUBIES and UNCOVER. It also uses Hubble/Spitzer catalogue products from 3D-HST and the Chandra catalogues served by HEASARC. The 3D-HST Treasury programmes HST-GO-12177 and HST-GO-12328 used the NASA/ESA Hubble Space Telescope, operated by the Association of Universities for Research in Astronomy under NASA contract NAS5-26555. Credit for observations, calibration pipelines, catalogue construction and the published physical discoveries belongs to the respective teams. Scientific Python libraries support the analysis.
+This project uses public NASA/ESA/CSA JWST data and community products from DJA, JADES, CEERS, RUBIES and UNCOVER. It also uses Hubble/Spitzer catalogue products from 3D-HST and the Chandra catalogues served by HEASARC. The 3D-HST Treasury programmes HST-GO-12177 and HST-GO-12328 used the NASA/ESA Hubble Space Telescope, operated by the Association of Universities for Research in Astronomy under NASA contract NAS5-26555. Credit for observations, calibration pipelines, catalogue construction and the published physical discoveries belongs to the respective teams. The additional archive analysis uses public HST, Spitzer, Chandra, Euclid, ZTF, Swift, Fermi, TESS, Kepler and other survey products. The event report identifies their individual data releases and observing credits. Scientific Python libraries support the analysis.
 
 OpenAI Codex assisted with code, archive retrieval, running analyses, literature review, and drafting. The figures and numerical results can be traced to the documented data and calculations. Biswajit Jana is responsible for the manuscript. This is a project preprint awaiting external scientific review.
 
@@ -252,10 +298,15 @@ OpenAI Codex assisted with code, archive retrieval, running analyses, literature
 \bibitem{zhu} Zhu, C., et al. (2025). The Physical Origin of Extreme Emission Line Galaxies at High Redshifts: Strong [O\,III] Emission Lines Produced by Obscured AGNs. Published in \textit{ApJ}; \href{https://arxiv.org/abs/2410.12198}{arXiv:2410.12198}, version 2.
 \bibitem{deugenio} D'Eugenio, F., et al. (2025). JADES and BlackTHUNDER: rest-frame Balmer-line absorption and the local environment in a Little Red Dot at $z=5$. Published in \textit{MNRAS}; \href{https://arxiv.org/abs/2506.14870}{arXiv:2506.14870}, version 2.
 \bibitem{degraaff} de Graaff, A., et al. (2025). A remarkable Ruby: Absorption in dense gas, rather than evolved stars, drives the extreme Balmer break of a Little Red Dot at $z=3.5$. \textit{A\&A}, 701, A168. \href{https://doi.org/10.1051/0004-6361/202554681}{doi:10.1051/0004-6361/202554681}.
+\bibitem{go8060} STScI. JWST GO 8060, public observing programme. \url{https://www.stsci.edu/jwst-program-info/program/?program=8060}.
+\bibitem{go12577} STScI. JWST GO 12577, Multi-Cycle Deep Transient Survey in GOODS-S. \url{https://www.stsci.edu/jwst-program-info/program/?program=12577}.
+\bibitem{jones} Jones et al. (2024). JADES Lyman-alpha emitter catalogue. \href{https://doi.org/10.1093/mnras/stae2670}{doi:10.1093/mnras/stae2670}.
+\bibitem{hduv} Oesch et al. (2015). The GOODS UV Legacy Fields, HST GO 13872. ESA data set. \href{https://doi.org/10.5270/esa-l58iizo}{doi:10.5270/esa-l58iizo}.
+\bibitem{tns} Transient Name Server. Public registry snapshot and position search. \url{https://www.wis-tns.org/}.
 \end{thebibliography}
 
 \appendix
-\section{Reproduction map and current target disposition}
+\section{Reproduction map for the original spectral investigation}
 \begin{table}[!htbp]\centering\small
 \caption{Primary machine-readable evidence supporting this snapshot. Paths are relative to the repository root.}
 \begin{tabularx}{\linewidth}{@{}p{.27\linewidth} X@{}}\toprule

@@ -2,6 +2,20 @@
 
 **Biswajit Jana · Independent researcher** · [Research portfolio](https://biswajit1999.github.io/) · [GitHub profile](https://github.com/Biswajit1999)
 
+## Research manuscript · 18 December 2026
+
+**JWST Cosmic Anomaly Lab: Multi-survey spectroscopy, infrared transients,
+galaxy evolution and exoplanet searches** is the consolidated research
+manuscript by Biswajit Jana, prepared for external scientific review.
+It includes actual telescope figures, signed fluxes with error bars,
+historical and contemporaneous comparisons, the selection and replication
+criteria, and the limitations of the available data.
+
+[Read the manuscript PDF](output/pdf/jwst_cosmic_anomaly_lab.pdf) ·
+[Editable LaTeX and figures](output/jwst_cosmic_anomaly_lab_latex_source.zip) ·
+[Research website](https://biswajit1999.github.io/JWST-Cosmic-Anomaly-Lab/) ·
+[Source and build instructions](paper/README.md)
+
 Biswajit Jana measured an October–November 2026 near-infrared
 brightening and fade near **JADES 103607 in GOODS-S**, a galaxy
 catalogued by the JWST Advanced Deep Extragalactic Survey (JADES).
@@ -121,6 +135,7 @@ explains how to cite a subsequent measurement.
 [ZTF images of the weak 3 October optical excess and its positional test](figures/jwst_cross_detector/module_b_001_ztf_october_joint.png) ·
 [Historical Hubble scene and simultaneous TESS check of the 3 October optical excess](figures/jwst_cross_detector/module_b_001_ztf_october3_checks.png) ·
 [Observed ZTF detector positions and asteroid check for 3 October 2026](reports/jwst_module_b.md#native-ztf-detector-and-asteroid-checks-for-3-october) ·
+[Observed ZTF imaging between the bright and faded JWST visits](reports/jwst_module_b.md#first-public-ztf-images-after-the-bright-jwst-visit) ·
 [Observed Harvard photographic plates from 1902–1981](figures/jwst_cross_detector/module_b_001_dasch.png) ·
 [Observed Palomar and UK Schmidt plates from 1955–1999](figures/jwst_cross_detector/module_b_001_dss.png) ·
 [Spitzer images and dated 4.5-micron measurements from 2006](figures/jwst_cross_detector/module_b_001_spitzer_aors_2006.png) ·
@@ -346,12 +361,11 @@ do not identify a new black-hole star or establish the cause of the discrepancie
 
 ![Exposure and coverage sensitivity](figures/exposure_audit/combination_sensitivity.png)
 
-## Research paper and new validation: 16 November 2026
+## Original spectroscopy report and validation on 16 November 2026
 
-The [research preprint PDF](output/pdf/jwst_cosmic_anomaly_lab.pdf) consolidates
-the executed project, with [editable LaTeX](paper/jwst_cosmic_anomaly_lab.tex),
-[build instructions](paper/README.md) and a [LinkedIn draft](paper/linkedin_draft.md).
-It is **not peer reviewed** and does not claim a new black-hole-star discovery.
+The initial spectroscopy preprint introduced these measurements. Its
+results and the subsequent studies are included in the updated
+[18 December manuscript](output/pdf/jwst_cosmic_anomaly_lab.pdf).
 
 Six additional DJA grating products change the interpretation of the earlier
 Balmer queue: GN-66336 and GS-10009106's extreme DR4 ratios are not reproduced
